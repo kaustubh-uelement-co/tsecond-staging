@@ -1,0 +1,208 @@
+"use client "
+
+// import { useEffect, useRef } from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+// import { Navigation } from "swiper/modules";
+import "swiper/css";
+// import "swiper/css/navigation";
+import { Autoplay, Pagination } from "swiper/modules";
+import "swiper/css/pagination";
+// import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+
+const testimonials = [
+  {
+    id: 1,
+    name: "Jeff Goodman",
+    designation: "VP (Product Management) - RED Digital Cinema",
+    image: "/director.jpg",
+    text: "BRYCK's integration with RED Connect streamlines workflows and enables high-resolution, high-framerate multicamera, line-to-tape volumetric projects.",
+    logo: "/logos/red.png",
+  },
+  {
+    id: 2,
+    name: "Hayden Shea",
+    designation: "Sr. Manager (Supply Chain) - Boeing",
+    image: "/director.jpg",
+    text: "Data is obviously critical to how companies operate today and we can differentiate several products by accelerating our access to data from edge environments",
+    logo: "/logos/boeing.png",
+  },
+  {
+    id: 3,
+    name: "Michael Lohnert",
+    designation: "Partner - AEI HorizonX",
+    image: "/director.jpg",
+    text: "The velocity at which BRYCK gets all data into the hands of customers will change industries. I'm excited that AEI HorizonX is going to be along for the ride",
+    logo: "/logos/horizon.png",
+  },
+  {
+    id: 4,
+    name: "David Waters",
+    designation: "Managing Director - Picture Shop",
+    image: "/director.jpg",
+    text: "BRYCK Platform enables parallel dailies management workflow (QC, Sound, Color Correction) along with ingestion; reducing processing time by 50%",
+    logo: "/logos/picture.png",
+  },
+  {
+    id: 5,
+    name: "Peters",
+    designation: "Global VP (Financial Solutions) - TD Synnex",
+    image: "/director.jpg",
+    text: "TD Synnex Capital is thrilled to support the launch of BRYCK in our channel by offering extended payment solutions that match how customers want to purchase",
+    logo: "/logos/tds.png",
+  },
+  {
+    id: 6,
+    name: "Mathieu Leclercq",
+    designation: "Be4Post, Workflow Specialist",
+    image: "/director.jpg",
+    text: "RED Connect, the BRYCK storage and RED Control App allowed instant access to R3D files, speeding up rendering and post production tasks in Chile",
+    logo: "/logos/be4post.png",
+  },
+];
+
+export default function Testimonials() {
+  // const prevRef = useRef(null);
+  // const nextRef = useRef(null);
+  // const swiperRef = useRef(null);
+
+  // useEffect(() => {
+  //   if (swiperRef.current && prevRef.current && nextRef.current) {
+  //     swiperRef.current.params.navigation.prevEl = prevRef.current;
+  //     swiperRef.current.params.navigation.nextEl = nextRef.current;
+  //     swiperRef.current.navigation.init();
+  //     swiperRef.current.navigation.update();
+  //   }
+  // }, [swiperRef, prevRef, nextRef]);
+
+  return (
+    <>
+      <section
+        className="container-padding section-block-padding relative !bg-[var(--eee-gray)]"
+        style={{
+          backgroundColor: "var(--background)",
+          color: "var(--foreground)",
+        }}
+      >
+        <div className="title text-left title-content-gap">Testimonials</div>
+
+        <div className="w-full relative">
+          <Swiper
+            modules={[Autoplay, Pagination]}
+            spaceBetween={30}
+            slidesPerView={3}
+            autoplay={{
+              delay: 3000,
+              disableOnInteraction: true,
+              pauseOnMouseEnter: true,
+            }}
+            pagination={{
+              clickable: true,
+              dynamicBullets: true,
+              el: '.custom-pagination', // Custom pagination element
+            }}
+            touchEventsTarget="container"
+            simulateTouch={true}
+            allowTouchMove={true}
+            breakpoints={{
+              0: { slidesPerView: 1 },
+              768: { slidesPerView: 2 },
+              1024: { slidesPerView: 3 },
+            }}
+            className="overflow-hidden"
+          >
+            {testimonials.map((t) => (
+              <SwiperSlide key={t.id} className="!h-auto">
+                <div
+                  className="bg-[var(--white-black)] rounded-[10px] p-6 flex flex-col gap-4 
+       w-full h-full md:min-h-[300px] transition-all transform 
+       hover:scale-101 hover:shadow-xl"
+                >
+                  {/* Top */}
+                  <div className="flex items-start justify-between flex-shrink-0">
+                    <div className="flex items-center gap-3">
+                      <div>
+                        <h3 className="font-extrabold text-[24px]">{t.name}</h3>
+                        <p
+                          className="!text-[16px] desc"
+                          style={{ color: "var(--muted)" }}
+                        >
+                          {t.designation}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <hr
+                    style={{ borderColor: "var(--muted)", opacity: 0.2 }}
+                    className="flex-shrink-0"
+                  />
+
+                  {/* Text content with flex-grow to fill available space */}
+                  <div className="flex-1 flex flex-col justify-between min-h-0">
+                    <p className="desc !text-[15px] md:!text-[16px] leading-relaxed">
+                      {t.text}
+                    </p>
+
+                    {/* Logo container - always at bottom */}
+                    <div className="w-full flex justify-end mt-6 flex-shrink-0">
+                      <img
+                        src={t.logo}
+                        className="md:w-[50%] 3xl:w-[45%] w-[60%] object-contain max-h-[60px]"
+                        alt=""
+                      />
+                    </div>
+                  </div>
+                </div>
+              </SwiperSlide>
+            ))}
+          </Swiper>
+          <div className="custom-pagination mt-8 justify-self-center"></div>
+
+          {/* Navigation Arrows */}
+          {/* <div
+            ref={prevRef}
+            className="absolute top-1/2 -translate-y-1/2 -left-3 md:-left-8 z-20 
+             size-10 md:size-12 flex items-center justify-center 
+             rounded-full bg-black/60 text-white text-xl md:text-2xl 
+             cursor-pointer hover:scale-110 transition"
+          >
+            <FiChevronLeft className="text-xl md:text-2xl" />
+          </div>
+
+          <div
+            ref={nextRef}
+            className="absolute top-1/2 -translate-y-1/2 -right-3 md:-right-8 z-20 
+             size-10 md:size-12 flex items-center justify-center 
+             rounded-full bg-black/60 text-white text-xl md:text-2xl 
+             cursor-pointer hover:scale-110 transition"
+          >
+            <FiChevronRight className="text-xl md:text-2xl" />
+          </div> */}
+        </div>
+      </section>
+      {/* Added: Custom CSS for pagination dots styling */}
+      <style jsx>{`
+  :global(.custom-pagination) {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin-top: 2rem !important;
+  }
+  
+  :global(.custom-pagination .swiper-pagination-bullet) {
+    background-color: var(--muted) !important;
+    opacity: 0.4 !important;
+    width: 12px !important;
+    height: 12px !important;
+    margin: 0 4px !important;
+  }
+  
+  :global(.custom-pagination .swiper-pagination-bullet-active) {
+    background-color: var(--foreground) !important;
+    opacity: 1 !important;
+  }
+`}</style>
+    </>
+  );
+}

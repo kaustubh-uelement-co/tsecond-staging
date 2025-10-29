@@ -1,0 +1,54 @@
+
+"use client "
+import { useNavigate } from "react-router";
+
+const OurMission = () => {
+  const navigate = useNavigate();
+  return (
+    <section className="w-full bg-[#EEEEEE] text-black py-16 px-4 sm:px-6 lg:px-8">
+      <div className=" mx-auto text-center">
+        <h1
+          className="title leading-tight text-center break-words mb-6 md:w-[80%] w-full mx-auto"
+          style={{
+            background:
+              "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
+            WebkitBackgroundClip: "text",
+            WebkitTextFillColor: "transparent",
+            backgroundClip: "text",
+          }}
+        >
+          Delivering real-time, secure intelligence at the tactical edge through{" "}
+          <span
+            className="font-bold text-black"
+            style={{
+              WebkitTextFillColor: "black",
+              background: "none",
+            }}
+          >
+            hyperconverged
+          </span>{" "}
+          Edge AI, Storage & Compute solutions
+        </h1>
+
+        <h2 className="md:text-[20px] text-[14px] font-poppins-bold font-bold mb-6 text-center w-full">
+          Engineered for mission-critical operations in disconnected, power-and
+          communication-denied environments
+        </h2>
+
+        <p className="text-lg text-black mb-8 mx-auto font-medium">
+          Low-SWaP | Petabyte-scale | Air Gapped Compute & Inferencing
+        </p>
+        <div className="mt-8">
+          <button
+            className="gradient-bg-btn"
+            onClick={() => navigate("/contact")}
+          >
+            Schedule a demo
+          </button>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default OurMission;
