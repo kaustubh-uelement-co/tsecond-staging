@@ -1,11 +1,12 @@
-import { Link } from "react-router";
+// import { Link } from "react-router";
+import Link from "next/link";
 
 const NavbarImageDropdown = ({ imageSrc, title, description, link }) => {
   return (
     <div className="flex flex-col bg-white/40 border-l border-white/50 px-6 py-6 rounded-r-md">
       <div className="flex-1 py-3">
         {link ? (
-          <Link to={link}>
+          <Link href={link}>
             <img
               loading="lazy"
               src={imageSrc}

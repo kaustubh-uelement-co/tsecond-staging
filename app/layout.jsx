@@ -1,6 +1,6 @@
 import "./globals.css";
 
-// import NavbarV2 from "../components/global/NavbarV2";
+import NavbarV2 from "../components/global/NavbarV2";
 
 // export const metadata = {
 //   title: "Tsecond",
@@ -12,7 +12,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
 
       <body>
-        {/* <NavbarV2 /> */}
+        <NavbarV2 />
         {children}
       </body>
     </html>

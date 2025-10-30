@@ -1,8 +1,9 @@
 "use client";
 import Link from "next/link";
-
 import { useState, useEffect, useRef } from "react";
-import { useLocation, useNavigate } from "react-router";
+import { useRouter, usePathname, useSearchParams } from 'next/navigation';
+
+
 import { FiChevronDown, FiMenu, FiMinus, FiPlus, FiX } from "react-icons/fi";
 import DarkModeToggle from "./DarkModeToggle"; // assuming this is your own component
 import DarkModeToggleV2 from "./DarkModeToggleV2"; // assuming this is your own component
@@ -28,12 +29,15 @@ const NavbarV2 = () => {
     };
   }, []);
 
-  const location = useLocation();
-  const navigate = useNavigate();
+  // const location = useLocation();
+  // const navigate = useNavigate();
+ const router = useRouter();
+const pathname = usePathname();
+const searchParams = useSearchParams();
 
   // Initialize currentLang from localStorage on mount
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
+    const params = new URLSearchParams(router.searchParams);
     const langParam = params.get("lang");
     if (langParam === "IN" || langParam === "US" || langParam === "GB") {
       setCurrentLang(langParam);
@@ -348,9 +352,9 @@ const NavbarV2 = () => {
     setCurrentLang(langCode);
     localStorage.setItem("selectedCountry", langCode);
 
-    const params = new URLSearchParams(window.location.search);
+    const params = new URLSearchParams(router.searchParams);
     params.set("lang", langCode);
-    navigate(`?${params.toString()}`);
+    router.push(`?${params.toString()}`);
 
     window.dispatchEvent(
       new CustomEvent("countryChange", { detail: langCode })
@@ -361,14 +365,14 @@ const NavbarV2 = () => {
   useEffect(() => {
     setHoveredItem(null);
     setMobileMenu(false);
-  }, [location.pathname, location.search]);
+  }, [pathname]);
 
   return (
     <nav className="h-[var(--navbar-height)] container-padding flex items-center fixed w-full top-0 z-50  bg-[var(--background)] text-[var(--foreground)] shadow-[0_2px_8px_rgba(0,0,0,0.12)] transition-colors duration-300">
       <div className="h-full mx-auto flex justify-between items-center w-full relative">
         {/* Logo */}
         <div className="flex items-center">
-          <Link to="/">
+          <Link href="/">
             <img
               loading="lazy"
               src="/tsecond-logo.png"
@@ -397,7 +401,7 @@ const NavbarV2 = () => {
               className=" group h-full flex items-center cursor-pointer"
             >
               <Link
-                to={item.href}
+                href={item.href}
                 className={`flex items-center gap-1 relative pt-[2px] hover:opacity-80 h-full ${item?.disabled && "pointer-events-none"
                   }`}
               >
@@ -423,7 +427,7 @@ const NavbarV2 = () => {
                                border-b-[4.02px] border-transparent
                                [border-image:linear-gradient(90.05deg,#AA00F8_-11.07%,#008DFF_105.59%)_1]
                                transition-all duration-300
-                               ${location.pathname.startsWith(item.href)
+                               ${pathname === item.href || pathname.startsWith(item.href + '/')
                       ? "w-full"
                       : "group-hover:w-full"
                     }`}
@@ -451,17 +455,17 @@ const NavbarV2 = () => {
                       {/* Column 1 */}
                       <div className="flex flex-col  text-nowrap p-6">
                         <Link
-                          to="/products/edge-ai"
+                          href="/products/edge-ai"
                           className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
                         >
-                          Edge AI
+                        Edge AI 
                         </Link>
                         {dropdownData.Products.categories
                           .find((cat) => cat.category === "Edge AI")
                           ?.items.map((subItem) => (
                             <Link
                               key={subItem.id}
-                              to={`/products/edge-ai?tab=${subItem.id}`}
+                              href={`/products/edge-ai?tab=${subItem.id}`}
                               className="py-2 hover:bg-white/10 rounded-md px-2 block"
                             >
                               <div className="text-[15px] 3xl:text-[16px] font-medium font-mont ">
@@ -480,17 +484,17 @@ const NavbarV2 = () => {
                       <div className="flex flex-col relative  text-nowrap p-6">
                         <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                         <Link
-                          to="/products/edge-storage"
+                          href="/products/edge-storage"
                           className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
                         >
                           Edge Storage
-                        </Link>
+                      </Link>
                         {dropdownData.Products.categories
                           .find((cat) => cat.category === "Edge Storage")
                           ?.items.map((subItem) => (
                             <Link
                               key={subItem.id}
-                              to={`/products/edge-storage?tab=${subItem.id}`}
+                              href={`/products/edge-storage?tab=${subItem.id}`}
                               className="py-2 hover:bg-white/10 rounded-md px-2 block"
                             >
                               <div className="text-[15px] 3xl:text-[16px] font-medium font-mont">
@@ -505,7 +509,7 @@ const NavbarV2 = () => {
                           ))}
 
                         <Link
-                          to="/products/drive"
+                          href="/products/drive"
                           className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
                         >
                           Drive
@@ -515,7 +519,7 @@ const NavbarV2 = () => {
                           ?.items.map((subItem) => (
                             <Link
                               key={subItem.id}
-                              to={`/products/drive?tab=${subItem.id}`}
+                              href={`/products/drive?tab=${subItem.id}`}
                               className="py-2 hover:bg-white/10 rounded-md px-2 block"
                             >
                               <div className="text-[15px] 3xl:text-[16px] font-mont font-medium">
@@ -534,17 +538,17 @@ const NavbarV2 = () => {
                       <div className="flex flex-col relative    text-nowrap p-6">
                         <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                         <Link
-                          to="/products/data-center"
+                          href="/products/data-center"
                           className="text-[17px] 3xl:text-[18px] font-mont font-semibold mb-2 py-1 border-b border-white/50 uppercase"
                         >
-                          Data Center
+                         Data Center
                         </Link>
                         {dropdownData.Products.categories
                           .find((cat) => cat.category === "Data Center")
                           ?.items.map((subItem) => (
                             <Link
                               key={subItem.id}
-                              to={`/products/data-center?tab=${subItem.id}`}
+                              href={`/products/data-center?tab=${subItem.id}`}
                               className="py-2 hover:bg-white/10 rounded-md px-2 block"
                             >
                               <div className="text-[15px] 3xl:text-[16px] font-mont font-medium">
@@ -559,7 +563,7 @@ const NavbarV2 = () => {
                           ))}
 
                         <Link
-                          to="https://datadart.services/"
+                          href="https://datadart.services/"
                           className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
                         >
                           Data Movement
@@ -647,7 +651,7 @@ const NavbarV2 = () => {
                                   ) : (
                                     // Internal link
                                     <Link
-                                      to={
+                                      href={
                                         subItem.id
                                           ? `/${item.name
                                             .replace(/\s+/g, "-")
@@ -760,7 +764,7 @@ const NavbarV2 = () => {
             {navItems.map((item) => (
               <div key={item.name} className="flex flex-col">
                 <Link
-                  to={item.href}
+                  href={item.href}
                   onClick={() => setMobileMenu(false)}
                   className={`py-2 text-lg border-b border-white/20 ${item.disabled && "pointer-events-none"
                     }`}
@@ -782,7 +786,7 @@ const NavbarV2 = () => {
                           </a>
                         ) : (
                           <Link
-                            to={`/products/${category.id}`}
+                            href={`/products/${category.id}`}
                             onClick={() => setMobileMenu(false)}
                             className="py-2 text-sm border-b border-white/20 block"
                           >
@@ -804,7 +808,7 @@ const NavbarV2 = () => {
                                 </a>
                               ) : (
                                 <Link
-                                  to={`/products/${category.id}?tab=${subItem.id}`}
+                                  href={`/products/${category.id}?tab=${subItem.id}`}
                                   onClick={() => setMobileMenu(false)}
                                   className="py-2 text-sm"
                                 >
@@ -830,7 +834,7 @@ const NavbarV2 = () => {
                         <div key={subItem.name} className="py-2 text-sm">
                           {item.name === "About Us" ? (
                             <Link
-                              to="/about-us"
+                              href="/about-us"
                               onClick={() => setMobileMenu(false)}
                               className="font-medium"
                             >
@@ -838,7 +842,7 @@ const NavbarV2 = () => {
                             </Link>
                           ) : (
                             <Link
-                              to={`/${item.name.toLowerCase()}/${subItem.id || ""
+                              href={`/${item.name.toLowerCase()}/${subItem.id || ""
                                 }`}
                               onClick={() => setMobileMenu(false)}
                               className="font-medium"

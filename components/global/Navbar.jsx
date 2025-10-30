@@ -10,12 +10,13 @@ const Navbar = () => {
   const [currentLang, setCurrentLang] = useState(null);
   const [hoveredItem, setHoveredItem] = useState(null);
 
-  const location = useLocation();
-  const navigate = useNavigate();
+  // const location = useLocation();
+  // const navigate = useNavigate();
+  const router = useRouter();
 
   // Initialize currentLang from localStorage on mount
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
+    const params = new URLSearchParams(window.router.query);
     const langParam = params.get("lang");
     if (langParam === "IN" || langParam === "US" || langParam === "GB") {
       setCurrentLang(langParam);
@@ -247,9 +248,9 @@ const Navbar = () => {
     setCurrentLang(langCode);
     localStorage.setItem("selectedCountry", langCode);
 
-    const params = new URLSearchParams(window.location.search);
+    const params = new URLSearchParams(window.router.query);
     params.set("lang", langCode);
-    navigate(`?${params.toString()}`);
+    router.push(`?${params.toString()}`);
 
     window.dispatchEvent(
       new CustomEvent("countryChange", { detail: langCode })
@@ -260,14 +261,14 @@ const Navbar = () => {
   useEffect(() => {
     setHoveredItem(null);
     setMobileMenu(false);
-  }, [location.pathname, location.search]);
+  }, [location.pathname, ]);
 
   return (
     <nav className="h-[var(--navbar-height)] container-padding flex items-center fixed w-full top-0 z-50  bg-[var(--background)] text-[var(--foreground)] shadow-[0_2px_8px_rgba(0,0,0,0.12)] transition-colors duration-300">
       <div className="h-full mx-auto flex justify-between items-center w-full relative">
         {/* Logo */}
         <div className="flex items-center">
-          <Link to="/">
+          <Link href="/">
             <img
               loading="lazy"
               src="/tsecond-logo.png"
