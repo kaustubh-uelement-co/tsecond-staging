@@ -1,8 +1,5 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-@custom-variant dark (&:where(.dark, .dark *));
+@import "tailwindcss";
+/* @custom-variant dark (&:where(.dark, .dark *)); */
 
 /* CSS Variables */
 :root {
@@ -147,8 +144,8 @@
   }
 }
 
-/* Theme Tokens*/
-/* @theme {
+/* Theme Tokens*/ 
+ @theme {
   --breakpoint-sm: 600px;
   --breakpoint-md: 768px;
   --breakpoint-lg: 992px;
@@ -162,7 +159,7 @@
   --font-mont: "Montserrat", sans-serif;
   --font-mont-bold: "MontserratBold", sans-serif;
   --font-roboto: "Roboto", sans-serif;
-} */
+}
 
 /* Utilities */
 @layer utilities {
