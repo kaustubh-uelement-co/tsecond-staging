@@ -1,5 +1,7 @@
 import "./globals.css";
 
+// import NavbarV2 from "../components/global/NavbarV2";
+
 // export const metadata = {
 //   title: "Tsecond",
 //   description: "Accelerating Edge Intelligence with Secure Data Solutions.",
@@ -8,7 +10,11 @@ import "./globals.css";
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+
+      <body>
+        {/* <NavbarV2 /> */}
+        {children}
+      </body>
     </html>
   );
 }

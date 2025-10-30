@@ -1,5 +1,8 @@
+"use client";
+import Link from "next/link";
+
 import { useState, useEffect, useRef } from "react";
-import { Link, useLocation, useNavigate } from "react-router";
+import { useLocation, useNavigate } from "react-router";
 import { FiChevronDown, FiMenu, FiMinus, FiPlus, FiX } from "react-icons/fi";
 import DarkModeToggle from "./DarkModeToggle"; // assuming this is your own component
 import DarkModeToggleV2 from "./DarkModeToggleV2"; // assuming this is your own component

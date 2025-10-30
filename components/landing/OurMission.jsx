@@ -1,9 +1,9 @@
 
-"use client "
-import { useNavigate } from "react-router";
+"use client" 
+import { useRouter } from "next/navigation";
 
 const OurMission = () => {
-  const navigate = useNavigate();
+  const router = useRouter();
   return (
     <section className="w-full bg-[#EEEEEE] text-black py-16 px-4 sm:px-6 lg:px-8">
       <div className=" mx-auto text-center">
@@ -41,7 +41,7 @@ const OurMission = () => {
         <div className="mt-8">
           <button
             className="gradient-bg-btn"
-            onClick={() => navigate("/contact")}
+            onClick={() => router.push("/contact")}
           >
             Schedule a demo
           </button>

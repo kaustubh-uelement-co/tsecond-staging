@@ -6,13 +6,13 @@ import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import { useNavigate } from "react-router";
+import { useRouter } from "next/navigation";
 
 const DashboardDemo = () => {
   const prevRef = useRef(null);
   const nextRef = useRef(null);
   const swiperRef = useRef(null);
-  const navigate = useNavigate();
+  const router = useRouter();
 
   useEffect(() => {
     if (swiperRef.current && prevRef.current && nextRef.current) {
@@ -199,7 +199,7 @@ const DashboardDemo = () => {
                       >
                         <button
                           className="gradient-btn"
-                          onClick={() => navigate("/contact")}
+                          onClick={() => router.push("/contact")}
                         >
                           {slide.secondaryBtn}
                         </button>

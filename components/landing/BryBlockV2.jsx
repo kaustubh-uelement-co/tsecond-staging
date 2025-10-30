@@ -7,7 +7,7 @@ import { X } from "lucide-react";
 import Loading from "../global/Loading";
 import Select, { components } from "react-select";
 import { FiDownload, FiDownloadCloud } from "react-icons/fi";
-import { useNavigate } from "react-router";
+import { useRouter } from "next/navigation";
 
 const MenuList = (props) => {
   const children = React.Children.toArray(props.children);
@@ -34,7 +34,7 @@ const BryBlockV2 = () => {
   const [activeTabIndex, setActiveTabIndex] = useState(1); // Default to "BRYCK Block" (index 2)
   const [showPopup, setShowPopup] = useState(false);
   const [popupModelUrl, setPopupModelUrl] = useState("");
-  const navigate = useNavigate();
+  const router = useRouter();
   const [isImageLoaded, setIsImageLoaded] = useState(false);
 
   const tabs = [
@@ -320,7 +320,7 @@ const BryBlockV2 = () => {
                     <div className="flex flex-wrap gap-4 mt-8 justify-center lg:justify-start w-full">
                       <button
                         className="gradient-bg-btn min-w-[170px] md:min-w-0"
-                        onClick={() => navigate(`${activeTab?.activelink}`)}
+                        onClick={() => router.push(`${activeTab?.activelink}`)}
                       >
                         Learn More
                       </button>

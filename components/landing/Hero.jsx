@@ -18,7 +18,7 @@ export default function Hero() {
 
   useEffect(() => {
     if (typeof window !== "undefined") {
-      // const saved = localStorage.getItem("selectedCountry");
+      const saved = localStorage.getItem("selectedCountry");
 
       const mapCountryCodeToName = (code) => {
         const mapping = { IN: "india", US: "usa", GB: "uk" };
