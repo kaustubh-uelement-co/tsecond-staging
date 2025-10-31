@@ -21,7 +21,9 @@ export default function RootLayout({ children }) {
         <Suspense fallback={null}>
           <ScrollToTop />
         </Suspense>
-        {children}
+        <main style={{ paddingTop: 'var(--navbar-height)' }}>
+          {children}
+        </main>
         <Suspense fallback={null}>
           <Footer />
         </Suspense>
