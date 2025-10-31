@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Breadcrumb from "../../@components/global/Breadcrumb";
+import Breadcrumb from "@components/global/Breadcrumb";
 import { Plus, Minus } from "lucide-react"; // icons
 import { useNavigate } from "react-router";
 import Select from "react-select";

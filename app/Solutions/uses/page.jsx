@@ -1,13 +1,13 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
-import PageLoader from "../@components/global/PageLoder";
+import PageLoader from "@components/global/PageLoder";
 
-const DistributedCommandControl = dynamic(() => import("../../Applications/DestributedCommandControl"), { ssr: false });
+const SolutionComponent = dynamic(() => import("../Solution"), { ssr: false });
 
 export default function Page() {
   return (
     <Suspense fallback={<PageLoader />}>
-      <DistributedCommandControl />
+  <SolutionComponent />
     </Suspense>
   );
 }

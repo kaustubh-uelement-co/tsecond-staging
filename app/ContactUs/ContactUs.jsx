@@ -1,6 +1,7 @@
+"use client";
 import { useState } from "react";
 import { Phone, Mail, MapPin, LocateIcon } from "lucide-react";
-import Breadcrumb from "../@components/global/Breadcrumb";
+import Breadcrumb from "@components/global/Breadcrumb";
 export default function ContactUs() {
   const [activeTab, setActiveTab] = useState("");
   const [faqSearch, setFaqSearch] = useState("");

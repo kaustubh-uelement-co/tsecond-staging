@@ -1,6 +1,6 @@
 "use client";
 import { useRouter } from "next/navigation";
-import Breadcrumb from "../@components/global/Breadcrumb";
+import Breadcrumb from "@components/global/Breadcrumb";
 
 const CaseStudies = () => {
   const router = useRouter();

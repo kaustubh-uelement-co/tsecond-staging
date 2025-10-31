@@ -2,7 +2,7 @@
 import React from "react";
 import { useRouter } from "next/navigation";
 import { FiFileText, FiShield } from "react-icons/fi";
-import Breadcrumb from "../@components/global/Breadcrumb";
+import Breadcrumb from "@components/global/Breadcrumb";
 
 const Legal = () => {
     const router = useRouter();

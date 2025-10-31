@@ -1,5 +1,5 @@
 "use client";
-import Breadcrumb from "../@components/global/Breadcrumb";
+import Breadcrumb from "@components/global/Breadcrumb";
 import { useRouter } from "next/navigation";
 
 export default function Partners() {

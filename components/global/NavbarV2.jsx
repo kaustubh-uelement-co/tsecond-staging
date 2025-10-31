@@ -31,13 +31,14 @@ const NavbarV2 = () => {
 
   // const location = useLocation();
   // const navigate = useNavigate();
- const router = useRouter();
+  const router = useRouter();
 const pathname = usePathname();
 const searchParams = useSearchParams();
 
   // Initialize currentLang from localStorage on mount
   useEffect(() => {
-    const params = new URLSearchParams(router.searchParams);
+    // Build a mutable URLSearchParams from the readonly searchParams
+    const params = new URLSearchParams(Array.from(searchParams?.entries ? searchParams.entries() : []));
     const langParam = params.get("lang");
     if (langParam === "IN" || langParam === "US" || langParam === "GB") {
       setCurrentLang(langParam);
@@ -69,7 +70,7 @@ const searchParams = useSearchParams();
         fetchCountry();
       }
     }
-  }, []);
+  }, [searchParams]);
 
   const dropdownData = {
     Products: {
@@ -352,9 +353,11 @@ const searchParams = useSearchParams();
     setCurrentLang(langCode);
     localStorage.setItem("selectedCountry", langCode);
 
-    const params = new URLSearchParams(router.searchParams);
+    // Build new params from current searchParams
+    const params = new URLSearchParams(Array.from(searchParams?.entries ? searchParams.entries() : []));
     params.set("lang", langCode);
-    router.push(`?${params.toString()}`);
+    // Push full pathname + query so we don't lose the current path
+    router.push(`${pathname}?${params.toString()}`);
 
     window.dispatchEvent(
       new CustomEvent("countryChange", { detail: langCode })

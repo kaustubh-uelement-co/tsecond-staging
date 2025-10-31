@@ -2,8 +2,8 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import IndustryCard from "../@components/Solutions/IndustryCard";
-import Breadcrumb from "../@components/global/Breadcrumb";
+import IndustryCard from "@components/Solutions/IndustryCard";
+import Breadcrumb from "@components/global/Breadcrumb";
 
 export default function Solution() {
   const industries = [

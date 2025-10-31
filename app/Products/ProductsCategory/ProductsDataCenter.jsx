@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import Breadcrumb from "../../@components/global/Breadcrumb";
+import Breadcrumb from "@components/global/Breadcrumb";
 import { Plus, Minus } from "lucide-react"; // icons
 import { useSearchParams, usePathname } from "next/navigation";
 import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV3";

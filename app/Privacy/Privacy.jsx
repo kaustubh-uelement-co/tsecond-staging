@@ -1,5 +1,5 @@
 import React from "react";
-import Breadcrumb from "../@components/global/Breadcrumb";
+import Breadcrumb from "@components/global/Breadcrumb";
 
 const Privacy = () => {
     const breadObj = {

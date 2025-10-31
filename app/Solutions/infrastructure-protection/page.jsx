@@ -1,6 +1,6 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
-import PageLoader from "../@components/global/PageLoder";
+import PageLoader from "@components/global/PageLoder";
 
 const InfrastructureProtection = dynamic(() => import("../../Applications/InfrastructureProtection"), { ssr: false });
 

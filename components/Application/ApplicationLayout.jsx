@@ -1,11 +1,12 @@
-import Breadcrumb from "../global/Breadcrumb";
+"use client";
+import Breadcrumb from "@components/global/Breadcrumb";
 import ApplicationMission from "./ApplicationMission";
-import { useNavigate } from "react-router";
+import { useRouter } from "next/navigation";
 
 export default function ApplicationLayout({ pageData }) {
   const { title, breadcrumbPath, sections } = pageData;
 
-  const navigate = useNavigate();
+  const router = useRouter();
 
   const breadObj = {
     home: "/",
@@ -62,7 +63,7 @@ export default function ApplicationLayout({ pageData }) {
                     }`}
                 >
                   <button onClick={() => {
-                    navigate('/contact')
+                    router.push('/contact')
                   }} className="gradient-bg-btn">{sec.btn}</button>
                 </div>
               </div>

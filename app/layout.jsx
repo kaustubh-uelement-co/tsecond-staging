@@ -1,7 +1,8 @@
 import "./globals.css";
+import { Suspense } from "react";
 
 import NavbarV2 from "@components/global/NavbarV2";
-import Footer from "@components/Footer/Footer"
+import Footer from "@components/Footer/Footer";
 import ScrollToTop from "@components/global/ScrollToTop";
 
 // export const metadata = {
@@ -14,10 +15,16 @@ export default function RootLayout({ children }) {
     <html lang="en">
 
       <body>
-        <NavbarV2 />
-        <ScrollToTop />
+        <Suspense fallback={<div style={{height: '64px'}}></div>}>
+          <NavbarV2 />
+        </Suspense>
+        <Suspense fallback={null}>
+          <ScrollToTop />
+        </Suspense>
         {children}
-        <Footer />
+        <Suspense fallback={null}>
+          <Footer />
+        </Suspense>
       </body>
     </html>
   );

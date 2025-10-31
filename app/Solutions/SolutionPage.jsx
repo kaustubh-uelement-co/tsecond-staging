@@ -1,12 +1,12 @@
 "use client";
 import { useParams, useRouter } from "next/navigation";
 import { useState } from "react";
-import Breadcrumb from "../@components/global/Breadcrumb";
-import SolutionHero from "../@components/Solutions/SolutionHero";
-import SolutionContent from "../@components/Solutions/SolutionContent";
-import SolutionIntro from "../@components/Solutions/SolutionIntro";
-import UseCases from "../@components/Solutions/UseCases";
-import RecommendedProducts from "../@components/Solutions/RecommendedProducts";
+import Breadcrumb from "@components/global/Breadcrumb";
+import SolutionHero from "@components/Solutions/SolutionHero";
+import SolutionContent from "@components/Solutions/SolutionContent";
+import SolutionIntro from "@components/Solutions/SolutionIntro";
+import UseCases from "@components/Solutions/UseCases";
+import RecommendedProducts from "@components/Solutions/RecommendedProducts";
 
 const SolutionPage = () => {
   const { id } = useParams();

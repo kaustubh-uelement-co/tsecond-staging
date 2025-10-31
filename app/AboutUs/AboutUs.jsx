@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { FaPlay, FaStar, FaAward, FaTrophy } from "react-icons/fa";
-import OurLeaders from "../@components/AboutUs/OurLeader";
-import Breadcrumb from "../@components/global/Breadcrumb";
-import Testimonials from "../@components/landing/Testimonials";
-import CertificatesAndAwards from "../@components/AboutUs/CertificatesandAwards";
+import OurLeaders from "@components/AboutUs/OurLeader";
+import Breadcrumb from "@components/global/Breadcrumb";
+import Testimonials from "@components/landing/Testimonials";
+import CertificatesAndAwards from "@components/AboutUs/CertificatesandAwards";
 
 export default function AboutUs() {
   const breadObj = {

@@ -1,7 +1,8 @@
-import { useNavigate } from "react-router";
+"use client";
+import { useRouter } from "next/navigation";
 
 const ApplicationMission = () => {
-  const navigate = useNavigate();
+  const router = useRouter();
 
   return (
     <section className="w-full text-black pb-10 md:pb-16 3xl:pb-20">
@@ -48,7 +49,7 @@ const ApplicationMission = () => {
           <div className="mt-8">
             <button
               className="gradient-bg-btn"
-              onClick={() => navigate("/contact")}
+              onClick={() => router.push("/contact")}
             >
               Know More
             </button>

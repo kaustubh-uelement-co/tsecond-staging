@@ -1,8 +1,8 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
-import PageLoader from "../@components/global/PageLoder";
+import PageLoader from "@components/global/PageLoder";
 
-const Partners = dynamic(() => import("../../Solutions/Partners"), { ssr: false });
+const Partners = dynamic(() => import("../Partners"), { ssr: false });
 
 export default function Page() {
   return (
