@@ -1,7 +1,8 @@
-import { useNavigate } from "react-router";
+"use client";
+import { useRouter } from "next/navigation";
 
 export default function FeaturesSection() {
-  const navigate = useNavigate();
+  const router = useRouter();
   return (
     <div className="section-block-padding">
       <section
@@ -22,7 +23,7 @@ export default function FeaturesSection() {
           {/* Column 1 */}
           <div
             className="lg:col-span-1 relative group overflow-hidden rounded-[10px]"
-            onClick={() => navigate("/solutions/federal-defence")}
+            onClick={() => router.push("/solutions/federal-defence")}
           >
             {/* Background */}
             <div
@@ -49,7 +50,7 @@ export default function FeaturesSection() {
           {/* Column 2 */}
           <div
             className="lg:col-span-1 relative group overflow-hidden rounded-[10px]"
-            onClick={() => navigate("/solutions/aerospace")}
+            onClick={() => router.push("/solutions/aerospace")}
           >
             <div
               className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
@@ -76,7 +77,7 @@ export default function FeaturesSection() {
             <div className="grid grid-cols-2 gap-3 flex-1">
               <div
                 className="relative group overflow-hidden rounded-[10px]"
-                onClick={() => navigate("/solutions/manufacturing")}
+                onClick={() => router.push("/solutions/manufacturing")}
               >
                 <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
@@ -100,7 +101,7 @@ export default function FeaturesSection() {
 
               <div
                 className="relative group overflow-hidden rounded-[10px]"
-                onClick={() => navigate("/solutions/media-entertainment")}
+                onClick={() => router.push("/solutions/media-entertainment")}
               >
                 <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
@@ -124,7 +125,7 @@ export default function FeaturesSection() {
             <div className="grid grid-cols-2 gap-3 flex-1">
               <div
                 className="relative flex-1 group overflow-hidden rounded-[10px]"
-                onClick={() => navigate("/solutions/enterprise")}
+                onClick={() => router.push("/solutions/enterprise")}
               >
                 <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
@@ -145,7 +146,7 @@ export default function FeaturesSection() {
               </div>
               <div
                 className="relative flex-1 group overflow-hidden rounded-[10px]"
-                onClick={() => navigate("/solutions/energy")}
+                onClick={() => router.push("/solutions/energy")}
               >
                 <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"

@@ -1,5 +1,6 @@
-import { Link } from "react-router";
-import { homeIcon } from "../../containers/utils/constants";
+"use client";
+import Link from "next/link";
+import { homeIcon } from "../../app/utils/constants.jsx";
 import { IoChevronForward } from "react-icons/io5";
 
 const Breadcrumb = ({ breadObj }) => {
@@ -16,7 +17,7 @@ const Breadcrumb = ({ breadObj }) => {
           {!nonClickableItems.includes(key) ? (
             // Clickable Link
             <Link
-              to={value}
+              href={value}
               className="flex items-center gap-1 text-gray-500 cursor-pointer transition-all ease-in-out duration-300 text-[14px] capitalize leading-[1.2]"
             >
               {key == "home" && (

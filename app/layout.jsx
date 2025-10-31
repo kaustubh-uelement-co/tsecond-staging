@@ -1,7 +1,8 @@
 import "./globals.css";
 
-import NavbarV2 from "../components/global/NavbarV2";
-import Footer from "../components/Footer/Footer"
+import NavbarV2 from "@components/global/NavbarV2";
+import Footer from "@components/Footer/Footer"
+import ScrollToTop from "@components/global/ScrollToTop";
 
 // export const metadata = {
 //   title: "Tsecond",
@@ -14,6 +15,7 @@ export default function RootLayout({ children }) {
 
       <body>
         <NavbarV2 />
+        <ScrollToTop />
         {children}
         <Footer />
       </body>
