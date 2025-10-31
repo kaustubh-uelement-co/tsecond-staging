@@ -1,14 +1,18 @@
 "use client";
+
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
-
-const MoreUseCases = dynamic(() => import("../../Applications/MoreUseCases"), { ssr: false });
+import ErrorBoundary from "@components/ErrorBoundary";
+import ApplicationLayout from "@components/Application/ApplicationLayout";
+import { applicationData } from "@utils/applicationData";
 
 export default function Page() {
   return (
     <Suspense fallback={<PageLoader />}>
-      <MoreUseCases />
+      <ErrorBoundary fallback={<div>Error loading solution page</div>}>
+        <ApplicationLayout pageData={applicationData["more-use-cases"]} />
+      </ErrorBoundary>
     </Suspense>
   );
 }

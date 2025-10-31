@@ -3,7 +3,7 @@ import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
 
-const Solution = dynamic(() => import("../solutions/Solution"), { ssr: false });
+const Solution = dynamic(() => import("./Solution"), { ssr: false });
 
 export default function Page() {
   return (

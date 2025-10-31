@@ -11,7 +11,7 @@ const componentMap = {
   "object-detection": dynamic(() => import("./ObjectDetection")),
   "partners": dynamic(() => import("./Partners")),
   "telemetry-intelligence": dynamic(() => import("./TelemetryIntelligence")),
-  "uses": dynamic(() => import("./Solution"))
+  "uses": dynamic(() => import("../../components/Application/ApplicationLayout")),
 };
 
 export default function SolutionCategory({ category }) {

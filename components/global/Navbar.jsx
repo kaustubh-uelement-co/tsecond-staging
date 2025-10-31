@@ -1,7 +1,8 @@
 import { useState, useEffect } from "react";
-import { Link, useLocation, useNavigate } from "react-router";
+import Link from "next/link";
+import { useRouter, usePathname } from "next/navigation";
 import { FiChevronDown, FiMenu, FiX } from "react-icons/fi";
-import DarkModeToggle from "./DarkModeToggle"; // assuming this is your own component
+import DarkModeToggle from "./DarkModeToggle";
 
 const Navbar = () => {
   const [showLangDesktop, setShowLangDesktop] = useState(false);
@@ -289,7 +290,7 @@ const Navbar = () => {
               className=" group h-full flex items-center"
             >
               <Link
-                to={item.href}
+                 href={item.href}
                 className={`flex items-center gap-1 relative pt-[2px] hover:opacity-80 h-full ${
                   item?.disabled && "pointer-events-none"
                 }`}
@@ -334,7 +335,7 @@ const Navbar = () => {
                       {/* Column 1 */}
                       <div className="flex flex-col  text-nowrap p-6">
                         <Link
-                          to="/products/edge-ai"
+                           href="/products/edge-ai"
                           className="text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
                         >
                           Edge AI
@@ -344,7 +345,7 @@ const Navbar = () => {
                           ?.items.map((subItem) => (
                             <Link
                               key={subItem.id}
-                              to={`/products/edge-ai?tab=${subItem.id}`}
+                               href={`/products/edge-ai?tab=${subItem.id}`}
                               className="py-2 hover:bg-white/10 rounded-md px-2 block"
                             >
                               <div className="text-base font-medium font-mont">
@@ -362,7 +363,7 @@ const Navbar = () => {
                       {/* Column 2 */}
                       <div className="flex flex-col border-l ps-8 border-white/50  text-nowrap py-6">
                         <Link
-                          to="/products/edge-storage"
+                           href="/products/edge-storage"
                           className="text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
                         >
                           Edge Storage
@@ -372,7 +373,7 @@ const Navbar = () => {
                           ?.items.map((subItem) => (
                             <Link
                               key={subItem.id}
-                              to={`/products/edge-storage?tab=${subItem.id}`}
+                               href={`/products/edge-storage?tab=${subItem.id}`}
                               className="py-2 hover:bg-white/10 rounded-md px-2 block"
                             >
                               <div className="text-base font-medium font-mont">
@@ -387,7 +388,7 @@ const Navbar = () => {
                           ))}
 
                         <Link
-                          to="/products/drive"
+                           href="/products/drive"
                           className="text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
                         >
                           Drive
@@ -397,7 +398,7 @@ const Navbar = () => {
                           ?.items.map((subItem) => (
                             <Link
                               key={subItem.id}
-                              to={`/products/drive?tab=${subItem.id}`}
+                               href={`/products/drive?tab=${subItem.id}`}
                               className="py-2 hover:bg-white/10 rounded-md px-2 block"
                             >
                               <div className="text-base font-mont font-medium">
@@ -415,7 +416,7 @@ const Navbar = () => {
                       {/* Column 3 */}
                       <div className="flex flex-col border-l ps-8 border-white/50  text-nowrap py-6">
                         <Link
-                          to="/products/data-center"
+                           href="/products/data-center"
                           className="text-[18px] font-mont font-semibold mb-2 py-1 border-b border-white/50 uppercase"
                         >
                           Data Center
@@ -425,7 +426,7 @@ const Navbar = () => {
                           ?.items.map((subItem) => (
                             <Link
                               key={subItem.id}
-                              to={`/products/data-center?tab=${subItem.id}`}
+                               href={`/products/data-center?tab=${subItem.id}`}
                               className="py-2 hover:bg-white/10 rounded-md px-2 block"
                             >
                               <div className="text-base font-mont font-medium">
@@ -440,7 +441,7 @@ const Navbar = () => {
                           ))}
 
                         <Link
-                          to="/products/data-movement"
+                           href="/products/data-movement"
                           className="text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
                         >
                           Data Movement
@@ -450,7 +451,7 @@ const Navbar = () => {
                           ?.items.map((subItem) => (
                             <Link
                               key={subItem.id}
-                              to={`/products/data-movement?tab=${subItem.id}`}
+                               href={`/products/data-movement?tab=${subItem.id}`}
                               className="py-2 hover:bg-white/10 rounded-md px-2 block"
                             >
                               <div className="text-base font-mont font-medium">
@@ -499,7 +500,7 @@ const Navbar = () => {
                             subItem.id ? (
                               <Link
                                 key={subItem.id}
-                                to={`/${item.name.toLowerCase()}/${subItem.id}`}
+                                 href={`/${item.name.toLowerCase()}/${subItem.id}`}
                                 className={`p-3 rounded-md font-mont w-full  hover:bg-white/10 cursor-pointer transition text-left`}
                               >
                                 <div className="text-base font-mont font-medium">
@@ -669,7 +670,7 @@ const Navbar = () => {
               {navItems.map((item) => (
                 <div key={item.name} className="flex flex-col">
                   <Link
-                    to={item.href}
+                     href={item.href}
                     onClick={() => setMobileMenu(false)}
                     className={`py-2 text-lg ${
                       item.disabled && "pointer-events-none"
@@ -682,7 +683,7 @@ const Navbar = () => {
                       {dropdownData[item.name]?.categories?.map((category) => (
                         <div className="mt-3">
                           <Link
-                            to={`/products/${category.id}`}
+                             href={`/products/${category.id}`}
                             key={category.category}
                             onClick={() => setMobileMenu(false)}
                             className="py-2 text-sm border-b border-white/20"
@@ -692,7 +693,7 @@ const Navbar = () => {
                           <div className="pl-4 py-2 flex flex-col gap-2 backdrop-blur-md bg-black/50 rounded-[10px] mt-2">
                             {category.items.map((item) => (
                               <Link
-                                to={`/products/${category.id}?tab=${item.id}`}
+                                 href={`/products/${category.id}?tab=${item.id}`}
                                 className="py-2 text-sm border-b border-white/20"
                               >
                                 {item.name}
@@ -709,7 +710,7 @@ const Navbar = () => {
                           subItem.id ? (
                             <Link
                               key={subItem.id}
-                              to={`/${item.name.toLowerCase()}/${subItem.id}`}
+                               href={`/${item.name.toLowerCase()}/${subItem.id}`}
                               onClick={() => setMobileMenu(false)}
                               className="py-2 text-sm border-b border-white/20"
                             >

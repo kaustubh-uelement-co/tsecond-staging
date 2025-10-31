@@ -1,14 +1,21 @@
 "use client";
+"use client";
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
+import ErrorBoundary from "@components/ErrorBoundary";
 
-const NationalSecurityData = dynamic(() => import("../../Applications/NationalSecurityData"), { ssr: false });
+const NationalSecurityData = dynamic(() => import("@app/Applications/NationalSecurityData"), {
+  ssr: false,
+  loading: () => <PageLoader />
+});
 
 export default function Page() {
   return (
     <Suspense fallback={<PageLoader />}>
-      <NationalSecurityData />
+      <ErrorBoundary fallback={<div>Error loading solution page</div>}>
+        <NationalSecurityData />
+      </ErrorBoundary>
     </Suspense>
   );
 }
