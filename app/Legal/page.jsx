@@ -3,7 +3,7 @@ import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
 
-const Legal = dynamic(() => import("@app/Legal/Legal"), {
+const Legal = dynamic(() => import("@app/legal/Legal"), {
   ssr: false,
   loading: () => <PageLoader />
 });
