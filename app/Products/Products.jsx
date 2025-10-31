@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 
 const Products = () => {
   const router = useRouter();
+  console.log("in products component");
+  
 
   const breadObj = {
     home: "/",
