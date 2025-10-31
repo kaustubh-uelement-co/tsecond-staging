@@ -2,9 +2,12 @@
 import Breadcrumb from "@components/global/Breadcrumb";
 import ApplicationMission from "./ApplicationMission";
 import { useRouter } from "next/navigation";
+import { applicationData } from "@app/utils/applicationData";
 
-export default function ApplicationLayout({ pageData }) {
-  const { title, breadcrumbPath, sections } = pageData;
+export default function ApplicationLayout() {
+  
+  
+  const { title, breadcrumbPath, sections } = applicationData['distributed-command-control'];
 
   const router = useRouter();
 

@@ -7,6 +7,8 @@ const ProductCategory = dynamic(() => import("../ProductsCategory/ProductsCatego
 
 export default function Page({ params }) {
   const { category } = params;
+  console.log(params);
+  
   return (
     <Suspense fallback={<PageLoader />}>
       <ProductCategory category={category} />

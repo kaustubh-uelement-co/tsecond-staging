@@ -1,7 +1,7 @@
 export const applicationData = {
   "distributed-command-control": {
   title: "Use Cases",
-  breadcrumbPath: "/applications/distributed-command-control",
+  breadcrumbPath: "/solutions/uses",
   sections: [
     {
       imgTitle: "Distributed Command and Control",
