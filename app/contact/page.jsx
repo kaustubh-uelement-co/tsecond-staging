@@ -4,6 +4,37 @@ import PageLoader from "@components/global/PageLoder";
 
 const ContactUs = dynamic(() => import("../ContactUs/ContactUs"), { ssr: false });
 
+export const metadata = {
+  title: "Contact TSecond | Get in Touch with Our Team",
+  description:
+    "Reach out to TSecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
+  openGraph: {
+    title: "Contact TSecond | Get in Touch with Our Team",
+    description:
+      "Reach out to TSecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
+    url: "https://tsecond.ai/contact-us",
+    siteName: "TSecond",
+    images: [
+      {
+        url: "https://tsecond.ai/contact/tsecond-office-1.jpg",
+        width: 1200,
+        height: 630,
+        alt: "TSecond Office",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact TSecond | Get in Touch with Our Team",
+    description:
+      "Reach out to TSecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
+    images: ["https://tsecond.ai/contact/tsecond-office-1.jpg"],
+  },
+};
+
+
 export default function Page() {
   return (
     <Suspense fallback={<PageLoader />}>
