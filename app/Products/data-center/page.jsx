@@ -23,7 +23,7 @@ export const metadata = {
     siteName: "TSecond",
     images: [
       {
-        url: "https://tsecond.ai/ai-rack.png",
+        url: "https://tsecond.ai/landing/ai-rack.png",
         width: 1200,
         height: 630,
         alt: "Tsecond Data Center Products",
@@ -37,7 +37,7 @@ export const metadata = {
     title: "Data Center Products | Tsecond",
     description:
       "Scalable data center hardware for AI, storage, and high-performance computing.",
-    images: ["https://tsecond.ai/ai-rack.png"],
+    images: ["https://tsecond.ai/landing/ai-rack.png"],
   },
 };
 
