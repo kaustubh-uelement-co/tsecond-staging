@@ -6,27 +6,28 @@ import Footer from "@components/Footer/Footer";
 import ScrollToTop from "@components/global/ScrollToTop";
 
 export const metadata = {
-  title: "Tsecond | Real-Time Intelligence & Analytics at the Edge",
+  title:
+    "Tsecond | World's First AI and Storage Infrastructure in a Compact Form Factor",
   description:
-    "Tsecond collaborates with NVIDIA to advance security and mission-critical intelligence. Delivering accelerated ISR with NVIDIA BlueField DPUs and RTX 4000 GPUs for real-time intelligence and analytics at the edge.",
+    "Discover Tsecond — the world's first AI and storage infrastructure engineered in a compact, high-performance form factor. Combining compute, storage, and intelligence at the edge, Tsecond empowers real-time analytics, autonomous systems, and mission-critical applications anywhere.",
   keywords:
-    "edge AI, NVIDIA BlueField DPU, NVIDIA RTX 4000, ISR, intelligence surveillance reconnaissance, mission-critical intelligence, edge computing, real-time analytics, tactical edge, defense technology",
+    "edge AI, compact AI infrastructure, AI storage, real-time analytics, edge computing, mission-critical intelligence, autonomous systems, defense technology, data storage innovation, Tsecond",
   authors: [{ name: "Tsecond Inc." }],
   creator: "Tsecond Inc.",
   publisher: "Tsecond Inc.",
   openGraph: {
     title:
-      "Tsecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
+      "Tsecond | World's First AI and Storage Infrastructure in a Compact Form Factor",
     description:
-      "With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, Tsecond delivers accelerated ISR, enabling real-time intelligence and analytics at the edge.",
+      "Discover Tsecond — the world's first AI and storage infrastructure built for performance, portability, and intelligence at the edge.",
     url: "https://tsecond.ai",
     siteName: "Tsecond",
     images: [
       {
-        url: "https://tsecond.ai/tsecond-logo-lable.png",
+        url: "https://tsecond.ai/tsecond-logo.png",
         width: 1200,
         height: 630,
-        alt: "Tsecond + NVIDIA - Real-Time Intelligence at the Edge",
+        alt: "Tsecond — Compact AI and Storage Infrastructure", 
       },
     ],
     locale: "en_US",
@@ -35,10 +36,10 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Tsecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
+      "Tsecond | World's First AI and Storage Infrastructure in a Compact Form Factor",
     description:
-      "With NVIDIA BlueField DPUs and RTX 4000 GPUs, Tsecond delivers accelerated ISR, enabling real-time intelligence and analytics at the edge.",
-    images: ["https://tsecond.ai/tsec-nvidia-v3.png"],
+      "Experience Tsecond — the world's first AI and storage infrastructure delivering intelligence, storage, and compute in one compact device.",
+    images: ["https://tsecond.ai/tsecond-logo.png"],
     creator: "@tsecondinc",
     site: "@tsecondinc",
   },
