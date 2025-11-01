@@ -11,6 +11,36 @@ const ProductsEdgeAi = dynamic(
   }
 );
 
+export const metadata = {
+  title: "Edge AI Products | Tsecond",
+  description:
+    "Rugged edge AI devices for real-time inference. AI Drive (U.2), BRYCK AI CUBE, BRYCK AI Mini, and GPU-accelerated systems for tactical operations.",
+  openGraph: {
+    title: "Edge AI Products | Tsecond",
+    description:
+      "High-performance edge AI devices built for mission-critical autonomous operations.",
+    url: "https://tsecond.ai/products/edge-ai",
+    siteName: "TSecond",
+    images: [
+      {
+        url: "https://tsecond.ai/ai-drive-front.png",
+        width: 1200,
+        height: 630,
+        alt: "Tsecond Edge AI Products",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Edge AI Products | Tsecond",
+    description:
+      "High-performance edge AI devices built for mission-critical autonomous operations.",
+    images: ["https://tsecond.ai/ai-drive-front.png"],
+  },
+};
+
 export default function Page() {
   return (
     <Suspense fallback={<PageLoader />}>
@@ -20,4 +50,3 @@ export default function Page() {
     </Suspense>
   );
 }
-

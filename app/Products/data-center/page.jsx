@@ -1,4 +1,3 @@
-"use client";
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
@@ -11,6 +10,36 @@ const ProductsDataCenter = dynamic(
     loading: () => <PageLoader />,
   }
 );
+
+export const metadata = {
+  title: "Data Center Products | Tsecond",
+  description:
+    "Enterprise data center infrastructure. AI Rack servers, BRONTO STOR massive storage, T2-FX and T2-HX compute nodes for demanding workloads.",
+  openGraph: {
+    title: "Data Center Products | Tsecond",
+    description:
+      "Scalable data center hardware for AI, storage, and high-performance computing.",
+    url: "https://tsecond.ai/products/data-center",
+    siteName: "TSecond",
+    images: [
+      {
+        url: "https://tsecond.ai/ai-rack.png",
+        width: 1200,
+        height: 630,
+        alt: "Tsecond Data Center Products",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Data Center Products | Tsecond",
+    description:
+      "Scalable data center hardware for AI, storage, and high-performance computing.",
+    images: ["https://tsecond.ai/ai-rack.png"],
+  },
+};
 
 export default function Page() {
   return (
