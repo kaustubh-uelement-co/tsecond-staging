@@ -1,3 +1,4 @@
+'use client'
 import { useState } from "react";
 import { FaPlay, FaStar, FaAward, FaTrophy } from "react-icons/fa";
 import OurLeaders from "@components/AboutUs/OurLeader";
