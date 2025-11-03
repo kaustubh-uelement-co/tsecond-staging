@@ -1,4 +1,5 @@
 'use client'
+import Image from "next/image";
 import { useState } from "react";
 import { FaPlay, FaStar, FaAward, FaTrophy } from "react-icons/fa";
 import OurLeaders from "@components/AboutUs/OurLeader";
@@ -63,11 +64,21 @@ export default function AboutUs() {
       </div>
 
       <section
-          className="relative h-[400px] sm:h-[600px] flex items-center justify-center bg-cover bg-center"
-          style={{ backgroundImage: `url('/aboutimages/tsec-team-12.jpg')` }}
-        >
-          {/* <div className="absolute inset-0 bg-black/20"></div> */}
-          <div className="relative z-10 text-center container-padding"></div>
+        className="relative h-[400px] sm:h-[600px] flex items-center justify-center bg-cover bg-center"
+      // style={{ backgroundImage: `url('/aboutimages/optimise/tsec-team-main-web.webp')` }}
+      >
+        <Image
+          src="/aboutimages/optimise/tsec-team-main-web.webp"
+          alt="Tsecond team working on edge AI infrastructure"
+          fill
+          className="object-cover"
+          loading="lazy"
+          sizes="100vw"
+          quality={75}
+         
+        />
+        {/* <div className="absolute inset-0 bg-black/20"></div> */}
+        <div className="relative z-10 text-center container-padding"></div>
       </section>
 
       {/* Our Story */}
@@ -75,28 +86,43 @@ export default function AboutUs() {
         <div className="w-full flex flex-col">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {/* First image */}
-            <img
-              loading="lazy"
-              src="/aboutimages/tsec-team-main.jpg"
-              alt="Team collaboration"
-              className="rounded-xl shadow-lg w-full h-44 md:h-88 object-cover transition-transform duration-300 hover:scale-102"
-            />
+            <div className="relative w-full h-44 md:h-88 overflow-hidden rounded-xl shadow-lg">
+              <Image
+                src="/aboutimages/optimise/tsec-team-1-web.webp"
+                alt="Team collaboration on edge AI solutions"
+                fill
+                className="object-cover transition-transform duration-300 hover:scale-105"
+                loading="lazy"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                quality={75}
+              />
+            </div>
 
             {/* Second image */}
-            <img
-              loading="lazy"
-              src="/aboutimages/tsec-team-2.jpg"
-              alt="Innovation meeting"
-              className="rounded-xl shadow-lg w-full h-44 md:h-88 object-cover transition-transform duration-300 hover:scale-102"
-            />
+            <div className="relative w-full h-44 md:h-88 overflow-hidden rounded-xl shadow-lg">
+              <Image
+                src="/aboutimages/optimise/tsec-team-2-web.webp"
+                alt="Innovation meeting discussing defense technology"
+                fill
+                className="object-cover transition-transform duration-300 hover:scale-105"
+                loading="lazy"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                quality={75}
+              />
+            </div>
 
             {/* Third image */}
-            <img
-              loading="lazy"
-              src="/aboutimages/tsecond-award.JPG"
-              alt="Strategic discussion"
-              className="rounded-xl shadow-lg w-full h-44 md:h-88 object-cover transition-transform duration-300 hover:scale-102"
-            />
+            <div className="relative w-full h-44 md:h-88 overflow-hidden rounded-xl shadow-lg">
+              <Image
+                src="/aboutimages/optimise/tsecond-award-web.webp"
+                alt="Strategic discussion and team achievements"
+                fill
+                className="object-cover transition-transform duration-300 hover:scale-105"
+                loading="lazy"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                quality={75}
+              />
+            </div>
           </div>
         </div>
       </section>
@@ -120,8 +146,9 @@ export default function AboutUs() {
               </p>
             </div>
             <div className="flex justify-center">
-              <img loading="lazy" 
+              <Image loading="lazy" 
                 src="/timeline.svg"
+                fill
                 alt="Company timeline"
                 className="rounded-xl shadow-lg max-w-full hover:scale-105 transition-transform duration-300"
               />

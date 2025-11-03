@@ -1,3 +1,4 @@
+import Image from "next/image";
 import React from "react";
 import { FaUser, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
@@ -6,98 +7,98 @@ const leadershipTeam = [
     name: "Sahil Chawla",
     designation: "Co-Founder and CEO",
     departments: ["Leadership", "Engineering"],
-    avatar: "/aboutimages/tsec-team-1-sahil.png",
+    avatar: "/aboutimages/optimise/tsec-team-1-sahil.webp",
     linkedin: "https://www.linkedin.com/in/sahilchawla14/",
   },
   {
     name: "Manavalan Krishnan",
     designation: "Co-Founder and CTO",
     departments: ["Leadership", "R&D"],
-    avatar: "/aboutimages/tsec-team-2-mana.png",
+    avatar: "/aboutimages/optimise/tsec-team-2-mana.webp",
     linkedin: "https://www.linkedin.com/in/manavalan-krishnan-9a17a26/",
   },
   {
     name: "Ramesh Singh",
     designation: "Co-Founder and Board member",
     departments: ["Leadership", "Business"],
-    avatar: "/aboutimages/rameshsingh.png",
+    avatar: "/aboutimages/optimise/rameshsingh.webp",
     linkedin: "https://www.linkedin.com/in/ramesh-singh-158321/",
   },
   {
     name: "Jay Chopde",
     designation: "Chief Growth Officer and Board member",
     departments: ["Leadership", "Business"],
-    avatar: "/aboutimages/tsec-team-3-jay.png",
+    avatar: "/aboutimages/optimise/tsec-team-3-jay.webp",
     linkedin: "https://www.linkedin.com/in/jaychopde/",
   },
   {
     name: "Raj Iyer, Ph.D.",
     designation: "President (Public Sector USA)",
     departments: ["Leadership", "Business"],
-    avatar: "/aboutimages/tsec-team-4-raj.jpg",
+    avatar: "/aboutimages/optimise/tsec-team-4-raj.webp",
     linkedin: "https://www.linkedin.com/in/drrajiyer/",
   },
   {
     name: "Rajesh Mehta",
     designation: " Chairman & Director (India)",
     departments: ["Leadership", "Sales"],
-    avatar: "/aboutimages/rajesh.png",
+    avatar: "/aboutimages/optimise/rajesh.webp",
     linkedin: "https://www.linkedin.com/in/rajesh-mehta-3950aa32/",
   },
   {
     name: "John Williams",
     designation: "Director (Government Programs USA)",
     departments: ["Leadership", "Sales"],
-    avatar: "/aboutimages/tsec-team-5-john.png",
+    avatar: "/aboutimages/optimise/tsec-team-5-john.webp",
     linkedin: "https://www.linkedin.com/in/john-williams-09a3461/",
   },
   {
     name: "Pranav Joshi",
     designation: "Head of Finance & Business Strategy",
     departments: ["Leadership", "Sales"],
-    avatar: "/aboutimages/pranavjoshi.png",
+    avatar: "/aboutimages/optimise/pranavjoshi.webp",
     linkedin: "https://www.linkedin.com/in/capranavjoshi/",
   },
   {
     name: "Shahid Ansari",
     designation: "Chief Business Analyst",
     departments: ["Business and Management"],
-    avatar: "/aboutimages/shahid-ansari.jpeg",
+    avatar: "/aboutimages/optimise/shahid-ansari.webp",
     linkedin: "https://linkedin.com/in/shahid-ansari-010a48a8",
   },
   {
     name: "Nikita Pal",
     designation: "VP (Sales Operations)",
     departments: ["Leadership"],
-    avatar: "/aboutimages/shadowman.jpeg",
+    avatar: "/aboutimages/optimise/shadowman.jpeg",
     linkedin: "linkedin.com/in/palnikita",
   },
   {
     name: "Jordon Bushong",
     designation: "VP (Business Development)",
     departments: ["Business and Management"],
-    avatar: "/aboutimages/jordan.jpeg",
+    avatar: "/aboutimages/optimise/jordan.webp",
     linkedin: "https://www.linkedin.com/in/jordan-bushong-b0204590",
   },
   {
     name: "Jimmy Fusil",
     designation: "Strategic Media Consultant",
     departments: ["Business and Management"],
-    avatar: "/aboutimages/jimmy.jpeg",
+    avatar: "/aboutimages/optimise/jimmy.webp",
     linkedin: "https://www.linkedin.com/in/jimmyfusil",
   },
   {
     name: "Phil Oatley",
     designation: "Strategic Media Consultant",
     departments: ["Business and Management"],
-    avatar: "/aboutimages/phil.jpeg",
+    avatar: "/aboutimages/optimise/phil.webp",
     linkedin: "https://uk.linkedin.com/in/philoatley",
   },
   {
     name: "Ishan Kakar",
     designation: "Senior Manager (Government Programs)",
     departments: ["Sales", "Development"],
-    avatar: "/aboutimages/ish.jpeg",
+    avatar: "/aboutimages/optimise/ish.webp",
     linkedin: "https://www.linkedin.com/in/ishaan-kakar/",
   },
 ];
@@ -107,35 +108,35 @@ const businessTeam = [
     name: "Manavalan Krishnan",
     designation: "Co-Founder and CTO",
     departments: ["Leadership", "R&D"],
-    avatar: "/aboutimages/tsec-team-2-mana.png",
+    avatar: "/aboutimages/optimise/tsec-team-2-mana.webp",
     linkedin: "https://www.linkedin.com/in/manavalan-krishnan-9a17a26/",
   },
   {
     name: "Tomy Cheru",
     designation: "VP (Solutions Engineering)",
     departments: ["Business", "Marketing"],
-    avatar: "/aboutimages/tomy.png",
+    avatar: "/aboutimages/optimise/tomy.webp",
     linkedin: "https://www.linkedin.com/in/tomyac/?originalSubdomain=in",
   },
   {
     name: "Varada Kari",
     designation: "VP (Software Engineering)",
     departments: ["Business", "Operations"],
-    avatar: "/aboutimages/varada.png",
+    avatar: "/aboutimages/optimise/varada.webp",
     linkedin: "https://www.linkedin.com/in/varada-r-kari-41829517/",
   },
   {
     name: "Niranjan Patre",
     designation: "VP (Cloud Software Engineering)",
     departments: ["Business", "Product"],
-    avatar: "/aboutimages/niranjan.png",
+    avatar: "/aboutimages/optimise/niranjan.webp",
     linkedin: "https://www.linkedin.com/in/niranjanpneelakanta/",
   },
   {
     name: "Mohan Raj",
     designation: "Senior Principal Hardware Architect",
     departments: ["Business", "Support"],
-    avatar: "/aboutimages/mohanraj.jpg",
+    avatar: "/aboutimages/optimise/mohanraj.webp",
     linkedin: "https://www.linkedin.com/in/mohan-r-841aa4a/",
   },
 ];
@@ -145,77 +146,77 @@ const salesTeam = [
     name: "John Wrobel",
     designation: "CRO (Menlo Security)",
     departments: ["Sales", "Revenue"],
-    avatar: "/aboutimages/john.png",
+    avatar: "/aboutimages/optimise/john.webp",
     linkedin: "https://www.linkedin.com/in/john-wrobel-6825248/",
   },
   {
     name: "Vince Pizzica",
     designation: "C-Suite Executive and Board Advisor",
     departments: ["Sales", "Enterprise"],
-    avatar: "/aboutimages/vince.png",
+    avatar: "/aboutimages/optimise/vince.webp",
     linkedin: "https://www.linkedin.com/in/vince-pizzica-746874/",
   },
   {
     name: "Claude Gagnon",
     designation: "Advisor and Strategic Consultant (M&E)",
     departments: ["Sales", "Regional"],
-    avatar: "/aboutimages/claude.png",
+    avatar: "/aboutimages/optimise/claude.webp",
     linkedin: "https://www.linkedin.com/in/claude-gagnon-29b6542b/",
   },
   {
     name: "Jagdish Amin",
     designation: "Global Alliances and Partnerships Executive",
     departments: ["Sales", "Operations"],
-    avatar: "/aboutimages/jagdish.png",
+    avatar: "/aboutimages/optimise/jagdish.webp",
     linkedin: "https://www.linkedin.com/in/jagdish-amin-68a74212/",
   },
   // {
   //   name: "Ramesh Iyer",
   //   designation: "President and Chief Revenue Officer, HAPPAY",
   //   departments: ["Sales", "Development"],
-  //   avatar: "/aboutimages/ramesh.png",
+  //   avatar: "/aboutimages/optimise/ramesh.webp",
   //   linkedin: "https://www.linkedin.com/in/ramesh-iyer-128b5a3a/",
   // },
   // {
   //   name: "Rajesh Mehta",
   //   designation: "Director, Tsecond India",
   //   departments: ["Sales", "Development"],
-  //   avatar: "/aboutimages/rajesh.png",
+  //   avatar: "/aboutimages/optimise/rajesh.webp",
   //   linkedin: "https://www.linkedin.com/in/rajesh-mehta-3950aa32/",
   // },
   // {
   //   name: "Shrikant Pathak",
   //   designation: "Strategy Head, Tata Consultancy Services",
   //   departments: ["Sales", "Development"],
-  //   avatar: "/aboutimages/shrikant.png",
+  //   avatar: "/aboutimages/optimise/shrikant.webp",
   //   linkedin: "https://www.linkedin.com/in/shrikantpathak/",
   // },
   {
     name: "Jai Shankar",
     designation: "Advisory, Advisory Cloud",
     departments: ["Sales", "Development"],
-    avatar: "/aboutimages/jai shankar.png",
+    avatar: "/aboutimages/optimise/jai shankar.webp",
     linkedin: "https://www.linkedin.com/in/jai-shankar-4b7a235/",
   },
   // {
   //   name: "Nader Soudah",
   //   designation: "Advisor Global Channel / Business Developement",
   //   departments: ["Sales", "Development"],
-  //   avatar: "/aboutimages/nader.png",
+  //   avatar: "/aboutimages/optimise/nader.webp",
   //   linkedin: "https://www.linkedin.com/in/nadersoudah/",
   // },
   {
     name: "Aditi Charnoubi",
     designation: "US GTM Advisor",
     departments: ["Sales", "Development"],
-    avatar: "/aboutimages/aditi.png",
+    avatar: "/aboutimages/optimise/aditi.webp",
     linkedin: "https://www.linkedin.com/in/aditicharnoubi/",
   },
   {
     name: "Manpreet Ahluwalia",
     designation: "Business Development Advisor",
     departments: ["Sales", "Development"],
-    avatar: "/aboutimages/manpreet.jpeg",
+    avatar: "/aboutimages/optimise/manpreet.webp",
     linkedin: "https://www.linkedin.com/in/manpreet-ahluwalia-a9a21452",
   },
 ];
@@ -268,14 +269,19 @@ export default function OurLeaders() {
             across the globe.
           </p>
         </div>
-        <div className="relative group lg:w-1/2">
-          <img
-            loading="lazy"
-            src="/aboutimages/tsec-team-4.png"
-            alt="Leadership Team"
-            className="w-full rounded-xl object-cover group-hover:scale-102 transition-transform duration-500"
-          />
-        </div>
+        <div className="relative group lg:w-1/2 w-full">
+      <div className="relative w-full aspect-video overflow-hidden rounded-xl">
+        <Image
+          src="/aboutimages/optimise/tsec-our-leaders-web.webp"
+          alt="Tsecond leadership team driving innovation and strategy"
+          fill
+          className="object-cover group-hover:scale-105 transition-transform duration-500"
+          loading="lazy"
+          sizes="(max-width: 1024px) 100vw, 50vw"
+          quality={75}
+        />
+      </div>
+    </div>
       </div>
 
       <section className="w-full">
@@ -298,12 +304,16 @@ export default function OurLeaders() {
                   <div className="flex items-center gap-3 sm:gap-4">
                     {/* Avatar */}
                     <div className="relative shrink-0">
-                      <img
-                        loading="lazy"
-                        src={member.avatar}
-                        alt={member.name}
-                        className="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover group-hover:scale-105 transition-transform"
-                      />
+                     <Image
+                    src={member.avatar}
+                    alt={member.name}
+                    width={56}
+                    height={56}
+                    className="rounded-full object-cover group-hover:scale-105 transition-transform"
+                    loading="lazy"
+                    quality={75}
+                    sizes="56px"
+                  />
                     </div>
 
                     {/* Name & Designation */}
