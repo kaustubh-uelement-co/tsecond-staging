@@ -15,6 +15,9 @@ export const metadata = {
   title: "Drive Products | Tsecond",
   description:
     "Secure data transport drives. BRYCK Block (U.2) and AI Drive (U.2) for safe, portable data movement in sensitive environments.",
+    alternates: {
+    canonical: "https://tsecond.ai/products/drive",
+  },
   openGraph: {
     title: "Drive Products | Tsecond",
     description:

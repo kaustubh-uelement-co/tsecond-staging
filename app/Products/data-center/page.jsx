@@ -15,6 +15,9 @@ export const metadata = {
   title: "Data Center Products | Tsecond",
   description:
     "Enterprise data center infrastructure. AI Rack servers, BRONTO STOR massive storage, T2-FX and T2-HX compute nodes for demanding workloads.",
+    alternates: {
+    canonical: "https://tsecond.ai/products/data-center",
+  },
   openGraph: {
     title: "Data Center Products | Tsecond",
     description:

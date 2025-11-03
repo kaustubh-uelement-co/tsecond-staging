@@ -8,6 +8,9 @@ const AboutUs = dynamic(() => import("../AboutUs/AboutUs"), { ssr: false });
 export const metadata = {
   title: "About Us | TSecond",
   description: "Learn more about TSecond, our mission, and our team.",
+  alternates: {
+    canonical: "https://tsecond.ai/about-us",
+  },
   openGraph: {
     title: "About Us | TSecond",
     description: "Learn more about TSecond, our mission, and our team.",

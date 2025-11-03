@@ -9,6 +9,9 @@ export const metadata = {
     "TSecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
   description:
     "With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, TSecond delivers accelerated ISR, enabling real-time intelligence and analytics at the edge.",
+  alternates: {
+    canonical: "https://tsecond.ai/solutions/partners",
+  },
   openGraph: {
     title:
       "TSecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
@@ -25,7 +28,7 @@ export const metadata = {
       },
     ],
     locale: "en_US",
-    type: "article", 
+    type: "article",
   },
   twitter: {
     card: "summary_large_image",
@@ -37,8 +40,6 @@ export const metadata = {
   },
 };
 
-
-
 export default function Page() {
   return (
     <Suspense fallback={<PageLoader />}>
@@ -46,5 +47,3 @@ export default function Page() {
     </Suspense>
   );
 }
-
-

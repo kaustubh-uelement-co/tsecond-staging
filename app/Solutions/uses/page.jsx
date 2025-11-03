@@ -15,6 +15,9 @@ export const metadata = {
   title: "Defense & Intelligence Applications | TSecond Use Cases",
   description:
     "Explore how TSecond's AI-driven platforms power distributed command, autonomous navigation, and mission-critical intelligence at the edge — across air, land, sea, space, and cyber domains.",
+    alternates: {
+    canonical: "https://tsecond.ai/solutions/uses",
+  },
   openGraph: {
     title: "Defense & Intelligence Applications | TSecond Use Cases",
     description:

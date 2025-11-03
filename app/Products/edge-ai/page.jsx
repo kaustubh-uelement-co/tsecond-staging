@@ -15,6 +15,9 @@ export const metadata = {
   title: "Edge AI Products | Tsecond",
   description:
     "Rugged edge AI devices for real-time inference. AI Drive (U.2), BRYCK AI CUBE, BRYCK AI Mini, and GPU-accelerated systems for tactical operations.",
+    alternates: {
+    canonical: "https://tsecond.ai/products/edge-ai",
+  },
   openGraph: {
     title: "Edge AI Products | Tsecond",
     description:

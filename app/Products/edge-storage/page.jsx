@@ -15,6 +15,9 @@ export const metadata = {
   title: "Edge Storage Products | Tsecond",
   description:
     "Mission-critical edge storage devices. BRYCK Block (U.2), BRYCK CUBE, BRYCK Mini, and petabyte-scale storage for secure air-gapped environments.",
+    alternates: {
+    canonical: "https://tsecond.ai/products/edge-storage",
+  },
   openGraph: {
     title: "Edge Storage Products | Tsecond",
     description:
