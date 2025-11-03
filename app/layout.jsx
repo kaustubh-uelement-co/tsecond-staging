@@ -27,7 +27,7 @@ export const metadata = {
         url: "https://tsecond.ai/tsecond-logo.png",
         width: 1200,
         height: 630,
-        alt: "Tsecond — Compact AI and Storage Infrastructure", 
+        alt: "Tsecond — Compact AI and Storage Infrastructure",
       },
     ],
     locale: "en_US",
@@ -59,6 +59,142 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "Tsecond Inc.",
+              legalName: "Tsecond Inc.",
+              url: "https://tsecond.ai",
+              logo: "https://tsecond.ai/tsecond-logo-lable.png",
+              foundingDate: "2020",
+              description:
+                "Tsecond designs advanced AI and data infrastructure systems that deliver real-time intelligence and analytics at the edge.",
+              sameAs: [
+                "https://www.linkedin.com/company/tsecondinc/",
+                "http://x.com/tsecondinc",
+                "https://www.youtube.com/@TsecondTechnology",
+              ],
+              contactPoint: [
+                {
+                  "@type": "ContactPoint",
+                  contactType: "Customer Support",
+                  email: "info@tsecond.ai",
+                  telephone: "+1 6123 4567",
+                  areaServed: ["US", "IN", "Global"],
+                  availableLanguage: ["English"],
+                },
+              ],
+              department: [
+                {
+                  "@type": "Organization",
+                  name: "Tsecond Inc. — San Jose Office",
+                  address: {
+                    "@type": "PostalAddress",
+                    streetAddress: "Suite #110, 1735 N 1st St",
+                    addressLocality: "San Jose",
+                    addressRegion: "CA",
+                    postalCode: "95112",
+                    addressCountry: "US",
+                  },
+                  telephone: "+1 6123 4567",
+                  email: "info@tsecond.ai",
+                  geo: {
+                    "@type": "GeoCoordinates",
+                    latitude: 37.3685054,
+                    longitude: -121.9179914,
+                  },
+                  hasMap:
+                    "https://www.google.com/maps/place/Tsecond+Inc/@37.3685054,-121.9179914,17z",
+                },
+                {
+                  "@type": "Organization",
+                  name: "Tsecond India — Bangalore Office",
+                  address: {
+                    "@type": "PostalAddress",
+                    streetAddress:
+                      "3rd Floor, B Wing 20, Salarpuria Sattva Knowledge Court, 21, 7th Cross Rd, Green Domain Layout, EPIP Zone, Brookefield",
+                    addressLocality: "Bengaluru",
+                    addressRegion: "Karnataka",
+                    postalCode: "560048",
+                    addressCountry: "IN",
+                  },
+                  telephone: "+91 11-2345-6789",
+                  email: "info@tsecond.ai",
+                  geo: {
+                    "@type": "GeoCoordinates",
+                    latitude: 12.9743013,
+                    longitude: 77.70724,
+                  },
+                  hasMap:
+                    "https://www.google.com/maps/place/Tsecond/@12.9743013,77.7072400,17z",
+                },
+              ],
+            }),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "Tsecond",
+              url: "https://tsecond.ai",
+              potentialAction: {
+                "@type": "SearchAction",
+                target: "https://tsecond.ai/search?q={search_term_string}",
+                "query-input": "required name=search_term_string",
+              },
+            }),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "ItemList",
+              itemListElement: [
+                {
+                  "@type": "SiteNavigationElement",
+                  position: 1,
+                  name: "Products",
+                  url: "https://tsecond.ai/products/edge-ai?tab=ai-drive",
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  position: 2,
+                  name: "Solutions",
+                  url: "https://tsecond.ai/solutions/partners",
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  position: 3,
+                  name: "Industries",
+                  url: "https://tsecond.ai/industries/federal-defence",
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  position: 4,
+                  name: "About Us",
+                  url: "https://tsecond.ai/about-us",
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  position: 5,
+                  name: "Contact",
+                  url: "https://tsecond.ai/contact",
+                },
+              ],
+            }),
+          }}
+        />
+
+      </head>
       <body>
         <Suspense fallback={<div style={{ height: "64px" }}></div>}>
           <NavbarV2 />
