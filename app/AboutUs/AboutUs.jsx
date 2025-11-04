@@ -73,7 +73,8 @@ export default function AboutUs() {
           fill
           className="object-cover"
           loading="lazy"
-          sizes="100vw"
+          decoding="async"
+          sizes="(max-width:640px) 100vw, (max-width:1024px) 100vw, 1200px"
           quality={75}
          
         />
@@ -93,6 +94,7 @@ export default function AboutUs() {
                 fill
                 className="object-cover transition-transform duration-300 hover:scale-105"
                 loading="lazy"
+                decoding="async"
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 quality={75}
               />
@@ -106,6 +108,7 @@ export default function AboutUs() {
                 fill
                 className="object-cover transition-transform duration-300 hover:scale-105"
                 loading="lazy"
+                decoding="async"
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 quality={75}
               />
@@ -119,6 +122,7 @@ export default function AboutUs() {
                 fill
                 className="object-cover transition-transform duration-300 hover:scale-105"
                 loading="lazy"
+                decoding="async"
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 quality={75}
               />

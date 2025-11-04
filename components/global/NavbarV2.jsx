@@ -716,7 +716,9 @@ const NavbarV2 = () => {
                   fill
                   className="object-contain"
                   loading="lazy"
+                  sizes="14px"
                   quality={75}
+                  style={{ objectFit: 'contain' }}
                 />
               </div>
               {selectedLang.name}
@@ -742,7 +744,9 @@ const NavbarV2 = () => {
                         fill
                         className="object-contain"
                         loading="lazy"
+                        sizes="18px"
                         quality={75}
+                          style={{ width: 'auto', height: 'auto', objectFit: 'contain' }}
                       />
                     </div>
                     {lang.name}

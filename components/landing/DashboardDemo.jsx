@@ -228,6 +228,7 @@ const DashboardDemo = () => {
                         className="object-contain rounded-[10px]"
                         loading="lazy"
                         quality={75}
+                        style={{ width: 'auto', height: 'auto' }}
                       />
                     </div>
                   </div>

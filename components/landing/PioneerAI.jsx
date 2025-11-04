@@ -73,6 +73,7 @@ export default function PioneerAI() {
                 width={100}
                 height={100}
                 className="w-25 h-25 object-contain"
+                style={{ width: 'auto', height: 'auto' }}
               />
             </div>
             <h3 className="font-bold font-mont text-lg mb-1">{step.title}</h3>

@@ -153,6 +153,7 @@ export default function Testimonials() {
                         width={200}
                         height={60}
                         className="md:w-[50%] 3xl:w-[45%] w-[60%] object-contain max-h-[60px]"
+                        style={{ height: "auto"  }}
                       />
                     </div>
                   </div>

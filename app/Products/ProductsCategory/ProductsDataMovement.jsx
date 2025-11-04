@@ -220,7 +220,9 @@ const ProductsDataMovement = () => {
                     fill
                     className="object-contain"
                     loading="lazy"
+                    sizes="(min-width: 768px) 600px, 100vw"
                     quality={75}
+                    style={{ objectFit: 'contain' }}
                   />
                 </div>
               </div>
@@ -284,7 +286,9 @@ const ProductsDataMovement = () => {
                     fill
                     className="object-contain"
                     loading="lazy"
+                    sizes="(min-width: 768px) 600px, 100vw"
                     quality={75}
+                    style={{ objectFit: 'contain' }}
                   />
                 </div>
               </div>

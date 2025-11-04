@@ -91,6 +91,8 @@ export default function BryckBlock() {
                           width={48}
                           height={48}                          
                           className="object-contain"
+                          style={{ width: 'auto', height: 'auto' }}
+                          sizes="48px"
                           loading="lazy"
                           quality={75}
                         />

@@ -341,6 +341,7 @@ const CaseStudy = () => {
                       fill
                       className="rounded-[10px] object-cover"
                       loading="lazy"
+                        sizes="(max-width: 768px) 100vw, 0px"
                       quality={75}
                     />
                   </div>
@@ -368,8 +369,10 @@ const CaseStudy = () => {
                               src={imageMap[activeTab][label]}
                               alt={label}
                               fill
-                              className="rounded-full object-cover"
+                                className="rounded-full"
+                                style={{ objectFit: 'cover' }}
                               loading="lazy"
+                              sizes="(max-width: 768px) 3.5rem, (max-width: 1024px) 4rem, 4.5rem"
                               quality={75}
                             />
                           </div>

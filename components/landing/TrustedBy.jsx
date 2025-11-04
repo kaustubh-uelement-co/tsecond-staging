@@ -79,6 +79,8 @@ const TrustedBy = () => {
                     width={100}
                     height={60}
                     className="object-contain md:max-w-[100px] md:max-h-[60px] max-h-[30px] max-w-[30px] block dark:hidden"
+                    style={{ height: "auto", width: "auto" }}
+                    sizes="(min-width: 768px) 100px, 30px"
                   />
                   {/* Dark Mode */}
                   <Image
@@ -88,6 +90,8 @@ const TrustedBy = () => {
                     width={100}
                     height={60}
                     className="object-contain md:max-w-[100px] md:max-h-[60px] max-h-[30px] max-w-[30px] hidden dark:block"
+                    style={{ height: "auto", width: "auto" }}   // <-- ADDED
+                    sizes="(min-width: 768px) 100px, 30px"
                   />
                 </div>
               ))
@@ -107,20 +111,24 @@ const TrustedBy = () => {
                 ${rowIndex !== 5 ? "border-b" : ""}`}
                 >
                   <Image
-                  loading="lazy"
+                    loading="lazy"
                     src={item.light}
                     alt={`Logo mobile-${idx}`}
                     width={45}
                     height={45}
                     className="object-contain max-w-[45px] max-h-[45px] block dark:hidden"
+                    style={{ height: "auto", width: "auto" }}   // <-- ADDED
+                    sizes="45px"
                   />
                   <Image
-                  loading="lazy"
+                    loading="lazy"
                     src={item.dark}
                     alt={`Dark Logo mobile-${idx}`}
                     width={45}
                     height={45}
                     className="object-contain max-w-[45px] max-h-[45px] hidden dark:block"
+                    style={{ height: "auto", width: "auto" }}   // <-- ADDED
+                    sizes="45px"
                   />
                 </div>
               );

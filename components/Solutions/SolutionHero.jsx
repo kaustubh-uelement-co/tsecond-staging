@@ -6,7 +6,7 @@ function SolutionHero({ title, imageSrc, features, activeFeature = 0 }) {
     <div className="relative w-full bg-gradient-to-r from-primary to-secondary text-white">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
-        <Image  loading="lazy" src={imageSrc} alt={title} fill className="object-cover w-full h-full" />
+        <Image loading="lazy" src={imageSrc} alt={title} fill sizes="100vw" className="object-cover w-full h-full" />
       </div>
       <div className="absolute inset-0 w-full bg-black/10"></div>
 

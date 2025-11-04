@@ -132,8 +132,10 @@ const BryBlockV1 = () => {
                           loading="lazy"
                           src={tab.src}
                           alt={tab.name}
-                          className="w-full h-full object-contain"
-                          fill={true}
+                            className="w-full h-full"
+                            fill
+                            style={{ objectFit: 'contain' }}
+                            sizes="(min-width: 768px) 50vw, 100vw"
                           priority={false}
                         />
 
@@ -149,7 +151,9 @@ const BryBlockV1 = () => {
                               src="/360.png"
                               alt="360 view"
                               fill
-                              className="object-contain"
+                                className="w-full h-full"
+                                style={{ objectFit: 'contain' }}
+                                sizes="35px"
                               loading="lazy"
                               quality={75}
                             />

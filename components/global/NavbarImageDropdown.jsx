@@ -9,13 +9,15 @@ const NavbarImageDropdown = ({ imageSrc, title, description, link }) => {
         {link ? (
           <Link href={link}>
             <div className="relative max-w-full h-45 mx-auto">
-              <Image
+                <Image
                 src={imageSrc}
                 alt={title}
                 fill
                 className="object-contain mx-auto cursor-pointer transition-transform duration-300 hover:scale-[1.03]"
                 loading="lazy"
                 quality={75}
+                sizes="(min-width: 768px) 400px, 100vw"
+                style={{ objectFit: 'contain' }}
               />
             </div>
           </Link>
@@ -28,6 +30,8 @@ const NavbarImageDropdown = ({ imageSrc, title, description, link }) => {
               className="object-contain mx-auto"
               loading="lazy"
               quality={75}
+              sizes="(min-width: 768px) 400px, 100vw"
+              style={{ objectFit: 'contain' }}
             />
           </div>
         )}

@@ -200,6 +200,9 @@ export default function BryBlockV3() {
             {activeTab?.isAi && (
               <img
                 loading="lazy"
+                      fill={true}
+                      sizes="(min-width: 768px) 384px, 100vw"
+                      style={{ objectFit: 'contain' }}
                 src="/landing/Ailogo.png"
                 className="absolute -left-3 top-0 w-6 md:w-10"
                 alt="AI Badge"

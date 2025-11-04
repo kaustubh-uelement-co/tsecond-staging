@@ -232,7 +232,8 @@ const BryBlockV2 = () => {
                     className="md:w-13 w-7 h-auto"
                     width={52}
                     height={28}
-                  />
+                      style={{ width: 'auto', height: 'auto' }}
+                    />
                 )}
               </div>
               <div className="md:w-[40%] relative p-8 flex flex-col justify-center">
@@ -254,7 +255,9 @@ const BryBlockV2 = () => {
                       className={`w-full h-full object-contain transition-opacity duration-300 ${isImageLoaded ? "opacity-100" : "opacity-0"
                         }`}
                       onLoad={() => setIsImageLoaded(true)}
-                      fill={true}
+                        fill={true}
+                        sizes="(min-width: 768px) 384px, 100vw"
+                        style={{ objectFit: 'contain' }}
                     />
                   </div>
                 </div>
