@@ -8,6 +8,9 @@ export const metadata = {
   title: "Industries We Serve | Tsecond",
   description:
     "Explore how Tsecond empowers industries with high-performance data and intelligence solutions.",
+    alternates: {
+    canonical: "https://tsecond.ai/industries/federal-defence",
+  },
   openGraph: {
     title: "Industries We Serve | Tsecond",
     description:
