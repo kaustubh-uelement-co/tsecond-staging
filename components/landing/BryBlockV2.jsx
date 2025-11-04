@@ -226,6 +226,7 @@ const BryBlockV2 = () => {
               <div className="absolute md:top-15 md:left-15">
                 {activeTab.AI === true && (
                   <Image
+                    loading="lazy" 
                     src="/landing/Ailogo.png"
                     alt="AI logo"
                     className="md:w-13 w-7 h-auto"
@@ -246,6 +247,7 @@ const BryBlockV2 = () => {
 
                     {/* Image */}
                     <Image
+                      loading="lazy"
                       key={activeTab.src}
                       src={activeTab.src}
                       alt={activeTab.name}
@@ -264,6 +266,7 @@ const BryBlockV2 = () => {
                   >
                     <span className="gradient-text">view in</span>
                     <Image
+                     loading="lazy"
                       src="/360.png"
                       alt="360 view"
                       width={35}
@@ -279,7 +282,10 @@ const BryBlockV2 = () => {
                 <div className="h-full flex flex-col justify-start">
                   <div className=" text-[var(--black-white)]">
                     <h3 className="text-2xl font-bold !text-[20px] md:!text-[28px] title mb-4">
-                      <img src={activeTab.img} alt="" className="h-16 -ml-3" />
+                      <img 
+                      src={activeTab.img} 
+                      alt={activeTab.name} 
+                      className="h-16 -ml-3" />
                     </h3>
                     <p className="mb-4 leading-relaxed sub-title !text-[18px] md:!text-[24px] !font-mont">{activeTab.content}</p>
                     <div className="grid md:grid-cols-3 grid-cols-1 gap-4 mt-6 mr-6">

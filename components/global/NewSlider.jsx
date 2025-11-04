@@ -106,6 +106,7 @@ export default function NewSlider() {
               {s.text ? (
                 <div className="relative flex items-start justify-start w-full h-full">
                   <Image
+                    loading="lazy"
                     src={s.img}
                     alt={`Slide ${i}`}
                     fill={true}
@@ -119,6 +120,7 @@ export default function NewSlider() {
                 </div>
               ) : (
                 <Image
+                  loading="lazy"
                   src={s.img}
                   alt={`Slide ${i}`}
                   fill={true}

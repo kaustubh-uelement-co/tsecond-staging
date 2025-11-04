@@ -44,7 +44,7 @@ export default function NewsletterSection() {
                 src="/tsecond-logo.png"
                 alt="Tsecond Logo"
                 width={140}
-              height={45}
+                height={45}
                 className="object-contain"
                 loading="lazy"
                 quality={75}

@@ -192,12 +192,14 @@ export default function BryBlockV3() {
             } max-w-[200px]`}
           >
             <img
+              loading="lazy"
               src={activeTab?.src}
               alt={activeTab.name}
               className="object-contain drop-shadow-xl w-full h-auto"
             />
             {activeTab?.isAi && (
               <img
+                loading="lazy"
                 src="/landing/Ailogo.png"
                 className="absolute -left-3 top-0 w-6 md:w-10"
                 alt="AI Badge"
@@ -221,6 +223,7 @@ export default function BryBlockV3() {
         <div className="w-full md:w-3/4 p-6 md:p-10 flex flex-col justify-between space-y-6">
           <div>
             <img
+              loading="lazy"
               src={activeTab?.img}
               alt={activeTab?.name}
               className="w-28 md:w-32 md:-ml-2 mb-3 object-contain ml-auto"
@@ -261,12 +264,14 @@ export default function BryBlockV3() {
         {/* Product Image (Center Overlay) - Desktop Only */}
         <div className="hidden md:block absolute right-1/5 top-1/2 -translate-y-1/2 translate-x-1/3 w-[40%]">
           <img
+            loading="lazy"
             src={activeTab?.src}
             alt={activeTab.name}
             className="object-contain drop-shadow-xl w-[70%] md:max-w-[350px] h-auto"
           />
           {activeTab?.isAi && (
             <img
+              loading="lazy"
               src="/landing/Ailogo.png"
               className="absolute -left-3 top-2 w-10 -translate-x-1/2"
               alt="AI Badge"
@@ -313,6 +318,7 @@ export default function BryBlockV3() {
                 } shadow hover:shadow-lg transition`}
               >
                 <img
+                  loading="lazy"
                   src={tab.src}
                   alt={tab.name}
                   className="w-full md:h-20 object-contain mx-auto"

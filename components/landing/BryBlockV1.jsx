@@ -129,6 +129,7 @@ const BryBlockV1 = () => {
                         }}
                       >
                         <Image
+                          loading="lazy"
                           src={tab.src}
                           alt={tab.name}
                           className="w-full h-full object-contain"

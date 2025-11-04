@@ -147,6 +147,7 @@ export default function Testimonials() {
                     {/* Logo container - always at bottom */}
                       <div className="w-full flex justify-end mt-6 flex-shrink-0">
                       <Image
+                        loading="lazy"
                         src={t.logo}
                         alt="testimonial"
                         width={200}

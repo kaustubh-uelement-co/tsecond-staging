@@ -79,6 +79,7 @@ const WhitePaper = () => {
 
           <div className="flex-1 md:w-1/2 flex justify-center">
             <img
+              loading="lazy"
               src="/BRYCK_isolated.png"
               alt="Whitepapers illustration"
               className="rounded-lg w-full max-w-md h-auto object-contain"

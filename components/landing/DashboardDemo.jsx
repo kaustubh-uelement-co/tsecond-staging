@@ -135,6 +135,7 @@ const DashboardDemo = () => {
                 </h2> */}
 
                 <img
+                  loading="lazy"
                   className="md:w-60 w-30 h-auto mb-3"
                     src={slide.title}
                     alt={`${slide.title} Dashboard Title`}

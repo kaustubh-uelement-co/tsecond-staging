@@ -136,9 +136,10 @@ const ProductsCategoryPageLayout = ({
                 {tabContent[activeTab?.label]?.isAi && (
                   <div className="absolute -top-2 right-1/3 -translate-x-1/2">
                     <img
+                      loading="lazy"
                         src="/landing/Ailogo.png"
                       className="w-10 z-10"
-                      alt=""
+                      alt={activeTab.label}
                     />
                   </div>
                 )}
@@ -147,8 +148,9 @@ const ProductsCategoryPageLayout = ({
                 {activeTab?.label}
               </h2> */}
               <img
+                loading="lazy"
                   src={tabContent[activeTab?.label]?.logoimage}
-                alt=""
+                alt={activeTab.label}
                 className="mx-auto md:h-16 h-8 md:my-8 my-6"
               />
               {/* <p className="mt-2 leading-[1.5] text-[#555] dark:text-gray-300">
@@ -189,7 +191,7 @@ const ProductsCategoryPageLayout = ({
                   <img
                     loading="lazy"
                     src={tabContent[activeTab.label].sections[0].image}
-                    alt={activeTab}
+                    alt={activeTab.label}
                     className="h-[150px] md:h-[250px] 3xl:h-[250px] drop-shadow-md mx-auto md:mx-[unset]"
                   />
                 </div> */}
@@ -272,7 +274,7 @@ const ProductsCategoryPageLayout = ({
                   <img
                     loading="lazy"
                     src={tabContent[activeTab.label]?.sections[1]?.image}
-                    alt={activeTab}
+                    alt={activeTab.label}
                     className="h-[150px] md:h-[250px] drop-shadow-md mx-auto md:mx-[unset]"
                   />
                 </div> */}

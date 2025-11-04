@@ -22,6 +22,7 @@ export default function Partners() {
       <div className="flex flex-col items-center justify-center mb-12 md:mb-16">
         <div className="flex items-center justify-center gap-6 md:gap-8 mb-6 md:mb-12">
           <img
+            loading="lazy"
               src="/usecase/tsecond+nvidia.png"
               alt="Tsecond and NVIDIA Partnership"
             className="w-auto h-8 md:h-12"
