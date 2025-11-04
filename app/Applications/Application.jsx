@@ -14,43 +14,43 @@ const Application = () => {
     const features = [
         {
             title: "Distributed Command &amp Control",
-            img: "/applications/Autonomousguidanceandnavi.png",
+            img: "/applicationsOPT/Autonomousguidanceandnavi.webp",
         },
         {
             title: "Autonomous Guidance &amp Navigation of Unmanned Systems",
-            img: "/applications/Autonomousguidance.png",
+            img: "/applicationsOPT/Autonomousguidance.webp",
         },
         {
             title: "Safeguard National Security Data",
-            img: "/applications/safeguardnational.png",
+            img: "/applicationsOPT/safeguardnational.webp",
         },
         {
             title: "Critical Infrastructure Protection",
-            img: "/applications/criticalinfrastructure protection.png",
+            img: "/applicationsOPT/criticalinfrastructure protection.webp",
         },
         {
             title: "Synthetic Simulation &amp Training in Multi-domain Environments",
-            img: "/applications/multidomainsensor.png",
+            img: "/applicationsOPT/multidomainsensor.webp",
         },
         {
             title: "Multi-domain sensor Data Collection, Analysis &amp Forcasting at the Edge",
-            img: "/applications/multidomain sensondata.png",
+            img: "/applicationsOPT/multidomain sensondata.webp",
         },
         {
             title: "Cotested Logistics",
-            img: "/applications/generated-image.png",
+            img: "/applicationsOPT/generated-image.webp",
         },
         {
             title: "Object Detection using Computer Vision",
-            img: "/applications/objectdetection.png",
+            img: "/applicationsOPT/objectdetection.webp",
         },
         {
             title: "GIS DATA Mapping",
-            img: "/applications/Gisdatamapping.png",
+            img: "/applicationsOPT/Gisdatamapping.webp",
         },
         {
             title: "Offline Chatbots with Generative AI",
-            img: "/applications/offlinechatbot.png",
+            img: "/applicationsOPT/offlinechatbot.webp",
         },
     ];
 

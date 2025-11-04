@@ -24,7 +24,7 @@ const GradientText = ({ children }) => (
 const certificates = [
   {
     id: 8,
-    img: "/certificates/bigbear-ai.jpg",
+    img: "/certificatesOPT/bigbear-ai.webp",
     desc: (
       <>
         Proudly announcing Tsecond's collaboration with BigBear.ai to dominate
@@ -35,7 +35,7 @@ const certificates = [
   },
    {
     id: 7,
-    img: "/certificates/tsecond-sosa2.png",
+    img: "/certificatesOPT/tsecond-sosa2.webp",
     desc: (
       <>
         Tsecond is now a member of <strong>SOSA Consortium</strong>, driving
@@ -46,7 +46,7 @@ const certificates = [
   },
    {
     id: 9,
-    img: "/aboutimages/the-open-group-logo.png",
+    img: "/certificatesOPT/the-open-group-logo.webp",
     desc: (
       <>
         Tsecond is a proud member of <strong>The Open Group</strong>,
@@ -56,7 +56,7 @@ const certificates = [
   },
   {
     id: 10,
-    img: "/certificates/xma.png",
+    img: "/certificatesOPT/xma.webp",
     desc: (
       <>
         Tsecond is a member of <strong>xMach Alliance (XMA)</strong>, advancing
@@ -67,7 +67,7 @@ const certificates = [
   },
   {
     id: 1,
-    img: "/certificates/g20.png",
+    img: "/certificatesOPT/g20.webp",
     desc: (
       <>
         Tsecond won Best Audience Choice Award at G20 Digital Innovation
@@ -77,7 +77,7 @@ const certificates = [
   },
   {
     id: 2,
-    img: "/certificates/sv.png",
+    img: "/certificatesOPT/sv.webp",
     desc: (
       <>
         TiECon 2023 Silicon Valley recognized Tsecond as one of the Top 50
@@ -87,7 +87,7 @@ const certificates = [
   },
   {
     id: 3,
-    img: "/certificates/confederation.png",
+    img: "/certificatesOPT/confederation.webp",
     desc: (
       <>
         Confederation of Indian Industry (CII) recognized Tsecond as one of the
@@ -97,7 +97,7 @@ const certificates = [
   },
   {
     id: 4,
-    img: "/certificates/leaders.png",
+    img: "/certificatesOPT/leaders.webp",
     desc: (
       <>
         Tsecond won Company of the Year Award at ET Now Leaders of Tomorrow
@@ -107,7 +107,7 @@ const certificates = [
   },
   {
     id: 5,
-    img: "/certificates/coffee.png",
+    img: "/certificatesOPT/coffee.webp",
     desc: (
       <>
         Tsecond was honoured as Visionaries of Vidarbha in the Coffee Table Book
@@ -117,7 +117,7 @@ const certificates = [
   },
   {
     id: 6,
-    img: "/certificates/crn.png",
+    img: "/certificatesOPT/crn.webp",
     desc: (
       <>
         Recognized as one of the 10 Hottest Data Storage Startups of 2021 by

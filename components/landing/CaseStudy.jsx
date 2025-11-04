@@ -27,7 +27,7 @@ const caseStudies = {
     // BRYCK AI – An extension of the BRYCK Platform focused on enabling AI inferencing right at the edge, reducing latency and power demands (Carahsoft Tech Field Day).
 
     // DataDart – A service model that complements BRYCK hardware, providing flexible, secure, network-independent data migration and transport via subscription or rental.`,
-    //       image: "/casestudy/casestudy-1.png",
+    //       image: "/casestudyOPT/casestudy-1.webp",
     //       isNew: true,
     //     },
     {
@@ -35,7 +35,7 @@ const caseStudies = {
       desc: `An advanced defense initiative designed to modernize communication systems, enhance secure tactical networks, and improve rapid response capabilities in high-stakes environments.
 
 This project demonstrates how robust edge computing platforms can provide real-time intelligence, interoperability with legacy systems, and seamless integration into mission-critical operations.`,
-      image: "/casestudy/1-case-study.png",
+      image: "/casestudyOPT/1-case-study.webp",
       isNew: false,
     },
   ],
@@ -44,14 +44,14 @@ This project demonstrates how robust edge computing platforms can provide real-t
       title: "Space-Edge Computing",
       desc: `Explores how aerospace missions benefit from localized data processing at the edge.  
 Key highlights include reduced communication latency, AI-driven anomaly detection, and resilient onboard systems for space operations.`,
-      image: "/casestudy/2-case-study.png",
+      image: "/casestudyOPT/2-case-study.webp",
       isNew: false,
     },
     {
       title: "Next-Gen Aviation Systems",
       desc: `Predictive maintenance of aircraft using real-time data streams processed at the edge.  
 reducing operational downtime, improved passenger safety, and enhanced fleet efficiency.`,
-      image: "/casestudy/3-case-study.png",
+      image: "/casestudyOPT/3-case-study.webp",
       isNew: false,
     },
   ],
@@ -61,14 +61,14 @@ reducing operational downtime, improved passenger safety, and enhanced fleet eff
       desc: `smart factories leveraging edge intelligence to monitor production lines, predict equipment failures, and optimize workflows in real-time.
 
 highlighting automation, robotics integration, and scalable infrastructure designed to meet global manufacturing demands.`,
-      image: "/casestudy/4a-case-study.png",
+      image: "/casestudyOPT/4a-case-study.webp",
       isNew: false,
     },
     {
       title: "Supply Chain Visibility",
       desc: `Enhancing supply chain transparency with edge-based sensors and blockchain integration,
 resulting faster decision-making, reduced fraud risk, and improved logistics efficiency.`,
-      image: "/casestudy/4-case-study.png",
+      image: "/casestudyOPT/4-case-study.webp",
       isNew: false,
     },
   ],
@@ -76,7 +76,7 @@ resulting faster decision-making, reduced fraud risk, and improved logistics eff
     {
       title: "Accelerated AI/ML Workloads at the Edge",
       desc: `Traditional HCI can struggle with the intense I/O demands of AI and machine learning. BRYCK Block (U.2) AI SSDs, designed for AI, provide unparalleled speed and low latency directly within the HCI nodes. This allows for real-time inferencing and data processing closer to the data source the edge, significantly reducing the need to send massive datasets back to a central cloud, saving bandwidth and improving response times for applications like smart factories, autonomous vehicles, and real-time analytics.`,
-      image: "/casestudy/5-case-study.png",
+      image: "/casestudyOPT/5-case-study.webp",
       isNew: false,
     },
   ],
@@ -86,7 +86,7 @@ resulting faster decision-making, reduced fraud risk, and improved logistics eff
       desc: `Transforming traditional energy infrastructure into intelligent, data-driven systems., 
 that enhances renewable energy adoption, predictive maintenance of power assets, and real-time monitoring at the edge.
 resulting in improved efficiency, reduced downtime, and sustainable energy distribution across large-scale grids.`,
-      image: "/casestudy/6-case-study.png",
+      image: "/casestudyOPT/6-case-study.webp",
       isNew: false,
     },
   ],
@@ -95,7 +95,7 @@ resulting in improved efficiency, reduced downtime, and sustainable energy distr
       title: "Next-Gen Broadcast",
       desc: `Live broadcasting by integrating ultra-low latency edge servers with advanced media compression techniques 
 such as cloud-to-edge workflows, content security, and immersive viewer experiences for global audiences.`,
-      image: "/casestudy/7-case-study.png",
+      image: "/casestudyOPT/7-case-study.webp",
       isNew: false,
     },
   ],
@@ -112,40 +112,40 @@ const circleLabels = {
 
 const imageMap = {
   Defense: {
-    "BRYCK AI": "/casestudy/case3.png",
-    "Data Capture": "/casestudy/case4.png",
-    "Edge Compute": "/casestudy/case15.png",
-    Backup: "/casestudy/case5.png",
+    "BRYCK AI": "/casestudyOPT/case3.webp",
+    "Data Capture": "/casestudyOPT/case4.webp",
+    "Edge Compute": "/casestudyOPT/case15.webp",
+    Backup: "/casestudyOPT/case5.webp",
   },
   Energy: {
-    "Smart Grid": "/casestudy/case10.png",
-    Storage: "/casestudy/case8.png",
-    Sustainability: "/casestudy/case9.png",
-    Renewables: "/casestudy/case7.png",
+    "Smart Grid": "/casestudyOPT/case10.webp",
+    Storage: "/casestudyOPT/case8.webp",
+    Sustainability: "/casestudyOPT/case9.webp",
+    Renewables: "/casestudyOPT/case7.webp",
   },
   Media: {
-    "Content Flow": "/casestudy/case6.png",
-    Streaming: "/casestudy/case13.png",
-    "Low Latency": "/casestudy/case11.png",
-    Analytics: "/casestudy/case12.png",
+    "Content Flow": "/casestudyOPT/case6.webp",
+    Streaming: "/casestudyOPT/case13.webp",
+    "Low Latency": "/casestudyOPT/case11.webp",
+    Analytics: "/casestudyOPT/case12.webp",
   },
   Manufacturing: {
-    Automation: "/casestudy/case15.png",
-    IoT: "/casestudy/case14.png",
-    Robotics: "/casestudy/case16.png",
-    Efficiency: "/casestudy/case11.png",
+    Automation: "/casestudyOPT/case15.webp",
+    IoT: "/casestudyOPT/case14.webp",
+    Robotics: "/casestudyOPT/case16.webp",
+    Efficiency: "/casestudyOPT/case11.webp",
   },
   Aerospace: {
-    "Flight Data": "/casestudy/case1.png",
-    Navigation: "/casestudy/case2.png",
-    Telemetry: "/casestudy/case4.png",
-    "AI Systems": "/casestudy/case3.png",
+    "Flight Data": "/casestudyOPT/case1.webp",
+    Navigation: "/casestudyOPT/case2.webp",
+    Telemetry: "/casestudyOPT/case4.webp",
+    "AI Systems": "/casestudyOPT/case3.webp",
   },
   Enterprise: {
-    Storage: "/casestudy/case8.png",
-    IOT: "/casestudy/case14.png",
-    Cloud: "/casestudy/case5.png",
-    "AI Systems": "/casestudy/case3.png",
+    Storage: "/casestudyOPT/case8.webp",
+    IOT: "/casestudyOPT/case14.webp",
+    Cloud: "/casestudyOPT/case5.webp",
+    "AI Systems": "/casestudyOPT/case3.webp",
   },
 };
 
