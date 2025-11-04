@@ -27,11 +27,11 @@ const DashboardDemo = () => {
   const slides = [
     {
       id: 1,
-      title: "/products/DataDart.png",
+      title: "/productsOPT/DataDart.webp",
       subtitle: "Data Migration Made Effortless",
       description:
         "Tsecond DataDart is a unified, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption, and seamless integration for rapid, reliable, and physically secure transfers across enterprise, government, and defense operations.",
-      image: "/dashboarddemo/datadart.png",
+      image: "/dashboarddemoOPT/datadart.webp",
       primaryBtn: "Know More",
       redirectlink: "https://datadart.services/",
       secondaryBtn: "Schedule a Demo",
@@ -47,11 +47,11 @@ const DashboardDemo = () => {
     },
     {
       id: 2,
-      title: "/products/BRONTO_STORlogo.png",
+      title: "/productsOPT/BRONTO_STORlogo.webp",
       subtitle: "Scale Out Software-Defined Storage",
       description:
         "BRONTO STOR is a scale-out software-defined storage platform designed for exabyte-level capacity and high-performance access at enterprise scale. It features unified storage architecture, self-healing data protection, multi-protocol access, and strong data security, making it ideal for modern AI/ML workloads, HPC, data analytics, and containerized deployments. Its cloud-native design, Kubernetes support, multi-site WAN replication, and simplified management enable robust and flexible solutions for demanding applications across various industries.",
-      image: "/dashboarddemo/bronto-stor (2)v2.jpg",
+      image: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
       primaryBtn: "Know More",
       redirectlink: "/products/data-center?tab=bronto-stor",
       secondaryBtn: "Schedule a Demo",
@@ -66,11 +66,11 @@ const DashboardDemo = () => {
     },
     {
       id: 3,
-      title: "/products/bryck-oslogo3.png",
+      title: "/productsOPT/bryck-oslogo3.webp",
       subtitle: "Activating Data That Runs World",
       description:
         "BRYCK OS is an advanced edge computing platform from Tsecond, designed to bring large-scale data processing and AI inferencing directly to the edge. It integrates storage and AI processing into a single unit, enabling real-time decision-making without reliance on cloud infrastructure, thereby overcoming network limitations and the challenges of enormous data volumes.Empowering enterprises by transforming edge data into immediate, actionable intelligence, ensuring low latency, data privacy, and autonomy. It is built on an ontology and leverages industrial AI to enhance visibility and adaptability across the entire product lifecycle",
-      image: "/dashboarddemo/bryck-os.png",
+      image: "/dashboarddemoOPT/bryck-os.webp",
       primaryBtn: "Know More",
       redirectlink: "/products/data-center?tab=bronto-stor",
       secondaryBtn: "Schedule a Demo",
@@ -90,7 +90,7 @@ const DashboardDemo = () => {
       className="w-full justify-center relative items-center pt-10 md:pt-16 3xl:pt-20 overflow-hidden"
       style={{
         backgroundColor: "#171717",
-        backgroundImage: "url('/landing/tsecond-bg-image.png')",
+        backgroundImage: "url('/landingOPT/tsecond-bg-image.webp')",
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat",

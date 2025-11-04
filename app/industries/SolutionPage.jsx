@@ -16,7 +16,7 @@ const SolutionPage = () => {
     {
       id: "media-entertainment",
       title: "Media & Entertainment",
-      heroImage: "/industries/media-banner2.jpeg",
+      heroImage: "/industriesOPT/media-banner2.webp",
       features: [
         "Ultra-fast media ingest",
         "Content delivery acceleration",
@@ -28,13 +28,13 @@ const SolutionPage = () => {
         title: "Transforming the Media Landscape",
         description:
           "Our Media & Entertainment solutions enable studios, broadcasters, and streaming providers to move massive video libraries at lightning speed. With AI-powered analytics and cloud-ready infrastructure, we help reduce latency, optimize distribution, and deliver immersive experiences to audiences worldwide.",
-        image: "/industries/media-image-1.jpg",
+        image: "/industriesOPT/media-image-1.webp",
       },
       intro: {
         title: "Next-Generation Media Production Tools",
         description:
           "Unlock the full potential of your media content with lightning-fast ingestion, real-time AI-powered analytics, and intelligent delivery pipelines. Our platform ensures smooth collaboration across production, post-production, and distribution, enabling studios and broadcasters to reduce latency, optimize content delivery, and deliver immersive, personalized experiences to audiences worldwide. From automated metadata tagging to content-aware optimization, every stage of your media workflow becomes faster, smarter, and more efficient.",
-        image: "/landing/vegas-sphere.png",
+        image: "/landingOPT/vegas-sphere.webp",
         features: [
           {
             title: "Ultra-High-Resolution Support",
@@ -94,19 +94,19 @@ const SolutionPage = () => {
         {
           name: "BRYCK AI Mini GPU",
           description: "On-site video processing and rendering",
-          image: "/products/BRYCK-AI-Mini-GPU.png",
+          image: "/productsOPT/BRYCK-AI-Mini-GPU.webp",
           link: "/products/edge-ai",
         },
         {
           name: "BRYCK Block",
           description: "Ultra-fast production data storage",
-          image: "/block-image.png",
+          image: "/publicOPT/block-image.webp",
           link: "/products/edge-storage",
         },
         {
           name: "BRYCK Mini",
           description: "Portable editing and backup drive",
-          image: "/products/BRYCK-Mini.png",
+          image: "/productsOPT/BRYCK-Mini.webp",
           link: "/products/drive",
         },
       ],
@@ -114,7 +114,7 @@ const SolutionPage = () => {
     {
       id: "enterprise",
       title: "Enterprise",
-      heroImage: "/industries/enterprise-banner.jpg",
+      heroImage: "/industriesOPT/enterprise-banner.webp",
       features: [
         "Hybrid cloud data acceleration",
         "Secure data movement",
@@ -126,13 +126,13 @@ const SolutionPage = () => {
         title: "Future-Ready Enterprise Solutions",
         description:
           "Enterprises face the challenge of managing ever-growing datasets across on-premises, edge, and cloud. Our solutions provide secure, high-performance data movement and AI-driven insights that empower enterprises to stay competitive, compliant, and innovative in the digital-first era.",
-        image: "/industries/enterprise1.jpg",
+        image: "/industriesOPT/enterprise1.webp",
       },
       intro: {
         title: "Enterprise-Grade Edge AI and Storage",
         description:
           "Streamline data operations and AI workflows across your enterprise. With hybrid cloud support and secure infrastructure, your teams can innovate faster while ensuring compliance and performance at scale. Enhance collaboration, accelerate insights, and drive competitive advantage with intelligent, data-driven solutions.",
-        image: "/landing/enterprise.jpg",
+        image: "/landingOPT/enterprise.webp",
         features: [
           {
             title: "Instant Deployment",
@@ -188,7 +188,7 @@ const SolutionPage = () => {
     {
       id: "federal-defence",
       title: "Federal & Defense",
-      heroImage: "/landing/aircraft1.jpeg",
+      heroImage: "/landingOPT/aircraft1.webp",
       features: [
         "Mission-critical data resiliency",
         "Secure edge storage",
@@ -200,13 +200,13 @@ const SolutionPage = () => {
         title: "Defense-Grade Data Solutions",
         description:
           "In high-stakes environments, data integrity and speed are paramount. Our Federal & Defence solutions provide military-grade security, reliable storage, and AI-powered decision support directly at the edge. Designed to withstand harsh environments, our platforms ensure uninterrupted mission success.",
-        image: "/landing/fnd3.jpg",
+        image: "/landingOPT/fnd3.webp",
       },
       intro: {
         title: "Mission-Critical Edge AI for Defense Operations",
         description:
           "Deliver critical intelligence and operational data securely to the edge. Tsecond's defense-grade platforms ensure reliability, speed, and tactical AI support in the most demanding environments. Safeguard sensitive data, accelerate mission decision-making, and maintain operational superiority under extreme conditions.",
-        image: "/landing/fnd2.jpeg",
+        image: "/landingOPT/fnd2.jwebp",
         features: [
           {
             title: "Air-Gapped Security",
@@ -266,7 +266,7 @@ const SolutionPage = () => {
     {
       id: "manufacturing",
       title: "Manufacturing",
-      heroImage: "/images/manufacturing-hero.png",
+      heroImage: "/industriesOPT/manufacturing-hero.webp",
       features: [
         "Smart factory IoT integration",
         "Real-time process optimization",
@@ -278,13 +278,13 @@ const SolutionPage = () => {
         title: "Industrial Transformation with Data",
         description:
           "Manufacturers are leveraging AI and IoT to improve efficiency, safety, and sustainability. Our Manufacturing solutions provide high-performance edge data systems that enable predictive maintenance, real-time analytics, and seamless integration between factory floors and cloud systems.",
-        image: "/industries/pharma-manufacturing.jpg",
+        image: "/industriesOPT/pharma-manufacturing.webp",
       },
       intro: {
         title: "Smart Manufacturing with Edge AI",
         description:
           "Capture, process, and analyze production data in real-time. Our manufacturing solutions provide secure, low-latency insights for factory automation, quality control, and predictive maintenance. Enable real-time defect detection, optimize production throughput, and maintain operational security with robust, high-performance edge computing platforms.",
-        image: "/landing/manufacturing.jpg",
+        image: "/landingOPT/manufacturing.webp",
         features: [
           {
             title: "Real-Time Quality Control",
@@ -344,19 +344,19 @@ const SolutionPage = () => {
         {
           name: "BRYCK AI Mini GPU",
           description: "Computer vision quality control",
-          image: "/products/BRYCK-AI-Mini-GPU.png",
+          image: "/productsOPT/BRYCK-AI-Mini-GPU.webp",
           link: "/products/edge-ai",
         },
         {
           name: "BRYCK AI Mini",
           description: "Predictive maintenance analytics",
-          image: "/products/BRYCK-Mini.png",
+          image: "/productsOPT/BRYCK-Mini.webp",
           link: "/products/edge-ai",
         },
         {
           name: "BRYCK Block",
           description: "Production data storage",
-          image: "/block-image.png",
+          image: "/publicOPT/block-image.webp",
           link: "/products/edge-storage",
         },
       ],
@@ -364,7 +364,7 @@ const SolutionPage = () => {
     {
       id: "aerospace",
       title: "Aerospace",
-      heroImage: "/industries/aerohero.jpg",
+      heroImage: "/industriesOPT/aerohero.webp",
       features: [
         "In-flight sensor data logging",
         "UAV onboard AI inferencing",
@@ -376,13 +376,13 @@ const SolutionPage = () => {
         title: "Next-Gen Aerospace Data Systems",
         description:
           "Our aerospace solutions leverage high-performance platforms to deliver real-time data processing, secure storage, and low-latency analytics onboard aircraft, satellites, and UAVs. Built for extreme conditions, these systems support mission-critical operations and accelerate decision-making at the edge.",
-        image: "/industries/aserospace-1.png",
+        image: "/industriesOPT/aserospace-1.webp",
       },
       intro: {
         title: "Advanced Data Solutions for Aerospace Innovation",
         description:
           "Capture, process, and analyze flight and satellite data in real-time. Our aerospace solutions provide secure, low-latency insights for UAVs, aircraft, and satellite operations. Enable predictive maintenance, enhance situational awareness, and streamline mission-critical workflows with robust, high-performance edge computing platforms.",
-        image: "/industries/aero2.jpg",
+        image: "/industriesOPT/aero2.webp",
         features: [
           {
             title: "Extreme Environment Operation",
@@ -442,7 +442,7 @@ const SolutionPage = () => {
     {
       id: "energy",
       title: "Energy",
-      heroImage: "/landing/energynew.jpg",
+      heroImage: "/landingOPT/energynew.webp",
       features: [
         "Real-time monitoring of grid infrastructure",
         "AI-driven predictive maintenance",
@@ -454,13 +454,13 @@ const SolutionPage = () => {
         title: "Transforming Energy with Edge Intelligence",
         description:
           "Our energy solutions provide rugged, high-performance EdgeAI platforms that enable predictive maintenance, grid optimization, and secure operations. By bringing intelligence directly to the source, energy providers can reduce downtime, improve efficiency, and ensure resilient infrastructure.",
-        image: "/industries/energy3.jpg",
+        image: "/industriesOPT/energy3.webp",
       },
       intro: {
         title: "Intelligent Energy Infrastructure",
         description:
           "Monitor and optimize your energy infrastructure in real-time. Our EdgeAI solutions provide predictive insights, secure data handling, and smarter operations for modern energy networks. Reduce operational costs, prevent unplanned outages, and ensure resilient grid performance with advanced analytics and AI-driven decision support.",
-        image: "/industries/energy12.jpg",
+        image: "/industriesOPT/energy12.webp",
         features: [
           {
             title: "Grid Optimization",
@@ -520,19 +520,19 @@ const SolutionPage = () => {
         {
           name: "BRYCK AI Mini GPU",
           description: "Computer vision quality control",
-          image: "/products/BRYCK-AI-Mini-GPU.png",
+          image: "/productsOPT/BRYCK-AI-Mini-GPU.webp",
           link: "/products/edge-ai",
         },
         {
           name: "BRYCK AI Mini",
           description: "Predictive maintenance analytics",
-          image: "/products/BRYCK-Mini.png",
+          image: "/productsOPT/BRYCK-Mini.webp",
           link: "/products/edge-ai",
         },
         {
           name: "BRYCK Block",
           description: "Secure energy data storage",
-          image: "/block-image.png",
+          image: "/publicOPT/block-image.webp",
           link: "/products/edge-storage",
         },
       ],

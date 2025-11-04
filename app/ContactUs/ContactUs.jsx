@@ -234,7 +234,7 @@ export default function ContactUs() {
 
         <section
           className="relative h-[400px] sm:h-[600px] flex items-center justify-center bg-cover bg-center"
-          style={{ backgroundImage: `url('/contact/tsecond-office-1.jpg')` }}
+          style={{ backgroundImage: `url('/contactOPT/tsecond-office-1.webp')` }}
         >
           <div className="absolute inset-0 bg-black/20"></div>
           <div className="relative z-10 text-center container-padding"></div>

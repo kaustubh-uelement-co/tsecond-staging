@@ -151,7 +151,7 @@ export default function AboutUs() {
             </div>
             <div className="flex justify-center">
               <Image loading="lazy" 
-                src="/timeline.svg"
+                src="/publicOPT/timeline.webp"
                 fill
                 alt="Company timeline"
                 className="rounded-xl shadow-lg max-w-full hover:scale-105 transition-transform duration-300"

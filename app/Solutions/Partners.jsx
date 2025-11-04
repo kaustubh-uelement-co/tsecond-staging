@@ -23,7 +23,7 @@ export default function Partners() {
         <div className="flex items-center justify-center gap-6 md:gap-8 mb-6 md:mb-12">
           <img
             loading="lazy"
-              src="/usecase/tsecond+nvidia.png"
+              src="/usecaseOPT/tsecond+nvidia.webp"
               alt="Tsecond and NVIDIA Partnership"
             className="w-auto h-8 md:h-12"
             />
@@ -61,7 +61,7 @@ export default function Partners() {
           {/* Full-width Image */}
           <img
             loading="lazy"
-              src="/usecase/partner1.png"
+              src="/usecaseOPT/partner1.webp"
               alt="Partnership"
             className="w-full h-auto rounded-[10px] mb-8"
             />
@@ -91,7 +91,7 @@ export default function Partners() {
             <div className="flex-shrink-0 w-full md:w-[300px] !items-center my-auto">
               <img
                 loading="lazy"
-                  src="/usecase/bryck-ai-mini-with-logo.png"
+                  src="/usecaseOPT/bryck-ai-mini-with-logo.webp"
                   alt="BRYCK AI Mini GPU"
                 className="rounded-[10px] w-full h-auto md:ml-[8rem]"
                 />
@@ -99,7 +99,7 @@ export default function Partners() {
             {/* <div className="flex-shrink-0 w-full md:w-[300px] !items-center my-auto">
               <Image
                 loading="lazy"
-                src="/usecase/BRYCK-AI-Mini-GPU-right.png"
+                src="/usecaseOPT/BRYCK-AI-Mini-GPU-right.webp"
                 alt="BRYCK AI Mini GPU"
                 className="rounded-[10px] w-full h-auto"
               />
@@ -167,7 +167,7 @@ export default function Partners() {
           {/* Full-width Image */}
           <img
             loading="lazy"
-              src="/usecase/partner2.png"
+              src="/usecaseOPT/partner2.webp"
               alt="NVIDIA BlueField DPU"
             className="rounded-[10px] w-full h-auto mb-8"
             />
@@ -226,7 +226,7 @@ export default function Partners() {
             <div className="flex-shrink-0 w-full md:w-[500px]">
               <img
                 loading="lazy"
-                  src="/usecase/NVIDIA BlueFieldv2.png"
+                  src="/usecaseOPT/NVIDIA BlueFieldv2.webp"
                   alt="NVIDIA RTX 4000"
                 className="rounded-[10px] w-full h-auto mb-3"
                 />
@@ -260,7 +260,7 @@ export default function Partners() {
           {/* Full-width Image */}
           <img
             loading="lazy"
-              src="/usecase/partner3.png"
+              src="/usecaseOPT/partner3.webp"
               alt="Mission-Critical Applications"
             className="rounded-[10px] w-full h-auto mb-8"
             />

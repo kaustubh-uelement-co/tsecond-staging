@@ -27,8 +27,8 @@ const ProductsEdgeAi = () => {
   const tabContent = {
     "AI Drive (U.2)": {
       to: "/products/edge-ai?tab=ai-drive",
-      image: "/ai-drive-front.png",
-      logoimage: "/products/ai-drive-logo.png",
+      image: "/publicOPT/ai-drive-front.webp",
+      logoimage: "/productsOPT/ai-drive-logo.webp",
       isAi: true,
       isCube:false,
       datasheet: "/datasheet/AI_Drive2.pdf",
@@ -74,7 +74,7 @@ const ProductsEdgeAi = () => {
       ],
       sections: [
         {
-          image: "/products/block-u.2-storage-1.png",
+          image: "/productsOPT/block-u.2-storage-1.webp",
           heading: "REVOLUTIONIZING THE U.2 FORM FACTOR",
           subDesc: `"A breakthrough in storage architecture—delivering 128TB of fault-tolerant, edge-ready performance in a standard U.2 form factor."`,
           texts: [
@@ -94,7 +94,7 @@ const ProductsEdgeAi = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading: "Seamless Compatibility Across Edge and Core Systems",
           subDesc:
             '"From forward-operating bases to enterprise data centers, BRYCK Block integrates effortlessly wherever you need it."',
@@ -188,8 +188,8 @@ const ProductsEdgeAi = () => {
 
     "BRYCK AI Mini": {
       to: "/products/edge-ai?tab=bryck-ai-mini",
-      image: "/products/BRYCK-Mini.png",
-      logoimage: "/products/BRYCKAIMini_Logo.png",
+      image: "/productsOPT/BRYCK-Mini.webp",
+      logoimage: "/productsOPT/BRYCKAIMini_Logo.webp",
       isAi: true,
       isCube:false,
       datasheet: "/datasheet/BRYCK AI_Mini2.pdf",
@@ -240,7 +240,7 @@ const ProductsEdgeAi = () => {
       ],
       sections: [
         {
-          image: "/products/subpage/block-image.png",
+          image: "/productsOPT/subpage/block-image.webp",
           heading: "BRYCK AI Mini — Compact AI + Storage for the Edge",
           subDesc: `"Rugged, portable, and powerful: real-time AI inferencing with massive local storage in a small form factor."`,
           texts: [
@@ -264,7 +264,7 @@ const ProductsEdgeAi = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading: "Revolutionizing Edge AI with BRYCK AI Mini",
           subDesc:
             '"Compact. Powerful. Secure. The ultimate platform for real-time edge inferencing and high-speed data storage."',
@@ -349,8 +349,8 @@ const ProductsEdgeAi = () => {
 
     "BRYCK AI Mini GPU": {
       to: "/products/edge-ai?tab=bryck-ai-mini-gpu",
-      image: "/products/BRYCK-AI-Mini-GPU.png",
-      logoimage: "/products/BRYCK-AI-Gpu-logo.png",
+      image: "/productsOPT/BRYCK-AI-Mini-GPU.webp",
+      logoimage: "/productsOPT/BRYCK-AI-Gpu-logo.webp",
       isAi: true,
       isCube:false,
       datasheet: "/datasheet/BRYCK Mini.GPU Data Sheet.pdf",
@@ -397,7 +397,7 @@ const ProductsEdgeAi = () => {
       ],
       sections: [
         {
-          image: "/products/subpage/block-image.png",
+          image: "/productsOPT/subpage/block-image.webp",
           heading: "Powerhouse for Accelerated Edge AI Computing",
           subDesc: `"Integrated NVIDIA GPU with High-Speed Storage & Compute for Robust Edge AI Capabilities."`,
           texts: [
@@ -419,7 +419,7 @@ const ProductsEdgeAi = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading: "Edge AI Compute and Storage Redefined",
           subDesc:
             '"Delivering Powerful AI Inference with Integrated High-Speed Storage for Edge Environments."',
@@ -497,8 +497,8 @@ const ProductsEdgeAi = () => {
     "BRYCK AI": {
       to: "/products/edge-ai?tab=bryck-ai",
       isAI: true,
-      image: "/BRYCK_isolated.png",
-      logoimage: "/products/BRYCKAI_Logo.png",
+      image: "/publicOPT/BRYCK_isolated.webp",
+      logoimage: "/productsOPT/BRYCKAI_Logo.webp",
       isAi: true,
       isCube:false,
       datasheet: "/datasheet/BRYCK-AI2.pdf",
@@ -545,7 +545,7 @@ const ProductsEdgeAi = () => {
       ],
       sections: [
         {
-          image: "/products/subpage/block-image.png",
+          image: "/productsOPT/subpage/block-image.webp",
           heading: "Revolutionary Edge AI with Integrated Compute and Storage",
           subDesc: `"Unmatched AI Performance and Data Throughput in a Portable Form Factor."`,
           texts: [
@@ -572,7 +572,7 @@ const ProductsEdgeAi = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading:
             "Leading the Future of Edge AI: High-Performance, Rugged, and Efficient",
           subDesc:
@@ -649,8 +649,8 @@ const ProductsEdgeAi = () => {
 
     "BRYCK AI CUBE": {
       to: "/products/edge-ai?tab=bryck-ai-cube",
-      image: "/products/bryck-ai-cube.png",
-      logoimage: "/products/Bryck Ai Cube.png",
+      image: "/productsOPT/bryck-ai-cube.webp",
+      logoimage: "/productsOPT/Bryck Ai Cube.webp",
       isAi: true,
       isCube:true,
       datasheet: "/datasheet/BRYCK AI_CUBE2.pdf",
@@ -701,7 +701,7 @@ const ProductsEdgeAi = () => {
       ],
       sections: [
         {
-          image: "/products/subpage/block-image.png",
+          image: "/productsOPT/subpage/block-image.webp",
           heading: "High-Performance Edge AI Computing and Storage",
           subDesc: `"Delivering Rugged, Scalable, and Secure AI Solutions for Real-Time Edge Applications."`,
           texts: [
@@ -728,7 +728,7 @@ const ProductsEdgeAi = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading: "Exceptional Capacity and Throughput for Edge AI",
           subDesc:
             '"Massive Storage with Lightning-Fast Data Access for Real-Time AI Processing."',

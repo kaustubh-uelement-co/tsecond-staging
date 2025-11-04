@@ -238,9 +238,9 @@ const Navbar = () => {
   ];
 
   const languages = [
-    { code: "IN", name: "IND", flag: "/India-flag.png" },
-    { code: "US", name: "USA", flag: "/us-flag.png" },
-    { code: "GB", name: "UK", flag: "/uk-flag.png" },
+    { code: "IN", name: "IND", flag: "/publicOPT/India-flag.webp" },
+    { code: "US", name: "USA", flag: "/publicOPT/us-flag.webp" },
+    { code: "GB", name: "UK", flag: "/publicOPT/uk-flag.webp" },
   ];
 
   const selectedLang =
@@ -273,7 +273,7 @@ const Navbar = () => {
           <Link href="/">
             
               <Image
-                src="/tsecond-logo.png"
+                src="/publicOPT/tsecond-logo.webp"
                 alt="Tsecond home logo"
                  width={130}
               height={50}

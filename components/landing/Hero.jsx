@@ -53,10 +53,10 @@ export default function Hero() {
 
   const countryData = {
     india: {
-      bg: "/landing/India_Landing_Page-new.jpg",
+      bg: "/landingOPT/India_Landing_Page-new.webp",
       video: "/videos/tsecond-intro-desktop-v3.mp4",
       mobilevideo: "/videos/tsecond-intro-mobile-v3.mp4",
-      headingimg: "/landing/block-hero.png",
+      headingimg: "/landingOPT/block-hero.webp",
       title: [
         "World's first AI & Storage Infrastructure",
         "Built for the Edge.",
@@ -74,10 +74,10 @@ export default function Hero() {
       ],
     },
     usa: {
-      bg: "/landing/USA-Landing-Page01.jpg",
+      bg: "/landingOPT/USA-Landing-Page01.webp",
       video: "/videos/tsecond-intro-desktop-v3.mp4",
       mobilevideo: "/videos/tsecond-intro-mobile-v3.mp4",
-      headingimg: "/landing/block-hero.png",
+      headingimg: "/landingOPT/block-hero.webp",
       title: [
         "World's first AI & Storage Infrastructure",
         "Built for the Edge.",
@@ -95,10 +95,10 @@ export default function Hero() {
       ],
     },
     uk: {
-      bg: "/landing/UK-Landing-Page01.jpg",
+      bg: "/landingOPT/UK-Landing-Page01.webp",
       video: "/videos/tsecond-intro-desktop-v3.mp4",
       mobilevideo: "/videos/tsecond-intro-mobile-v3.mp4",
-      headingimg: "/landing/block-hero.png",
+      headingimg: "/landingOPT/block-hero.webp",
       title: [
         "World's first AI & Storage Infrastructure",
         "Built for the Edge.",

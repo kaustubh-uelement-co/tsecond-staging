@@ -24,7 +24,7 @@ const ProductsDataMovement = () => {
   const tabContent = {
     "DATA DART": {
       to: "/products/data-movement?tab=data-dart",
-      image: "/bryck.svg",
+      image: "/publicOPT/bryck.webp",
       description:
         "Data Transport As A Service. A secure, scalable solution to move petabytes of data seamlessly across cloud, edge, and on-premise environments. Eliminates the last-mile bottleneck by providing fast, encrypted, and monitored data migration.",
       accordionData: [
@@ -47,7 +47,7 @@ const ProductsDataMovement = () => {
       ],
       sections: [
         {
-          image: "/products/subpage/block-image.png",
+          image: "/productsOPT/subpage/block-image.webp",
           heading: "REVOLUTIONIZING THE U.2 FORM FACTOR",
           subDesc: `"A breakthrough in storage architecture—delivering 128TB of fault-tolerant, edge-ready performance in a standard U.2 form factor."`,
           texts: [
@@ -67,7 +67,7 @@ const ProductsDataMovement = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading: "Seamless Compatibility Across Edge and Core Systems",
           subDesc:
             '"From forward-operating bases to enterprise data centers, BRYCK Block integrates effortlessly wherever you need it."',

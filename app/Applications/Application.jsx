@@ -118,7 +118,7 @@ const Application = () => {
                 </div>
             </section>
 
-            <section className="relative w-full flex items-center justify-center text-white px-6 md:px-20 bg-cover bg-center bg-[url(/cloud-bg.jpg)] py-10 border-b border-b-gray-700">
+            <section className="relative w-full flex items-center justify-center text-white px-6 md:px-20 bg-cover bg-center bg-[url(/publicOPT/cloud-bg.webp)] py-10 border-b border-b-gray-700">
                 <div className="absolute inset-0 bg-black/60"></div>
                 <div className="relative z-10 max-w-6xl w-full flex flex-col items-start gap-6 sm:gap-8">
                     <div className="title">

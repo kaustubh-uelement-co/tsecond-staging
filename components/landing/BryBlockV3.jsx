@@ -19,10 +19,10 @@ const MenuList = (props) => {
 const tabs = [
   {
     id: 1,
-    src: "/BRYCK1.png",
+    src: "/publicOPT/BRYCK1.webp",
     datasheet: "/datasheet/BRYCK Platform_Datasheet.pdf",
     modelSrc: "/BRYCK_Model-1.glb",
-    img: "/products/BRYCK-Logo.png",
+    img: "/productsOPT/BRYCK-Logo.webp",
     name: "BRYCK",
     activelink: "/products/edge-storage?tab=bryck",
     content: "Activating the Data that runs the world",
@@ -31,10 +31,10 @@ const tabs = [
   },
   {
     id: 2,
-    src: "/BRYCK1.png",
+    src: "/publicOPT/BRYCK1.webp",
     datasheet: "/datasheet/BRYCK-AI2.pdf",
     modelSrc: "/BRYCK_Model-1.glb",
-    img: "/products/BRYCKAI_Logo.png",
+    img: "/productsOPT/BRYCKAI_Logo.webp",
     name: "BRYCK AI",
     activelink: "/products/edge-ai?tab=bryck-ai",
     AI: true,
@@ -45,10 +45,10 @@ const tabs = [
   },
   {
     id: 3,
-    src: "/block-image.png",
+    src: "/publicOPT/block-image.webp",
     datasheet: "/datasheet/BRYCK-block2.pdf",
     modelSrc: "/bryck_block-v1.0.glb",
-    img: "/products/BRYCKBlock_Logo.png",
+    img: "/productsOPT/BRYCKBlock_Logo.webp",
     name: "BRYCK Block (U.2)",
     content: "World's First 128 TB Fault Tolerance U.2 SSD",
     highlights: ["Up to 128TB", "3.5GB/s", "3PB in 2U"],
@@ -56,10 +56,10 @@ const tabs = [
   },
   {
     id: 4,
-    src: "/ai-drive-front.png",
+    src: "/publicOPT/ai-drive-front.webp",
     datasheet: "/datasheet/AI_Drive2.pdf",
     modelSrc: "/Block-AI-Drive.glb",
-    img: "/products/ai-drive-logo.png",
+    img: "/productsOPT/ai-drive-logo.webp",
     name: "AI Drive (U.2)",
     content: "World's First AI + Storage U.2 SSD",
     highlights: ["Up to 64TB", "Up to 160 TOPS", "Operates at just 25W"],
@@ -67,10 +67,10 @@ const tabs = [
   },
   {
     id: 5,
-    src: "/BRYCK-Mini1.png",
+    src: "/publicOPT/BRYCK-Mini1.webp",
     datasheet: "/datasheet/BRYCK_Mini2.pdf",
     modelSrc: "/Bryck-Block.glb",
-    img: "/products/BRYCKMini_Logo.png",
+    img: "/productsOPT/BRYCKMini_Logo.webp",
     name: "BRYCK Mini",
     content:
       "Hyperconverged Compute, Storage performance, Scalability, Efficiency & Security for Every Edge",
@@ -79,10 +79,10 @@ const tabs = [
   },
   {
     id: 6,
-    src: "/BRYCK-Mini1.png",
+    src: "/publicOPT/BRYCK-Mini1.webp",
     datasheet: "/datasheet/BRYCK AI_Mini2.pdf",
     modelSrc: "/Bryck-Block.glb",
-    img: "/products/BRYCKAIMini_Logo.png",
+    img: "/productsOPT/BRYCKAIMini_Logo.webp",
     name: "BRYCK AI Mini",
     content:
       "High-performance AI inferencing and high-speed data storage in one unit for disadvantage edge, mobile, field deployments",
@@ -91,10 +91,10 @@ const tabs = [
   },
   {
     id: 7,
-    src: "/products/bryck-ai-cube.png",
+    src: "/productsOPT/bryck-ai-cube.webp",
     datasheet: "/datasheet/BRYCK AI_CUBE2.pdf",
     modelSrc: "/Bryck-Block.glb",
-    img: "/products/Bryck Ai Cube.png",
+    img: "/productsOPT/Bryck Ai Cube.webp",
     name: "BRYCK AI Cube",
     content:
       "SOSA-aligned, CMOSS-compliant Edge Al platform delivering scalable, secure compute and storage for rugged airborne and ground mobile inferencing",
@@ -203,7 +203,7 @@ export default function BryBlockV3() {
                       fill={true}
                       sizes="(min-width: 768px) 384px, 100vw"
                       style={{ objectFit: 'contain' }}
-                src="/landing/Ailogo.png"
+                src="/landingOPT/Ailogo.webp"
                 className="absolute -left-3 top-0 w-6 md:w-10"
                 alt="AI Badge"
               />
@@ -275,7 +275,7 @@ export default function BryBlockV3() {
           {activeTab?.isAi && (
             <img
               loading="lazy"
-              src="/landing/Ailogo.png"
+              src="/landingOPT/Ailogo.webp"
               className="absolute -left-3 top-2 w-10 -translate-x-1/2"
               alt="AI Badge"
             />

@@ -40,10 +40,10 @@ const BryBlockV2 = () => {
 
   const tabs = [
     {
-      src: "/BRYCK1.png",
+      src: "/publicOPT/BRYCK1.webp",
       datasheet: "/datasheet/BRYCK Platform_Datasheet.pdf",
       modelSrc: "/BRYCK_Model-1.glb",
-      img: "/products/BRYCK-Logo.png",
+      img: "/productsOPT/BRYCK-Logo.webp",
       name: "BRYCK",
       activelink: "/products/edge-storage?tab=bryck",
       content:
@@ -58,10 +58,10 @@ const BryBlockV2 = () => {
       },
     },
     {
-      src: "/BRYCK1.png",
+      src: "/publicOPT/BRYCK1.webp",
       datasheet: "/datasheet/BRYCK-AI2.pdf",
       modelSrc: "/BRYCK_Model-1.glb",
-      img: "/products/BRYCKAI_Logo.png",
+      img: "/productsOPT/BRYCKAI_Logo.webp",
       name: "BRYCK AI",
       activelink: "/products/edge-ai?tab=bryck-ai",
       AI: true,
@@ -77,10 +77,10 @@ const BryBlockV2 = () => {
       },
     },
     {
-      src: "/block-image.png",
+      src: "/publicOPT/block-image.webp",
       datasheet: "/datasheet/BRYCK-block2.pdf",
       modelSrc: "/bryck_block-v1.0.glb",
-      img: "/products/BRYCKBlock_Logo.png",
+      img: "/productsOPT/BRYCKBlock_Logo.webp",
       activelink: "/products/edge-storage?tab=bryck-block",
       name: "BRYCK Block (U.2)",
       content:
@@ -95,10 +95,10 @@ const BryBlockV2 = () => {
       },
     },
     {
-      src: "/ai-drive-front.png",
+      src: "/publicOPT/ai-drive-front.webp",
       datasheet: "/datasheet/AI_Drive2.pdf",
       modelSrc: "/Block-AI-Drive.glb",
-      img: "/products/ai-drive-logo.png",
+      img: "/productsOPT/ai-drive-logo.webp",
       name: "AI Drive (U.2)",
       activelink: "/products/edge-ai?tab=ai-drive",
       AI: true,
@@ -114,10 +114,10 @@ const BryBlockV2 = () => {
       },
     },
     {
-      src: "/BRYCK-Mini1.png",
+      src: "/publicOPT/BRYCK-Mini1.webp",
       datasheet: "/datasheet/BRYCK_Mini2.pdf",
       modelSrc: "/Bryck-Block.glb",
-      img: "/products/BRYCKMini_Logo.png",
+      img: "/productsOPT/BRYCKMini_Logo.webp",
       name: "BRYCK Mini",
       activelink: "/products/edge-storage?tab=bryck-mini",
       content:
@@ -132,10 +132,10 @@ const BryBlockV2 = () => {
       },
     },
     {
-      src: "/BRYCK-Mini1.png",
+      src: "/publicOPT/BRYCK-Mini1.webp",
       datasheet: "/datasheet/BRYCK AI_Mini2.pdf",
       modelSrc: "/Bryck-Block.glb",
-      img: "/products/BRYCKAIMini_Logo.png",
+      img: "/productsOPT/BRYCKAIMini_Logo.webp",
       name: "BRYCK AI Mini",
       activelink: "/products/edge-ai?tab=bryck-ai-mini",
       AI: true,
@@ -151,10 +151,10 @@ const BryBlockV2 = () => {
       },
     },
     {
-      src: "/products/bryck-ai-cube.png",
+      src: "/productsOPT/bryck-ai-cube.webp",
       datasheet: "/datasheet/BRYCK AI_CUBE2.pdf",
       modelSrc: "/Bryck-Block.glb",
-      img: "/products/Bryck Ai Cube.png",
+      img: "/productsOPT/Bryck Ai Cube.webp",
       name: "BRYCK AI Cube",
       activelink: "/products/edge-storage?tab=bryck-cube",
       AI: true,
@@ -227,7 +227,7 @@ const BryBlockV2 = () => {
                 {activeTab.AI === true && (
                   <Image
                     loading="lazy" 
-                    src="/landing/Ailogo.png"
+                    src="/landingOPT/Ailogo.webp"
                     alt="AI logo"
                     className="md:w-13 w-7 h-auto"
                     width={52}
@@ -270,7 +270,7 @@ const BryBlockV2 = () => {
                     <span className="gradient-text">view in</span>
                     <Image
                      loading="lazy"
-                      src="/360.png"
+                      src="/publicOPT/360.webp"
                       alt="360 view"
                       width={35}
                       height={35}

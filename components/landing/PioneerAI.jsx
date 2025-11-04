@@ -4,31 +4,31 @@ const steps = [
   {
     title: "Capture",
     description: "Large volumes of data in any format from any source",
-    icon: "/images/pioneer/tsecond-circle-īcon-0.png",
+    icon: "/imagesOPT/pioneer/tsecond-circle-īcon-0.webp",
   },
   {
     title: "Inference",
     description:
       "At the edge, leverage AI for the fastest data-driven decision-making",
-    icon: "/images/pioneer/tsecond-circle-icon-1.png",
+    icon: "/imagesOPT/pioneer/tsecond-circle-icon-1.webp",
   },
   {
     title: "Process",
     description:
       "At blazing speed, bypassing internet connectivity and its challenges",
-    icon: "/images/pioneer/tsecond-circle-icon-2.png",
+    icon: "/imagesOPT/pioneer/tsecond-circle-icon-2.webp",
   },
   {
     title: "Move",
     description:
       "Move data simply, safely and securely via physical transit",
-    icon: "/images/pioneer/tsecond-circle-icon-3.png",
+    icon: "/imagesOPT/pioneer/tsecond-circle-icon-3.webp",
   },
   {
     title: "Upload",
     description:
       "To the infrastructure of your choice — cloud or on-premise",
-    icon: "/images/pioneer/tsecond-circle-icon-4.png",
+    icon: "/imagesOPT/pioneer/tsecond-circle-icon-4.webp",
   },
 ];
 

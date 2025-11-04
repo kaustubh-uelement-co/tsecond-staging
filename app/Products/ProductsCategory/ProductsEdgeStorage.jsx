@@ -27,8 +27,8 @@ const ProductsEdgeStorage = () => {
   const tabContent = {
     "BRYCK Block (U.2)": {
       to: "/products/edge-storage?tab=bryck-block",
-      image: "/block-image.png",
-      logoimage: "/products/BRYCKBlock_Logo.png",
+      image: "/publicOPT/block-image.webp",
+      logoimage: "/productsOPT/BRYCKBlock_Logo.webp",
       isCube:false,
       datasheet: "/datasheet/BRYCK-block2.pdf",
       description:
@@ -73,7 +73,7 @@ const ProductsEdgeStorage = () => {
       ],
       sections: [
         {
-          image: "/products/subpage/block-image.png",
+          image: "/productsOPT/subpage/block-image.webp",
           heading: "BRYCK Block U.2: Modular, Rugged NVMe Storage for Edge AI",
           subDesc: `"Compact 128TB U.2 NVMe SSD with Superior Performance and Resilience."`,
           texts: [
@@ -99,7 +99,7 @@ const ProductsEdgeStorage = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading:
             "Revolutionizing Edge Infrastructure with Fault-Tolerant, Scalable AI Storage",
           subDesc:
@@ -177,8 +177,8 @@ const ProductsEdgeStorage = () => {
 
     "BRYCK Mini": {
       to: "/products/edge-storage?tab=bryck-mini",
-      image: "/products/BRYCK-Mini.png",
-      logoimage: "/products/BRYCKMini_Logo.png",
+      image: "/productsOPT/BRYCK-Mini.webp",
+      logoimage: "/productsOPT/BRYCKMini_Logo.webp",
       isCube:false,
       datasheet: "/datasheet/BRYCK_Mini2.pdf",
       description:
@@ -228,7 +228,7 @@ const ProductsEdgeStorage = () => {
       ],
       sections: [
         {
-          image: "/products/subpage/block-image.png",
+          image: "/productsOPT/subpage/block-image.webp",
           heading: "Compact and Powerful Edge AI Platform",
           subDesc: `"Integrated Compute and High-Speed NVMe Storage in a Portable Design."`,
           texts: [
@@ -254,7 +254,7 @@ const ProductsEdgeStorage = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading:
             "High-Speed AI Processing and Storage for Rugged Environments",
           subDesc:
@@ -332,8 +332,8 @@ const ProductsEdgeStorage = () => {
 
     "BRYCK CUBE": {
       to: "/products/edge-storage?tab=bryck-cube",
-      image: "/landing/BRYCK CUBE.png",
-      logoimage: "/products/Bryck-Cubelogo.png",
+      image: "/landingOPT/BRYCK CUBE.webp",
+      logoimage: "/productsOPT/Bryck-Cubelogo.webp",
       isCube:true,
       datasheet: "/datasheet/BRYCK CUBE_Datasheet.pdf",
       description:
@@ -379,7 +379,7 @@ const ProductsEdgeStorage = () => {
       ],
       sections: [
         {
-          image: "/products/subpage/block-image.png",
+          image: "/productsOPT/subpage/block-image.webp",
           heading: "Next-Generation Edge AI Computing and Storage",
           subDesc: `"Integrated AI Compute and NVMe Storage for Low-Latency Data Processing."`,
           texts: [
@@ -403,7 +403,7 @@ const ProductsEdgeStorage = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading:
             "High-Performance, Rugged, and Portable Solution for Real-Time AI Processing",
           subDesc:
@@ -481,8 +481,8 @@ const ProductsEdgeStorage = () => {
 
     "BRYCK": {
       to: "/products/edge-storage?tab=bryck",
-      image: "/BRYCK_isolated.png",
-      logoimage: "/products/BRYCK-Logo.png",
+      image: "/publicOPT/BRYCK_isolated.webp",
+      logoimage: "/productsOPT/BRYCK-Logo.webp",
       isCube:false,
       datasheet: "/datasheet/BRYCK Platform_Datasheet.pdf",
       description:
@@ -525,7 +525,7 @@ const ProductsEdgeStorage = () => {
       ],
       sections: [
         {
-          image: "/products/subpage/block-image.png",
+          image: "/productsOPT/subpage/block-image.webp",
           heading: "Powerful Edge AI with Integrated High-Speed Storage",
           subDesc: `"Seamless AI Compute and NVMe Storage in a Compact Design."`,
           texts: [
@@ -549,7 +549,7 @@ const ProductsEdgeStorage = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading:
             "Rugged and Energy-Efficient Platform for Real-Time AI Processing at the Edge.",
           subDesc:

@@ -86,7 +86,7 @@ export default function BryckBlock() {
                     <div className="absolute bottom-4 right-4">
                       
                         <Image
-                          src="/360.png"
+                          src="/publicOPT/360.webp"
                           alt="360 view"
                           width={48}
                           height={48}                          

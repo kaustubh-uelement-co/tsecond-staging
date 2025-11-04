@@ -28,7 +28,7 @@ export default function FeaturesSection() {
             {/* Background */}
             <div
               className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-              style={{ backgroundImage: "url('/landing/defence.jpg')" }}
+              style={{ backgroundImage: "url('/landingOPT/defence.webp')" }}
             />
             <div className="absolute inset-0 bg-black/30"></div>
 
@@ -54,7 +54,7 @@ export default function FeaturesSection() {
           >
             <div
               className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-              style={{ backgroundImage: "url('/landing/aerospace.jpg')" }}
+              style={{ backgroundImage: "url('/landingOPT/aerospace.webp')" }}
             />
             <div className="absolute inset-0 bg-black/30"></div>
 
@@ -82,7 +82,7 @@ export default function FeaturesSection() {
                 <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
                   style={{
-                    backgroundImage: "url('/landing/manufacturing.jpg')",
+                    backgroundImage: "url('/landingOPT/manufacturing.webp')",
                   }}
                 />
                 <div className="absolute inset-0 bg-black/30"></div>
@@ -105,7 +105,7 @@ export default function FeaturesSection() {
               >
                 <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-                  style={{ backgroundImage: "url('/landing/energy.jpg')" }}
+                  style={{ backgroundImage: "url('/landingOPT/energy.webp')" }}
                 />
                 <div className="absolute inset-0 bg-black/30"></div>
 
@@ -129,7 +129,7 @@ export default function FeaturesSection() {
               >
                 <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-                  style={{ backgroundImage: "url('/landing/enterprise.jpg')" }}
+                  style={{ backgroundImage: "url('/landingOPT/enterprise.webp')" }}
                 />
                 <div className="absolute inset-0 bg-black/30"></div>
 
@@ -151,7 +151,7 @@ export default function FeaturesSection() {
                 <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
                   style={{
-                    backgroundImage: "url('/landing/vegas-sphere.png')",
+                    backgroundImage: "url('/landingOPT/vegas-sphere.webp')",
                   }}
                 />
                 <div className="absolute inset-0 bg-black/30"></div>

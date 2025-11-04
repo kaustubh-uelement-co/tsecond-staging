@@ -41,7 +41,7 @@ export default function NewsletterSection() {
           <div className="mb-6">
             <div className="relative w-[140px] h-[45px]">
               <Image
-                src="/tsecond-logo.png"
+                src="/publicOPT/tsecond-logo.webp"
                 alt="Tsecond Logo"
                 width={140}
                 height={45}
@@ -123,7 +123,7 @@ export default function NewsletterSection() {
             <div
               className="absolute inset-0 rounded-xl"
               style={{
-                backgroundImage: "url('/footer-bg.png')",
+                backgroundImage: "url('/publicOPT/footer-bg.webp')",
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "cover",
                 backgroundPosition: "top right",

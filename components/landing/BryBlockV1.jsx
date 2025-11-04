@@ -14,28 +14,28 @@ const BryBlockV1 = () => {
 
   const tabs = [
     {
-      src: "/landing/Block360.png",
+      src: "/landingOPT/Block360.webp",
       modelSrc: "/BRYCK_Model-1.glb", // 3D model for popup
       name: "BRYCK",
       content:
         "High Performance Storage system to capture large amounts of data and move with ease in disadvantaged as well as data center environments.",
     },
     {
-      src: "/landing/Block360.png",
+      src: "/landingOPT/Block360.webp",
       modelSrc: "/BRYCK_Model-1.glb",
       name: "BRYCK AI",
       content:
         "BRYCK AI is a low SWaP, high-performance, petabyte-scale mobile data solution, that weighs only 14 lbs. It captures an impressive 1 petabyte of data in the compact form factor of a construction brick.",
     },
     {
-      src: "/Bryck.png",
+      src: "/publicOPT/Bryck.webp",
       modelSrc: "/bryck_block-v1.0.glb",
       name: "BRYCK Block",
       content:
         "BRYCK Block is a low SWaP, high-performance, petabyte-scale mobile data solution, that weighs only 14 lbs. It captures an impressive 1 petabyte of data in the compact form factor of a construction brick.",
     },
     {
-      src: "/Bryck.png",
+      src: "/publicOPT/Bryck.webp",
       modelSrc: "/Block-APU.glb",
       name: "Block APU",
       content:
@@ -43,21 +43,21 @@ const BryBlockV1 = () => {
     },
 
     {
-      src: "/Bryck.png",
+      src: "/publicOPT/Bryck.webp",
       modelSrc: "/Block-AI-Drive.glb",
       name: "AI Drive",
       content:
         "Ai Drive is a low SWaP, high-performance, petabyte-scale mobile data solution, that weighs only 14 lbs. It captures an impressive 1 petabyte of data in the compact form factor of a construction brick.",
     },
     {
-      src: "/Bryck.png",
+      src: "/publicOPT/Bryck.webp",
       modelSrc: "/Bryck-Block.glb",
       name: "Bryck Mini",
       content:
         "Bryck Mini is a low SWaP, high-performance, petabyte-scale mobile data solution, that weighs only 14 lbs. It captures an impressive 1 petabyte of data in the compact form factor of a construction brick.",
     },
     {
-      src: "/Bryck-ai-mini.jpg",
+      src: "/publicOPT/Bryck-ai-mini.webp",
       modelSrc: "/Bryck-Block.glb",
       name: "Bryck Mini AI",
       content:
@@ -148,7 +148,7 @@ const BryBlockV1 = () => {
                           <span className="gradient-text">View</span>in
                           <div className="relative w-[35px] h-[35px]">
                             <Image
-                              src="/360.png"
+                              src="/publicOPT/360.webp"
                               alt="360 view"
                               fill
                                 className="w-full h-full"
@@ -164,7 +164,7 @@ const BryBlockV1 = () => {
                       {/* <div className="absolute top-8 left-2">
                         <Image
                           loading="lazy"
-                          src="/360.png"
+                          src="/publicOPT/360.webp"
                           alt="360 view"
                           width={48}
                           height={48}

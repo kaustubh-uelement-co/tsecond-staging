@@ -17,7 +17,7 @@ import Select from "react-select";
 const videos = [
   {
     id: 1,
-    src: "/usecase/usecase-image-1 (1).png",
+    src: "/usecaseOPT/usecase-image-1 (1).webp",
     title: "NGC2 CC",
     text: `NGC2 Command Center - AI & Data Platform for Tactical Edges`,
     bulletPoints: [
@@ -33,7 +33,7 @@ const videos = [
   },
   {
     id: 2,
-    src: "/usecase/usecase-image-2 (1).png",
+    src: "/usecaseOPT/usecase-image-2 (1).webp",
     title: "UGV S&R",
     text: `Surveillance and Reconnaissance using UGVs.`,
     bulletPoints: [
@@ -48,7 +48,7 @@ const videos = [
   },
   {
     id: 3,
-    src: "/usecase/usecase-image-3 (1).png",
+    src: "/usecaseOPT/usecase-image-3 (1).webp",
     title: "AI Cybersecurity",
     text: ` Tactical Edge AI Cybersecurity`,
     bulletPoints: [
@@ -63,7 +63,7 @@ const videos = [
   },
   {
     id: 4,
-    src: "/usecase/usecase-image-4v2.jpg",
+    src: "/usecaseOPT/usecase-image-4v2.webp",
     title: "Offline LLM",
     text: `Offline Chatbot using Smart Manuals`,
     bulletPoints: [
@@ -79,7 +79,7 @@ const videos = [
   },
   {
     id: 5,
-    src: "/usecase/usecase-5.png",
+    src: "/usecaseOPT/usecase-5.webp",
     title: "Maritime",
     text: `Sovereign Maritime Intelligence Infrastructure`,
     bulletPoints: [
@@ -94,7 +94,7 @@ const videos = [
   },
   {
     id: 6,
-    src: "/usecase/usecase-6.png",
+    src: "/usecaseOPT/usecase-6.webp",
     title: "Digital Backbone",
     text: `State of the Art National Security Digital Back Bone`,
     bulletPoints: [

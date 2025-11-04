@@ -12,7 +12,7 @@ const slides = [
         connections
       </>
     ),
-    img: "/Bryck.png",
+   img: "publicOPT/Bryck.webp",
   },
   {
     text: (
@@ -24,7 +24,7 @@ const slides = [
         like that
       </>
     ),
-    img: "/Bryck-ai-mini.jpg",
+    img: "publicOPT/Bryck-ai-mini.webp",
   },
   {
     text: (
@@ -36,10 +36,10 @@ const slides = [
         like that
       </>
     ),
-    img: "/BRYCK_isolated.png",
+    img: "publicOPT/BRYCK_isolated.webp",
   },
   {
-    img: "/Bryck.png",
+    img: "publicOPT/Bryck.webp",
   },
 ];
 

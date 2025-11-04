@@ -28,14 +28,14 @@ const ProductsDataCenter = () => {
   const tabContent = {
     "AI Rack": {
       to: "/products/data-center?tab=ai-rack",
-      image: "/landing/ai-rack.png",
-      logoimage: "/products/Ai-racklogo.png",
+      image: "/landingOPT/ai-rack.webp",
+      logoimage: "/productsOPT/Ai-racklogo.webp",
       description:
         "The BRYCK AI Rack, also known as the BRYCK Tray, is a robust 4U rack-mountable solution designed to seamlessly integrate the powerful BRYCK AI platform with storage servers for demanding edge AI workloads. This system acts as an adaptor between the BRYCK AI compute units and the storage backend, connected via two high-speed PCIe Gen 4.0 x16 cables, enabling rapid data exchange with minimal latency.",
 
       sections: [
         {
-          image: "/products/subpage/block-image.png",
+          image: "/productsOPT/subpage/block-image.webp",
           heading: "Rugged and Scalable Edge AI Infrastructure",
           subDesc: `"Modular BRYCK AI Integration with Storage Servers via PCIe Gen 4."`,
           texts: [
@@ -62,7 +62,7 @@ const ProductsDataCenter = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading:
             "High-Performance 4U Rack-Mount System for AI Compute and Storage",
           subDesc:
@@ -145,8 +145,8 @@ const ProductsDataCenter = () => {
 
     "BRONTO STOR": {
       to: "/products/data-center?tab=bronto-stor",
-      image: "/dashboarddemo/bronto-stor (2)v2.jpg",
-      logoimage: "/products/BRONTO_STORlogo.png",
+      image: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
+      logoimage: "/productsOPT/BRONTO_STORlogo.webp",
       datasheet: "/datasheet/BRONTO STOR_Datasheet.pdf",
       description:
         "BRYCK Bronto Stor is a rugged, compact, and high-performance AI inferencing platform integrated with high-speed data storage designed for edge environments such as drones, robotics, autonomous vehicles, and video cameras. It provides a small form factor solution delivering unmatched edge AI compute with integrated NVMe storage, enabling real-time inference at the edge where data is generated, reducing dependency on cloud connectivity and data centers.",
@@ -200,7 +200,7 @@ const ProductsDataCenter = () => {
       ],
       sections: [
         {
-          image: "/products/subpage/block-image.png",
+          image: "/productsOPT/subpage/block-image.webp",
           heading: "Ultra-Compact Rugged AI Storage for Edge Devices",
           subDesc: `"Optimized for Real-Time AI Workloads in Challenging Environments."`,
           texts: [
@@ -225,7 +225,7 @@ const ProductsDataCenter = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading:
             "Powerful and Secure AI Inferencing with Integrated Storage in a Lightweight Form Factor",
           subDesc:
@@ -309,8 +309,8 @@ const ProductsDataCenter = () => {
     "T2-FX": {
       id: "t2fx",
       to: "/products/data-center?tab=t2-fx",
-      image: "/landing/bronto-stor11.png",
-      logoimage: "/products/T2-FX.png",
+      image: "/landingOPT/bronto-stor11.webp",
+      logoimage: "/productsOPT/T2-FX.webp",
       datasheet: "/datasheet/T2 FX_Datasheet.pdf",
       description:
         "T2-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments. It delivers exceptional performance, reliability, and security for demanding workflows across Media, Aerospace, and Defense sectors.",
@@ -354,7 +354,7 @@ const ProductsDataCenter = () => {
       ],
       sections: [
         {
-          image: "/products/subpage/t2fx-block1.png",
+          image: "/productsOPT/subpage/t2fx-block1.webp",
           heading: "Unified Storage Solution for the Modern Edge",
           subDesc: `"T2-FX redefines edge-to-core data infrastructure with unified, self-healing storage that ensures data availability, consistency, and performance—anywhere you deploy."`,
           texts: [
@@ -376,7 +376,7 @@ const ProductsDataCenter = () => {
           ],
         },
         {
-          image: "/products/subpage/t2fx-block2.png",
+          image: "/productsOPT/subpage/t2fx-block2.webp",
           heading: "Seamless Cloud and Edge Integration",
           subDesc: `"Designed to bridge cloud and edge workloads effortlessly, T2-FX ensures consistent performance and management across distributed environments."`,
           paragraphs: [
@@ -455,8 +455,8 @@ const ProductsDataCenter = () => {
     "T2-HX": {
       id: "t2fx",
       to: "/products/data-center?tab=t2-hx",
-      image: "/products/t2hx.png",
-      logoimage: "/products/T2-HX.png",
+      image: "/productsOPT/t2hx.webp",
+      logoimage: "/productsOPT/T2-HX.webp",
       datasheet: "/datasheet/T2 HX_Datasheet.pdf",
       description:
         "T2-HX is a 2U rack-mountable, spinning media-based storage system engineered for cost-efficient performance. With up to 250TB raw capacity and advanced self-healing capabilities, it ensures reliable, secure, and high-throughput data storage for Media, Defense, and Enterprise applications.",
@@ -500,7 +500,7 @@ const ProductsDataCenter = () => {
       ],
       sections: [
         {
-          image: "/products/subpage/block-image.png",
+          image: "/productsOPT/subpage/block-image.webp",
           heading: "Universally Compatible Data Capture, Process, and Store",
           subDesc:
             "Deploy T2-HX anywhere — from enterprise data centers to mobile edges — for capturing, processing, and storing massive datasets efficiently.",
@@ -523,7 +523,7 @@ const ProductsDataCenter = () => {
           ],
         },
         {
-          image: "/products/subpage/block-u.2-device-ad.png",
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading: "Seamless Integration with Cloud and Edge Ecosystems",
           subDesc:
             "T2-HX bridges on-premise, edge, and multi-cloud environments, ensuring seamless data movement and analytics acceleration.",

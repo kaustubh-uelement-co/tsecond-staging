@@ -204,7 +204,7 @@ export default function Footer() {
   return (
     <footer
       className="relative bg-black bg-cover text-white container-padding py-12 overflow-hidden"
-      style={{ backgroundImage: "url('/landing/tsecond-lines1.png')" }}
+      style={{ backgroundImage: "url('/landingOPT/tsecond-lines1.webp')" }}
       id="footer"
     >
       <div className="gap-12 flex flex-col-reverse lg:flex-row z-10 justify-between">
@@ -213,7 +213,7 @@ export default function Footer() {
           <div className="mb-6">
             <img
               loading="lazy"
-                src="/tsecond-logo.png"
+                src="/publicOPT/tsecond-logo.webp"
                 alt="Tsecond Logo"
               className="object-contain w-[180px] xl:w-[200px] 3xl:w-[230px]"
               />

@@ -126,7 +126,7 @@ const ProductsCategoryPageLayout = ({
             </div> */}
             <section className="w-full text-center p-6 md:px-20 max-w-[1200px] min-h-[450px] section-block-padding">
               {/* Image & Description */}
-              <div className="grid place-content-center py-3 bg-[url('/products/circles.png')] bg-no-repeat bg-center relative">
+              <div className="grid place-content-center py-3 bg-[url('/productsOPT/circles.webp')] bg-no-repeat bg-center relative">
                 <img
                   loading="lazy"
                     src={tabContent[activeTab.label]?.image}
@@ -137,7 +137,7 @@ const ProductsCategoryPageLayout = ({
                   <div className="absolute -top-2 right-1/3 -translate-x-1/2">
                     <img
                       loading="lazy"
-                        src="/landing/Ailogo.png"
+                        src="/landingOPT/Ailogo.webp"
                       className="w-10 z-10"
                       alt={activeTab.label}
                     />

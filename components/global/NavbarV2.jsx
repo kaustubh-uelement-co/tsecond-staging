@@ -318,14 +318,14 @@ const NavbarV2 = () => {
   };
 
   const defaultImageData = {
-    imageSrc: "/products/subpage/block-image.png",
+    imageSrc: "/productsOPT/subpage/block-image.webp",
     title: "TSECOND IS THE TRUSTED FORCE BEHIND TOMORROW’S TECHNOLOGY.",
     description:
       "With innovation as our compass and integrity as our foundation, we engineer impact that lasts.",
   };
 
   const solutionsImageData = {
-    imageSrc: "/tsec-nvidia-v3.png",
+    imageSrc: "/publicOPT/tsec-nvidia-v3.webp",
     title: "SOLUTIONS BUILT FOR AUTONOMY, SECURITY, AND SPEED.",
     description:
       "Empowering defense, enterprise, and industrial missions through edge intelligence and real-time decision-making.",
@@ -342,9 +342,9 @@ const NavbarV2 = () => {
   ];
 
   const languages = [
-    { code: "IN", name: "IND", flag: "/India-flag.png" },
-    { code: "US", name: "USA", flag: "/us-flag.png" },
-    { code: "GB", name: "UK", flag: "/uk-flag.png" },
+    { code: "IN", name: "IND", flag: "/publicOPT/India-flag.webp" },
+    { code: "US", name: "USA", flag: "/publicOPT/us-flag.webp" },
+    { code: "GB", name: "UK", flag: "/publicOPT/uk-flag.webp" },
   ];
 
   const selectedLang =
@@ -379,7 +379,7 @@ const NavbarV2 = () => {
           <Link href="/">
 
             <Image
-              src="/tsecond-logo.png"
+              src="/publicOPT/tsecond-logo.webp"
               alt="Logo"
               width={130}
               height={50}
