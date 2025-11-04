@@ -1,6 +1,7 @@
 "use client";
 import Breadcrumb from "@components/global/Breadcrumb";
 import { useRouter } from "next/navigation";
+import Image from "next/image";
 
 export default function Partners() {
   const router = useRouter();
@@ -21,10 +22,10 @@ export default function Partners() {
       <div className="flex flex-col items-center justify-center mb-12 md:mb-16">
         <div className="flex items-center justify-center gap-6 md:gap-8 mb-6 md:mb-12">
           <img
-            src="/usecase/tsecond+nvidia.png"
-            alt="Tsecond and NVIDIA Partnership"
+              src="/usecase/tsecond+nvidia.png"
+              alt="Tsecond and NVIDIA Partnership"
             className="w-auto h-8 md:h-12"
-          />
+            />
         </div>
 
         {/* Partnership Title */}
@@ -59,10 +60,10 @@ export default function Partners() {
           {/* Full-width Image */}
           <img
             loading="lazy"
-            src="/usecase/partner1.png"
-            alt="Partner 1"
+              src="/usecase/partner1.png"
+              alt="Partnership"
             className="w-full h-auto rounded-[10px] mb-8"
-          />
+            />
 
           <p className="text-lg text-gray-600 dark:text-gray-400 mb-6">
             In today’s security and government operations, data is vital to intelligence. Modern ISR
@@ -89,13 +90,13 @@ export default function Partners() {
             <div className="flex-shrink-0 w-full md:w-[300px] !items-center my-auto">
               <img
                 loading="lazy"
-                src="/usecase/bryck-ai-mini-with-logo.png"
-                alt="BRYCK AI Mini GPU"
+                  src="/usecase/bryck-ai-mini-with-logo.png"
+                  alt="BRYCK AI Mini GPU"
                 className="rounded-[10px] w-full h-auto md:ml-[8rem]"
-              />
+                />
             </div>
             {/* <div className="flex-shrink-0 w-full md:w-[300px] !items-center my-auto">
-              <img
+              <Image
                 loading="lazy"
                 src="/usecase/BRYCK-AI-Mini-GPU-right.png"
                 alt="BRYCK AI Mini GPU"
@@ -165,10 +166,10 @@ export default function Partners() {
           {/* Full-width Image */}
           <img
             loading="lazy"
-            src="/usecase/partner2.png"
-            alt="NVIDIA BlueField DPU"
+              src="/usecase/partner2.png"
+              alt="NVIDIA BlueField DPU"
             className="rounded-[10px] w-full h-auto mb-8"
-          />
+            />
 
           {/* Paragraph 1 */}
           <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 mb-4 leading-relaxed">
@@ -224,10 +225,10 @@ export default function Partners() {
             <div className="flex-shrink-0 w-full md:w-[500px]">
               <img
                 loading="lazy"
-                src="/usecase/NVIDIA BlueFieldv2.png"
-                alt="NVIDIA RTX 4000"
+                  src="/usecase/NVIDIA BlueFieldv2.png"
+                  alt="NVIDIA RTX 4000"
                 className="rounded-[10px] w-full h-auto mb-3"
-              />
+                />
               <p className="text-center font-black text-[30px] text-black dark:text-white text-lg">
                 NVIDIA BlueField
               </p>
@@ -258,10 +259,10 @@ export default function Partners() {
           {/* Full-width Image */}
           <img
             loading="lazy"
-            src="/usecase/partner3.png"
-            alt="Mission-Critical Applications"
+              src="/usecase/partner3.png"
+              alt="Mission-Critical Applications"
             className="rounded-[10px] w-full h-auto mb-8"
-          />
+            />
 
           {/* Full-width Paragraph */}
           <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 leading-relaxed">

@@ -3,10 +3,11 @@ import Breadcrumb from "@components/global/Breadcrumb";
 import ApplicationMission from "./ApplicationMission";
 import { useRouter } from "next/navigation";
 import { applicationData } from "@app/utils/applicationData";
+import Image from "next/image";
 
 export default function ApplicationLayout() {
-  
-  
+
+
   const { title, breadcrumbPath, sections } = applicationData['distributed-command-control'];
 
   const router = useRouter();
@@ -41,14 +42,17 @@ export default function ApplicationLayout() {
                 }`}
             >
               <div className="flex-1 min-w-[220px] max-w-[350px]">
-                <img
-                  loading="lazy"
-                  src={sec.img}
-                  alt={sec.title}
-                  width={350}
-                  height={250}
-                  className="rounded-[10px] w-full h-auto"
-                />
+                <div className="relative rounded-[10px] w-full h-auto">
+                  <Image
+                    src={sec.img}
+                    alt={sec.title}
+                    width={350}
+                    height={250}
+                    className="object-cover rounded-[10px]"
+                    loading="lazy"
+                    quality={75}
+                  />
+                </div>
               </div>
 
               <div className="flex-2 min-w-[300px] flex flex-col">

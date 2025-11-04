@@ -1,5 +1,5 @@
 "use client";
-import WhitePaper from "../../Resources/WhitePaper";
+import WhitePaper from "../WhitePaper";
 
 export default function Page() {
   return <WhitePaper />;

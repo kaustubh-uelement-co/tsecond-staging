@@ -1,6 +1,7 @@
 "use client";
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 
 const IndustryCard = ({ title, imageSrc, href }) => {
   const [isHovered, setIsHovered] = useState(false);
@@ -13,12 +14,15 @@ const IndustryCard = ({ title, imageSrc, href }) => {
       onMouseLeave={() => setIsHovered(false)}
     >
       <div className="relative h-full w-full rounded-[10px] overflow-hidden">
-        <img loading="lazy" 
+        <Image
+          loading="lazy"
           src={imageSrc}
           alt={title}
           className={`object-cover w-full h-full transition-transform duration-500
                      ${isHovered ? "scale-105" : "scale-100"}
                      ${isHovered ? "grayscale-0" : "grayscale"}`}
+          fill={true}
+          priority={false}
         />
 
         {/* subtle gradient for text legibility */}

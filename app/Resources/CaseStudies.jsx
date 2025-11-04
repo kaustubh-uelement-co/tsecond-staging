@@ -1,6 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import Breadcrumb from "@components/global/Breadcrumb";
+import Image from "next/image";
 
 const CaseStudies = () => {
   const router = useRouter();
@@ -80,10 +81,11 @@ const CaseStudies = () => {
           {/* Right Side - Image */}
           <div className="flex-1 md:w-1/2 flex justify-center">
             <img
-              src="/BRYCK_isolated.png"
-              alt="Case Studies illustration"
-              className="rounded-lg w-full max-w-md h-auto object-contain"
-            />
+                loading="lazy"
+                src="/BRYCK_isolated.png"
+                alt="Case Studies illustration"
+                className="rounded-lg w-full max-w-md h-auto object-contain"
+              />
           </div>
         </div>
       </section>

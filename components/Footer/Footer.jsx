@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Image from "next/image";
 import {
   FaFacebookF,
   FaInstagram,
@@ -212,10 +213,10 @@ export default function Footer() {
           <div className="mb-6">
             <img
               loading="lazy"
-              src="/tsecond-logo.png"
-              alt="Tsecond Logo"
+                src="/tsecond-logo.png"
+                alt="Tsecond Logo"
               className="object-contain w-[180px] xl:w-[200px] 3xl:w-[230px]"
-            />
+              />
           </div>
 
           <div className="ml-2">

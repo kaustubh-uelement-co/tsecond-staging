@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import { useRouter, usePathname, useSearchParams } from 'next/navigation';
+import Image from "next/image";
 
 
 import { FiChevronDown, FiMenu, FiMinus, FiPlus, FiX } from "react-icons/fi";
@@ -23,7 +24,7 @@ const NavbarV2 = () => {
         setHoveredItem(null);
       }
     };
- document.addEventListener("click", handleClickOutside);
+    document.addEventListener("click", handleClickOutside);
     return () => {
       document.removeEventListener("click", handleClickOutside);
     };
@@ -32,8 +33,8 @@ const NavbarV2 = () => {
   // const location = useLocation();
   // const navigate = useNavigate();
   const router = useRouter();
-const pathname = usePathname();
-const searchParams = useSearchParams();
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
 
   // Initialize currentLang from localStorage on mount
   useEffect(() => {
@@ -316,7 +317,7 @@ const searchParams = useSearchParams();
     },
   };
 
-    const defaultImageData = {
+  const defaultImageData = {
     imageSrc: "/products/subpage/block-image.png",
     title: "TSECOND IS THE TRUSTED FORCE BEHIND TOMORROW’S TECHNOLOGY.",
     description:
@@ -337,7 +338,7 @@ const searchParams = useSearchParams();
     { name: "About Us", href: "/about-us" },
     // { name: "Resources", href: "/resources", disabled: true },
     { name: "Contact", href: "/contact" },
-    { name: "Blog", href: "https://medium.com/@tsecond.inc" ,  external: true},
+    { name: "Blog", href: "https://medium.com/@tsecond.inc", external: true },
   ];
 
   const languages = [
@@ -376,13 +377,17 @@ const searchParams = useSearchParams();
         {/* Logo */}
         <div className="flex items-center">
           <Link href="/">
-            <img
-              loading="lazy"
+
+            <Image
               src="/tsecond-logo.png"
               alt="Logo"
               width={130}
               height={50}
+              className="object-contain"
+              loading="lazy"
+              quality={75}
             />
+
           </Link>
         </div>
 
@@ -461,7 +466,7 @@ const searchParams = useSearchParams();
                           href="/products/edge-ai"
                           className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
                         >
-                        Edge AI 
+                          Edge AI
                         </Link>
                         {dropdownData.Products.categories
                           .find((cat) => cat.category === "Edge AI")
@@ -491,7 +496,7 @@ const searchParams = useSearchParams();
                           className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
                         >
                           Edge Storage
-                      </Link>
+                        </Link>
                         {dropdownData.Products.categories
                           .find((cat) => cat.category === "Edge Storage")
                           ?.items.map((subItem) => (
@@ -544,7 +549,7 @@ const searchParams = useSearchParams();
                           href="/products/data-center"
                           className="text-[17px] 3xl:text-[18px] font-mont font-semibold mb-2 py-1 border-b border-white/50 uppercase"
                         >
-                         Data Center
+                          Data Center
                         </Link>
                         {dropdownData.Products.categories
                           .find((cat) => cat.category === "Data Center")
@@ -606,8 +611,8 @@ const searchParams = useSearchParams();
                           ))}
                       </div>
                       <NavbarImageDropdown
-                       {...defaultImageData}
-                        />
+                        {...defaultImageData}
+                      />
                     </div>
                   ) : (
                     <div className="flex min-w-[1100px]">
@@ -683,11 +688,11 @@ const searchParams = useSearchParams();
                       </div>
 
                       {/* Right Column with Images */}
-                       <NavbarImageDropdown
-                      {...(item.name === "Solutions"
+                      <NavbarImageDropdown
+                        {...(item.name === "Solutions"
                           ? { ...solutionsImageData, link: "/solutions/partners" }
-                        : defaultImageData)}
-                        />
+                          : defaultImageData)}
+                      />
                     </div>
                   )}
                 </div>
@@ -704,13 +709,16 @@ const searchParams = useSearchParams();
               onClick={() => setShowLangDesktop(!showLangDesktop)}
               className="flex items-center gap-1 h-[28px] w-[76px] hover:cursor-pointer px-2 text-xs font-medium rounded-full bg-[var(--indicator-background)] text-[var(--gray-white)] justify-center"
             >
-              <img
-                loading="lazy"
-                src={selectedLang.flag}
-                alt="Flag"
-                width={14}
-                height={14}
-              />
+              <div className="relative w-[14px] h-[14px]">
+                <Image
+                  src={selectedLang.flag}
+                  alt="Flag"
+                  fill
+                  className="object-contain"
+                  loading="lazy"
+                  quality={75}
+                />
+              </div>
               {selectedLang.name}
               <FiChevronDown
                 size={14}
@@ -727,13 +735,16 @@ const searchParams = useSearchParams();
                     onClick={() => handleLangChange(lang.code)}
                     className="flex items-center gap-2 px-4 py-2 text-sm hover:bg-white/10 w-full text-left"
                   >
-                    <img
-                      loading="lazy"
-                      src={lang.flag}
-                      alt={lang.name}
-                      width={18}
-                      height={18}
-                    />
+                    <div className="relative w-[18px] h-[18px]">
+                      <Image
+                        src={lang.flag}
+                        alt={lang.name}
+                        fill
+                        className="object-contain"
+                        loading="lazy"
+                        quality={75}
+                      />
+                    </div>
                     {lang.name}
                   </button>
                 ))}

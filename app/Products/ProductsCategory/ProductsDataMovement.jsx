@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import Breadcrumb from "@components/global/Breadcrumb";
 import { Plus, Minus } from "lucide-react"; // icons
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
+import Image from "next/image";
 
 const tabs = ["DATA DART"];
 
@@ -153,10 +154,10 @@ const ProductsDataMovement = () => {
             <div className="grid place-content-center py-3">
               <img
                 loading="lazy"
-                src={tabContent[activeTab]?.image}
-                alt={activeTab}
+                  src={tabContent[activeTab]?.image}
+                  alt={activeTab}
                 className="h-[170px] md:h-[250px] drop-shadow-md"
-              />
+                />
             </div>
             <h2 className="title mt-4 md:mt-10 dark:text-white">{activeTab}</h2>
             <p className="mt-2 leading-[1.5] text-[#555] dark:text-gray-300">
@@ -212,12 +213,16 @@ const ProductsDataMovement = () => {
           <section className="w-full p-6 max-w-[1200px] min-h-[450px]">
             <div className="flex flex-col md:flex-row gap-4 md:gap-10 md:items-center text-center md:text-left">
               <div className="flex-1">
-                <img
-                  loading="lazy"
-                  src={tabContent[activeTab].sections[0].image}
-                  alt={activeTab}
-                  className="h-[150px] md:h-[250px] drop-shadow-md mx-auto md:mx-[unset]"
-                />
+                <div className="relative h-[150px] md:h-[250px] drop-shadow-md mx-auto md:mx-[unset]">
+                  <Image
+                    src={tabContent[activeTab].sections[0].image}
+                    alt={activeTab}
+                    fill
+                    className="object-contain"
+                    loading="lazy"
+                    quality={75}
+                  />
+                </div>
               </div>
               <div className="flex-1">
                 <h4 className="text-lg sm:text-xl font-semibold text-[var(--black-white)] capitalize mb-1">
@@ -272,12 +277,16 @@ const ProductsDataMovement = () => {
                 </p>
               </div>
               <div className="flex-1">
-                <img
-                  loading="lazy"
-                  src={tabContent[activeTab].sections[1].image}
-                  alt={activeTab}
-                  className="h-[150px] md:h-[250px] drop-shadow-md mx-auto md:mx-[unset]"
-                />
+                <div className="relative h-[150px] md:h-[250px] drop-shadow-md mx-auto md:mx-[unset]">
+                  <Image
+                    src={tabContent[activeTab].sections[1].image}
+                    alt={activeTab}
+                    fill
+                    className="object-contain"
+                    loading="lazy"
+                    quality={75}
+                  />
+                </div>
               </div>
             </div>
           </section>

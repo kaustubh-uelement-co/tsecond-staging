@@ -1,6 +1,7 @@
 "use client"
 
 import React, { useState, useRef, useEffect } from "react";
+import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import "swiper/css";
@@ -333,12 +334,16 @@ const CaseStudy = () => {
 
                 {/* Mobile Image */}
                 <div className="block md:hidden w-full mb-4">
-                  <img
-                    loading="lazy"
-                    src={study.image}
-                    alt="Case study"
-                    className="w-full h-auto rounded-[10px] object-cover"
-                  />
+                  <div className="relative w-full mb-4" style={{ aspectRatio: "3/2" }}>
+                    <Image
+                      src={study.image}
+                      alt="Case study"
+                      fill
+                      className="rounded-[10px] object-cover"
+                      loading="lazy"
+                      quality={75}
+                    />
+                  </div>
                 </div>
 
                 {/* Left Text */}
@@ -358,11 +363,16 @@ const CaseStudy = () => {
                         className="flex flex-col items-center text-center"
                       >
                         <div className="p-[2px] sm:p-[3px] rounded-full bg-transparent">
-                          <img
-                            src={imageMap[activeTab][label]}
-                            alt={label}
-                            className="rounded-full w-14 h-14 md:w-16 md:h-16 lg:w-18 lg:h-18 object-cover"
-                          />
+                          <div className="relative rounded-full w-14 h-14 md:w-16 md:h-16 lg:w-18 lg:h-18 overflow-hidden">
+                            <Image
+                              src={imageMap[activeTab][label]}
+                              alt={label}
+                              fill
+                              className="rounded-full object-cover"
+                              loading="lazy"
+                              quality={75}
+                            />
+                          </div>
                         </div>
                         <span className="mt-2 sm:mt-3 text-xs sm:text-sm font-medium">
                           {label}
@@ -375,7 +385,7 @@ const CaseStudy = () => {
                 {/* Right Image (Desktop) */}
                 <div className="hidden md:flex flex-col w-full md:w-[45%] mt-6 md:mt-8 flex-1">
                   <div
-                    className="relative overflow-hidden w-full flex-1 rounded-[10px]"
+                    className="relative overflow-hidden w-full h-[500px] flex-1 rounded-[10px]"
                     style={{ boxShadow: "var(--shadow-neomorphism--white-bg" }}
                   >
                     <img

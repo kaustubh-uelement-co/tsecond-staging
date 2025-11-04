@@ -88,7 +88,7 @@ export default function AboutUs() {
             {/* First image */}
             <div className="relative w-full h-44 md:h-88 overflow-hidden rounded-xl shadow-lg">
               <Image
-                src="/aboutimages/optimise/tsec-team-1-web.webp"
+                src="/aboutimages/optimise/tsec-team1-web.webp"
                 alt="Team collaboration on edge AI solutions"
                 fill
                 className="object-cover transition-transform duration-300 hover:scale-105"

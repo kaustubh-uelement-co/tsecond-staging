@@ -1,5 +1,5 @@
 "use client";
-import CaseStudies from "../../Resources/CaseStudies";
+import CaseStudies from "../CaseStudies";
 
 export default function Page() {
   return <CaseStudies />;

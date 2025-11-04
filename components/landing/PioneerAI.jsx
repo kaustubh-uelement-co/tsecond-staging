@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const steps = [
   {
     title: "Capture",
@@ -64,10 +66,12 @@ export default function PioneerAI() {
               className="rounded-full relative z-10 w-30 h-30 flex items-center justify-center mb-3"
               style={{}}
             >
-              <img
+              <Image
                 loading="lazy"
                 src={step.icon}
                 alt={step.title}
+                width={100}
+                height={100}
                 className="w-25 h-25 object-contain"
               />
             </div>

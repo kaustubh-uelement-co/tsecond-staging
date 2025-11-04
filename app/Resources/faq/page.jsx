@@ -1,5 +1,5 @@
 "use client";
-import Faq from "../../Resources/Faq";
+import Faq from "../Faq";
 
 export default function Page() {
   return <Faq />;

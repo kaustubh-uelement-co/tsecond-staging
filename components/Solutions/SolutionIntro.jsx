@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const SolutionIntro = ({ title, description, imageSrc,features }) => {
   return (
     <section className="container-padding py-10 md:py-16 3xl:py-20">
@@ -27,10 +29,13 @@ const SolutionIntro = ({ title, description, imageSrc,features }) => {
           )}
         </div>
         {/* <div className="md:w-1/2 w-full flex-1 items-end justify-end flex">
-          <img
+          <Image
+           loding="lazy"
             src={imageSrc}
             className="object-contain w-auto md:max-h-screen rounded-[10px]"
-            alt=""
+            width={500}
+            height={800}
+            alt="Solution illustration"
           />
 
         </div> */}

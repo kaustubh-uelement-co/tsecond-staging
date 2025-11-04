@@ -3,6 +3,7 @@ import React, { useEffect, useRef } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import Image from "next/image";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
@@ -135,7 +136,8 @@ const DashboardDemo = () => {
 
                 <img
                   className="md:w-60 w-30 h-auto mb-3"
-                  src={slide.title}
+                    src={slide.title}
+                    alt={`${slide.title} Dashboard Title`}
                 ></img>
 
                 <h3
@@ -216,14 +218,17 @@ const DashboardDemo = () => {
                         "0 12px 40px rgba(0,0,0,0.4), 0 0 40px rgba(155,14,248,0.6), 0 0 60px rgba(32,128,249,0.6)",
                     }}
                   >
-                    <img
-                      loading="lazy"
-                      src={slide.image}
-                      alt={`${slide.title} Dashboard Mockup`}
-                      width={700}
-                      height={450}
-                      className="max-w-full h-auto rounded-[10px]"
-                    />
+                    <div className="relative max-w-full h-auto rounded-[10px]">
+                      <Image
+                        src={slide.image}
+                        alt={`${slide.title} Dashboard Mockup`}
+                        width={700}
+                        height={450}
+                        className="object-contain rounded-[10px]"
+                        loading="lazy"
+                        quality={75}
+                      />
+                    </div>
                   </div>
                 </div>
               </div>

@@ -1,6 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import Breadcrumb from "@components/global/Breadcrumb";
+import Image from "next/image";
 
 const WhitePaper = () => {
   const router = useRouter();
@@ -84,36 +85,37 @@ const WhitePaper = () => {
             />
           </div>
         </div>
+    
       </section>
 
-      <section className="relative w-full flex items-center justify-center text-white px-6 md:px-20 bg-cover bg-center bg-[url(/cloud-bg.jpg)] py-10 border-b border-b-gray-700">
-        <div className="absolute inset-0 bg-black/60"></div>
-        <div className="relative z-10 max-w-6xl w-full flex flex-col items-start gap-6 sm:gap-8">
-          <div className="title">
-            Our <span className="text-purple-400">Applications</span>
-          </div>
-          <div className="sub-title">
-            Capture. Store. Move. <br /> Without limits.
-          </div>
-          <div className="p-6 border border-purple-500 rounded-lg bg-black/50 backdrop-blur-md max-w-md">
-            <p className="text-gray-200">
-              Bridge the gap between legacy data and modern infrastructure by
-              enabling seamless integration, secure migration, and real-time
-              accessibility.
-            </p>
-            <p className="text-gray-200 mt-4">
-              Empowering organizations to unlock the full value of their
-              information assets and accelerate transformation with confidence.
-            </p>
-          </div>
-          <button
-            className="gradient-bg-btn"
-            onClick={() => navigate("/applications")}
-          >
-            Learn more about our Applications
-          </button>
-        </div>
-      </section>
+  <section className="relative w-full flex items-center justify-center text-white px-6 md:px-20 bg-cover bg-center bg-[url(/cloud-bg.jpg)] py-10 border-b border-b-gray-700">
+    <div className="absolute inset-0 bg-black/60"></div>
+    <div className="relative z-10 max-w-6xl w-full flex flex-col items-start gap-6 sm:gap-8">
+      <div className="title">
+        Our <span className="text-purple-400">Applications</span>
+      </div>
+      <div className="sub-title">
+        Capture. Store. Move. <br /> Without limits.
+      </div>
+      <div className="p-6 border border-purple-500 rounded-lg bg-black/50 backdrop-blur-md max-w-md">
+        <p className="text-gray-200">
+          Bridge the gap between legacy data and modern infrastructure by
+          enabling seamless integration, secure migration, and real-time
+          accessibility.
+        </p>
+        <p className="text-gray-200 mt-4">
+          Empowering organizations to unlock the full value of their
+          information assets and accelerate transformation with confidence.
+        </p>
+      </div>
+      <button
+        className="gradient-bg-btn"
+        onClick={() => navigate("/applications")}
+      >
+        Learn more about our Applications
+      </button>
+    </div>
+  </section>
     </div>
   );
 };

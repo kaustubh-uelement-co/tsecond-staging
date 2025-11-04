@@ -5,6 +5,7 @@ import {
   FaTwitter,
   FaLinkedinIn,
 } from "react-icons/fa";
+import Image from "next/image";
 
 export default function NewsletterSection() {
   const [formData, setFormData] = useState({
@@ -38,14 +39,17 @@ export default function NewsletterSection() {
         {/* LEFT CONTENT */}
         <div className="p-2 sm:p-6">
           <div className="mb-6">
-            <img
-              loading="lazy"
-              src="/tsecond-logo.png"
-              alt="Tsecond Logo"
-              width={140}
+            <div className="relative w-[140px] h-[45px]">
+              <Image
+                src="/tsecond-logo.png"
+                alt="Tsecond Logo"
+                width={140}
               height={45}
-              className="object-contain"
-            />
+                className="object-contain"
+                loading="lazy"
+                quality={75}
+              />
+            </div>
           </div>
 
           <p className="text-gray-300 mb-6 max-w-2xl leading-relaxed text-sm sm:text-base">

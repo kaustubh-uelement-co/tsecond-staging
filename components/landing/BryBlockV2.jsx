@@ -2,6 +2,7 @@
 
 import React, { Suspense, useEffect, useRef, useState } from "react";
 import { Canvas } from "@react-three/fiber";
+import Image from "next/image";
 import { Html, OrbitControls, useGLTF } from "@react-three/drei";
 import { X } from "lucide-react";
 import Loading from "../global/Loading";
@@ -182,8 +183,8 @@ const BryBlockV2 = () => {
 
   useEffect(() => {
     tabs.forEach(tab => {
-      const img = new Image();
-      img.src = tab.src;
+      const imgElement = new window.Image();
+      imgElement.src = tab.src;
     });
   }, [tabs]);
 
@@ -224,10 +225,12 @@ const BryBlockV2 = () => {
               {/* Left: Image */}
               <div className="absolute md:top-15 md:left-15">
                 {activeTab.AI === true && (
-                  <img
+                  <Image
                     src="/landing/Ailogo.png"
                     alt="AI logo"
                     className="md:w-13 w-7 h-auto"
+                    width={52}
+                    height={28}
                   />
                 )}
               </div>
@@ -242,13 +245,14 @@ const BryBlockV2 = () => {
                     )}
 
                     {/* Image */}
-                    <img
+                    <Image
                       key={activeTab.src}
                       src={activeTab.src}
                       alt={activeTab.name}
                       className={`w-full h-full object-contain transition-opacity duration-300 ${isImageLoaded ? "opacity-100" : "opacity-0"
                         }`}
                       onLoad={() => setIsImageLoaded(true)}
+                      fill={true}
                     />
                   </div>
                 </div>
@@ -259,8 +263,7 @@ const BryBlockV2 = () => {
                     className="min-w-[300px] justify-center bg-opacity-70 text-black px-3 py-2 rounded-full text-sm font-medium hover:bg-opacity-90 transition-all duration-200 flex items-center gap-0"
                   >
                     <span className="gradient-text">view in</span>
-                    <img
-                      loading="lazy"
+                    <Image
                       src="/360.png"
                       alt="360 view"
                       width={35}

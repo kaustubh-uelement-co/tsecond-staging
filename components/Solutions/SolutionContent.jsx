@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import { useRouter } from "next/navigation";
+import Image from "next/image";
 
 function SolutionContent({
   sectionHeading = "Move Petabytes. Accelerate Insights",
@@ -24,10 +25,13 @@ function SolutionContent({
         <div className="grid grid-cols-1 md:grid-cols-[minmax(0,520px)_1fr] gap-8 md:gap-10 items-stretch">
           {/* Left: image card */}
           <div className="relative h-52 md:h-[280px] lg:h-[300px] rounded-2xl overflow-hidden shadow-lg">
-            <img loading="lazy"
+            <Image
+              loading="lazy"
               src={imageSrc}
               alt={title}
               className="object-cover w-full h-full"
+              fill={true}
+              priority={false}
             />
           </div>
 

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Breadcrumb from "@components/global/Breadcrumb";
 import { Plus, Minus } from "lucide-react"; // icons
+import Image from "next/image";
 import { useNavigate } from "react-router";
 import Select from "react-select";
 import { FiDownloadCloud } from "react-icons/fi";
@@ -128,14 +129,14 @@ const ProductsCategoryPageLayout = ({
               <div className="grid place-content-center py-3 bg-[url('/products/circles.png')] bg-no-repeat bg-center relative">
                 <img
                   loading="lazy"
-                  src={tabContent[activeTab.label]?.image}
-                  alt={activeTab.label}
+                    src={tabContent[activeTab.label]?.image}
+                    alt={activeTab.label}
                   className="h-[170px] md:h-[250px] drop-shadow-md"
-                />
+                  />
                 {tabContent[activeTab?.label]?.isAi && (
                   <div className="absolute -top-2 right-1/3 -translate-x-1/2">
                     <img
-                      src="/landing/Ailogo.png"
+                        src="/landing/Ailogo.png"
                       className="w-10 z-10"
                       alt=""
                     />
@@ -146,7 +147,7 @@ const ProductsCategoryPageLayout = ({
                 {activeTab?.label}
               </h2> */}
               <img
-                src={tabContent[activeTab?.label]?.logoimage}
+                  src={tabContent[activeTab?.label]?.logoimage}
                 alt=""
                 className="mx-auto md:h-16 h-8 md:my-8 my-6"
               />

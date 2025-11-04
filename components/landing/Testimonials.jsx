@@ -2,6 +2,7 @@
 
 // import { useEffect, useRef } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
+import Image from "next/image";
 // import { Navigation } from "swiper/modules";
 import "swiper/css";
 // import "swiper/css/navigation";
@@ -144,11 +145,13 @@ export default function Testimonials() {
                     </p>
 
                     {/* Logo container - always at bottom */}
-                    <div className="w-full flex justify-end mt-6 flex-shrink-0">
-                      <img
+                      <div className="w-full flex justify-end mt-6 flex-shrink-0">
+                      <Image
                         src={t.logo}
+                        alt="testimonial"
+                        width={200}
+                        height={60}
                         className="md:w-[50%] 3xl:w-[45%] w-[60%] object-contain max-h-[60px]"
-                        alt=""
                       />
                     </div>
                   </div>

@@ -2,6 +2,7 @@ import React, { useRef, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import Select, { components } from "react-select";
+import Image from "next/image";
 import "swiper/css";
 import "swiper/css/navigation";
 import { FaDownload } from "react-icons/fa";

@@ -3,6 +3,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { FaAward } from "react-icons/fa";
+import Image from "next/image";
 
 import "swiper/css";
 import "swiper/css/navigation";
@@ -189,8 +190,9 @@ const CertificatesAndAwards = () => {
                   <div className="flex flex-col items-center justify-start h-full">
                     <div className="md:h-[120px] h-[100px] flex items-center justify-center">
                       <img
-                        src={cert?.img}
-                        alt=""
+                          src={cert?.img}
+                        loading="lazy"
+                        alt="Certificate"
                         className="md:max-h-[120px] max-h-[100px] w-auto object-contain"
                       />
                     </div>

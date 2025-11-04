@@ -1,6 +1,7 @@
 "use client";
 import { useState, useEffect, useCallback } from "react";
 import "./TeamCarousel.css";
+import Image from "next/image";
 import { IoChevronForward, IoChevronBackOutline } from "react-icons/io5";
 import Link from "next/link";
 
@@ -287,24 +288,32 @@ export default function TeamCarousel() {
                   <div className="">
                     <div className="sm:w-[300px] bg-white dark:bg-[#2c2c2c] shadow-lg rounded-[10px] overflow-hidden flex flex-col items-center text-center">
                       <div class="h-20 flex items-center flex-col justify-center w-full bg-gray-100 dark:bg-[#5b5b5b] pt-3">
-                        <img
-                          loading="lazy"
-                          src={member?.logo}
-                          alt="logo"
-                          className="h-[40px]"
-                        />
+                        <div className="relative h-[40px]">
+                          <Image
+                            src={member?.logo}
+                            alt="logo"
+                            fill
+                            className="object-contain"
+                            loading="lazy"
+                            quality={75}
+                          />
+                        </div>
                         <p className="md:text-[16px] text-[12px] text-gray-600 dark:text-gray-300 mt-1">
                           {member.tagline}
                         </p>
                       </div>
 
                       <div className="h-[170px] bg-gray-100 dark:bg-[#5b5b5b] w-full grid place-content-center py-3">
-                        <img
-                          loading="lazy"
-                          src={member?.img}
-                          alt="BRYCK Platform AI"
-                          className="max-w-[150px] object-contain mx-auto"
-                        />
+                        <div className="relative w-[150px] mx-auto">
+                          <Image
+                            src={member?.img}
+                            alt="BRYCK Platform AI"
+                            fill
+                            className="object-contain"
+                            loading="lazy"
+                            quality={75}
+                          />
+                        </div>
                       </div>
 
                       <ul className="text-gray-700 dark:text-white text-[12px] list-disc list-inside space-y-1 md:my-4 my-2 px-4 text-left w-full">

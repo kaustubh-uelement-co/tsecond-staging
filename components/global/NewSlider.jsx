@@ -1,4 +1,5 @@
 import { useRef, useEffect, useState } from "react";
+import Image from "next/image";
 
 const slides = [
   {
@@ -104,9 +105,10 @@ export default function NewSlider() {
             >
               {s.text ? (
                 <div className="relative flex items-start justify-start w-full h-full">
-                  <img
+                  <Image
                     src={s.img}
                     alt={`Slide ${i}`}
+                    fill={true}
                     className="absolute bottom-0 left-0 w-full h-full object-cover opacity-20 z-0"
                   />
                   <div className="relative z-10 p-12 text-white max-w-[60%]">
@@ -116,9 +118,10 @@ export default function NewSlider() {
                   </div>
                 </div>
               ) : (
-                <img
+                <Image
                   src={s.img}
                   alt={`Slide ${i}`}
+                  fill={true}
                   className="w-full h-full object-cover"
                 />
               )}

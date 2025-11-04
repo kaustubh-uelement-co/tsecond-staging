@@ -1,5 +1,6 @@
 "use client";
 import { useRouter } from "next/navigation";
+import Image from "next/image";
 import Breadcrumb from "@components/global/Breadcrumb";
 
 const Application = () => {
@@ -97,11 +98,16 @@ const Application = () => {
                             className="relative group overflow-hidden cursor-pointer"
                             onClick={() => router.push('/solutions/uses')}
                         >
-                            <img
-                                src={item.img}
-                                alt={item.title}
-                                className="w-full md:h-60 h-40 object-cover group-hover:scale-105 duration-300 transition-all ease-in-out"
-                            />
+                            <div className="relative w-full md:h-60 h-40">
+                                <Image
+                                    loading="lazy"
+                                    src={item.img}
+                                    alt={item.title}
+                                    fill
+                                    className="object-cover group-hover:scale-105 duration-300 transition-all ease-in-out"
+                                    quality={75}
+                                />
+                            </div>
                             <div className="absolute inset-0 bg-black/20 flex items-end">
                                 <h3 className="md:text-[14px] text-[10px] text-white font-bold !font-mont-bold md:p-3 p-3 bg-black/20 backdrop-blur-md w-full h-20 flex justify-start items-center">
                                     {item.title}

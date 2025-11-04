@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { useRouter, usePathname } from "next/navigation";
 import { FiChevronDown, FiMenu, FiX } from "react-icons/fi";
 import DarkModeToggle from "./DarkModeToggle";
@@ -270,13 +271,17 @@ const Navbar = () => {
         {/* Logo */}
         <div className="flex items-center">
           <Link href="/">
-            <img
-              loading="lazy"
-              src="/tsecond-logo.png"
-              alt="Logo"
-              width={130}
+            
+              <Image
+                src="/tsecond-logo.png"
+                alt="Tsecond home logo"
+                 width={130}
               height={50}
-            />
+                className="object-contain"
+                loading="lazy"
+                quality={75}
+              />
+            
           </Link>
         </div>
 
@@ -467,12 +472,16 @@ const Navbar = () => {
                       </div>
                       <div className="flex flex-col bg-black/50 px-3 py-6 rounded-r-md  ">
                         <div className="flex-1 py-3">
-                          <img
-                            loading="lazy"
-                            src="/mini-gpu.webp"
-                            alt="BRYCK Platform AI"
-                            className="max-w-full max-h-full object-contain mx-auto"
-                          />
+                          <div className="relative w-[300px] h-[200px] mx-auto">
+                            <Image
+                              src="/mini-gpu.webp"
+                              alt="BRYCK Platform AI"
+                              fill
+                              className="object-contain"
+                              loading="lazy"
+                              quality={75}
+                            />
+                          </div>
                         </div>
                         <div className="h-[2px] bg-white/50 "></div>
                         <div className="flex-1 p-3 rounded-[10px] py-3">
@@ -532,12 +541,16 @@ const Navbar = () => {
                       </div>
                       <div className="flex flex-col bg-black/50 px-3 py-6 rounded-r-md flex-1 ">
                         <div className="flex-1 py-3">
-                          <img
-                            loading="lazy"
-                            src="/mini-gpu.webp"
-                            alt="BRYCK Platform AI"
-                            className="max-w-full max-h-full object-contain mx-auto"
-                          />
+                          <div className="relative w-[300px] h-[200px] mx-auto">
+                            <Image
+                              src="/mini-gpu.webp"
+                              alt="BRYCK Platform AI"
+                              fill
+                              className="object-contain"
+                              loading="lazy"
+                              quality={75}
+                            />
+                          </div>
                         </div>
                         <div className="h-[2px] bg-white/50 "></div>
                         <div className="flex-1 p-3 rounded-[10px] py-3">
@@ -568,13 +581,16 @@ const Navbar = () => {
               onClick={() => setShowLangDesktop(!showLangDesktop)}
               className="flex items-center gap-1 h-[28px] w-[76px] hover:cursor-pointer px-2 text-xs font-medium rounded-full bg-gray-200 text-gray-700 justify-center"
             >
-              <img
-                loading="lazy"
-                src={selectedLang.flag}
-                alt="Flag"
-                width={14}
-                height={14}
-              />
+              <div className="relative w-[14px] h-[14px]">
+                <Image
+                  src={selectedLang.flag}
+                  alt="Flag"
+                  fill
+                  className="object-contain"
+                  loading="lazy"
+                  quality={75}
+                />
+              </div>
               {selectedLang.name}
               <FiChevronDown
                 size={14}
@@ -592,13 +608,16 @@ const Navbar = () => {
                     onClick={() => handleLangChange(lang.code)}
                     className="flex items-center gap-2 px-4 py-2 text-sm hover:bg-white/10 w-full text-left"
                   >
-                    <img
-                      loading="lazy"
-                      src={lang.flag}
-                      alt={lang.name}
-                      width={18}
-                      height={18}
-                    />
+                    <div className="relative w-[18px] h-[18px]">
+                      <Image
+                        src={lang.flag}
+                        alt={lang.name}
+                        fill
+                        className="object-contain"
+                        loading="lazy"
+                        quality={75}
+                      />
+                    </div>
                     {lang.name}
                   </button>
                 ))}
@@ -614,13 +633,16 @@ const Navbar = () => {
             onClick={() => setShowLangDesktop(!showLangDesktop)}
             className="flex items-center gap-1 h-[28px] w-[76px] hover:cursor-pointer px-2 text-xs font-medium rounded-full bg-gray-200 text-gray-700 justify-center"
           >
-            <img
-              loading="lazy"
-              src={selectedLang.flag}
-              alt="Flag"
-              width={14}
-              height={14}
-            />
+                            <div className="relative w-[14px] h-[14px]">
+                              <Image
+                                src={selectedLang.flag}
+                                alt="Flag"
+                                fill
+                                className="object-contain"
+                                loading="lazy"
+                                quality={75}
+                              />
+                            </div>
             {selectedLang.name}
             <FiChevronDown
               size={14}
@@ -637,13 +659,16 @@ const Navbar = () => {
                   onClick={() => handleLangChange(lang.code)}
                   className="flex items-center gap-2 px-4 py-2 text-sm hover:bg-white/10 w-full text-left"
                 >
-                  <img
-                    loading="lazy"
-                    src={lang.flag}
-                    alt={lang.name}
-                    width={18}
-                    height={18}
-                  />
+                            <div className="relative w-[18px] h-[18px]">
+                              <Image
+                                src={lang.flag}
+                                alt={lang.name}
+                                fill
+                                className="object-contain"
+                                loading="lazy"
+                                quality={75}
+                              />
+                            </div>
                   {lang.name}
                 </button>
               ))}

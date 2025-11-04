@@ -270,18 +270,18 @@ export default function OurLeaders() {
           </p>
         </div>
         <div className="relative group lg:w-1/2 w-full">
-      <div className="relative w-full aspect-video overflow-hidden rounded-xl">
-        <Image
-          src="/aboutimages/optimise/tsec-our-leaders-web.webp"
-          alt="Tsecond leadership team driving innovation and strategy"
-          fill
-          className="object-cover group-hover:scale-105 transition-transform duration-500"
-          loading="lazy"
-          sizes="(max-width: 1024px) 100vw, 50vw"
-          quality={75}
-        />
-      </div>
-    </div>
+          <div className="relative w-full aspect-video overflow-hidden rounded-xl">
+            <Image
+              src="/aboutimages/optimise/tsec-our-leaders-web.webp"
+              alt="Tsecond leadership team driving innovation and strategy"
+              fill
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              quality={75}
+            />
+          </div>
+        </div>
       </div>
 
       <section className="w-full">
@@ -304,16 +304,18 @@ export default function OurLeaders() {
                   <div className="flex items-center gap-3 sm:gap-4">
                     {/* Avatar */}
                     <div className="relative shrink-0">
-                     <Image
-                    src={member.avatar}
-                    alt={member.name}
-                    width={56}
-                    height={56}
-                    className="rounded-full object-cover group-hover:scale-105 transition-transform"
-                    loading="lazy"
-                    quality={75}
-                    sizes="56px"
-                  />
+                      <div className="relative w-14 h-14">
+                        <Image
+                          src={member.avatar}
+                          alt={member.name}
+                          width={56}
+                          height={56}
+                          className="rounded-full object-cover group-hover:scale-105 transition-transform"
+                          loading="lazy"
+                          quality={75}
+                          sizes="56px"
+                        />
+                      </div>
                     </div>
 
                     {/* Name & Designation */}

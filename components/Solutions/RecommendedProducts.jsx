@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 const RecommendedProducts = ({
   heading = "Recommended Products",
@@ -20,11 +21,16 @@ const RecommendedProducts = ({
                        p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
           >
             <div className="flex flex-col items-center justify-center">
-              <img
-                src={item.image}
-                alt={item.name}
-                className="h-28 object-contain mb-3"
-              />
+              <div className="relative h-28 mb-3">
+                <Image
+                  src={item.image}
+                  alt={item.name}
+                  fill
+                  className="object-contain"
+                  loading="lazy"
+                  quality={75}
+                />
+              </div>
               <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-100 text-center">
                 {item.name}
               </h3>

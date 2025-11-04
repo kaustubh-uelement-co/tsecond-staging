@@ -1,5 +1,6 @@
 import { useState, Suspense } from "react";
 import { Canvas } from "@react-three/fiber";
+import Image from "next/image";
 import { OrbitControls, useGLTF } from "@react-three/drei";
 import "./BryckBlock.css";
 import PageLoader from "../global/PageLoder";
@@ -83,13 +84,17 @@ export default function BryckBlock() {
                     </Canvas>
 
                     <div className="absolute bottom-4 right-4">
-                      <img loading="lazy"
-                        src="/360.png"
-                        alt="360 view"
-                        width={48}
-                        height={48}
-                        className="object-contain"
-                      />
+                      
+                        <Image
+                          src="/360.png"
+                          alt="360 view"
+                          width={48}
+                          height={48}                          
+                          className="object-contain"
+                          loading="lazy"
+                          quality={75}
+                        />
+                      
                     </div>
                   </div>
                 </div>

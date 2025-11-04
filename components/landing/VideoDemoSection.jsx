@@ -1,6 +1,7 @@
 
 "use client"
 import { useRef, useState, useEffect } from "react";
+import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import "swiper/css";
@@ -152,10 +153,13 @@ const VideoDemoSection = () => {
           {videos.map((video, index) => (
             <SwiperSlide key={video.id}>
               <div className="flex flex-col items-center h-full w-full relative">
-                <img
+                <Image
                   src={video?.src}
                   alt={video?.title}
+                  width={1920}
+                  height={1080}
                   className="w-full h-[calc(100vh-var(--navbar-height))] object-cover"
+                  priority
                 />
 
                 <div className="absolute inset-0 bg-black/50"></div>

@@ -1,4 +1,5 @@
 import Marquee from "react-fast-marquee";
+import Image from "next/image";
 
 const testimonials = [
     {
@@ -106,10 +107,12 @@ export default function TestimonialsV2() {
 
                                 {/* Logo container */}
                                 <div className="w-full flex justify-end mt-6 flex-shrink-0">
-                                    <img
+                                    <Image
                                         src={t.logo}
+                                        alt="testimonial"
+                                        width={200}
+                                        height={60}
                                         className="w-[50%] object-contain max-h-[60px]"
-                                        alt=""
                                     />
                                 </div>
                             </div>

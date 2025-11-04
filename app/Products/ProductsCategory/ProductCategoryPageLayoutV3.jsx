@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { useState } from "react";
 import Breadcrumb from "@components/global/Breadcrumb";
 import { Plus, Minus } from "lucide-react"; // icons
@@ -131,27 +132,28 @@ const ProductsCategoryPageLayout = ({
                   loading="lazy"
                   src={tabContent[activeTab.label]?.image}
                   alt={activeTab.label}
-                  className={` ${
-                    tabContent[activeTab.label]?.id === "t2fx"
+                  className={` ${tabContent[activeTab.label]?.id === "t2fx"
                       ? "h-[100px] md:h-[200px] md:w-[500px] w-[300px]"
                       : "h-[170px] md:h-[250px] "
-                  } drop-shadow-md`}
+                    } drop-shadow-md`}
                 />
                 {tabContent[activeTab?.label]?.isAi && (
                   <div className="absolute -top-2 right-1/3 -translate-x-1/2">
                     <img
+                      loading="lazy"
                       src="/landing/Ailogo.png"
                       className="w-10 z-10"
-                      alt=""
+                      alt="AI Logo"
                     />
                   </div>
                 )}
                 {tabContent[activeTab?.label]?.isCube && (
                   <div className="absolute top-72 -right-8 -translate-x-1/2">
                     <img
+                      loading="lazy"
                       src="/landing/cube-logos.png"
                       className="w-60 z-10"
-                      alt=""
+                      alt="Cube Logo"
                     />
                   </div>
                 )}
@@ -160,8 +162,9 @@ const ProductsCategoryPageLayout = ({
                 {activeTab?.label}
               </h2> */}
               <img
+                loading="lazy"
                 src={tabContent[activeTab?.label]?.logoimage}
-                alt=""
+                alt={`${activeTab?.label} logo`}
                 className="mx-auto md:h-16 h-8 md:my-8 my-6"
               />
               {/* <p className="mt-2 leading-[1.5] text-[#555] dark:text-gray-300">
@@ -296,21 +299,21 @@ const ProductsCategoryPageLayout = ({
             )}
 
             {tabContent[activeTab.label]?.datasheet && (
-              
-            <div className="gradient-btn-wrapper min-w-[170px] mb-12 md:min-w-0">
-              <button
-                className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
-                onClick={() =>
-                  window.open(
-                    `${tabContent[activeTab.label]?.datasheet}`,
-                    "_blank"
-                  )
-                }
-              >
-                <FiDownloadCloud />
-                Datasheet
-              </button>
-            </div>
+
+              <div className="gradient-btn-wrapper min-w-[170px] mb-12 md:min-w-0">
+                <button
+                  className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
+                  onClick={() =>
+                    window.open(
+                      `${tabContent[activeTab.label]?.datasheet}`,
+                      "_blank"
+                    )
+                  }
+                >
+                  <FiDownloadCloud />
+                  Datasheet
+                </button>
+              </div>
             )}
           </div>
         </div>

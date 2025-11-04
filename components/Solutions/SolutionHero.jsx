@@ -1,16 +1,12 @@
 import SolutionFeature from "./SolutionFeature";
+import Image from "next/image";
 
 function SolutionHero({ title, imageSrc, features, activeFeature = 0 }) {
   return (
     <div className="relative w-full bg-gradient-to-r from-primary to-secondary text-white">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
-        <img
-          loading="lazy"
-          src={imageSrc}
-          alt={title}
-          className="object-cover w-full h-full"
-        />
+        <Image  loading="lazy" src={imageSrc} alt={title} fill className="object-cover w-full h-full" />
       </div>
       <div className="absolute inset-0 w-full bg-black/10"></div>
 

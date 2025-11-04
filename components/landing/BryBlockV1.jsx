@@ -1,5 +1,6 @@
 import { Suspense, useState } from "react";
 import { Canvas } from "@react-three/fiber";
+import Image from "next/image";
 import { Html, OrbitControls, useGLTF } from "@react-three/drei";
 import { X } from "lucide-react";
 import "./BryBlockV1.css";
@@ -127,11 +128,12 @@ const BryBlockV1 = () => {
                           height: "350px",
                         }}
                       >
-                        <img
-                          loading="lazy"
+                        <Image
                           src={tab.src}
                           alt={tab.name}
                           className="w-full h-full object-contain"
+                          fill={true}
+                          priority={false}
                         />
 
                         {/* View in 360 Button */}
@@ -141,19 +143,22 @@ const BryBlockV1 = () => {
                         >
                           Click here to
                           <span className="gradient-text">View</span>in
-                          <img
-                            loading="lazy"
-                            src="/360.png"
-                            alt="360 view"
-                            width={35}
-                            height={35}
-                            className="object-contain"
-                          />
+                          <div className="relative w-[35px] h-[35px]">
+                            <Image
+                              src="/360.png"
+                              alt="360 view"
+                              fill
+                              className="object-contain"
+                              loading="lazy"
+                              quality={75}
+                            />
+                          </div>
                         </button>
                       </div>
 
                       {/* <div className="absolute top-8 left-2">
-                        <img loading="lazy" 
+                        <Image
+                          loading="lazy"
                           src="/360.png"
                           alt="360 view"
                           width={48}

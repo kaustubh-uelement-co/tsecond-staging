@@ -1,4 +1,5 @@
 "use client "
+import Image from "next/image";
 const grid = {
   row1: [
     { light: "/logos/red.png", dark: "/logos/dark/red.png" },
@@ -71,17 +72,21 @@ const TrustedBy = () => {
                   className={`${baseCell} border-b ${borderColor} ${colIndex !== 8 ? "border-r" : ""
                     } ${rowIndex === 3 ? "border-b-0" : ""}`}
                 >
-                  <img
+                  <Image
                     loading="lazy"
                     src={item.light}
                     alt={`Logo ${rowKey}-${colIndex}`}
+                    width={100}
+                    height={60}
                     className="object-contain md:max-w-[100px] md:max-h-[60px] max-h-[30px] max-w-[30px] block dark:hidden"
                   />
                   {/* Dark Mode */}
-                  <img
+                  <Image
                     loading="lazy"
                     src={item.dark}
                     alt={`Logo ${rowKey}-${colIndex}`}
+                    width={100}
+                    height={60}
                     className="object-contain md:max-w-[100px] md:max-h-[60px] max-h-[30px] max-w-[30px] hidden dark:block"
                   />
                 </div>
@@ -101,16 +106,20 @@ const TrustedBy = () => {
                 ${colIndex !== 5 ? "border-r" : ""} 
                 ${rowIndex !== 5 ? "border-b" : ""}`}
                 >
-                  <img
-                    loading="lazy"
+                  <Image
+                  loading="lazy"
                     src={item.light}
                     alt={`Logo mobile-${idx}`}
+                    width={45}
+                    height={45}
                     className="object-contain max-w-[45px] max-h-[45px] block dark:hidden"
                   />
-                  <img
-                    loading="lazy"
+                  <Image
+                  loading="lazy"
                     src={item.dark}
                     alt={`Dark Logo mobile-${idx}`}
+                    width={45}
+                    height={45}
                     className="object-contain max-w-[45px] max-h-[45px] hidden dark:block"
                   />
                 </div>
@@ -138,10 +147,12 @@ const TrustedBy = () => {
               <Marquee direction="right" speed={20} gradient={false}>
                 {grid.row1.map((item, col) => (
                   <div key={`r1-${col}`} className={`${baseCell} `}>
-                    <img
-                      loading="lazy"
+                    <Image
+                    loading="lazy"
                       src={item}
                       alt={`Logo r1-${col}`}
+                      width={160}
+                      height={90}
                       className="object-contain md:max-w-[160px] md:max-h-[90px] max-h-[50px] max-w-[50px] mx-6 3xl:mx-10"
                     />
                   </div>
@@ -159,10 +170,12 @@ const TrustedBy = () => {
                       col !== 4 ? "" : ""
                     }`}
                   >
-                    <img
-                      loading="lazy"
+                    <Image
+                    loading="lazy"
                       src={item}
                       alt={`Logo r2-${col}`}
+                      width={160}
+                      height={90}
                       className="object-contain md:max-w-[160px] md:max-h-[90px] max-h-[50px] max-w-[50px] mx-6 3xl:mx-10"
                     />
                   </div>
@@ -180,10 +193,12 @@ const TrustedBy = () => {
                       col !== 4 ? "" : ""
                     }`}
                   >
-                    <img
-                      loading="lazy"
+                    <Image
+                    loading="lazy"
                       src={item}
                       alt={`Logo r3-${col}`}
+                      width={160}
+                      height={90}
                       className="object-contain md:max-w-[160px] md:max-h-[90px] max-h-[50px] max-w-[50px] mx-6 3xl:mx-10"
                     />
                   </div>
@@ -196,10 +211,12 @@ const TrustedBy = () => {
               <Marquee direction="left" speed={20} gradient={false}>
                 {grid.row4.map((item, col) => (
                   <div key={`r4-${col}`} className={`${baseCell}`}>
-                    <img
-                      loading="lazy"
+                    <Image
+                    loading="lazy"
                       src={item}
                       alt={`Logo r4-${col}`}
+                      width={160}
+                      height={90}
                       className="object-contain md:max-w-[160px] md:max-h-[90px] max-h-[50px] max-w-[50px] mx-6 3xl:mx-10"
                     />
                   </div>

@@ -1,5 +1,6 @@
 // import { Link } from "react-router";
 import Link from "next/link";
+import Image from "next/image";
 
 const NavbarImageDropdown = ({ imageSrc, title, description, link }) => {
   return (
@@ -7,20 +8,28 @@ const NavbarImageDropdown = ({ imageSrc, title, description, link }) => {
       <div className="flex-1 py-3">
         {link ? (
           <Link href={link}>
-            <img
-              loading="lazy"
-              src={imageSrc}
-              alt={title}
-              className="max-w-full h-45 object-contain mx-auto cursor-pointer transition-transform duration-300 hover:scale-[1.03]"
-            />
+            <div className="relative max-w-full h-45 mx-auto">
+              <Image
+                src={imageSrc}
+                alt={title}
+                fill
+                className="object-contain mx-auto cursor-pointer transition-transform duration-300 hover:scale-[1.03]"
+                loading="lazy"
+                quality={75}
+              />
+            </div>
           </Link>
         ) : (
-          <img
-            loading="lazy"
-            src={imageSrc}
-            alt={title}
-            className="max-w-full h-45 object-contain mx-auto"
-          />
+          <div className="relative max-w-full h-45 mx-auto">
+            <Image
+              src={imageSrc}
+              alt={title}
+              fill
+              className="object-contain mx-auto"
+              loading="lazy"
+              quality={75}
+            />
+          </div>
         )}
       </div>
 
