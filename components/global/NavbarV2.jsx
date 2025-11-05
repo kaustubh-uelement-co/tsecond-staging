@@ -746,7 +746,7 @@ const NavbarV2 = () => {
                         loading="lazy"
                         sizes="18px"
                         quality={75}
-                          style={{ width: 'auto', height: 'auto', objectFit: 'contain' }}
+                        
                       />
                     </div>
                     {lang.name}
