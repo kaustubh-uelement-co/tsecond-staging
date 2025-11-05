@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import React, { useEffect, useRef } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
@@ -134,12 +134,18 @@ const DashboardDemo = () => {
                   {slide.title} 
                 </h2> */}
 
-                <img
-                  loading="lazy"
-                  className="md:w-60 w-30 h-auto mb-3"
+                <div className="relative md:w-60 w-30 h-auto mb-3">
+                  <Image
                     src={slide.title}
                     alt={`${slide.title} Dashboard Title`}
-                ></img>
+                    width={240}
+                    height={80}
+                    className="w-full h-auto"
+                    loading="lazy"
+                    quality={75}
+                    style={{ width: "auto", height: "auto" }}
+                  />
+                </div>
 
                 <h3
                   className="text-center title !font-mont-bold font-bold md:!text-[38px] !text-[20px] md:text-left"
@@ -228,7 +234,7 @@ const DashboardDemo = () => {
                         className="object-contain rounded-[10px]"
                         loading="lazy"
                         quality={75}
-                        style={{ width: 'auto', height: 'auto' }}
+                        style={{ width: "auto", height: "auto" }}
                       />
                     </div>
                   </div>

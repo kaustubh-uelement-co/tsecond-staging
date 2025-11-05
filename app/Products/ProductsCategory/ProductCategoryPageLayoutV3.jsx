@@ -99,8 +99,8 @@ const ProductsCategoryPageLayout = ({
                   backgroundColor: state.isSelected
                     ? "#667eea"
                     : state.isFocused
-                      ? "#E0E7FF"
-                      : "white",
+                    ? "#E0E7FF"
+                    : "white",
                   color: state.isSelected ? "white" : "#111827",
                   cursor: "pointer",
                 }),
@@ -128,32 +128,42 @@ const ProductsCategoryPageLayout = ({
             <section className="w-full text-center p-6 md:px-20 max-w-[1200px]">
               {/* Image & Description */}
               <div className="grid place-content-center py-3 bg-[url('/productsOPT/circles.webp')] bg-no-repeat bg-center relative">
-                <img
+                <Image
                   loading="lazy"
                   src={tabContent[activeTab.label]?.image}
                   alt={activeTab.label}
-                  className={` ${tabContent[activeTab.label]?.id === "t2fx"
+                  width={tabContent[activeTab.label]?.id === "t2fx" ? 500 : 250}
+                  height={
+                    tabContent[activeTab.label]?.id === "t2fx" ? 200 : 250
+                  }
+                  className={`${
+                    tabContent[activeTab.label]?.id === "t2fx"
                       ? "h-[100px] md:h-[200px] md:w-[500px] w-[300px]"
-                      : "h-[170px] md:h-[250px] "
-                    } drop-shadow-md`}
+                      : "h-[170px] md:h-[250px]"
+                  } drop-shadow-md`}
                 />
+
                 {tabContent[activeTab?.label]?.isAi && (
                   <div className="absolute -top-2 right-1/3 -translate-x-1/2">
-                    <img
+                    <Image
                       loading="lazy"
                       src="/landingOPT/Ailogo.webp"
-                      className="w-10 z-10"
                       alt="AI Logo"
+                      width={40}
+                      height={40}
+                      className="w-10 z-10"
                     />
                   </div>
                 )}
                 {tabContent[activeTab?.label]?.isCube && (
                   <div className="absolute top-72 -right-8 -translate-x-1/2">
-                    <img
+                    <Image
                       loading="lazy"
                       src="/landingOPT/cube-logos.webp"
-                      className="w-60 z-10"
                       alt="Cube Logo"
+                      width={240}
+                      height={240}
+                      className="w-60 z-10"
                     />
                   </div>
                 )}
@@ -229,30 +239,30 @@ const ProductsCategoryPageLayout = ({
             </section>
             {tabContent[activeTab.label]?.deploymentReadyPlatforms?.length >
               0 && (
-                <section className="w-full p-6 md:px-20 max-w-[1200px] flex flex-col gap-6">
-                  <h6
-                    className="text-lg sm:text-3xl font-bold text-[var(--black-white)]"
-                    style={{
-                      background: "linear-gradient(90deg, #7214FF, #14B7FF)",
-                      WebkitBackgroundClip: "text",
-                      WebkitTextFillColor: "transparent",
-                      backgroundClip: "text",
-                    }}
-                  >
-                    Deployment-Ready Platforms
-                  </h6>
-                  {tabContent[activeTab.label]?.deploymentReadyPlatforms.map(
-                    (data) => (
-                      <div key={data.title}>
-                        <h1 className="text-lg sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)]">
-                          {data.title}
-                        </h1>
-                        <p className="mt-1">{data.desc}</p>
-                      </div>
-                    )
-                  )}
-                </section>
-              )}
+              <section className="w-full p-6 md:px-20 max-w-[1200px] flex flex-col gap-6">
+                <h6
+                  className="text-lg sm:text-3xl font-bold text-[var(--black-white)]"
+                  style={{
+                    background: "linear-gradient(90deg, #7214FF, #14B7FF)",
+                    WebkitBackgroundClip: "text",
+                    WebkitTextFillColor: "transparent",
+                    backgroundClip: "text",
+                  }}
+                >
+                  Deployment-Ready Platforms
+                </h6>
+                {tabContent[activeTab.label]?.deploymentReadyPlatforms.map(
+                  (data) => (
+                    <div key={data.title}>
+                      <h1 className="text-lg sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)]">
+                        {data.title}
+                      </h1>
+                      <p className="mt-1">{data.desc}</p>
+                    </div>
+                  )
+                )}
+              </section>
+            )}
 
             {tabContent[activeTab.label]?.accordionData && (
               <section className="w-full p-6 md:px-20 max-w-[1200px] min-h-[450px] section-block-padding">
@@ -284,8 +294,9 @@ const ProductsCategoryPageLayout = ({
 
                         {/* Accordion Content with Smooth Animation */}
                         <div
-                          className={`overflow-hidden rounded-[10px] transition-all duration-500 ease-in-out bg-white dark:bg-[#323232] ${openIndex === index ? "max-h-40" : "max-h-0"
-                            }`}
+                          className={`overflow-hidden rounded-[10px] transition-all duration-500 ease-in-out bg-white dark:bg-[#323232] ${
+                            openIndex === index ? "max-h-40" : "max-h-0"
+                          }`}
                         >
                           <div className="px-4 pb-4 text-gray-600 dark:text-gray-300 text-sm text-left">
                             {item.content}
@@ -299,7 +310,6 @@ const ProductsCategoryPageLayout = ({
             )}
 
             {tabContent[activeTab.label]?.datasheet && (
-
               <div className="gradient-btn-wrapper min-w-[170px] mb-12 md:min-w-0">
                 <button
                   className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
