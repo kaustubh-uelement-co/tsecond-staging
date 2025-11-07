@@ -1,23 +1,36 @@
-# Multi-stage Dockerfile for Next.js 14 app
-# Builds the app and runs it with `next start` in production mode.
+# Multi-stage Dockerfile for Next.js (SSR) app using Node 22
+# Builds the app in a builder stage and runs it with `next start` in production.
 
-# --- Install dependencies (including dev for build) ---
-FROM node:20-bullseye-slim AS deps
+# --- Dependencies stage ---
+FROM node:22-bullseye-slim AS deps
 WORKDIR /app
+
+# Update npm and ensure patch-package is available for postinstall scripts
+RUN npm install -g npm@latest && npm cache clean --force
+RUN npm install -g patch-package@latest
+
+# Copy package files and install all deps (including dev) needed for build
 COPY package*.json ./
 RUN npm ci
 
-# --- Build the application ---
-FROM node:20-bullseye-slim AS builder
+# --- Build stage ---
+FROM node:22-bullseye-slim AS builder
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
-# Ensure environment variable for any build-time needs
-ENV NODE_ENV=production
-RUN npm run build
 
-# --- Production image ---
-FROM node:20-bullseye-slim AS runner
+# Ensure next-env.d.ts exists so final stage COPY won't fail (no-op if present)
+RUN [ -f next-env.d.ts ] || touch next-env.d.ts
+
+# Enforce case-sensitivity during build to catch path issues early
+ENV NODE_ENV=production
+ENV NEXT_FORCE_CASE_SENSITIVITY=true
+
+# Build the Next.js app
+RUN npm run build || (echo "Build failed. See logs above for errors." && exit 1)
+
+# --- Production (runner) stage ---
+FROM node:22-bullseye-slim AS runner
 WORKDIR /app
 ENV NODE_ENV=production
 
@@ -30,12 +43,10 @@ COPY --from=builder /app/.next ./.next
 COPY --from=builder /app/public ./public
 COPY --from=builder /app/next.config.mjs ./next.config.mjs
 COPY --from=builder /app/next-env.d.ts ./next-env.d.ts
-# If your build produces other output directories (like .vercel_build_output),
-# copy them explicitly here. Omit or add lines as needed for your setup.
 
-# Expose the port Cloud Run expects (can be overridden by PORT env)
+# Expose port for Cloud Run
 ENV PORT=8080
 EXPOSE 8080
 
-# Use the npm start script which runs `next start` as declared in package.json
+# Start the Next.js production server
 CMD ["npm", "start"]
