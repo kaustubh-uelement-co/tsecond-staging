@@ -9,16 +9,16 @@ export const metadata = {
   title: "About Us | TSecond",
   description: "Learn more about TSecond, our mission, and our team.",
   alternates: {
-    canonical: "https://tsecond.ai/about-us",
+    canonical: "https://tsecondtest.thedigitaldrift.in/about-us",
   },
   openGraph: {
     title: "About Us | TSecond",
     description: "Learn more about TSecond, our mission, and our team.",
-    url: "https://tsecond.ai/about-us",
+    url: "https://tsecondtest.thedigitaldrift.in/about-us",
     siteName: "TSecond",
     images: [
       {
-        url: "https://tsecond.ai/aboutimages/tsec-team-main.jpg",
+        url: "https://tsecondtest.thedigitaldrift.in/aboutimages/tsec-team-main.jpg",
         width: 1200,
         height: 630,
         alt: "About TSecond",
@@ -31,7 +31,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "About Us | TSecond",
     description: "Learn more about TSecond, our mission, and our team.",
-    images: ["https://tsecond.ai/aboutimages/tsec-team-main.jpg"],
+    images: ["https://tsecondtest.thedigitaldrift.in/aboutimages/tsec-team-main.jpg"],
   },
 };
 

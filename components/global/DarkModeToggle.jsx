@@ -29,6 +29,7 @@ export default function DarkModeToggle() {
       document.documentElement.classList.remove("dark");
       // localStorage.setItem("theme", "light"); // Disabled for artifacts
     }
+    window.dispatchEvent(new Event("themeChange"));
   }, [darkMode]);
 
   if (darkMode === null) return null;
@@ -46,10 +47,10 @@ export default function DarkModeToggle() {
         <label
           htmlFor="darkmode-toggle"
           className="w-[65px] h-[28px] relative block rounded-full cursor-pointer transition-all duration-500 overflow-hidden shadow-inner bg-gray-200"
-          style={{ 
-            touchAction: 'manipulation',
-            WebkitTapHighlightColor: 'transparent',
-            userSelect: 'none'
+          style={{
+            touchAction: "manipulation",
+            WebkitTapHighlightColor: "transparent",
+            userSelect: "none",
           }}
           onTouchEnd={(e) => {
             e.preventDefault();
