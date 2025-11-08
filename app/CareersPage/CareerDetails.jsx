@@ -1,0 +1,838 @@
+import { useEffect, useState } from "react";
+import PhoneInput from "react-phone-input-2";
+import Select from "react-select";
+import { toast } from "react-hot-toast";
+import { useRouter, useSearchParams, usePathname } from "next/navigation";
+import "react-phone-input-2/lib/style.css";
+import { FaLocationDot, FaUser, FaBriefcase } from "react-icons/fa6";
+
+const BASE_URL = import.meta.env.VITE_API_BASE_URL;
+console.log("API_BASE_URL:", BASE_URL);
+
+const CareerDetails = () => {
+  const [theme, setTheme] = useState(localStorage.getItem("theme") || "light");
+
+  useEffect(() => {
+    const updateTheme = () => {
+      const currentTheme = localStorage.getItem("theme") || "light";
+      setTheme(currentTheme);
+    };
+
+    updateTheme();
+
+    window.addEventListener("themeChange", updateTheme);
+
+    return () => {
+      window.removeEventListener("themeChange", updateTheme);
+    };
+  }, []);
+
+  console.log("Current theme in CareerDetails:", theme);
+
+  const router = useRouter();
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+  const jobData = location.state?.job;
+  const fromPage = (parseInt(searchParams.get("page")) || 1) - 1;
+
+  if (!jobData) {
+    router.push(`/careers?page=${fromPage + 1}`);
+    return null;
+  }
+
+  const [formData, setFormData] = useState({
+    name: "",
+    phone: "",
+    email: "",
+    workPermit: "",
+    jobRole: jobData.title,
+    city: "",
+    state: "",
+    country: "",
+    linkedinProfile: "",
+    heardAbout: "",
+    message: "",
+    cv: null,
+  });
+
+  console.log("Form Data:", formData);
+
+  const heardAboutOptions = [
+    { value: "LinkedIn", label: "LinkedIn" },
+    { value: "Company Website", label: "Company Website" },
+    { value: "Employee Referral", label: "Employee Referral" },
+    { value: "Job Portal", label: "Job Portal" },
+    { value: "Other", label: "Other" },
+  ];
+
+  const workPermitOptions = [
+    { value: "Yes", label: "Yes" },
+    { value: "No", label: "No" },
+  ];
+
+  const [errors, setErrors] = useState({});
+  const [isSubmitted, setIsSubmitted] = useState(false);
+
+  console.log(localStorage.getItem("selectedCountry"));
+
+  const validateField = (name, value) => {
+    let error = "";
+
+    switch (name) {
+      case "name":
+        if (!value.trim()) error = "Name is required";
+        else if (value.trim().length < 2)
+          error = "Name must be at least 2 characters";
+        break;
+      case "email":
+        if (!value.trim()) error = "Email is required";
+        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value))
+          error = "Invalid email format";
+        break;
+      case "phone":
+        if (!value) error = "Phone number is required";
+        else if (value.length < 10) error = "Invalid phone number";
+        break;
+      case "city":
+        if (!value.trim()) error = "City is required";
+        break;
+      case "state":
+        if (!value.trim()) error = "State is required";
+        break;
+      case "country":
+        if (!value.trim()) error = "Country is required";
+        break;
+      case "workPermit":
+        if (!value.trim()) error = "WorkPermit is required";
+        break;
+      case "cv":
+        if (!value) error = "CV is required";
+        else if (value.size > 5 * 1024 * 1024)
+          error = "File size must be less than 5MB";
+        else if (
+          ![
+            "application/pdf",
+            "application/msword",
+            "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          ].includes(value.type)
+        )
+          error = "Only PDF or DOC files are allowed";
+        break;
+      default:
+        break;
+    }
+
+    return error;
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    setIsSubmitted(true);
+
+    const requiredFields = [
+      "name",
+      "email",
+      "phone",
+      "city",
+      "state",
+      "country",
+      "jobRole",
+      "cv",
+      "workPermit",
+    ];
+
+    const newErrors = {};
+    let hasError = false;
+
+    requiredFields.forEach((field) => {
+      const error = validateField(field, formData[field]);
+      if (error) {
+        newErrors[field] = error;
+        hasError = true;
+      }
+    });
+
+    setErrors(newErrors);
+
+    if (hasError) {
+      toast.error("Please fill all the required fields correctly.", {
+        duration: 4000,
+        position: "top-right",
+      });
+      return;
+    }
+
+    try {
+      const submitData = new FormData();
+      Object.keys(formData).forEach((key) => {
+        if (formData[key]) submitData.append(key, formData[key]);
+      });
+
+      const response = await fetch(`${BASE_URL}/api/job-applications`, {
+        method: "POST",
+        body: submitData,
+      });
+
+      if (!response.ok) throw new Error("Server error");
+
+      const result = await response.json();
+      console.log("Submission result:", result);
+      toast.success("Application submitted successfully!");
+
+      setFormData({
+        name: "",
+        phone: "",
+        email: "",
+        jobRole: jobData.title,
+        city: "",
+        workPermit: "",
+        state: "",
+        country: "",
+        linkedinProfile: "",
+        heardAbout: "",
+        message: "",
+        cv: null,
+      });
+      setIsSubmitted(false);
+      setErrors({});
+    } catch (error) {
+      console.error("Submission error:", error);
+      toast.error("Error submitting application. Please try again.");
+    }
+  };
+
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setFormData({ ...formData, [name]: value });
+
+    if (isSubmitted) {
+      const error = validateField(name, value);
+      setErrors({ ...errors, [name]: error });
+    }
+  };
+
+  const handleFileChange = (e) => {
+    const file = e.target.files[0];
+    setFormData({ ...formData, cv: file });
+
+    if (isSubmitted) {
+      const error = validateField("cv", file);
+      setErrors({ ...errors, cv: error });
+    }
+  };
+
+  return (
+    <div className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
+      <div
+        className="relative bg-cover bg-center h-[350px] flex items-center justify-center text-white"
+        style={{
+          backgroundImage: "url('/careers/head-career.svg')",
+        }}
+      >
+        <div className="absolute inset-0 bg-black/80"></div>
+        <div className="relative text-center px-6">
+          <h1 className="text-[26px] md:text-[38px] font-poppins-bold mb-1 font-bold">
+            Your Next Career
+          </h1>
+          <h2 className="ttext-[26px] md:text-[38px] font-poppins-bold mb-2 font-bold">
+            Where AI Meets Real-World Impact
+          </h2>
+          <p className="md:w-[70%] w-full mx-auto text-gray-200 text-sm md:text-[20px] font-poppins-bold">
+            At Tsecond, you'll work at the intersection of cutting-edge
+            technology & global mission-critical challenges.
+          </p>
+        </div>
+      </div>
+      <div className="container-padding section-block-padding bg-[#EEE] dark:bg-[var(--background)]">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+          <div className="order-2 lg:order-1 bg-white dark:bg-[#555] rounded-[10px] p-8">
+            <h1 className="text-[20px] md:text-[24px] lg:text-[28px] font-mont-bold mb-6 border-b pb-2 border-[#8a8a8a] dark:border-[#fff] inline-block">
+              {jobData.title}
+            </h1>
+
+            <div className="flex flex-wrap md:flex-col gap-4 mb-8">
+              {/* Location */}
+              <div className="flex items-start gap-2">
+                <FaLocationDot className="w-5 h-5 text-gray-700 dark:text-gray-200 mt-[2px]" />
+                <div className="text-[16px] md:text-[18px] ml-2 w-full flex gap-3 items-start">
+                  <div className="flex gap-1 items-center w-1/3 md:w-fit">
+                    <span className="font-bold md:min-w-[110px]">Location</span>
+                    <span className="mx-2">—</span>
+                  </div>
+                  <div className="w-2/3 md:w-auto ml-2 md:ml-0">
+                    {jobData.location}
+                  </div>
+                </div>
+              </div>
+
+              {/* Reporting To */}
+              <div className="flex items-start gap-2">
+                <FaUser className="w-5 h-5 text-gray-700 dark:text-gray-200 mt-[2px]" />
+                <div className="text-[16px] md:text-[18px] ml-2 w-full flex gap-3 items-start">
+                  <div className="flex gap-1 items-center md:w-auto">
+                    <span className="font-bold flex-shrink-0 md:min-w-[110px]">
+                      Reporting to
+                    </span>
+                    <span className="mx-2">—</span>
+                  </div>
+                  <div className="md:w-auto break-words ml-2 md:ml-0">
+                    {jobData.reporting}
+                  </div>
+                </div>
+              </div>
+
+              {/* Job Type */}
+              <div className="flex items-start gap-2">
+                <FaBriefcase className="w-5 h-5 text-gray-700 dark:text-gray-200 mt-[2px]" />
+                <div className="text-[16px] md:text-[18px] ml-2 w-full flex gap-3 items-start">
+                  <div className="flex gap-1 items-center md:w-auto">
+                    <span className="font-bold flex-shrink-0 md:min-w-[110px]">
+                      Job Type
+                    </span>
+                    <span className="mx-2">—</span>
+                  </div>
+                  <div className="md:w-auto break-words ml-2 md:ml-0">
+                    {jobData.jobType}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="mb-8">
+              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
+                Role Overview
+              </h2>
+              <p
+                className="text-[15px] md:text-[16px] leading-relaxed text-[var(--foreground)]"
+                dangerouslySetInnerHTML={{ __html: jobData.summary }}
+              />
+            </div>
+
+            <div className="mb-8">
+              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
+                Key Responsibilities
+              </h2>
+
+              <ul className="space-y-3">
+                {jobData.responsibilities.map((item, index) => {
+                  const hasNestedList = /<ul/i.test(item);
+
+                  return (
+                    <li
+                      key={index}
+                      className={`text-[15px] md:text-[16px] leading-relaxed opacity-90 ${
+                        hasNestedList ? "list-none pl-0" : "flex gap-3"
+                      }`}
+                    >
+                      {!hasNestedList && (
+                        <span className="text-[var(--foreground)] flex-shrink-0">
+                          •
+                        </span>
+                      )}
+                      <span dangerouslySetInnerHTML={{ __html: item }} />
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+
+            {/* Required Skills */}
+            <div className="mb-8">
+              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
+                Required Qualifications
+              </h2>
+              <ul className="space-y-3">
+                {jobData.requiredSkills.map((item, index) => (
+                  <li
+                    key={index}
+                    className="flex gap-3 text-[15px] md:text-[16px] leading-relaxed"
+                  >
+                    <span className="text-[var(--foreground)] flex-shrink-0">
+                      •
+                    </span>
+                    <span
+                      className="opacity-90"
+                      dangerouslySetInnerHTML={{ __html: item }}
+                    />
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {jobData?.preferredSkills && (
+              <div className="mb-8">
+                <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
+                  Preferred Qualifications
+                </h2>
+                <ul className="space-y-3">
+                  {jobData.preferredSkills.map((item, index) => (
+                    <li
+                      key={index}
+                      className="flex gap-3 text-[15px] md:text-[16px] leading-relaxed"
+                    >
+                      <span className="text-[var(--foreground)] flex-shrink-0">
+                        •
+                      </span>
+                      <span
+                        className="opacity-90"
+                        dangerouslySetInnerHTML={{ __html: item }}
+                      />
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            <div>
+              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
+                Why Join Tsecond?
+              </h2>
+              <ul className="space-y-3">
+                {jobData.whyJoin.map((item, index) => (
+                  <li
+                    key={index}
+                    className="flex gap-3 text-[15px] md:text-[16px] leading-relaxed"
+                  >
+                    <span className="text-[var(--foreground)] flex-shrink-0">
+                      •
+                    </span>
+                    <span
+                      className="opacity-90"
+                      dangerouslySetInnerHTML={{ __html: item }}
+                    />
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="mt-6">
+              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
+                How to Apply
+              </h2>
+              <p className="text-[16px] leading-relaxed">
+                Send your updated resume and cover letter to:
+              </p>
+              <div className="flex items-start gap-2 mb-1">
+                <a
+                  href="mailto:careers@tsecond.ai"
+                  className="font-bold text-[17px] text-[#222] hover:underline dark:text-[var(--foreground)]"
+                >
+                  careers@tsecond.ai
+                </a>
+              </div>
+            </div>
+          </div>
+
+          {/* Right Section - Application Form */}
+          <div className="order-2">
+            <div className="bg-white dark:bg-[#555] backdrop-blur-[6px] border border-white/20 shadow-xl rounded-[10px] p-8 lg:sticky lg:top-24">
+              <h3 className="text-[22px] md:text-[28px] font-bold text-left mb-6 font-poppins-bold">
+                Apply for this Opportunity
+              </h3>
+
+              <form onSubmit={handleSubmit} className="space-y-4">
+                {/* Name */}
+                <div className="grid grid-cols-1 sm:grid-cols-1 gap-4">
+                  <div>
+                    <label className="block career-lable mb-1.5">Name</label>
+                    <input
+                      name="name"
+                      type="text"
+                      value={formData.name}
+                      onChange={handleChange}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.name ? "ring-2 ring-red-500" : ""
+                      }`}
+                      placeholder="Name"
+                    />
+                    {isSubmitted && errors.name && (
+                      <p className="text-red-400 text-base mt-1">
+                        {errors.name}
+                      </p>
+                    )}
+                  </div>
+                </div>
+
+                {/* Phone & Email */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block career-lable mb-1.5">Phone</label>
+                    <div className="relative z-30 ">
+                      <PhoneInput
+                        country={(
+                          localStorage.getItem("selectedCountry") || "IN"
+                        ).toLowerCase()}
+                        value={formData.phone}
+                        onChange={(phone) => {
+                          const formatted = phone.startsWith("+")
+                            ? phone
+                            : `+${phone}`;
+                          setFormData({ ...formData, phone: formatted });
+                          if (isSubmitted) {
+                            const error = validateField("phone", formatted);
+                            setErrors({ ...errors, phone: error });
+                          }
+                        }}
+                        inputStyle={{
+                          width: "100%",
+                          background: theme === "dark" ? "#232323" : "#EEEEEE",
+                          color: theme === "dark" ? "#fff" : "#232223",
+                          border:
+                            isSubmitted && errors.phone
+                              ? "0px solid #ef4444"
+                              : "0px solid #d1d5db",
+                          borderRadius: "0.5rem",
+                          paddingLeft: "3.2rem",
+                          height: "2.55rem",
+                          fontSize: "0.95rem",
+                          transition:
+                            "border 0.3s, background 0.3s, color 0.3s",
+                        }}
+                        buttonStyle={{
+                          backgroundColor: "transparent",
+                          border: "none",
+                          position: "absolute",
+                          left: "0.6rem",
+                          top: "50%",
+                          transform: "translateY(-50%)",
+                          padding: "0",
+                        }}
+                        dropdownStyle={{
+                          backgroundColor:
+                            theme === "dark" ? "#232323" : "#fff",
+                          color: theme === "dark" ? "#fff" : "#000",
+                          borderRadius: "0.5rem",
+                          border:
+                            theme === "dark"
+                              ? "1px solid rgba(255,255,255,0.2)"
+                              : "1px solid rgba(0,0,0,0.1)",
+                          zIndex: 9999,
+                        }}
+                        containerStyle={{
+                          width: "100%",
+                          position: "relative",
+                        }}
+                      />
+                    </div>
+                    {isSubmitted && errors.phone && (
+                      <p className="text-red-400 text-base mt-1">
+                        {errors.phone}
+                      </p>
+                    )}
+                  </div>
+
+                  <div>
+                    <label className="block career-lable mb-1.5">Email</label>
+                    <input
+                      name="email"
+                      type="email"
+                      value={formData.email}
+                      onChange={handleChange}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.email ? "ring-2 ring-red-500" : ""
+                      }`}
+                      placeholder="Email"
+                    />
+                    {isSubmitted && errors.email && (
+                      <p className="text-red-400 text-base mt-1">
+                        {errors.email}
+                      </p>
+                    )}
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block career-lable mb-1.5">Job Role</label>
+                  <input
+                    name="jobRole"
+                    type="text"
+                    value={formData.jobRole}
+                    onChange={handleChange}
+                    className="form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223]"
+                    placeholder="Job Role"
+                    readOnly
+                  />
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block career-lable mb-1.5">City</label>
+                    <input
+                      name="city"
+                      type="text"
+                      value={formData.city}
+                      onChange={handleChange}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.city ? "ring-2 ring-red-500" : ""
+                      }`}
+                      placeholder="City"
+                    />
+                    {isSubmitted && errors.city && (
+                      <p className="text-red-400 text-base mt-1">
+                        {errors.city}
+                      </p>
+                    )}
+                  </div>
+
+                  <div>
+                    <label className="block career-lable mb-1.5">State</label>
+                    <input
+                      name="state"
+                      type="text"
+                      value={formData.state}
+                      onChange={handleChange}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.state ? "ring-2 ring-red-500" : ""
+                      }`}
+                      placeholder="State"
+                    />
+                    {isSubmitted && errors.state && (
+                      <p className="text-red-400 text-base mt-1">
+                        {errors.state}
+                      </p>
+                    )}
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block career-lable mb-1.5">Country</label>
+                    <input
+                      name="country"
+                      type="text"
+                      value={formData.country}
+                      onChange={handleChange}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.country
+                          ? "ring-2 ring-red-500"
+                          : ""
+                      }`}
+                      placeholder="Country"
+                    />
+                    {isSubmitted && errors.country && (
+                      <p className="text-red-400 text-base mt-1">
+                        {errors.country}
+                      </p>
+                    )}
+                  </div>
+
+                  <div>
+                    <label className="block career-lable mb-1.5">
+                      LinkedIn Profile
+                    </label>
+                    <input
+                      name="linkedinProfile"
+                      type="text"
+                      value={formData.linkedinProfile}
+                      onChange={handleChange}
+                      className="form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223]"
+                      placeholder="LinkedIn Profile"
+                    />
+                  </div>
+                </div>
+
+                {/* How did you hear about Tsecond */}
+                <div>
+                  <label className="block career-lable mb-1.5">
+                    How did you hear about Tsecond?
+                  </label>
+                  <Select
+                    name="heardAbout"
+                    options={heardAboutOptions}
+                    value={heardAboutOptions.find(
+                      (opt) => opt.value === formData.heardAbout
+                    )}
+                    onChange={(option) =>
+                      setFormData({
+                        ...formData,
+                        heardAbout: option ? option.value : "",
+                      })
+                    }
+                    isClearable
+                    classNamePrefix="react-select"
+                    placeholder="How did you hear about Tsecond?"
+                    menuPortalTarget={document.body}
+                    styles={{
+                      control: (base, state) => ({
+                        ...base,
+                        backgroundColor:
+                          theme === "dark" ? "#232323" : "#EEEEEE",
+                        color: theme === "dark" ? "#fff" : "#232223",
+                        borderColor: state.isFocused
+                          ? "#a855f7"
+                          : theme === "dark"
+                          ? "#444"
+                          : "#d1d5db",
+                        boxShadow: state.isFocused ? "0 0 0 2px #a855f7" : "",
+                        borderRadius: "0.5rem",
+                        minHeight: "2.5rem",
+                        fontSize: "1rem",
+                      }),
+                      menuPortal: (base) => ({ ...base, zIndex: 9999 }),
+                      menu: (base) => ({
+                        ...base,
+                        zIndex: 9999,
+                        backgroundColor: theme === "dark" ? "#232323" : "#fff",
+                      }),
+                      option: (base, state) => ({
+                        ...base,
+                        backgroundColor: state.isFocused
+                          ? theme === "dark"
+                            ? "#333"
+                            : "#f3f4f6"
+                          : theme === "dark"
+                          ? "#232323"
+                          : "#fff",
+                        color: theme === "dark" ? "#fff" : "#000",
+                        cursor: "pointer",
+                      }),
+                      singleValue: (base) => ({
+                        ...base,
+                        color: theme === "dark" ? "#fff" : "#232223",
+                      }),
+                      placeholder: (base) => ({
+                        ...base,
+                        color: "#A3A3A3",
+                      }),
+                      input: (base) => ({
+                        ...base,
+                        color: theme === "dark" ? "#fff" : "#232223",
+                      }),
+                    }}
+                  />
+                </div>
+
+                <div>
+                  <label className="block career-lable mb-1.5">
+                    Do you have the legal right to work in the country for which
+                    you are applying?
+                  </label>
+                  <Select
+                    name="workPermit"
+                    options={workPermitOptions}
+                    value={workPermitOptions.find(
+                      (opt) => opt.value === formData.workPermit
+                    )}
+                    onChange={(option) =>
+                      setFormData({
+                        ...formData,
+                        workPermit: option ? option.value : "",
+                      })
+                    }
+                    isClearable
+                    classNamePrefix="react-select"
+                    placeholder="Select an option"
+                    menuPortalTarget={document.body}
+                    styles={{
+                      control: (base, state) => ({
+                        ...base,
+                        backgroundColor:
+                          theme === "dark" ? "#232323" : "#EEEEEE",
+                        color: theme === "dark" ? "#fff" : "#232223",
+                        borderColor: state.isFocused
+                          ? "#a855f7"
+                          : theme === "dark"
+                          ? "#444"
+                          : "#d1d5db",
+                        boxShadow: state.isFocused ? "0 0 0 2px #a855f7" : "",
+                        borderRadius: "0.5rem",
+                        minHeight: "2.5rem",
+                        fontSize: "1rem",
+                      }),
+                      menuPortal: (base) => ({ ...base, zIndex: 9999 }),
+                      menu: (base) => ({
+                        ...base,
+                        zIndex: 9999,
+                        backgroundColor: theme === "dark" ? "#232323" : "#fff",
+                      }),
+                      option: (base, state) => ({
+                        ...base,
+                        backgroundColor: state.isFocused
+                          ? theme === "dark"
+                            ? "#333"
+                            : "#f3f4f6"
+                          : theme === "dark"
+                          ? "#232323"
+                          : "#fff",
+                        color: theme === "dark" ? "#fff" : "#000",
+                        cursor: "pointer",
+                      }),
+                      singleValue: (base) => ({
+                        ...base,
+                        color: theme === "dark" ? "#fff" : "#232223",
+                      }),
+                      placeholder: (base) => ({
+                        ...base,
+                        color: "#A3A3A3",
+                      }),
+                      input: (base) => ({
+                        ...base,
+                        color: theme === "dark" ? "#fff" : "#232223",
+                      }),
+                    }}
+                  />
+                  {isSubmitted && errors.workPermit && (
+                    <p className="text-red-400 text-base mt-1">
+                      {errors.workPermit}
+                    </p>
+                  )}
+                </div>
+                {/* Message */}
+                <div>
+                  <label className="block career-lable mb-1.5">Message</label>
+                  <textarea
+                    name="message"
+                    value={formData.message}
+                    onChange={handleChange}
+                    rows={4}
+                    className="form-input resize-none !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223]"
+                    placeholder="Tell us more about yourself..."
+                  />
+                </div>
+
+                {/* CV Upload */}
+                <div className="flex md:flex-row flex-col items-center gap-3">
+                  {/* Styled label */}
+                  <span className="career-lable">Attach File:</span>
+
+                  {/* Custom file input and button */}
+                  <label
+                    htmlFor="cv-upload"
+                    className="bg-[#D9D9D9] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] px-4 py-1.5 border border-[#b7b7b7] text-gray-900 text-base cursor-pointer transition hover:bg-[#cfcfcf]"
+                  >
+                    Choose File
+                    <input
+                      id="cv-upload"
+                      type="file"
+                      accept=".pdf,.doc,.docx"
+                      onChange={handleFileChange}
+                      className="hidden"
+                    />
+                  </label>
+
+                  {/* Custom text for file feedback */}
+                  <span className="career-lable">
+                    {formData.cv ? formData.cv.name : "No file Chosen*"}
+                  </span>
+
+                  {isSubmitted && errors.cv && (
+                    <p className="text-red-500 text-base">{errors.cv}</p>
+                  )}
+                </div>
+
+                {/* Submit Button */}
+                <div className="pt-2 text-center md:mt-8 mt-6">
+                  <button type="submit" className="gradient-bg-btn">
+                    Submit Application
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default CareerDetails;
