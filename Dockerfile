@@ -2,7 +2,8 @@
 # Builds the app in a builder stage and runs it with `next start` in production.
 
 # --- Dependencies stage ---
-FROM node:22-bullseye-slim AS deps
+## Use Debian Bookworm (newer) to avoid known Bullseye CVEs (db5.3, zlib)
+FROM node:22-bookworm-slim AS deps
 WORKDIR /app
 
 # Update npm and ensure patch-package is available for postinstall scripts
@@ -14,7 +15,7 @@ COPY package*.json ./
 RUN npm ci
 
 # --- Build stage ---
-FROM node:22-bullseye-slim AS builder
+FROM node:22-bookworm-slim AS builder
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
@@ -30,7 +31,7 @@ ENV NEXT_FORCE_CASE_SENSITIVITY=true
 RUN npm run build || (echo "Build failed. See logs above for errors." && exit 1)
 
 # --- Production (runner) stage ---
-FROM node:22-bullseye-slim AS runner
+FROM node:22-bookworm-slim AS runner
 WORKDIR /app
 ENV NODE_ENV=production
 
