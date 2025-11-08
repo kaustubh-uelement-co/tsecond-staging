@@ -34,6 +34,11 @@ FROM node:22-bullseye-slim AS runner
 WORKDIR /app
 ENV NODE_ENV=production
 
+# Apply OS-level security updates (fix Debian CVEs like db5.3 / zlib)
+RUN apt-get update \
+	&& apt-get upgrade -y --no-install-recommends \
+	&& rm -rf /var/lib/apt/lists/*
+
 # Copy package files and install only production deps
 COPY package*.json ./
 RUN npm ci --omit=dev --no-audit --no-fund
