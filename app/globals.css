@@ -754,3 +754,30 @@
   border-image: linear-gradient(90deg, #7214FF, #14B7FF) 1;
   border-radius: 0.5rem; /* same as rounded-md */
 }
+
+.gradient-border {
+  position: relative;
+  border: 2px solid transparent;
+  border-radius: 9999px; /* fully rounded */
+  background-image: linear-gradient(white, white), 
+    linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  transition: all 0.3s ease;
+}
+
+.dark .gradient-border {
+  background-image: linear-gradient(#121212, #121212),
+    linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%);
+}
+
+.gradient-border:hover {
+  background-image: linear-gradient(#f3f3f3, #f3f3f3),
+    linear-gradient(92.9deg, #2080f9 -5.94%, #aa00f8 102.61%);
+  transform: translateY(-2px);
+}
+
+.dark .gradient-border:hover {
+  background-image: linear-gradient(#1e1e1e, #1e1e1e),
+    linear-gradient(92.9deg, #2080f9 -5.94%, #aa00f8 102.61%);
+}

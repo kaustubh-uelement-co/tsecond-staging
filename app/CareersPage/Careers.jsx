@@ -659,9 +659,13 @@ export default function Careers() {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  const [currentPage, setCurrentPage] = useState(
-    (parseInt(searchParams.get("page")) || 1) - 1
-  );
+  const pageFromURL = parseInt(searchParams.get("page")) || 1;
+  const [currentPage, setCurrentPage] = useState(pageFromURL - 1);
+
+  useEffect(() => {
+    setCurrentPage(pageFromURL - 1);
+  }, [pageFromURL]);
+
   const itemsPerPage = 8;
 
   useEffect(() => {
@@ -902,11 +906,12 @@ export default function Careers() {
                 <div
                   key={job.id}
                   className="bg-white dark:bg-[#555] dark:text-[var(--foreground)] hover:scale-102 transition ease-in-out relative p-8 rounded-[10px] shadow-sm hover:shadow-md transition cursor-pointer"
-                  onClick={() =>
-                    router.push(`/careers/details?page=${currentPage + 1}`, {
-                      state: { job },
-                    })
-                  }
+                  onClick={() => {
+                    const jobIndex = filteredJobs.indexOf(job);
+                    router.push(
+                      `/careers/details?id=${jobIndex}&page=${currentPage + 1}`
+                    );
+                  }}
                 >
                   <div className="inline-block">
                     <h3 className="font-poppins-bold font-bold md:text-[18px] text-[15px] text-[#000] dark:text-[var(--foreground)]">
