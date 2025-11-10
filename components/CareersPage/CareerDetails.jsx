@@ -1047,7 +1047,7 @@ const CareerDetails = () => {
               </ul>
             </div>
 
-            <div className="mt-6">
+            {/* <div className="mt-6">
               <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
                 How to Apply
               </h2>
@@ -1062,7 +1062,7 @@ const CareerDetails = () => {
                   careers@tsecond.ai
                 </a>
               </div>
-            </div>
+            </div> */}
           </div>
 
           {/* Right Section - Application Form */}
