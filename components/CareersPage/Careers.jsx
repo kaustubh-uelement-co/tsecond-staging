@@ -110,7 +110,7 @@ This role is perfect for someone who understands federal government audiences, p
   },
   {
     title: "AI/ML Software Engineer",
-    location: "Bangalore, India (Work from Office)",
+    location: "Bangalore, India ",
     sitting: "office",
     country: "India",
     experience: "3–5 Years",
@@ -164,7 +164,7 @@ high-performance systems such as storage, servers, and embedded platforms.<br/>
   },
   {
     title: "Executive Assistant to CEO",
-    location: "Bangalore, India (Work From Office)",
+    location: "Bangalore, India ",
     sitting: "office",
     country: "India",
     experience: "3–6 Years",
@@ -173,7 +173,7 @@ high-performance systems such as storage, servers, and embedded platforms.<br/>
 
     summary: `
 
-We are seeking a highly organized and proactive <strong>Executive Assistant</strong> to support <strong>CEO, Tsecond</strong>. This role will be based out of our <strong>Bangalore office (work from office)</strong> and will combine <strong>executive assistance, project coordination, and internal communication responsibilities</strong>.
+We are seeking a highly organized and proactive <strong>Executive Assistant</strong> to support <strong>CEO, Tsecond</strong>. This role will be based out of our <strong>Bangalore office </strong> and will combine <strong>executive assistance, project coordination, and internal communication responsibilities</strong>.
 <br/><br/>
 The ideal candidate should have strong organizational skills, attention to detail, and the ability to manage multiple priorities while maintaining confidentiality and professionalism.`,
 
@@ -232,7 +232,7 @@ The ideal candidate should have strong organizational skills, attention to detai
   },
   {
     title: "Finance Executive",
-    location: "Bangalore, India (Work From Office)",
+    location: "Bangalore, India ",
     sitting: "office",
     country: "India",
     experience: "3–5 years",
@@ -389,7 +389,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
   },
   {
     title: "Python Developer – Automation & Tooling",
-    location: "Bangalore, India (Work from Office)",
+    location: "Bangalore, India ",
     sitting: "office",
     country: "India",
     experience: "3+ Years",
@@ -428,7 +428,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
   },
   {
     title: "Sales Enablement Lead",
-    location: "Bangalore, India (Work from Office)",
+    location: "Bangalore, India ",
     sitting: "Office",
     country: "India",
     experience: "3–5 Years",
@@ -482,7 +482,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
   },
   {
     title: "Solution Engineer – Pre-Sales (Server/Storage & AI Solutions)",
-    location: "Bangalore, India (Work from Office + Frequent Travel)",
+    location: "Bangalore, India ",
     sitting: "office",
     country: "India",
     experience: "10+ Years",
@@ -530,7 +530,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
   },
   {
     title: "Tech Intern – Storage Development",
-    location: "Bangalore, India (Work from Office)",
+    location: "Bangalore, India ",
     sitting: "Office",
     country: "India",
     experience: "0–1 Year",
@@ -574,7 +574,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
   },
   {
     title: "Sales Manager – Enterprise Sales",
-    location: "Bangalore, India (Work From Office + Client Travel)",
+    location: "Bangalore, India",
     sitting: "office",
     country: "India",
     experience: "6–10 Years",
@@ -610,7 +610,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
   },
   {
     title: "Sales Manager – Government & Defence Sales",
-    location: "Bangalore, India (Work From Office + Frequent Travel)",
+    location: "Bangalore, India ",
     sitting: "office",
     country: "India",
     experience: "6–12 Years",
@@ -853,7 +853,7 @@ export default function Careers() {
                   isClearable
                 />
               </div>
-              <div className="w-40">
+              {/* <div className="w-40">
                 <Select
                   options={stateOptions}
                   placeholder="State"
@@ -885,7 +885,7 @@ export default function Careers() {
                   }
                   isClearable
                 />
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
@@ -951,8 +951,8 @@ export default function Careers() {
                       </div>
                     </div>
 
-                    {/* Reporting To */}
-                    <div className="flex items-start gap-3 mb-10">
+                    {/* Experience */}
+                    {/* <div className="flex items-start gap-3 mb-10">
                       <FaBriefcase className="md:size-5 size-4 text-gray-700 dark:text-gray-200 mt-[2px]" />
                       <div className="flex flex-wrap items-start text-[16px] w-full">
                         <strong className="text-gray-500 dark:text-[var(--foreground)] text-[14px] md:text-[16px] lg:text-[18px]  min-w-[70px] sm:min-w-[90px]">
@@ -963,7 +963,7 @@ export default function Careers() {
                           {job?.experience}
                         </span>
                       </div>
-                    </div>
+                    </div> */}
                   </div>
 
                   {/* Apply Now Button */}

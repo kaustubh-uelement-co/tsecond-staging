@@ -11,38 +11,75 @@ const ProductsDataCenter = dynamic(
   }
 );
 
-export const metadata = {
-  title: "Data Center Products | Tsecond",
-  description:
-    "Enterprise data center infrastructure. AI Rack servers, BRONTO STOR massive storage, T2-FX and T2-HX compute nodes for demanding workloads.",
-    alternates: {
-    canonical: "https://tsecondtest.thedigitaldrift.in/products/data-center",
-  },
-  openGraph: {
-    title: "Data Center Products | Tsecond",
+const productsData = {
+  "ai-rack": {
+    title: "AI Rack | Tsecond",
     description:
-      "Scalable data center hardware for AI, storage, and high-performance computing.",
-    url: "https://tsecondtest.thedigitaldrift.in/products/data-center",
-    siteName: "TSecond",
-    images: [
-      {
-        url: "https://tsecondtest.thedigitaldrift.in/landing/ai-rack.png",
-        width: 1200,
-        height: 630,
-        alt: "Tsecond Data Center Products",
-      },
-    ],
-    locale: "en_US",
-    type: "website",
+      "Enterprise-grade AI rack servers designed for scalable, high-performance inferencing and model training.",
+    image:
+      "https://tsecondtest.thedigitaldrift.in/landing/ai-rack.png",
+    url: "https://tsecondtest.thedigitaldrift.in/products/data-center?tab=ai-rack",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Data Center Products | Tsecond",
+  "bronto-stor": {
+    title: "BRONTO STOR | Tsecond",
     description:
-      "Scalable data center hardware for AI, storage, and high-performance computing.",
-    images: ["https://tsecondtest.thedigitaldrift.in/landing/ai-rack.png"],
+      "Massive-capacity storage system engineered for enterprise data centers and petabyte-scale workloads.",
+    image:
+      "https://tsecondtest.thedigitaldrift.in/dashboarddemo/bronto-stor(2)v2.jpg",
+    url: "https://tsecondtest.thedigitaldrift.in/products/data-center?tab=bronto-stor",
+  },
+  "t2-fx": {
+    title: "T2-FX | Tsecond",
+    description:
+      "High-density compute node optimized for performance, energy efficiency, and enterprise-grade reliability.",
+    image:
+      "https://tsecondtest.thedigitaldrift.in/landing/bronto-stor11.png",
+    url: "https://tsecondtest.thedigitaldrift.in/products/data-center?tab=t2-fx",
+  },
+  "t2-hx": {
+    title: "T2-HX | Tsecond",
+    description:
+      "Powerful hybrid compute node for data center AI and HPC workloads, supporting GPU acceleration and scalability.",
+    image:
+      "https://tsecondtest.thedigitaldrift.in/products/t2hx.png",
+    url: "https://tsecondtest.thedigitaldrift.in/products/data-center?tab=t2-hx",
   },
 };
+
+export async function generateMetadata({ searchParams }) {
+  const tabKey = searchParams.tab;
+  const product = productsData[tabKey];
+
+  return {
+    title: product.title,
+    description: product.description,
+    alternates: {
+      canonical: product.url,
+    },
+    openGraph: {
+      title: product.title,
+      description: product.description,
+      url: product.url,
+      siteName: "Tsecond",
+      images: [
+        {
+          url: product.image,
+          width: 1200,
+          height: 630,
+          alt: product.title,
+        },
+      ],
+      locale: "en_US",
+      type: "website",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: product.title,
+      description: product.description,
+      images: [product.image],
+    },
+  };
+}
 
 export default function Page() {
   return (
