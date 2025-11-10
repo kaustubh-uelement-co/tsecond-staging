@@ -99,8 +99,8 @@ const ProductsCategoryPageLayout = ({
                   backgroundColor: state.isSelected
                     ? "#667eea"
                     : state.isFocused
-                    ? "#E0E7FF"
-                    : "white",
+                      ? "#E0E7FF"
+                      : "white",
                   color: state.isSelected ? "white" : "#111827",
                   cursor: "pointer",
                 }),
@@ -136,11 +136,14 @@ const ProductsCategoryPageLayout = ({
                   height={
                     tabContent[activeTab.label]?.id === "t2fx" ? 200 : 250
                   }
-                  className={`${
-                    tabContent[activeTab.label]?.id === "t2fx"
-                      ? "h-[100px] md:h-[200px] md:w-[500px] w-[300px]"
-                      : "h-[170px] md:h-[250px]"
-                  } drop-shadow-md`}
+                  className={`drop-shadow-md
+    ${tabContent[activeTab.label]?.isCube
+                      ? "mx-auto md:h-16 h-8 md:my-8 my-6"
+                      : tabContent[activeTab.label]?.id === "t2fx"
+                        ? "h-[100px] md:h-[200px] md:w-[500px] w-[300px]"
+                        : "h-[170px] md:h-[250px]"
+                    }
+  `}
                 />
 
                 {tabContent[activeTab?.label]?.isAi && (
@@ -155,7 +158,8 @@ const ProductsCategoryPageLayout = ({
                     />
                   </div>
                 )}
-                {tabContent[activeTab?.label]?.isCube && (
+
+                {/* {tabContent[activeTab?.label]?.isCube && (
                   <div className="absolute top-72 -right-8 -translate-x-1/2">
                     <Image
                       loading="lazy"
@@ -166,7 +170,8 @@ const ProductsCategoryPageLayout = ({
                       className="w-60 z-10"
                     />
                   </div>
-                )}
+                )} */}
+
               </div>
               {/* <h2 className="title mt-4 md:mt-10 dark:text-white title-content-gap">
                 {activeTab?.label}
@@ -175,7 +180,13 @@ const ProductsCategoryPageLayout = ({
                 loading="lazy"
                 src={tabContent[activeTab?.label]?.logoimage}
                 alt={`${activeTab?.label} logo`}
-                className="mx-auto md:h-16 h-8 md:my-8 my-6"
+                className={`
+                    mx-auto md:my-8 my-6 
+                    ${tabContent[activeTab?.label]?.isCube
+                    ? "md:h-24 h-14 md:w-auto w-auto"   
+                    : "md:h-16 h-8 md:w-auto w-auto"     
+                  }
+                `}
               />
               {/* <p className="mt-2 leading-[1.5] text-[#555] dark:text-gray-300">
                 {tabContent[activeTab?.label]?.description}
@@ -239,30 +250,30 @@ const ProductsCategoryPageLayout = ({
             </section>
             {tabContent[activeTab.label]?.deploymentReadyPlatforms?.length >
               0 && (
-              <section className="w-full p-6 md:px-20 max-w-[1200px] flex flex-col gap-6">
-                <h6
-                  className="text-lg sm:text-3xl font-bold text-[var(--black-white)]"
-                  style={{
-                    background: "linear-gradient(90deg, #7214FF, #14B7FF)",
-                    WebkitBackgroundClip: "text",
-                    WebkitTextFillColor: "transparent",
-                    backgroundClip: "text",
-                  }}
-                >
-                  Deployment-Ready Platforms
-                </h6>
-                {tabContent[activeTab.label]?.deploymentReadyPlatforms.map(
-                  (data) => (
-                    <div key={data.title}>
-                      <h1 className="text-lg sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)]">
-                        {data.title}
-                      </h1>
-                      <p className="mt-1">{data.desc}</p>
-                    </div>
-                  )
-                )}
-              </section>
-            )}
+                <section className="w-full p-6 md:px-20 max-w-[1200px] flex flex-col gap-6">
+                  <h6
+                    className="text-lg sm:text-3xl font-bold text-[var(--black-white)]"
+                    style={{
+                      background: "linear-gradient(90deg, #7214FF, #14B7FF)",
+                      WebkitBackgroundClip: "text",
+                      WebkitTextFillColor: "transparent",
+                      backgroundClip: "text",
+                    }}
+                  >
+                    Deployment-Ready Platforms
+                  </h6>
+                  {tabContent[activeTab.label]?.deploymentReadyPlatforms.map(
+                    (data) => (
+                      <div key={data.title}>
+                        <h1 className="text-lg sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)]">
+                          {data.title}
+                        </h1>
+                        <p className="mt-1">{data.desc}</p>
+                      </div>
+                    )
+                  )}
+                </section>
+              )}
 
             {tabContent[activeTab.label]?.accordionData && (
               <section className="w-full p-6 md:px-20 max-w-[1200px] min-h-[450px] section-block-padding">
@@ -294,9 +305,8 @@ const ProductsCategoryPageLayout = ({
 
                         {/* Accordion Content with Smooth Animation */}
                         <div
-                          className={`overflow-hidden rounded-[10px] transition-all duration-500 ease-in-out bg-white dark:bg-[#323232] ${
-                            openIndex === index ? "max-h-40" : "max-h-0"
-                          }`}
+                          className={`overflow-hidden rounded-[10px] transition-all duration-500 ease-in-out bg-white dark:bg-[#323232] ${openIndex === index ? "max-h-40" : "max-h-0"
+                            }`}
                         >
                           <div className="px-4 pb-4 text-gray-600 dark:text-gray-300 text-sm text-left">
                             {item.content}

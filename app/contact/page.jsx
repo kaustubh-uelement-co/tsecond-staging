@@ -2,7 +2,7 @@ import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
 
-const ContactUs = dynamic(() => import("../ContactUs/ContactUs"), { ssr: false });
+const ContactUs = dynamic(() => import("../../components/ContactUs/ContactUs"), { ssr: false });
 
 export const metadata = {
   title: "Contact TSecond | Get in Touch with Our Team",

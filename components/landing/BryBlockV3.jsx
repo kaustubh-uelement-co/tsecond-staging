@@ -91,10 +91,10 @@ const tabs = [
   },
   {
     id: 7,
-    src: "/productsOPT/bryck-ai-cube.webp",
-    datasheet: "/datasheet/BRYCK AI_CUBE2.pdf",
+    src: "/productsOPT/Bryck Ai Cube.webp",
+    datasheet: "/datasheet/Tsecond_BRYCK AI CUBE_Datasheet.pdf",
     modelSrc: "/Bryck-Block.glb",
-    img: "/productsOPT/Bryck Ai Cube.webp",
+    img: "",
     name: "BRYCK AI Cube",
     content:
       "SOSA-aligned, CMOSS-compliant Edge Al platform delivering scalable, secure compute and storage for rugged airborne and ground mobile inferencing",
@@ -166,8 +166,8 @@ export default function BryBlockV3() {
               backgroundColor: state.isSelected
                 ? "#667eea"
                 : state.isFocused
-                ? "#E0E7FF"
-                : "white",
+                  ? "#E0E7FF"
+                  : "white",
               color: state.isSelected ? "white" : "#111827",
               cursor: "pointer",
               padding: "10px 12px",
@@ -187,9 +187,8 @@ export default function BryBlockV3() {
         {/* Mobile Product Image - Shown on top for mobile */}
         <div className="md:hidden w-full bg-gradient-to-b from-[#Af2EF1] to-[#0db6ff] py-8 flex justify-center items-center relative min-h-[200px]">
           <div
-            className={`absolute -bottom-10 -translate-x-1/2 left-1/3 ${
-              activeTab?.id === 5 || activeTab?.id === 6 || activeTab?.id === 7 ? "w-[45%]" : "w-[65%]"
-            } max-w-[200px]`}
+            className={`absolute -bottom-10 -translate-x-1/2 left-1/3 ${activeTab?.id === 5 || activeTab?.id === 6 || activeTab?.id === 7 ? "w-[45%]" : "w-[65%]"
+              } max-w-[200px]`}
           >
             <img
               loading="lazy"
@@ -200,9 +199,9 @@ export default function BryBlockV3() {
             {activeTab?.isAi && (
               <img
                 loading="lazy"
-                      fill={true}
-                      sizes="(min-width: 768px) 384px, 100vw"
-                      style={{ objectFit: 'contain' }}
+                fill={true}
+                sizes="(min-width: 768px) 384px, 100vw"
+                style={{ objectFit: 'contain' }}
                 src="/landingOPT/Ailogo.webp"
                 className="absolute -left-3 top-0 w-6 md:w-10"
                 alt="AI Badge"
@@ -225,12 +224,14 @@ export default function BryBlockV3() {
         {/* Left Section */}
         <div className="w-full md:w-3/4 p-6 md:p-10 flex flex-col justify-between space-y-6">
           <div>
-            <img
-              loading="lazy"
-              src={activeTab?.img}
-              alt={activeTab?.name}
-              className="w-28 md:w-32 md:-ml-2 mb-3 object-contain ml-auto"
-            />
+            {activeTab.img && (
+              <img
+                loading="lazy"
+                src={activeTab?.img}
+                alt={activeTab?.name}
+                className="w-28 md:w-32 md:-ml-2 mb-3 object-contain ml-auto"
+              />
+            )}
             <p className="text-[20px] md:text-[30px] font-bold font-poppins md:w-[60%] text-center md:text-left">{activeTab.content}</p>
           </div>
 
@@ -314,11 +315,10 @@ export default function BryBlockV3() {
             <SwiperSlide key={index}>
               <div
                 onClick={() => setActiveIndex(index)}
-                className={`cursor-pointer bg-white p-4 border-2 border-b-3 border-b-[#cfcfcf] ${
-                  activeIndex === index
+                className={`cursor-pointer bg-white p-4 border-2 border-b-3 border-b-[#cfcfcf] ${activeIndex === index
                     ? "gradient-border"
                     : "border-transparent"
-                } shadow hover:shadow-lg transition`}
+                  } shadow hover:shadow-lg transition`}
               >
                 <img
                   loading="lazy"

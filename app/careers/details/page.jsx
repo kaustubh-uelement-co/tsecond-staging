@@ -2,7 +2,7 @@ import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
 
-const CareerDetails = dynamic(() => import("../../CareersPage/CareerDetails"), { ssr: false });
+const CareerDetails = dynamic(() => import("../../../components/CareersPage/CareerDetails"), { ssr: false });
 
 export const metadata = {
   title: "Career Details | TSecond",

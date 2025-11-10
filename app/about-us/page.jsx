@@ -3,7 +3,7 @@ import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
 
-const AboutUs = dynamic(() => import("../AboutUs/AboutUs"), { ssr: false });
+const AboutUs = dynamic(() => import("../../components/AboutUs/AboutUs"), { ssr: false });
 
 export const metadata = {
   title: "About Us | TSecond",

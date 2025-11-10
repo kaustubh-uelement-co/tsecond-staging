@@ -5,7 +5,7 @@ import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
 import ErrorBoundary from "@components/ErrorBoundary";
 
-const NationalSecurityData = dynamic(() => import("@app/Applications/NationalSecurityData"), {
+const NationalSecurityData = dynamic(() => import("@components/Application/NationalSecurityData"), {
   ssr: false,
   loading: () => <PageLoader />
 });

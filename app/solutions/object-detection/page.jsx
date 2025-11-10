@@ -5,7 +5,7 @@ import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
 import ErrorBoundary from "@components/ErrorBoundary";
 
-const ObjectDetection = dynamic(() => import("@app/Applications/ObjectDetection"), {
+const ObjectDetection = dynamic(() => import("@components/Application/ObjectDetection"), {
   ssr: false,
   loading: () => <PageLoader />
 });

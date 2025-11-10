@@ -151,10 +151,10 @@ const BryBlockV2 = () => {
       },
     },
     {
-      src: "/productsOPT/bryck-ai-cube.webp",
-      datasheet: "/datasheet/BRYCK AI_CUBE2.pdf",
+      src: "/productsOPT/Bryck Ai Cube.webp",
+      datasheet: "/datasheet/Tsecond_BRYCK AI CUBE_Datasheet.pdf",
       modelSrc: "/Bryck-Block.glb",
-      img: "/productsOPT/Bryck Ai Cube.webp",
+      img: "",
       name: "BRYCK AI Cube",
       activelink: "/products/edge-storage?tab=bryck-cube",
       AI: true,
@@ -226,14 +226,14 @@ const BryBlockV2 = () => {
               <div className="absolute md:top-15 md:left-15">
                 {activeTab.AI === true && (
                   <Image
-                    loading="lazy" 
+                    loading="lazy"
                     src="/landingOPT/Ailogo.webp"
                     alt="AI logo"
                     className="md:w-13 w-7 h-auto"
                     width={52}
                     height={28}
-                      style={{ width: 'auto', height: 'auto' }}
-                    />
+                    style={{ width: 'auto', height: 'auto' }}
+                  />
                 )}
               </div>
               <div className="md:w-[40%] relative p-8 flex flex-col justify-center">
@@ -255,9 +255,9 @@ const BryBlockV2 = () => {
                       className={`w-full h-full object-contain transition-opacity duration-300 ${isImageLoaded ? "opacity-100" : "opacity-0"
                         }`}
                       onLoad={() => setIsImageLoaded(true)}
-                        fill={true}
-                        sizes="(min-width: 768px) 384px, 100vw"
-                        style={{ objectFit: 'contain' }}
+                      fill={true}
+                      sizes="(min-width: 768px) 384px, 100vw"
+                      style={{ objectFit: 'contain' }}
                     />
                   </div>
                 </div>
@@ -285,10 +285,12 @@ const BryBlockV2 = () => {
                 <div className="h-full flex flex-col justify-start">
                   <div className=" text-[var(--black-white)]">
                     <h3 className="text-2xl font-bold !text-[20px] md:!text-[28px] title mb-4">
-                      <img 
-                      src={activeTab.img} 
-                      alt={activeTab.name} 
-                      className="h-16 -ml-3" />
+                      {activeTab.img && (
+                        <img
+                          src={activeTab.img}
+                          alt={activeTab.name}
+                          className="h-16 -ml-3" />
+                      )}
                     </h3>
                     <p className="mb-4 leading-relaxed sub-title !text-[18px] md:!text-[24px] !font-mont">{activeTab.content}</p>
                     <div className="grid md:grid-cols-3 grid-cols-1 gap-4 mt-6 mr-6">

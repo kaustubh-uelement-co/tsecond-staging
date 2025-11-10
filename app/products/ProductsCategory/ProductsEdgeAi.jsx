@@ -649,8 +649,8 @@ const ProductsEdgeAi = () => {
 
     "BRYCK AI CUBE": {
       to: "/products/edge-ai?tab=bryck-ai-cube",
-      image: "/productsOPT/bryck-ai-cube.webp",
-      logoimage: "/productsOPT/Bryck Ai Cube.webp",
+      image: "/productsOPT/Bryck Ai Cube.webp",
+      logoimage: "/landingOPT/cube-logos.webp",
       isAi: true,
       isCube:true,
       datasheet: "/datasheet/BRYCK AI_CUBE2.pdf",

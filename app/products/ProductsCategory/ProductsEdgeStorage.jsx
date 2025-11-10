@@ -332,8 +332,8 @@ const ProductsEdgeStorage = () => {
 
     "BRYCK CUBE": {
       to: "/products/edge-storage?tab=bryck-cube",
-      image: "/landingOPT/BRYCK CUBE.webp",
-      logoimage: "/productsOPT/Bryck-Cubelogo.webp",
+      image: "/productsOPT/Bryck-Cubelogo.webp",
+      logoimage: "/landingOPT/cube-logos.webp",
       isCube:true,
       datasheet: "/datasheet/BRYCK CUBE_Datasheet.pdf",
       description:
