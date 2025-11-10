@@ -9,17 +9,17 @@ export const metadata = {
   description:
     "Reach out to TSecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
     alternates: {
-    canonical: "https://tsecond.ai/contact",
+    canonical: "https://tsecondtest.thedigitaldrift.in/contact",
   },
   openGraph: {
     title: "Contact TSecond | Get in Touch with Our Team",
     description:
       "Reach out to TSecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
-    url: "https://tsecond.ai/contact-us",
+    url: "https://tsecondtest.thedigitaldrift.in/contact-us",
     siteName: "TSecond",
     images: [
       {
-        url: "https://tsecond.ai/contact/tsecond-office-1.jpg",
+        url: "https://tsecondtest.thedigitaldrift.in/contact/tsecond-office-1.jpg",
         width: 1200,
         height: 630,
         alt: "TSecond Office",
@@ -33,7 +33,7 @@ export const metadata = {
     title: "Contact TSecond | Get in Touch with Our Team",
     description:
       "Reach out to TSecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
-    images: ["https://tsecond.ai/contact/tsecond-office-1.jpg"],
+    images: ["https://tsecondtest.thedigitaldrift.in/contact/tsecond-office-1.jpg"],
   },
 };
 

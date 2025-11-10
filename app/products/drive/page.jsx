@@ -16,17 +16,17 @@ export const metadata = {
   description:
     "Secure data transport drives. BRYCK Block (U.2) and AI Drive (U.2) for safe, portable data movement in sensitive environments.",
     alternates: {
-    canonical: "https://tsecond.ai/products/drive",
+    canonical: "https://tsecondtest.thedigitaldrift.in/products/drive",
   },
   openGraph: {
     title: "Drive Products | Tsecond",
     description:
       "Portable, secure data transport drives for tactical data movement.",
-    url: "https://tsecond.ai/products/drive",
+    url: "https://tsecondtest.thedigitaldrift.in/products/drive",
     siteName: "TSecond",
     images: [
       {
-        url: "https://tsecond.ai/block-image.png",
+        url: "https://tsecondtest.thedigitaldrift.in/block-image.png",
         width: 1200,
         height: 630,
         alt: "Tsecond Drive Products",
@@ -40,7 +40,7 @@ export const metadata = {
     title: "Drive Products | Tsecond",
     description:
       "Portable, secure data transport drives for tactical data movement.",
-    images: ["https://tsecond.ai/block-image.png"],
+    images: ["https://tsecondtest.thedigitaldrift.in/block-image.png"],
   },
 };
 

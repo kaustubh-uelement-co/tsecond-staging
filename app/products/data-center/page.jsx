@@ -16,17 +16,17 @@ export const metadata = {
   description:
     "Enterprise data center infrastructure. AI Rack servers, BRONTO STOR massive storage, T2-FX and T2-HX compute nodes for demanding workloads.",
     alternates: {
-    canonical: "https://tsecond.ai/products/data-center",
+    canonical: "https://tsecondtest.thedigitaldrift.in/products/data-center",
   },
   openGraph: {
     title: "Data Center Products | Tsecond",
     description:
       "Scalable data center hardware for AI, storage, and high-performance computing.",
-    url: "https://tsecond.ai/products/data-center",
+    url: "https://tsecondtest.thedigitaldrift.in/products/data-center",
     siteName: "TSecond",
     images: [
       {
-        url: "https://tsecond.ai/landing/ai-rack.png",
+        url: "https://tsecondtest.thedigitaldrift.in/landing/ai-rack.png",
         width: 1200,
         height: 630,
         alt: "Tsecond Data Center Products",
@@ -40,7 +40,7 @@ export const metadata = {
     title: "Data Center Products | Tsecond",
     description:
       "Scalable data center hardware for AI, storage, and high-performance computing.",
-    images: ["https://tsecond.ai/landing/ai-rack.png"],
+    images: ["https://tsecondtest.thedigitaldrift.in/landing/ai-rack.png"],
   },
 };
 

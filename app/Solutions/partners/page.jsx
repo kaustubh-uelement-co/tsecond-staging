@@ -10,18 +10,18 @@ export const metadata = {
   description:
     "With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, TSecond delivers accelerated ISR, enabling real-time intelligence and analytics at the edge.",
   alternates: {
-    canonical: "https://tsecond.ai/solutions/partners",
+    canonical: "https://tsecondtest.thedigitaldrift.in/solutions/partners",
   },
   openGraph: {
     title:
       "TSecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
     description:
       "With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, TSecond delivers accelerated ISR, enabling real-time intelligence and analytics at the edge.",
-    url: "https://tsecond.ai/solutions/partners",
+    url: "https://tsecondtest.thedigitaldrift.in/solutions/partners",
     siteName: "TSecond",
     images: [
       {
-        url: "https://tsecond.ai/tsecond-nvidia.jpg",
+        url: "https://tsecondtest.thedigitaldrift.in/tsecond-nvidia.jpg",
         width: 1200,
         height: 630,
         alt: "TSecond and NVIDIA Partnership",
@@ -36,7 +36,7 @@ export const metadata = {
       "TSecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
     description:
       "With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, TSecond delivers accelerated ISR, enabling real-time intelligence and analytics at the edge.",
-    images: ["https://tsecond.ai/tsecond-nvidia.jpg"],
+    images: ["https://tsecondtest.thedigitaldrift.in/tsecond-nvidia.jpg"],
   },
 };
 

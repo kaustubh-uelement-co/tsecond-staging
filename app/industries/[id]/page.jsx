@@ -9,17 +9,17 @@ export const metadata = {
   description:
     "Explore how Tsecond empowers industries with high-performance data and intelligence solutions.",
     alternates: {
-    canonical: "https://tsecond.ai/industries/federal-defence",
+    canonical: "https://tsecondtest.thedigitaldrift.in/industries/federal-defence",
   },
   openGraph: {
     title: "Industries We Serve | Tsecond",
     description:
       "Explore how Tsecond empowers industries with high-performance data and intelligence solutions.",
-    url: "https://tsecond.ai/industries/federal-defence",
+    url: "https://tsecondtest.thedigitaldrift.in/industries/federal-defence",
     siteName: "Tsecond",
     images: [
       {
-        url: "https://tsecond.ai/industries/media-banner2.jpeg",
+        url: "https://tsecondtest.thedigitaldrift.in/industries/media-banner2.jpeg",
         width: 1200,
         height: 630,
         alt: "Tsecond Industries",
@@ -33,7 +33,7 @@ export const metadata = {
     title: "Industries We Serve | Tsecond",
     description:
       "Explore how Tsecond empowers industries with high-performance data and intelligence solutions.",
-    images: ["https://tsecond.ai/industries/media-banner2.jpeg"],
+    images: ["https://tsecondtest.thedigitaldrift.in/industries/media-banner2.jpeg"],
   },
 };
 

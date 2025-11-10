@@ -16,17 +16,17 @@ export const metadata = {
   description:
     "Mission-critical edge storage devices. BRYCK Block (U.2), BRYCK CUBE, BRYCK Mini, and petabyte-scale storage for secure air-gapped environments.",
     alternates: {
-    canonical: "https://tsecond.ai/products/edge-storage",
+    canonical: "https://tsecondtest.thedigitaldrift.in/products/edge-storage",
   },
   openGraph: {
     title: "Edge Storage Products | Tsecond",
     description:
       "Rugged storage devices engineered for tactical and DDIL environments.",
-    url: "https://tsecond.ai/products/edge-storage",
+    url: "https://tsecondtest.thedigitaldrift.in/products/edge-storage",
     siteName: "TSecond",
     images: [
       {
-        url: "https://tsecond.ai/block-image.png",
+        url: "https://tsecondtest.thedigitaldrift.in/block-image.png",
         width: 1200,
         height: 630,
         alt: "Tsecond Edge Storage Products",
@@ -40,7 +40,7 @@ export const metadata = {
     title: "Edge Storage Products | Tsecond",
     description:
       "Rugged storage devices engineered for tactical and DDIL environments.",
-    images: ["https://tsecond.ai/block-image.png"],
+    images: ["https://tsecondtest.thedigitaldrift.in/block-image.png"],
   },
 };
 
