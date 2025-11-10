@@ -335,7 +335,7 @@ const ProductsEdgeStorage = () => {
       image: "/productsOPT/Bryck-Cubelogo.webp",
       logoimage: "/landingOPT/cube-logos.webp",
       isCube:true,
-      datasheet: "/datasheet/BRYCK CUBE_Datasheet.pdf",
+      datasheet: "/datasheet/Tsecond_BRYCK CUBE_Datasheet.pdf",
       description:
         "The Bryck Cube is a high-performance edge AI storage and compute device integrating advanced NVMe SSD storage with AI processing capabilities. It offers ultra-fast data throughput of up to 20 GB/s, supporting up to 512 TB of high-speed NVMe SSD storage. Designed for rugged edge environments, it combines high capacity, low latency, and high-speed AI inferencing within a compact, portable design. The Bryck Cube’s advanced data de-duplication technology can multiply effective storage capacity by up to 8 times while ensuring high performance and reliability.",
       accordionData: [
