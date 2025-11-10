@@ -15,7 +15,7 @@ export const metadata = {
     title: "Contact TSecond | Get in Touch with Our Team",
     description:
       "Reach out to TSecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
-    url: "https://tsecondtest.thedigitaldrift.in/contact-us",
+    url: "https://tsecondtest.thedigitaldrift.in/contact",
     siteName: "TSecond",
     images: [
       {
