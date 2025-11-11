@@ -650,10 +650,10 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
 const CareerDetails = () => {
   const router = useRouter();
   const searchParams = useSearchParams();
-  
+
   const jobId = parseInt(searchParams.get("id"));
   const fromPage = (parseInt(searchParams.get("page")) || 1) - 1;
-  
+
   const [jobData, setJobData] = useState(null);
   const [theme, setTheme] = useState("light");
   const [errors, setErrors] = useState({});
@@ -805,9 +805,28 @@ const CareerDetails = () => {
     }
 
     try {
+      const apiFieldMap = {
+        name: "full_name",
+        phone: "phone",
+        email: "email",
+        workPermit: "has_work_permit",
+        jobRole: "job_role",
+        city: "city",
+        state: "state",
+        country: "country",
+        linkedinProfile: "linkedin_profile",
+        heardAbout: "referral_source_id",
+        message: "message",
+        cv: "cv",
+      };
+
       const submitData = new FormData();
+
       Object.keys(formData).forEach((key) => {
-        if (formData[key]) submitData.append(key, formData[key]);
+        const apiKey = apiFieldMap[key] || key;
+        if (formData[key]) {
+          submitData.append(apiKey, formData[key]);
+        }
       });
 
       const response = await fetch(`${BASE_URL}/api/job-applications`, {
@@ -1046,23 +1065,6 @@ const CareerDetails = () => {
                 ))}
               </ul>
             </div>
-
-            {/* <div className="mt-6">
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
-                How to Apply
-              </h2>
-              <p className="text-[16px] leading-relaxed">
-                Send your updated resume and cover letter to:
-              </p>
-              <div className="flex items-start gap-2 mb-1">
-                <a
-                  href="mailto:careers@tsecond.ai"
-                  className="font-bold text-[17px] text-[#222] hover:underline dark:text-[var(--foreground)]"
-                >
-                  careers@tsecond.ai
-                </a>
-              </div>
-            </div> */}
           </div>
 
           {/* Right Section - Application Form */}
