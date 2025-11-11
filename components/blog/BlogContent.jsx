@@ -165,10 +165,12 @@ export default function BlogContent({ data }) {
                     {/* Content Section */}
                     <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex-1 flex flex-col">
                       <div className="flex items-center gap-[6px] backdrop-blur-md py-[4px] rounded-md w-fit mb-[8px]">
-                        <svg className="w-[16px] h-[16px] text-[#23222380]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                        <span className="text-[#23222380] text-[10px] md:text-[12px] font-medium">
+                        <img
+                          src="/blogOPT/time.svg"
+                          alt="time icon"
+                          className="w-[16px] h-[16px]"
+                        />
+                        <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
                           {article.readTime || '5 min'}
                         </span>
                       </div>
@@ -253,7 +255,7 @@ export default function BlogContent({ data }) {
 
                   {/* IMAGE */}
                   <div className="px-[16px] sm:px-[24px] pb-[16px] flex-grow flex flex-col">
-                    <div className="relative w-full aspect-video overflow-hidden rounded-xl bg-gradient-to-br from-purple-900/20 to-blue-900/20">
+                    <div className="relative h-full aspect-video overflow-hidden rounded-xl bg-gradient-to-br from-purple-900/20 to-blue-900/20">
                       <Image
                         src={data.topBlogs[0].image}
                         alt={data.topBlogs[0].title}
@@ -262,20 +264,11 @@ export default function BlogContent({ data }) {
                           }`}
                         quality={75}
                       />
-                      {/* Time Badge - Bottom Right */}
-                      <div className="absolute bottom-[12px] right-[12px] sm:bottom-[16px] sm:right-[16px] flex items-center gap-[6px] bg-black/70 backdrop-blur-md px-[10px] sm:px-[12px] py-[4px] rounded-md">
-                        <svg className="w-[20px] h-[20px] text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                        <span className="text-white text-[14px] sm:text-[12px] font-medium">
-                          {data.topBlogs[0].readTime || '20 min'}
-                        </span>
-                      </div>
                     </div>
                   </div>
 
                   {/* Author */}
-                  <div className="px-[16px] sm:px-[24px] pb-[16px] pt-[12px] md:pt-[16px] mt-auto">
+                  <div className="flex justify-between px-[16px] sm:px-[24px] pb-[16px] pt-[12px] md:pt-[16px] mt-auto">
                     <div className="flex items-center gap-[12px]">
                       <div className="relative w-[28px] h-[28px] sm:w-[32px] sm:h-[32px] rounded-full bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0 overflow-hidden">
                         {data.topBlogs[0].author?.avatar ? (
@@ -300,6 +293,17 @@ export default function BlogContent({ data }) {
                         </p>
                       </div>
                     </div>
+                    {/* Time Badge - Bottom Right */}
+                      <div className="relative bottom-[12px] md:top-0 sm:bottom-[16px] sm:right-[16px] flex items-center gap-[6px] px-[10px] sm:px-[12px] py-[4px] rounded-md">
+                        <img
+                          src="/blogOPT/time.svg"
+                          alt="time icon"
+                          className="w-[16px] h-[16px]"
+                        />
+                        <span className="text-[#909090] text-[14px] sm:text-[12px] font-medium">
+                          {data.topBlogs[0].readTime || '20 min'}
+                        </span>
+                      </div>
                   </div>
                 </div>
               </Link>
@@ -363,9 +367,11 @@ export default function BlogContent({ data }) {
                         <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]">
                           <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
                           <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
-                            <svg className="w-[16px] h-[16px]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                            </svg>
+                            <img
+                              src="/blogOPT/time.svg"
+                              alt="time icon"
+                              className="w-[16px] h-[16px]"
+                            />
                             <span>{blog.readTime || '20 min'}</span>
                           </div>
                         </div>
@@ -426,9 +432,11 @@ export default function BlogContent({ data }) {
                       <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]">
                         <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
                         <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
-                          <svg className="w-[16px] h-[16px]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                          </svg>
+                          <img
+                            src="/blogOPT/time.svg"
+                            alt="time icon"
+                            className="w-[16px] h-[16px]"
+                          />
                           <span>{blog.readTime || '20 min'}</span>
                         </div>
                       </div>
@@ -539,7 +547,12 @@ export default function BlogContent({ data }) {
                     {/* Content Section */}
                     <div className="p-[16px] md:p-[20px] md:pt-0 flex-1 flex flex-col">
                       <div className="w-[64px] flex items-center gap-[4px] backdrop-blur-md py-[4px] rounded-full">
-                        <span className="text-[#23222380] text-[10px] md:text-[12px] font-medium">
+                        <img
+                          src="/blogOPT/time.svg"
+                          alt="time icon"
+                          className="w-[16px] h-[16px]"
+                        />
+                        <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
                           {article.readTime || '5 min'}
                         </span>
                       </div>
