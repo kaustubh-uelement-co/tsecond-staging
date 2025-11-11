@@ -50,7 +50,7 @@ export const blogData = {
       date: 'Jan 24, 2025',
       author: {
         name: 'Dr. Bhakti Reddy',
-        avatar: '/images/authors/bhakti-reddy.jpg',
+        avatar: '/blogOPT/author.webp',
       },
     },
     {
@@ -65,7 +65,7 @@ export const blogData = {
       date: 'Jan 24, 2025',
       author: {
         name: 'Dr. Bhakti Reddy',
-        avatar: '/images/authors/bhakti-reddy.jpg',
+        avatar: '/blogOPT/author.webp',
       },
     },
     {
@@ -80,7 +80,7 @@ export const blogData = {
       date: 'Jan 24, 2025',
       author: {
         name: 'Dr. Bhakti Reddy',
-        avatar: '/images/authors/bhakti-reddy.jpg',
+        avatar: '/blogOPT/author.webp',
       },
     },
     {
@@ -95,7 +95,22 @@ export const blogData = {
       date: 'Jan 24, 2025',
       author: {
         name: 'Dr. Bhakti Reddy',
-        avatar: '/images/authors/bhakti-reddy.jpg',
+        avatar: '/blogOPT/author.webp',
+      },
+    },
+     {
+      id: 5,
+      title: 'From the Edge to the Cloud: A Strategic Imperative for Data-Centric Organizations',
+      slug: 'edge-to-cloud-strategic-imperative-4',
+      description:
+        'Tsecond delivers faster transfer times, enhanced security, and superior cost efficiency for data-centric organizations.',
+      image: "/blogOPT/blog-image.webp",
+      tags: ['BRYCK MNT', 'BRYCK'],
+      readTime: '20 min',
+      date: 'Jan 24, 2025',
+      author: {
+        name: 'Dr. Bhakti Reddy',
+        avatar: '/blogOPT/author.webp',
       },
     },
   ],
@@ -113,7 +128,7 @@ export const blogData = {
       date: 'Jan 24, 2025',
       author: {
         name: 'Dr. Bhakti Reddy',
-        avatar: '/images/authors/bhakti-reddy.jpg',
+        avatar: '/blogOPT/author.webp',
       },
     },
     {
@@ -128,7 +143,7 @@ export const blogData = {
       date: 'Jan 24, 2025',
       author: {
         name: 'Dr. Bhakti Reddy',
-        avatar: '/images/authors/bhakti-reddy.jpg',
+        avatar: '/blogOPT/author.webp',
       },
     },
     {
@@ -143,7 +158,7 @@ export const blogData = {
       date: 'Jan 24, 2025',
       author: {
         name: 'Dr. Bhakti Reddy',
-        avatar: '/images/authors/bhakti-reddy.jpg',
+        avatar: '/blogOPT/author.webp',
       },
     },
     {
@@ -158,7 +173,7 @@ export const blogData = {
       date: 'Jan 24, 2025',
       author: {
         name: 'Dr. Bhakti Reddy',
-        avatar: '/images/authors/bhakti-reddy.jpg',
+        avatar: '/blogOPT/author.webp',
       },
     },
   ],
@@ -176,7 +191,7 @@ export const blogData = {
       date: 'Jan 24, 2025',
       author: {
         name: 'Dr. Bhakti Reddy',
-        avatar: '/images/authors/bhakti-reddy.jpg',
+        avatar: '/blogOPT/author.webp',
       },
     },
     {
@@ -191,7 +206,7 @@ export const blogData = {
       date: 'Jan 24, 2025',
       author: {
         name: 'Dr. Bhakti Reddy',
-        avatar: '/images/authors/bhakti-reddy.jpg',
+        avatar: '/blogOPT/author.webp',
       },
     },
     {
@@ -206,7 +221,7 @@ export const blogData = {
       date: 'Jan 24, 2025',
       author: {
         name: 'Dr. Bhakti Reddy',
-        avatar: '/images/authors/bhakti-reddy.jpg',
+        avatar: '/blogOPT/author.webp',
       },
     },
     {
@@ -221,7 +236,7 @@ export const blogData = {
       date: 'Jan 24, 2025',
       author: {
         name: 'Dr. Bhakti Reddy',
-        avatar: '/images/authors/bhakti-reddy.jpg',
+        avatar: '/blogOPT/author.webp',
       },
     },
   ],

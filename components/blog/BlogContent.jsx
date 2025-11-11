@@ -3,307 +3,276 @@
 import { useState, useRef, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Navigation } from 'swiper/modules';
+import 'swiper/css';
+import 'swiper/css/navigation';
 import ArrowLeft from '../icons/ArrowLeft';
 import ArrowRight from '../icons/ArrowRight';
 
 export default function BlogContent({ data }) {
-  const [showLeftArrowCategories, setShowLeftArrowCategories] = useState(false);
-  const [showRightArrowCategories, setShowRightArrowCategories] = useState(true);
-  const [showLeftArrowRecommended, setShowLeftArrowRecommended] = useState(false);
-  const [showRightArrowRecommended, setShowRightArrowRecommended] = useState(true);
-  const [hoveredCategory, setHoveredCategory] = useState(null);
   const [hoveredArticle, setHoveredArticle] = useState(null);
 
-  const scrollCategoriesRef = useRef(null);
-  const scrollRecommendedRef = useRef(null);
+  // Articles Section
+  const prevArticlesRef = useRef(null);
+  const nextArticlesRef = useRef(null);
+  const swiperArticlesRef = useRef(null);
 
-  const checkCategoriesArrows = () => {
-    if (scrollCategoriesRef.current) {
-      const { scrollLeft, scrollWidth, clientWidth } = scrollCategoriesRef.current;
-      setShowLeftArrowCategories(scrollLeft > 0);
-      setShowRightArrowCategories(scrollLeft < scrollWidth - clientWidth - 10);
-    }
-  };
+  // Recommended Section
+  const prevRecommendedRef = useRef(null);
+  const nextRecommendedRef = useRef(null);
+  const swiperRecommendedRef = useRef(null);
 
-  const checkRecommendedArrows = () => {
-    if (scrollRecommendedRef.current) {
-      const { scrollLeft, scrollWidth, clientWidth } = scrollRecommendedRef.current;
-      setShowLeftArrowRecommended(scrollLeft > 0);
-      setShowRightArrowRecommended(scrollLeft < scrollWidth - clientWidth - 10);
-    }
-  };
-
+  // Update navigation when refs are ready
   useEffect(() => {
-    checkCategoriesArrows();
-    checkRecommendedArrows();
-    const handleResize = () => {
-      checkCategoriesArrows();
-      checkRecommendedArrows();
-    };
-    window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
+    if (swiperArticlesRef.current) {
+      const swiper = swiperArticlesRef.current.swiper;
+      if (swiper) {
+        swiper.params.navigation.prevEl = prevArticlesRef.current;
+        swiper.params.navigation.nextEl = nextArticlesRef.current;
+        swiper.navigation.init();
+        swiper.navigation.update();
+      }
+    }
   }, []);
 
-  const scrollContainer = (ref, direction) => {
-    if (ref.current) {
-      const scrollAmount = 300;
-      ref.current.scrollBy({
-        left: direction === 'left' ? -scrollAmount : scrollAmount,
-        behavior: 'smooth',
-      });
-      setTimeout(() => {
-        if (ref === scrollCategoriesRef) checkCategoriesArrows();
-        if (ref === scrollRecommendedRef) checkRecommendedArrows();
-      }, 300);
+  useEffect(() => {
+    if (swiperRecommendedRef.current) {
+      const swiper = swiperRecommendedRef.current.swiper;
+      if (swiper) {
+        swiper.params.navigation.prevEl = prevRecommendedRef.current;
+        swiper.params.navigation.nextEl = nextRecommendedRef.current;
+        swiper.navigation.init();
+        swiper.navigation.update();
+      }
     }
-  };
+  }, []);
 
   return (
     <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
-      
-      <section className="container-padding section-gap mt-0">
-        <div className="mb-6 md:mb-8">
-          <h3 className="title text-[var(--foreground)] text-2xl md:text-3xl font-mont-bold">
-            Top Categories
-          </h3>
+
+      {/* Hero Section */}
+      <div
+        className="relative bg-cover bg-center h-[350px] flex items-center justify-center text-white"
+        style={{
+          backgroundImage: "url('/careers/head-career.svg')",
+        }}
+      >
+        <div className="absolute inset-0 bg-black/80"></div>
+        <div className="relative text-center px-6">
+          <h1 className="text-[26px] md:text-[38px] font-poppins-bold font-bold">
+            Your Next Career
+          </h1>
+          <h2 className="text-[26px] md:text-[38px] font-poppins-bold mb-2 font-bold">
+            Where AI Meets Real-World Impact
+          </h2>
+          <p className="md:w-[70%] w-full mx-auto text-gray-200 text-sm md:text-[20px] font-poppins-bold">
+            At Tsecond, you'll work at the intersection of cutting-edge
+            technology & global mission-critical challenges.
+          </p>
         </div>
+      </div>
 
-        <div className="relative group">
-          {/* Left Arrow */}
-          {showLeftArrowCategories && (
+      {/* ===== ARTICLES SECTION ===== */}
+      <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[#1a1a1a]">
+        <div className="flex items-center justify-between mb-6 md:mb-8">
+          <h2 className="title">Articles</h2>
+
+          {/* Desktop Arrows */}
+          <div className="hidden md:flex items-center gap-4">
             <button
-              onClick={() => scrollContainer(scrollCategoriesRef, 'left')}
-              className="absolute left-0 top-1/2 -translate-y-1/2 z-20 bg-white dark:bg-gray-800 rounded-full p-2 md:p-3 shadow-lg hover:scale-110 transition-all opacity-0 group-hover:opacity-100"
-              aria-label="Scroll left"
+              ref={prevArticlesRef}
+              className="p-2 md:p-3 rounded-full w-10 h-10 md:w-12 md:h-12 flex items-center justify-center bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-all hover:scale-101"
+              aria-label="Previous"
             >
-              <ArrowLeft className="w-5 h-5 md:w-6 md:h-6" />
+              <ArrowLeft className="w-5 h-5 text-gray-800 dark:text-white" />
             </button>
-          )}
-
-          {/* Categories Container */}
-          <div
-            ref={scrollCategoriesRef}
-            onScroll={checkCategoriesArrows}
-            className="flex gap-4 md:gap-6 overflow-x-auto scrollbar-hide scroll-smooth pb-2 "
-          >
-            {data.categories.map((category) => (
-              <Link
-                key={category.id}
-                href={`/blog/category/${category.slug}`}
-                className="flex-shrink-0"
-                onMouseEnter={() => setHoveredCategory(category.id)}
-                onMouseLeave={() => setHoveredCategory(null)}
-              >
-                <div
-                  className={` flex rounded-lg p-2 md:p-3 min-w-[250px] md:min-w-[350px] border transition-all duration-300 ${
-                    hoveredCategory === category.id
-                      ? 'border-purple-500/50 shadow-lg bg-[var(--card)] scale-105 '
-                      : 'border-[var(--ebeb-gray)] bg-[#EEEEEE] dark:bg-[#1e1e1e] shadow-md'
-                  }`}
-                >
-                  <div className="relative w-13 h-13 md:w-16 md:h-16 mr-4 ">
-                    <Image
-                      src={category.icon}
-                      alt={category.name}
-                      fill
-                      className="object-contain rounded-lg"
-                    />
-                  </div>
-                  <div>
-                    <h4 className="font-mont-bold text-[var(--foreground)] text-sm md:text-base mb-1 md:mb-2">
-                    {category.name}
-                  </h4>
-                  <p className="text-[var(--muted)] text-xs md:text-sm">
-                    {category.count} Articles
-                  </p>
-                  </div>
-                </div>
-              </Link>
-            ))}
+            <button
+              ref={nextArticlesRef}
+              className="p-2 md:p-3 rounded-full w-10 h-10 md:w-12 md:h-12 flex items-center justify-center bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-all hover:scale-101"
+              aria-label="Next"
+            >
+              <ArrowRight className="w-5 h-5 text-gray-800 dark:text-white" />
+            </button>
           </div>
-
-          {/* Right Arrow */}
-          {showRightArrowCategories && (
-            <button
-              onClick={() => scrollContainer(scrollCategoriesRef, 'right')}
-              className="absolute right-0 top-1/2 -translate-y-1/2 z-20 bg-white dark:bg-gray-800 rounded-full p-2 md:p-3 shadow-lg hover:scale-110 transition-all opacity-0 group-hover:opacity-100"
-              aria-label="Scroll right"
-            >
-              <ArrowRight className="w-5 h-5 md:w-6 md:h-6" />
-            </button>
-          )}
-        </div>
-      </section>
-
-      
-      <section className="container-padding section-gap bg-[#EEEEEE]">
-        <div className="mb-8 md:mb-12">
-          <h2 className="title text-[var(--foreground)] text-2xl md:text-3xl font-mont-bold">Articles</h2>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6 lg:gap-6">
-          {data.articles.map((article) => (
-            <Link
-              key={article.id}
-              href={`/blog/${article.slug}`}
-              className="flex-shrink-0"
-              onMouseEnter={() => setHoveredArticle(article.id)}
-              onMouseLeave={() => setHoveredArticle(null)}
-            >
-              <div
-                className={`rounded-lg overflow-hidden h-full flex flex-col border transition-all duration-300 ${
-                  hoveredArticle === article.id
-                    ? 'shadow-2xl scale-105 border-purple-500/50 bg-[var(--card)]'
-                    : 'shadow-md border-[var(--ebeb-gray)] bg-white dark:bg-[#1e1e1e]'
-                }`}
-              >
-                {/* Image Section */}
-                <div className="relative w-full aspect-video bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden">
-                  {article.image ? (
-                    <Image
-                      src={article.image}
-                      alt={article.title}
-                      fill
-                      className={`object-cover transition-transform duration-500 ${
-                        hoveredArticle === article.id ? 'scale-110' : 'scale-100'
+        {/* Fixed width container with overflow */}
+        <div className="w-full overflow-x-auto scrollbar-hide">
+          <Swiper
+            ref={swiperArticlesRef}
+            modules={[Navigation]}
+            spaceBetween={16}
+            slidesPerView={1}
+            speed={600}
+            breakpoints={{
+              640: { slidesPerView: 2, spaceBetween: 12 },
+              1024: { slidesPerView: 3, spaceBetween: 16 },
+              1280: { slidesPerView: 4, spaceBetween: 16 },
+            }}
+            navigation={{
+              prevEl: prevArticlesRef.current,
+              nextEl: nextArticlesRef.current,
+              disabledClass: "opacity-30 cursor-not-allowed",
+            }}
+            className="!overflow-visible"
+          >
+            {data.articles.map((article) => (
+              <SwiperSlide key={article.id}>
+                <Link
+                  href={`/blog/${article.slug}`}
+                  onMouseEnter={() => setHoveredArticle(article.id)}
+                  onMouseLeave={() => setHoveredArticle(null)}
+                >
+                  <div
+                    className={`rounded-lg overflow-hidden h-full flex flex-col border transition-all duration-300 ${hoveredArticle === article.id
+                        ? 'shadow-2xl scale-101 border-purple-500/50 bg-[var(--card)]'
+                        : 'shadow-md border-[var(--ebeb-gray)] bg-white dark:bg-[#1e1e1e]'
                       }`}
-                    />
-                  ) : (
-                    <div className="w-full h-full flex items-center justify-center">
-                      <div className="text-center">
-                        <div className="text-4xl md:text-5xl mb-2 opacity-50">📄</div>
-                        <p className="text-xs text-[var(--muted)]">TSecond</p>
+                  >
+                    {/* Image Section */}
+                    <div className="p-3 sm:p-3.5 md:p-4">
+                      <div className="relative w-full aspect-video bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-lg">
+                        {article.image ? (
+                          <Image
+                            src={article.image}
+                            alt={article.title}
+                            fill
+                            className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === article.id ? 'scale-101' : 'scale-100'
+                              }`}
+                            quality={75}
+                          />
+                        ) : (
+                          <div className="w-full h-full flex items-center justify-center">
+                            <div className="text-4xl md:text-5xl opacity-50">📄</div>
+                          </div>
+                        )}
                       </div>
                     </div>
-                  )}
 
-                  {/* Tags Overlay */}
-                  <div className="absolute top-3 left-3 flex gap-2 flex-wrap">
-                    {article.tags?.slice(0, 2).map((tag, idx) => (
-                      <span
-                        key={idx}
-                        className="px-2 md:px-3 py-1 bg-black/60 backdrop-blur-md text-white text-[10px] md:text-xs font-medium rounded-full"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
+                    {/* Content Section */}
+                    <div className="px-3 sm:px-3.5 md:px-4 pb-3 sm:pb-3.5 md:pb-4 flex-1 flex flex-col">
 
-                  {/* Read Time Badge */}
-                  <div className="absolute bottom-3 left-3 flex items-center gap-1 bg-black/60 backdrop-blur-md px-2 md:px-3 py-1 rounded-full">
-                    <svg
-                      className="w-3 h-3 md:w-4 md:h-4 text-white"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
-                      />
-                    </svg>
-                    <span className="text-white text-[10px] md:text-xs font-medium">
-                      {article.readTime || '5 min'}
-                    </span>
-                  </div>
-                </div>
+                      <div className="flex items-center gap-1.5 backdrop-blur-md px-2 md:px-3 py-1 rounded-md w-fit mb-2">
+                        <svg className="w-4 h-4 text-[#23222380]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <span className="text-[#23222380] text-[10px] md:text-xs font-medium">
+                          {article.readTime || '5 min'}
+                        </span>
+                      </div>
 
-                {/* Content Section */}
-                <div className="p-4 md:p-5 flex-1 flex flex-col">
-                  <h3 className="font-poppins-bold text-[var(--foreground)] text-sm md:text-base lg:text-lg mb-2 md:mb-3 line-clamp-2 transition-colors duration-300">
-                    {article.title}
-                  </h3>
+                      <h3 className="font-mont-bold text-[var(--foreground)] text-sm md:text-base mb-2 line-clamp-2">
+                        {article.title}
+                      </h3>
 
-                  <p className="desc text-[var(--muted)] line-clamp-3 mb-4 flex-1 text-xs md:text-sm">
-                    {article.description}
-                  </p>
+                      <p className="desc text-black dark:text-white line-clamp-3 mb-4 flex-1">
+                        {article.description}
+                      </p>
 
-                  {/* Author Info */}
-                  <div className="flex items-center gap-2 md:gap-3 mt-auto pt-3 md:pt-4 border-t border-[var(--ebeb-gray)]">
-                    <div className="relative w-7 h-7 md:w-8 md:h-8 rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
-                      {article.author?.avatar ? (
-                        <Image
-                          src={article.author.avatar}
-                          alt={article.author.name}
-                          fill
-                          className="object-cover"
-                        />
-                      ) : (
-                        <div className="w-full h-full flex items-center justify-center text-white text-xs md:text-sm font-bold">
-                          {article.author?.name?.charAt(0) || 'T'}
+                      {/* Author Info */}
+                      <div className="flex items-center gap-2 md:gap-3 mt-auto pt-3 md:pt-4 border-t border-[var(--ebeb-gray)]">
+                        <div className="relative w-7 h-7 md:w-8 md:h-8 rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
+                          {article.author?.avatar ? (
+                            <Image
+                              src={article.author.avatar}
+                              alt={article.author.name}
+                              fill
+                              className="object-cover"
+                            />
+                          ) : (
+                            <div className="w-full h-full flex items-center justify-center text-white text-xs font-bold">
+                              {article.author?.name?.charAt(0) || 'T'}
+                            </div>
+                          )}
                         </div>
-                      )}
-                    </div>
-                    <div className="flex-1 min-w-0">
-                      <p className="text-[var(--foreground)] font-medium text-xs md:text-sm truncate">
-                        {article.author?.name || 'Dr. Bhakti Reddy'}
-                      </p>
-                      <p className="text-[var(--muted)] text-[10px] md:text-xs">
-                        {article.date || 'Jan 24, 2025'}
-                      </p>
+                        <div className="flex-1 min-w-0">
+                          <p className="text-[var(--foreground)] font-medium text-xs md:text-sm truncate">
+                            {article.author?.name || 'Dr. Bhakti Reddy'}
+                          </p>
+                          <p className="desc text-[var(--muted)] text-xs md:text-sm">
+                            {article.date || 'Jan 24, 2025'}
+                          </p>
+                        </div>
+                      </div>
                     </div>
                   </div>
-                </div>
-              </div>
-            </Link>
-          ))}
+                </Link>
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
+
+        {/* Mobile Arrows */}
+        <div className="md:hidden flex items-center justify-between mt-4 gap-4">
+          <button
+            ref={prevArticlesRef}
+            className="p-2 rounded-full w-10 h-10 flex items-center justify-center bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-all hover:scale-101"
+            aria-label="Previous"
+          >
+            <ArrowLeft className="w-5 h-5 text-gray-800 dark:text-white" />
+          </button>
+          <button
+            ref={nextArticlesRef}
+            className="p-2 rounded-full w-10 h-10 flex items-center justify-center bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-all hover:scale-101"
+            aria-label="Next"
+          >
+            <ArrowRight className="w-5 h-5 text-gray-800 dark:text-white" />
+          </button>
         </div>
       </section>
 
       {/* ===== DIVE INTO TOP BLOGS SECTION ===== */}
-      <section className="container-padding section-gap">
+      <section className="container-padding section-block-padding">
+        {/* Header */}
         <div className="mb-8 md:mb-12 text-center">
-          <h2 className="title text-[var(--foreground)] mb-3 md:mb-4">
-            Dive into Our Top Blogs
-          </h2>
-          <p className="desc text-[var(--muted)] mx-auto">
+          <h2 className="title mb-3 md:mb-4">Dive into Our Top Blogs</h2>
+          <p className="desc text-[var(--muted)]">
             Your go-to resource for architecture, implementation and strategy in cloud-native
             network functions and mission-critical systems.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-6">
-          {/* Featured Large Blog */}
-          {data.topBlogs && data.topBlogs[0] && (
+        {/* Main Grid */}
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8">
+          {/* Featured Large Blog - Left (2 columns) */}
+          {data.topBlogs && data.topBlogs && (
             <div className="lg:col-span-2">
               <Link
-                href={`/blog/${data.topBlogs[0].slug}`}
+                href={`/blog/${data.topBlogs.slug}`}
                 className="block"
                 onMouseEnter={() => setHoveredArticle('featured')}
                 onMouseLeave={() => setHoveredArticle(null)}
               >
                 <div
-                  className={`rounded-lg overflow-hidden h-full flex flex-col border transition-all duration-300 ${
-                    hoveredArticle === 'featured'
-                      ? 'shadow-2xl border-purple-500/50 bg-[var(--card)]'
-                      : 'shadow-md border-[var(--ebeb-gray)] bg-white dark:bg-[#1e1e1e]'
-                  }`}
+                  className={`rounded-lg overflow-hidden h-full flex flex-col border transition-all duration-300 ${hoveredArticle === 'featured'
+                    ? 'shadow-2xl border-purple-500/50 bg-[var(--card)]'
+                    : 'shadow-md border-[var(--ebeb-gray)] bg-white dark:bg-[#1e1e1e]'
+                    }`}
                 >
-                  {/* Image */}
-                  <div className="relative w-full aspect-video md:aspect-[16/10] bg-gradient-to-br from-purple-900/20 to-blue-900/20">
-                    {data.topBlogs[0].image ? (
+                  {/* Image - Optimized */}
+                  <div className="relative w-full aspect-video bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden">
+                    {data.topBlogs.image ? (
                       <Image
-                        src={data.topBlogs[0].image}
-                        alt={data.topBlogs[0].title}
+                        src={data.topBlogs.image}
+                        alt={data.topBlogs.title}
                         fill
-                        className={`object-cover transition-transform duration-500 ${
-                          hoveredArticle === 'featured' ? 'scale-110' : 'scale-100'
-                        }`}
+                        className={`object-cover transition-transform duration-500 ${hoveredArticle === 'featured' ? 'scale-101' : 'scale-100'
+                          }`}
+                        quality={75}
                       />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center">
-                        <div className="text-6xl md:text-7xl opacity-50">🚀</div>
+                        <div className="text-5xl md:text-6xl opacity-50">🚀</div>
                       </div>
                     )}
 
-                    {/* Tags */}
-                    <div className="absolute top-4 left-4 flex gap-2">
-                      {data.topBlogs[0].tags?.map((tag, idx) => (
+                    {/* Tags - Responsive positioning */}
+                    <div className="absolute top-3 left-3 sm:top-4 sm:left-4 flex gap-2 flex-wrap">
+                      {data.topBlogs.tags?.map((tag, idx) => (
                         <span
                           key={idx}
-                          className="px-3 py-1 bg-black/70 backdrop-blur-md text-white text-xs md:text-sm font-medium rounded-full"
+                          className="px-2.5 py-1 sm:px-3 sm:py-1.5 bg-black/70 backdrop-blur-md text-white text-[9px] sm:text-xs font-medium rounded-full"
                         >
                           {tag}
                         </span>
@@ -311,59 +280,49 @@ export default function BlogContent({ data }) {
                     </div>
                   </div>
 
-                  {/* Content */}
-                  <div className="p-5 md:p-6 lg:p-8 flex-1 flex flex-col">
-                    <h3 className="font-poppins-bold text-[var(--foreground)] text-lg md:text-xl lg:text-2xl mb-3 md:mb-4 line-clamp-2">
-                      {data.topBlogs[0].title}
+                  {/* Content - Optimized padding */}
+                  <div className="p-4 sm:p-5 md:p-6 flex-1 flex flex-col">
+                    {/* Title */}
+                    <h3 className="font-poppins-bold text-[var(--foreground)] text-base sm:text-lg md:text-xl mb-2 md:mb-3 line-clamp-2">
+                      {data.topBlogs.title}
                     </h3>
 
-                    <p className="desc text-[var(--muted)] line-clamp-3 mb-4 md:mb-6 flex-1">
-                      {data.topBlogs[0].description}
+                    {/* Description */}
+                    <p className="desc text-[var(--muted)] line-clamp-3 mb-3 md:mb-4 flex-1 text-xs sm:text-sm">
+                      {data.topBlogs.description}
                     </p>
 
-                    {/* Author & Date */}
-                    <div className="flex items-center justify-between pt-4 border-t border-[var(--ebeb-gray)]">
-                      <div className="flex items-center gap-3">
-                        <div className="relative w-9 h-9 md:w-10 md:h-10 rounded-full bg-gradient-to-br from-purple-600 to-blue-600 flex items-center justify-center text-white font-bold">
-                          {data.topBlogs[0].author?.avatar ? (
+                    {/* Author & Meta - Optimized spacing */}
+                    <div className="flex items-center justify-between pt-3 md:pt-4 border-t border-[var(--ebeb-gray)]">
+                      <div className="flex items-center gap-2 sm:gap-3 flex-1 min-w-0">
+                        <div className="relative w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0 overflow-hidden">
+                          {data.topBlogs.author?.avatar ? (
                             <Image
-                              src={data.topBlogs[0].author.avatar}
-                              alt={data.topBlogs[0].author.name}
+                              src={data.topBlogs.author.avatar}
+                              alt={data.topBlogs.author.name}
                               fill
-                              className="object-cover rounded-full"
+                              className="object-cover"
                             />
                           ) : (
-                            data.topBlogs[0].author?.name?.charAt(0) || 'T'
+                            <div className="w-full h-full flex items-center justify-center text-white text-xs font-bold">
+                              {data.topBlogs.author?.name?.charAt(0) || 'T'}
+                            </div>
                           )}
                         </div>
-                        <div>
-                          <p className="text-[var(--foreground)] font-medium text-sm md:text-base">
-                            {data.topBlogs[0].author?.name || 'Dr. Bhakti Reddy'}
+                        <div className="flex-1 min-w-0">
+                          <p className="text-[var(--foreground)] font-medium text-xs sm:text-sm truncate">
+                            {data.topBlogs.author?.name || 'Dr. Bhakti Reddy'}
                           </p>
-                          <p className="text-[var(--muted)] text-xs md:text-sm">
-                            {data.topBlogs[0].date || 'Jan 24, 2025'}
+                          <p className="desc text-[var(--muted)] text-[9px] sm:text-xs">
+                            {data.topBlogs.date || 'Jan 24, 2025'}
                           </p>
                         </div>
                       </div>
 
-                      <div className="flex items-center gap-1 text-[var(--muted)]">
-                        <svg
-                          className="w-4 h-4 md:w-5 md:h-5"
-                          fill="none"
-                          stroke="currentColor"
-                          viewBox="0 0 24 24"
-                        >
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth={2}
-                            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
-                          />
-                        </svg>
-                        <span className="text-xs md:text-sm">
-                          {data.topBlogs[0].readTime || '20 min'}
-                        </span>
-                      </div>
+                      {/* Read Time */}
+                      <span className="text-xs sm:text-sm text-[var(--muted)] ml-2 flex-shrink-0">
+                        {data.topBlogs.readTime || '20 min'}
+                      </span>
                     </div>
                   </div>
                 </div>
@@ -371,70 +330,68 @@ export default function BlogContent({ data }) {
             </div>
           )}
 
-          {/* Side Blogs */}
-          <div className="flex flex-col gap-4 md:gap-6">
+          {/* Side Blogs - Right (1 column) */}
+          <div className="flex flex-col gap-4 md:gap-5 lg:gap-4">
             {data.topBlogs?.slice(1, 4).map((blog) => (
               <Link
                 key={blog.id}
                 href={`/blog/${blog.slug}`}
-                className="block"
+                className="block flex-1"
                 onMouseEnter={() => setHoveredArticle(`side-${blog.id}`)}
                 onMouseLeave={() => setHoveredArticle(null)}
               >
                 <div
-                  className={`rounded-lg overflow-hidden flex h-full border transition-all duration-300 ${
-                    hoveredArticle === `side-${blog.id}`
-                      ? 'shadow-xl scale-105 border-purple-500/50 bg-[var(--card)]'
-                      : 'shadow-md border-[var(--ebeb-gray)] bg-white dark:bg-[#1e1e1e]'
-                  }`}
+                  className={`rounded-lg overflow-hidden h-full flex border transition-all duration-300 ${hoveredArticle === `side-${blog.id}`
+                    ? 'shadow-xl border-purple-500/50 bg-[var(--card)]'
+                    : 'shadow-md border-[var(--ebeb-gray)] bg-white dark:bg-[#1e1e1e]'
+                    }`}
                 >
-                  {/* Image */}
-                  <div className="relative w-32 sm:w-40 md:w-48 flex-shrink-0 bg-gradient-to-br from-purple-900/20 to-blue-900/20">
+                  {/* Image - Optimized size */}
+                  <div className="relative w-24 sm:w-28 md:w-32 flex-shrink-0 bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-l-lg">
                     {blog.image ? (
                       <Image
                         src={blog.image}
                         alt={blog.title}
                         fill
-                        className={`object-cover transition-transform duration-500 ${
-                          hoveredArticle === `side-${blog.id}` ? 'scale-110' : 'scale-100'
-                        }`}
+                        className={`object-cover transition-transform duration-500 ${hoveredArticle === `side-${blog.id}` ? 'scale-101' : 'scale-100'
+                          }`}
+                        quality={75}
                       />
                     ) : (
-                      <div className="w-full h-full flex items-center justify-center text-3xl opacity-50">
+                      <div className="w-full h-full flex items-center justify-center text-2xl opacity-50">
                         📝
                       </div>
                     )}
+
+                    {/* Tags - Positioned on image */}
+                    <div className="absolute top-1.5 left-1.5 flex gap-1">
+                      {blog.tags?.slice(0, 1).map((tag, idx) => (
+                        <span
+                          key={idx}
+                          className="px-1.5 py-0.5 bg-black/70 backdrop-blur-md text-white text-[7px] sm:text-[8px] font-medium rounded-full"
+                        >
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
                   </div>
 
-                  {/* Content */}
-                  <div className="p-4 md:p-5 flex-1 flex flex-col">
-                    <h4 className="font-poppins-bold text-[var(--foreground)] text-sm md:text-base mb-2 line-clamp-2">
+                  {/* Content - Optimized padding */}
+                  <div className="p-2.5 sm:p-3 md:p-4 flex-1 flex flex-col min-w-0">
+                    {/* Title */}
+                    <h4 className="font-poppins-bold text-[var(--foreground)] text-xs sm:text-sm mb-1 sm:mb-1.5 line-clamp-2">
                       {blog.title}
                     </h4>
 
-                    <p className="desc text-[var(--muted)] text-xs md:text-sm line-clamp-2 mb-3 flex-1">
+                    {/* Description */}
+                    <p className="desc text-[var(--muted)] line-clamp-1 sm:line-clamp-2 mb-2 flex-1 text-[9px] sm:text-xs">
                       {blog.description}
                     </p>
 
-                    {/* Meta Info */}
-                    <div className="flex items-center justify-between text-xs text-[var(--muted)] mt-auto">
-                      <span className="truncate">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
-                      <span className="flex items-center gap-1 ml-2">
-                        <svg
-                          className="w-3 h-3"
-                          fill="none"
-                          stroke="currentColor"
-                          viewBox="0 0 24 24"
-                        >
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth={2}
-                            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
-                          />
-                        </svg>
-                        {blog.readTime || '20 min'}
-                      </span>
+                    {/* Meta Info - Optimized */}
+                    <div className="flex items-center justify-between text-[8px] sm:text-[9px] text-[var(--muted)] mt-auto pt-1.5 border-t border-[var(--ebeb-gray)] gap-1">
+                      <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
+                      <span className="flex-shrink-0">{blog.readTime || '20 min'}</span>
                     </div>
                   </div>
                 </div>
@@ -445,168 +402,149 @@ export default function BlogContent({ data }) {
       </section>
 
       {/* ===== RECOMMENDED SECTION ===== */}
-      <section className="container-padding section-gap pb-20">
-        <div className="flex items-center justify-between mb-8 md:mb-12">
-          <h2 className="sub-title text-[var(--foreground)]">Recommended for you</h2>
+      <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[#1a1a1a]">
+        <div className="flex items-center justify-between mb-6 md:mb-8">
+          <h2 className="title">Recommended for you</h2>
 
-          {/* Desktop Arrow Buttons */}
-          <div className="hidden md:flex items-center gap-2">
+          {/* Desktop Arrows */}
+          <div className="hidden md:flex items-center gap-4">
             <button
-              onClick={() => scrollContainer(scrollRecommendedRef, 'left')}
-              disabled={!showLeftArrowRecommended}
-              className="p-2 rounded-full bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-all disabled:opacity-30 disabled:cursor-not-allowed hover:scale-110"
+              ref={prevRecommendedRef}
+              className="p-2 md:p-3 rounded-full w-10 h-10 md:w-12 md:h-12 flex items-center justify-center bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-all hover:scale-101"
               aria-label="Previous"
             >
-              <ArrowLeft className="w-5 h-5" />
+              <ArrowLeft className="w-5 h-5 text-gray-800 dark:text-white" />
             </button>
             <button
-              onClick={() => scrollContainer(scrollRecommendedRef, 'right')}
-              disabled={!showRightArrowRecommended}
-              className="p-2 rounded-full bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-all disabled:opacity-30 disabled:cursor-not-allowed hover:scale-110"
+              ref={nextRecommendedRef}
+              className="p-2 md:p-3 rounded-full w-10 h-10 md:w-12 md:h-12 flex items-center justify-center bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-all hover:scale-101"
               aria-label="Next"
             >
-              <ArrowRight className="w-5 h-5" />
+              <ArrowRight className="w-5 h-5 text-gray-800 dark:text-white" />
             </button>
           </div>
         </div>
 
-        {/* Scrollable Container */}
-        <div className="relative group">
-          {/* Mobile Left Arrow */}
-          {showLeftArrowRecommended && (
-            <button
-              onClick={() => scrollContainer(scrollRecommendedRef, 'left')}
-              className="md:hidden absolute left-0 top-1/2 -translate-y-1/2 z-20 bg-white dark:bg-gray-800 rounded-full p-2 shadow-lg opacity-0 group-hover:opacity-100 transition-opacity hover:scale-110"
-              aria-label="Scroll left"
-            >
-              <ArrowLeft className="w-5 h-5" />
-            </button>
-          )}
-
-          <div
-            ref={scrollRecommendedRef}
-            onScroll={checkRecommendedArrows}
-            className="flex gap-4 md:gap-6 overflow-x-auto scrollbar-hide scroll-smooth pb-2"
+        {/* Fixed width container with overflow */}
+        <div className="w-full overflow-x-auto scrollbar-hide py-2 md:py-4 md:px-2">
+          <Swiper
+            ref={swiperRecommendedRef}
+            modules={[Navigation]}
+            spaceBetween={16}
+            slidesPerView={1}
+            speed={600}
+            breakpoints={{
+              640: { slidesPerView: 1.5, spaceBetween: 16 },
+              1024: { slidesPerView: 3, spaceBetween: 24 },
+              1280: { slidesPerView: 4, spaceBetween: 24 },
+            }}
+            navigation={{
+              prevEl: prevRecommendedRef.current,
+              nextEl: nextRecommendedRef.current,
+              disabledClass: "opacity-30 cursor-not-allowed",
+            }}
+            className="!overflow-visible"
           >
             {data.recommendations.map((article) => (
-              <Link
-                key={article.id}
-                href={`/blog/${article.slug}`}
-                className="flex-shrink-0 w-[280px] sm:w-[320px] md:w-[340px] lg:w-[360px]"
-                onMouseEnter={() => setHoveredArticle(`rec-${article.id}`)}
-                onMouseLeave={() => setHoveredArticle(null)}
-              >
-                <div
-                  className={`rounded-lg overflow-hidden h-full flex flex-col border transition-all duration-300 ${
-                    hoveredArticle === `rec-${article.id}`
-                      ? 'shadow-2xl scale-105 border-purple-500/50 bg-[var(--card)]'
-                      : 'shadow-md border-[var(--ebeb-gray)] bg-white dark:bg-[#1e1e1e]'
-                  }`}
+              <SwiperSlide key={article.id}>
+                <Link
+                  href={`/blog/${article.slug}`}
+                  onMouseEnter={() => setHoveredArticle(`rec-${article.id}`)}
+                  onMouseLeave={() => setHoveredArticle(null)}
                 >
-                  {/* Image Section */}
-                  <div className="relative w-full aspect-video bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden">
-                    {article.image ? (
-                      <Image
-                        src={article.image}
-                        alt={article.title}
-                        fill
-                        className={`object-cover transition-transform duration-500 ${
-                          hoveredArticle === `rec-${article.id}` ? 'scale-110' : 'scale-100'
-                        }`}
-                      />
-                    ) : (
-                      <div className="w-full h-full flex items-center justify-center">
-                        <div className="text-center">
-                          <div className="text-4xl md:text-5xl mb-2 opacity-50">📄</div>
-                          <p className="text-xs text-[var(--muted)]">TSecond</p>
-                        </div>
-                      </div>
-                    )}
-
-                    {/* Tags Overlay */}
-                    <div className="absolute top-3 left-3 flex gap-2 flex-wrap">
-                      {article.tags?.slice(0, 2).map((tag, idx) => (
-                        <span
-                          key={idx}
-                          className="px-2 md:px-3 py-1 bg-black/60 backdrop-blur-md text-white text-[10px] md:text-xs font-medium rounded-full"
-                        >
-                          {tag}
-                        </span>
-                      ))}
-                    </div>
-
-                    {/* Read Time Badge */}
-                    <div className="absolute bottom-3 left-3 flex items-center gap-1 bg-black/60 backdrop-blur-md px-2 md:px-3 py-1 rounded-full">
-                      <svg
-                        className="w-3 h-3 md:w-4 md:h-4 text-white"
-                        fill="none"
-                        stroke="currentColor"
-                        viewBox="0 0 24 24"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          strokeWidth={2}
-                          d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
-                        />
-                      </svg>
-                      <span className="text-white text-[10px] md:text-xs font-medium">
-                        {article.readTime || '5 min'}
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Content Section */}
-                  <div className="p-4 md:p-5 flex-1 flex flex-col">
-                    <h3 className="font-poppins-bold text-[var(--foreground)] text-sm md:text-base lg:text-lg mb-2 md:mb-3 line-clamp-2">
-                      {article.title}
-                    </h3>
-
-                    <p className="desc text-[var(--muted)] line-clamp-3 mb-4 flex-1 text-xs md:text-sm">
-                      {article.description}
-                    </p>
-
-                    {/* Author Info */}
-                    <div className="flex items-center gap-2 md:gap-3 mt-auto pt-3 md:pt-4 border-t border-[var(--ebeb-gray)]">
-                      <div className="relative w-7 h-7 md:w-8 md:h-8 rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
-                        {article.author?.avatar ? (
+                  <div
+                    className={`rounded-lg overflow-hidden h-full flex flex-col border transition-all duration-300 ${hoveredArticle === `rec-${article.id}`
+                      ? 'shadow-2xl scale-101 border-purple-500/50 bg-[var(--card)]'
+                      : 'shadow-md border-[var(--ebeb-gray)] bg-white dark:bg-[#1e1e1e]'
+                      }`}
+                  >
+                    {/* Image Section */}
+                    <div className="p-3 sm:p-3.5 md:p-4">
+                      <div className="relative w-full aspect-video bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden">
+                        {article.image ? (
                           <Image
-                            src={article.author.avatar}
-                            alt={article.author.name}
+                            src={article.image}
+                            alt={article.title}
                             fill
-                            className="object-cover"
+                            className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === `rec-${article.id}` ? 'scale-101' : 'scale-100'
+                              }`}
+                            quality={75}
                           />
                         ) : (
-                          <div className="w-full h-full flex items-center justify-center text-white text-xs md:text-sm font-bold">
-                            {article.author?.name?.charAt(0) || 'T'}
+                          <div className="w-full h-full flex items-center justify-center">
+                            <div className="text-4xl md:text-5xl opacity-50">📄</div>
                           </div>
                         )}
+
                       </div>
-                      <div className="flex-1 min-w-0">
-                        <p className="text-[var(--foreground)] font-medium text-xs md:text-sm truncate">
-                          {article.author?.name || 'Dr. Bhakti Reddy'}
-                        </p>
-                        <p className="text-[var(--muted)] text-[10px] md:text-xs">
-                          {article.date || 'Jan 24, 2025'}
-                        </p>
+                    </div>
+
+                    {/* Content Section */}
+                    <div className="p-4 md:p-5 md:pt-0 flex-1 flex flex-col">
+
+                      <div className="w-16 flex items-center gap-1 backdrop-blur-md px-2 md:px-3 py-1 rounded-full">
+                        <span className="text-[#23222380] text-[10px] md:text-xs font-medium">
+                          {article.readTime || '5 min'}
+                        </span>
+                      </div>
+
+                      <h3 className="font-mont-bold text-[var(--foreground)] text-sm md:text-base mb-2 line-clamp-2">
+                        {article.title}
+                      </h3>
+
+                      <p className="desc text-black line-clamp-3 mb-4 flex-1">
+                        {article.description}
+                      </p>
+
+                      {/* Author Info */}
+                      <div className="flex items-center gap-2 md:gap-3 mt-auto pt-3 md:pt-4 border-t border-[var(--ebeb-gray)]">
+                        <div className="relative w-7 h-7 md:w-8 md:h-8 rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
+                          {article.author?.avatar ? (
+                            <Image
+                              src={article.author.avatar}
+                              alt={article.author.name}
+                              fill
+                              className="object-cover"
+                            />
+                          ) : (
+                            <div className="w-full h-full flex items-center justify-center text-white text-xs font-bold">
+                              {article.author?.name?.charAt(0) || 'T'}
+                            </div>
+                          )}
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <p className="text-[var(--foreground)] font-medium text-xs md:text-sm truncate">
+                            {article.author?.name || 'Dr. Bhakti Reddy'}
+                          </p>
+                          <p className="desc text-[var(--muted)]">
+                            {article.date || 'Jan 24, 2025'}
+                          </p>
+                        </div>
                       </div>
                     </div>
                   </div>
-                </div>
-              </Link>
+                </Link>
+              </SwiperSlide>
             ))}
-          </div>
+          </Swiper>
+        </div>
 
-          {/* Mobile Right Arrow */}
-          {showRightArrowRecommended && (
-            <button
-              onClick={() => scrollContainer(scrollRecommendedRef, 'right')}
-              className="md:hidden absolute right-0 top-1/2 -translate-y-1/2 z-20 bg-white dark:bg-gray-800 rounded-full p-2 shadow-lg opacity-0 group-hover:opacity-100 transition-opacity hover:scale-110"
-              aria-label="Scroll right"
-            >
-              <ArrowRight className="w-5 h-5" />
-            </button>
-          )}
+        {/* Mobile Arrows */}
+        <div className="md:hidden flex items-center justify-between mt-4 gap-4">
+          <button
+            ref={prevRecommendedRef}
+            className="p-2 rounded-full w-10 h-10 flex items-center justify-center bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-all hover:scale-101"
+            aria-label="Previous"
+          >
+            <ArrowLeft className="w-5 h-5 text-gray-800 dark:text-white" />
+          </button>
+          <button
+            ref={nextRecommendedRef}
+            className="p-2 rounded-full w-10 h-10 flex items-center justify-center bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-all hover:scale-101"
+            aria-label="Next"
+          >
+            <ArrowRight className="w-5 h-5 text-gray-800 dark:text-white" />
+          </button>
         </div>
       </section>
     </main>

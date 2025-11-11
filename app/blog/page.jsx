@@ -1,5 +1,9 @@
-import BlogContent from '../../components/blog/BlogContent';
+import dynamic from 'next/dynamic';
+import { Suspense } from 'react';
+import PageLoader from '../../components/global/PageLoder';
 import { blogData } from './../../data/blogData';
+
+const BlogContent = dynamic(() => import('../../components/blog/BlogContent'), { ssr: false });
 
 export const metadata = {
     title: 'TSecond Blog | Insights on Edge AI, Edge Computing, and Industry Trends',
@@ -9,7 +13,9 @@ export const metadata = {
 export default function BlogPage() {
     return (
         <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
-            <BlogContent data={blogData} />
+            <Suspense fallback={<PageLoader />}>
+                <BlogContent data={blogData} />
+            </Suspense>
         </main>
     );
 }
