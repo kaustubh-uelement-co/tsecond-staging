@@ -73,7 +73,7 @@ export default function BlogContent({ data }) {
           <h2 className="title ">Articles</h2>
 
           {/* Desktop Arrows */}
-          <div className="hidden md:flex items-center gap-[16px]">
+          <div className="flex items-center gap-[16px]">
             <button
               ref={prevArticlesRef}
               className="p-[8px] md:p-[12px] rounded-full w-[40px] h-[40px] md:w-[48px] md:h-[48px] flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01]"
@@ -92,7 +92,7 @@ export default function BlogContent({ data }) {
         </div>
 
         {/* Mobile Arrows */}
-        <div className="flex md:hidden items-center gap-[16px] mb-[16px] relative z-10">
+        <div className="flex hidden items-center gap-[16px] mb-[16px] relative z-10">
           <button
             ref={prevArticlesRef}
             className="p-[8px] rounded-full w-[40px] h-[40px] flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01]"
@@ -110,7 +110,7 @@ export default function BlogContent({ data }) {
         </div>
 
         {/* Fixed width container with overflow */}
-        <div className="w-full overflow-x-auto scrollbar-hide">
+        <div className="w-full overflow-x-auto scrollbar-hide py-[8px] md:py-[16px]">
           <Swiper
             ref={swiperArticlesRef}
             modules={[Navigation]}
@@ -137,9 +137,9 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-full flex flex-col border transition-all duration-300 ${hoveredArticle === article.id
-                      ? 'shadow-2xl scale-[1.01] border-purple-500/50 bg-[var(--card)]'
-                      : 'shadow-md border-[var(--ebeb-gray)] bg-white dark:bg-[#1e1e1e]'
+                    className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300  bg-white ${hoveredArticle === article.id
+                      ? ' scale-[1.01] '
+                      : ' dark:bg-[#1e1e1e]'
                       }`}
                   >
                     {/* Image Section */}
@@ -181,7 +181,7 @@ export default function BlogContent({ data }) {
                       </p>
 
                       {/* Author Info */}
-                      <div className="flex items-center gap-[8px] md:gap-[12px] mt-auto pt-[12px] md:pt-[16px] border-t border-[var(--ebeb-gray)]">
+                      <div className="flex items-center gap-[8px] md:gap-[12px] mt-auto pt-[12px] md:pt-[16px] ">
                         <div className="relative w-[28px] h-[28px] md:w-[32px] md:h-[32px] rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
                           {article.author?.avatar ? (
                             <Image
@@ -236,9 +236,9 @@ export default function BlogContent({ data }) {
                 onMouseLeave={() => setHoveredArticle(null)}
               >
                 <div
-                  className={`rounded-xl overflow-hidden flex flex-col border transition-all duration-300 h-full ${hoveredArticle === 'featured'
-                    ? 'shadow-lg scale-[1.01] border-purple-500/50 bg-[#f3f3f3] dark:bg-[#252525]'
-                    : 'shadow-md border-[#e5e5e5] dark:border-[#333333] bg-[#f3f3f3] dark:bg-[#252525]'
+                  className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#252525] transition-all duration-300 h-full ${hoveredArticle === 'featured'
+                    ? 'scale-[1.01]  '
+                    : ''
                     }`}
                 >
                   {/* TITLE + DESCRIPTION ABOVE IMAGE */}
@@ -275,7 +275,7 @@ export default function BlogContent({ data }) {
                   </div>
 
                   {/* Author */}
-                  <div className="px-[16px] sm:px-[24px] pb-[16px] pt-[12px] md:pt-[16px] border-t border-[#e5e5e5] dark:border-[#333333] mt-auto">
+                  <div className="px-[16px] sm:px-[24px] pb-[16px] pt-[12px] md:pt-[16px] mt-auto">
                     <div className="flex items-center gap-[12px]">
                       <div className="relative w-[28px] h-[28px] sm:w-[32px] sm:h-[32px] rounded-full bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0 overflow-hidden">
                         {data.topBlogs[0].author?.avatar ? (
@@ -322,9 +322,9 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex border transition-all duration-300 ${hoveredArticle === `side-${blog.id}`
-                        ? 'shadow-lg scale-[1.01] border-purple-500/50 bg-[#f3f3f3] dark:bg-[#252525]'
-                        : 'shadow-md border-[#e5e5e5] dark:border-[#333333] bg-[#f3f3f3] dark:bg-[#252525]'
+                      className={`rounded-lg overflow-hidden h-full flex  transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] ${hoveredArticle === `side-${blog.id}`
+                        ? 'scale-[1.01] '
+                        : ''
                         }`}
                     >
                       {/* IMAGE - LEFT Side */}
@@ -360,7 +360,7 @@ export default function BlogContent({ data }) {
                         </p>
 
                         {/* Meta Info */}
-                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px] border-t border-[#e5e5e5] dark:border-[#333333]">
+                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]">
                           <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
                           <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
                             <svg className="w-[16px] h-[16px]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -385,9 +385,9 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-full flex flex-col border transition-all duration-300 ${hoveredArticle === `side-${blog.id}`
-                      ? 'shadow-lg scale-[1.01] border-purple-500/50 bg-[#f3f3f3] dark:bg-[#252525]'
-                      : 'shadow-md border-[#e5e5e5] dark:border-[#333333] bg-[#f3f3f3] dark:bg-[#252525]'
+                    className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] ${hoveredArticle === `side-${blog.id}`
+                      ? ' scale-[1.01] '
+                      : ''
                       }`}
                   >
                     {/* IMAGE - TOP */}
@@ -423,7 +423,7 @@ export default function BlogContent({ data }) {
                       </p>
 
                       {/* Meta Info */}
-                      <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px] border-t border-[#e5e5e5] dark:border-[#333333]">
+                      <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]">
                         <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
                         <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
                           <svg className="w-[16px] h-[16px]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -444,7 +444,7 @@ export default function BlogContent({ data }) {
       {/* ===== RECOMMENDED SECTION ===== */}
       <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[var(--background)]">
         <div className="flex items-center justify-between mb-[24px] md:mb-[32px]">
-          <h2 className="title">Recommended for you</h2>
+          <h2 className="text-[25px] sm:text-inherit title">Recommended for you</h2>
 
           {/* Desktop Arrows */}
           <div className="hidden md:flex items-center gap-[16px]">
@@ -511,9 +511,9 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-full flex flex-col border transition-all duration-300 ${hoveredArticle === `rec-${article.id}`
-                      ? 'shadow-2xl scale-[1.01] border-purple-500/50 bg-[var(--card)]'
-                      : 'shadow-md border-[var(--ebeb-gray)] bg-white dark:bg-[#1e1e1e]'
+                    className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] ${hoveredArticle === `rec-${article.id}`
+                      ? 'scale-[1.01]'
+                      : ''
                       }`}
                   >
                     {/* Image Section */}
@@ -552,7 +552,7 @@ export default function BlogContent({ data }) {
                       </p>
 
                       {/* Author Info */}
-                      <div className="flex items-center gap-[8px] md:gap-[12px] mt-auto pt-[12px] md:pt-[16px] border-t border-[var(--ebeb-gray)]">
+                      <div className="flex items-center gap-[8px] md:gap-[12px] mt-auto pt-[12px] md:pt-[16px]">
                         <div className="relative w-[28px] h-[28px] md:w-[32px] md:h-[32px] rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
                           {article.author?.avatar ? (
                             <Image
