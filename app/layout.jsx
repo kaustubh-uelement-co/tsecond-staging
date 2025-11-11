@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import NavbarV2 from "@components/global/NavbarV2";
 import Footer from "@components/Footer/Footer";
 import ScrollToTop from "@components/global/ScrollToTop";
+import { Toaster } from "react-hot-toast";
 
 export const metadata = {
   title:
@@ -206,6 +207,17 @@ export default function RootLayout({ children }) {
         <Suspense fallback={null}>
           <Footer />
         </Suspense>
+         <Toaster
+          position="top-right"
+          toastOptions={{
+            duration: 3000,
+            style: {
+              background: "#333",
+              color: "#fff",
+              borderRadius: "8px",
+            },
+          }}
+        />
       </body>
     </html>
   );

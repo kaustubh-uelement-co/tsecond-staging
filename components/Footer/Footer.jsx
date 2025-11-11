@@ -10,15 +10,16 @@ import {
 } from "react-icons/fa";
 
 import Link from "next/link";
-import { useRouter } from 'next/navigation';
+import { useRouter } from "next/navigation";
 
 import Select from "react-select";
+import toast from "react-hot-toast";
+
+const BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL;
 
 export default function Footer() {
- const router = useRouter();
+  const router = useRouter();
   const [isSubmitted, setIsSubmitted] = useState(false);
-  
-
 
   const [formData, setFormData] = useState({
     name: "",
@@ -52,7 +53,6 @@ export default function Footer() {
     { value: "DATA DART", label: "DATA DART" },
   ];
 
-
   const customStyles = {
     control: (provided, state) => ({
       ...provided,
@@ -70,9 +70,7 @@ export default function Footer() {
     }),
     option: (provided, state) => ({
       ...provided,
-      backgroundColor: state.isFocused
-        ? "rgba(236,72,153,0.2)"
-        : "#1f1f1f",
+      backgroundColor: state.isFocused ? "rgba(236,72,153,0.2)" : "#1f1f1f",
       color: "white",
       cursor: "pointer",
     }),
@@ -114,12 +112,12 @@ export default function Footer() {
       case "phone":
         const digits = value.replace(/\D/g, "");
         if (!digits) error = "Phone number is required";
-        else if (digits.length > 13) error = "Phone can't be more than 13 digits with country code";
+        else if (digits.length > 13)
+          error = "Phone can't be more than 13 digits with country code";
         break;
 
       case "message":
-        if (value.length > 200)
-          error = "Message cannot exceed 200 characters";
+        if (value.length > 200) error = "Message cannot exceed 200 characters";
         break;
 
       default:
@@ -137,38 +135,60 @@ export default function Footer() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-
-    // Mark form as submitted (so errors show only after submit)
     setIsSubmitted(true);
 
-    // Validate fields
     const newErrors = {};
 
     if (!formData.name.trim()) newErrors.name = "Name is required";
-    if (!formData.company.trim()) newErrors.company = "Company name is required";
+    if (!formData.company.trim())
+      newErrors.company = "Company name is required";
     if (!formData.email.trim()) newErrors.email = "Email is required";
     if (!formData.phone.trim()) newErrors.phone = "Phone number is required";
+    if (!formData.product.trim())
+      newErrors.product = "Product name is required";
+    if (!formData.message.trim()) newErrors.message = "Message is required";
 
     setErrors(newErrors);
 
-    // Stop submission if any validation errors exist
     if (Object.keys(newErrors).length > 0) {
+      toast.error("Please fill all required fields before submitting.");
       return;
     }
 
-    // ✅ Continue with form submission if validation passed
+    const loadingToast = toast.loading("Submitting...");
+
     try {
-      const res = await fetch("http://localhost:5000/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
+      const apiFieldMap = {
+        name: "full_name",
+        company: "company_name",
+        email: "email",
+        phone: "phone",
+        product: "product_name",
+        message: "message",
+      };
+
+      const payload = {};
+      Object.keys(formData).forEach((key) => {
+        const apiKey = apiFieldMap[key] || key;
+        payload[apiKey] = formData[key];
       });
 
-      if (!res.ok) throw new Error("Failed");
+      const res = await fetch(`${BASE_URL}/api/contact`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
 
-      alert("Form submitted successfully");
+      if (!res.ok) {
+        const errorMessage = await res.text();
+        toast.error(errorMessage || "Submission failed. Please try again.", {
+          id: loadingToast,
+        });
+        return;
+      }
 
-      // Optionally reset the form
+      toast.success("Form submitted successfully!", { id: loadingToast });
+
       setFormData({
         name: "",
         company: "",
@@ -181,25 +201,11 @@ export default function Footer() {
       setIsSubmitted(false);
     } catch (err) {
       console.error("Error:", err);
-      alert("Something went wrong. Try again.");
+      toast.error("Something went wrong. Please try again later.", {
+        id: loadingToast,
+      });
     }
   };
-
-  // const handleSubmit = async (e) => {
-  //   e.preventDefault();
-  //   try {
-  //     const res = await fetch("http://localhost:5000/api/contact", {
-  //       method: "POST",
-  //       headers: { "Content-Type": "application/json" },
-  //       body: JSON.stringify(formData),
-  //     });
-  //     if (!res.ok) throw new Error("Failed");
-  //     alert("Form submitted successfully");
-  //   } catch (err) {
-  //     console.error("Error:", err);
-  //     alert("Something went wrong. Try again.");
-  //   }
-  // };
 
   return (
     <footer
@@ -213,17 +219,22 @@ export default function Footer() {
           <div className="mb-6">
             <img
               loading="lazy"
-                src="/publicOPT/tsecond-logo.webp"
-                alt="Tsecond Logo"
+              src="/publicOPT/tsecond-logo.webp"
+              alt="Tsecond Logo"
               className="object-contain w-[180px] xl:w-[200px] 3xl:w-[230px]"
-              />
+            />
           </div>
 
           <div className="ml-2">
             <p className="text-gray-300 mb-6 leading-relaxed text-[12px] sm:text-[14px] 3xl:text-[16px]">
-              Tsecond is a defense-tech company specializing in mission-critical, low-SWaP Edge AI and storage infrastructure for tactical operations.
-              Its hyperconverged BRYCK platform integrates AI inferencing, petabyte-scale storage and high-performance compute into a rugged system engineered for air-gapped and DDIL environments.
-              Built with proprietary thermal and hardware architectures, BRYCK enables secure, autonomous data processing on the move even in power and comms-denied conditions.
+              Tsecond is a defense-tech company specializing in
+              mission-critical, low-SWaP Edge AI and storage infrastructure for
+              tactical operations. Its hyperconverged BRYCK platform integrates
+              AI inferencing, petabyte-scale storage and high-performance
+              compute into a rugged system engineered for air-gapped and DDIL
+              environments. Built with proprietary thermal and hardware
+              architectures, BRYCK enables secure, autonomous data processing on
+              the move even in power and comms-denied conditions.
             </p>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 md:mb-10 mb-14">
@@ -255,7 +266,6 @@ export default function Footer() {
                       Data Movement
                     </a>
                   </li>
-
                 </ul>
               </div>
 
@@ -265,13 +275,17 @@ export default function Footer() {
                 </h3>
                 <ul className="text-gray-400 space-y-2 text-[13px] sm:text-[14px] 3xl:text-[16px]">
                   <li className="hover:text-white cursor-pointer">
-                    <Link href={"/industries/federal-defence"}>Federal & Defense</Link>
+                    <Link href={"/industries/federal-defence"}>
+                      Federal & Defense
+                    </Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/industries/aerospace"}>Aerospace</Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
-                    <Link href={"/industries/manufacturing"}>Manufacturing</Link>
+                    <Link href={"/industries/manufacturing"}>
+                      Manufacturing
+                    </Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/industries/media-entertainment"}>M&E</Link>
@@ -295,7 +309,12 @@ export default function Footer() {
                   </li>
                   <li
                     className="hover:text-white cursor-pointer"
-                    onClick={() => window.open("/datasheet/Tsecond-Privacy-Policy.pdf", "_blank")}
+                    onClick={() =>
+                      window.open(
+                        "/datasheet/Tsecond-Privacy-Policy.pdf",
+                        "_blank"
+                      )
+                    }
                   >
                     Privacy Policy
                   </li>
@@ -440,15 +459,15 @@ export default function Footer() {
                     value={formData.name}
                     onChange={handleChange}
                     className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 
-      px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.name ? "focus:ring-red-500" : "focus:ring-pink-500"
-                      }`}
+      px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+        errors.name ? "focus:ring-red-500" : "focus:ring-pink-500"
+      }`}
                     placeholder="Enter Name"
                   />
                   {isSubmitted && errors.phone && (
                     <p className="text-red-400 text-sm mt-1">{errors.name}</p>
                   )}
                 </div>
-
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
@@ -460,12 +479,17 @@ export default function Footer() {
                       type="text"
                       value={formData.company}
                       onChange={handleChange}
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.company ? "focus:ring-red-500" : "focus:ring-pink-500"
-                        }`}
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+                        errors.company
+                          ? "focus:ring-red-500"
+                          : "focus:ring-pink-500"
+                      }`}
                       placeholder="Company Name"
                     />
-                    {isSubmitted && errors.phone &&(
-                      <p className="text-red-400 text-sm mt-1">{errors.company}</p>
+                    {isSubmitted && errors.phone && (
+                      <p className="text-red-400 text-sm mt-1">
+                        {errors.company}
+                      </p>
                     )}
                   </div>
 
@@ -478,12 +502,17 @@ export default function Footer() {
                       type="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.email ? "focus:ring-red-500" : "focus:ring-pink-500"
-                        }`}
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+                        errors.email
+                          ? "focus:ring-red-500"
+                          : "focus:ring-pink-500"
+                      }`}
                       placeholder="Enter Email"
                     />
-                    {isSubmitted && errors.phone &&(
-                      <p className="text-red-400 text-sm mt-1">{errors.email}</p>
+                    {isSubmitted && errors.phone && (
+                      <p className="text-red-400 text-sm mt-1">
+                        {errors.email}
+                      </p>
                     )}
                   </div>
                 </div>
@@ -500,21 +529,34 @@ export default function Footer() {
                       value={formData.phone}
                       onChange={(e) => {
                         // Only allow numbers, plus sign, spaces, and common phone number characters
-                        const value = e.target.value.replace(/[^0-9+\-\s()]/g, '');
+                        const value = e.target.value.replace(
+                          /[^0-9+\-\s()]/g,
+                          ""
+                        );
 
                         // Limit to 14 characters
                         if (value.length <= 14) {
                           handleChange({
                             target: {
-                              name: 'phone',
-                              value: value
-                            }
+                              name: "phone",
+                              value: value,
+                            },
                           });
                         }
                       }}
                       onKeyDown={(e) => {
                         // Allow control keys (backspace, delete, arrow keys, tab, etc.)
-                        if (['Backspace', 'Delete', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Tab'].includes(e.key)) {
+                        if (
+                          [
+                            "Backspace",
+                            "Delete",
+                            "ArrowLeft",
+                            "ArrowRight",
+                            "ArrowUp",
+                            "ArrowDown",
+                            "Tab",
+                          ].includes(e.key)
+                        ) {
                           return;
                         }
 
@@ -525,15 +567,19 @@ export default function Footer() {
                         }
                       }}
                       maxLength="14"
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.phone ? "focus:ring-red-500" : "focus:ring-pink-500"
-                        }`}
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+                        errors.phone
+                          ? "focus:ring-red-500"
+                          : "focus:ring-pink-500"
+                      }`}
                       placeholder="+XXXX XXXX XXXX"
                     />
-                    {isSubmitted && errors.phone &&(
-                      <p className="text-red-400 text-sm mt-1">{errors.phone}</p>
+                    {isSubmitted && errors.phone && (
+                      <p className="text-red-400 text-sm mt-1">
+                        {errors.phone}
+                      </p>
                     )}
                   </div>
-
 
                   {/* <div>
                     <label className="block text-sm lg:text-base font-medium mb-1">
@@ -559,7 +605,11 @@ export default function Footer() {
                     </label>
                     <Select
                       options={productOptions}
-                      value={productOptions.find((opt) => opt.value === formData.product) || null}
+                      value={
+                        productOptions.find(
+                          (opt) => opt.value === formData.product
+                        ) || null
+                      }
                       onChange={handleProductChange}
                       styles={customStyles}
                       placeholder="Select Product"
