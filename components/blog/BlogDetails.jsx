@@ -66,7 +66,7 @@ export default function BlogDetail() {
         <div className="flex items-center gap-2 sm:gap-3 mb-6 sm:mb-8 justify-center flex-col">
           <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-full overflow-hidden">
             <img
-              src="/blogOPT/Avatar-image.svg"
+              src={blog.author.avatar}
               alt={blog.author.name}
               className="w-full h-full object-cover"
             />
@@ -124,41 +124,14 @@ export default function BlogDetail() {
 
         {/* Article Content */}
         <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none">
-          {/* Introduction */}
-          <p className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6 desc text-sm sm:text-base">
-            At Tsecond, we spend a lot of time thinking about data. Not just how
-            to store it, but how to get it where it's most needed as quickly as
-            possible. While data capture at the edge has become increasingly
-            sophisticated, managing and mobilizing enterprise data remains a
-            challenge. The secure and efficient transfer of large datasets from
-            remote, mobile, or rugged environments — oil rigs, movie sets, or
-            even autonomous vehicle testbeds — to centralized cloud
-            infrastructure remains a significant bottleneck. Traditional network
-            connections are often insufficient, hampered by inconsistent
-            bandwidth, high latency, and security vulnerabilities that expose
-            critical projects to delays, high costs and risks.
-          </p>
-
-          <p className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6 desc text-sm sm:text-base">
-            This is precisely the challenge we set out to solve through our
-            integration with AWS and their Data Transfer Terminals (DT2). Our
-            BRYCK devices, including the versatile BRYCK Mini and the scalable
-            BRYCK Platform, are engineered to capture and process vast
-            quantities of data directly at the source, wherever that may be.
-            This capability delivers even greater advantages when paired with a
-            robust, convenient and accelerated path to the cloud, where the
-            value of the data can be fully harnessed through further processing,
-            analysis and distribution.
-          </p>
-
-          <p className="text-[var(--muted)] leading-relaxed mb-6 sm:mb-8 desc text-sm sm:text-base">
-            The AWS Data Transfer Terminal (DT2) provides this critical piece of
-            the solution. Unlike traditional network transfers, the DT2 service
-            offers access to secure, physical facilities with dedicated,
-            high-speed fiber optic connections to AWS, bypassing the public
-            internet to directly ingest massive datasets into AWS endpoints,
-            such as Amazon S3, at speeds in excess of 100 Gbps.
-          </p>
+          {blog.content?.introduction?.map((paragraph, index) => (
+            <p
+              key={index}
+              className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6 desc text-sm sm:text-base"
+            >
+              {paragraph}
+            </p>
+          ))}
         </article>
       </div>
 
@@ -166,44 +139,20 @@ export default function BlogDetail() {
       <div className="bg-[var(--eee-gray)] py-8 sm:py-10 md:py-12 mb-6 sm:mb-8 transition-colors">
         <div className="container-padding mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-[var(--foreground)] mb-4 sm:mb-6 leading-tight">
-            The synergy between our BRYCK devices and the AWS DT2 service offers
-            three key advantages:
+           {blog.content.keyAdvantages.title}
           </h2>
 
           <div className="space-y-4 sm:space-y-6">
-            <div>
-              <p className="text-[var(--foreground)] font-semibold mb-2 desc text-sm sm:text-base md:text-lg">
-                • Slash Data Transfer Times:
-              </p>
-              <p className="text-[var(--muted)] pl-4 sm:pl-6 desc text-sm sm:text-base leading-relaxed">
-                By dramatically reducing the time required for data transfer
-                from days or weeks to mere hours, we enable organizations to
-                accelerate their data-driven processes and gain a competitive
-                edge.
-              </p>
-            </div>
-
-            <div>
-              <p className="text-[var(--foreground)] font-semibold mb-2 desc text-sm sm:text-base md:text-lg">
-                • Enhanced Security and Compliance:
-              </p>
-              <p className="text-[var(--muted)] pl-4 sm:pl-6 desc text-sm sm:text-base leading-relaxed">
-                The DT2 facilities provide a secure chain of custody, with data
-                remaining on the encrypted BRYCK device during the physical
-                transfer and upload process.
-              </p>
-            </div>
-
-            <div>
-              <p className="text-[var(--foreground)] font-semibold mb-2 desc text-sm sm:text-base md:text-lg">
-                • Operational and Cost Efficiency:
-              </p>
-              <p className="text-[var(--muted)] pl-4 sm:pl-6 desc text-sm sm:text-base leading-relaxed">
-                The on-demand, pay-per-use model of the DT2 eliminates the need
-                for maintaining permanent, high-bandwidth network connections,
-                allowing businesses to optimize their operational costs.
-              </p>
-            </div>
+            {blog.content.keyAdvantages.points.map((point, index) => (
+                <div key={index}>
+                  <p className="text-[var(--foreground)] font-semibold mb-2 desc text-sm sm:text-base md:text-lg">
+                    • {point.title}
+                  </p>
+                  <p className="text-[var(--muted)] pl-4 sm:pl-6 desc text-sm sm:text-base leading-relaxed">
+                    {point.description}
+                  </p>
+                </div>
+              ))}
           </div>
         </div>
       </div>
@@ -211,54 +160,35 @@ export default function BlogDetail() {
       {/* Continue Article Content */}
       <div className="container-padding mx-auto px-4 sm:px-6 lg:px-8 pb-8 sm:pb-12 lg:pb-16">
         <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none">
-          {/* Performance Details */}
-          <p className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6 desc text-sm sm:text-base">
-            The BRYCK devices' unique combination of rugged and compact form
-            factor, high capacity and exceptional performance make this synergy
-            possible. Their portability allows for efficient physical transit
-            from the edge to the DT2 facility. Mil-grade design, encryption and
-            self-healing software protects the data from intrusion and
-            corruption. And, maybe most importantly, the BRYCK devices'
-            NVMe-powered high read and write performance capabilities make
-            effective use of the DT2 connection' available bandwidth. Recent
-            tests validate this synergistic approach: in real-world scenarios,
-            our BRYCK Mini achieved a sustained upload speed of 50 Gbps, while
-            the BRYCK Platform reached speeds of up to 125 Gbps. These results
-            demonstrate the viability and transformative potential of a solution
-            that combines high-performance portable storage with a dedicated
-            data transfer service.
-          </p>
-
-          {/* Conclusion */}
-          <p className="text-[var(--muted)] leading-relaxed mb-6 sm:mb-8 desc text-sm sm:text-base">
-            This is just the beginning. We're continuing to optimize BRYCK
-            solutions and software to deliver even greater upload speeds. Our
-            goal is to ensure that the BRYCK and AWS DT2 remains the fastest,
-            most secure and reliable way to get your data from the edge to the
-            cloud. The future of data is here, moving at a pace that will
-            transform how we all do business. Count on us to remove the speed
-            bumps.
-          </p>
+         {/* Continuation Paragraphs */}
+          {blog.content?.continuation?.map((paragraph, index) => (
+            <p
+              key={index}
+              className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6 desc text-sm sm:text-base"
+            >
+              {paragraph}
+            </p>
+          ))}
 
           {/* Call to Action */}
-          <div className="text-center py-6 sm:py-8 border-t border-[var(--ebeb-gray)] mb-6 sm:mb-8">
-            <p className="text-base sm:text-lg desc dark:text-white leading-relaxed px-2">
-              for more information about BRYCK Platform visit our{" "}
-              <a
-                href="#"
-                className="text-purple-600 hover:text-purple-700 font-semibold underline"
-              >
-                Website
-              </a>{" "}
-              or{" "}
-              <a
-                href="#"
-                className="text-purple-600 hover:text-purple-700 font-semibold underline"
-              >
-                Download Whitepaper
-              </a>
-            </p>
-          </div>
+          {blog.content?.callToAction && (
+            <div className="text-center py-6 sm:py-8 border-t border-[var(--ebeb-gray)] mb-6 sm:mb-8">
+              <p className="text-base sm:text-lg desc dark:text-white leading-relaxed px-2">
+                {blog.content.callToAction.text}{" "}
+                {blog.content.callToAction.links.map((link, index) => (
+                  <span key={index}>
+                    <a
+                      href={link.url}
+                      className="text-purple-600 hover:text-purple-700 font-semibold underline"
+                    >
+                      {link.text}
+                    </a>
+                    {index < blog.content.callToAction.links.length - 1 && " or "}
+                  </span>
+                ))}
+              </p>
+            </div>
+          )}
 
           {/* Author Bio */}
           <div className="bg-[var(--card)] border border-[var(--ebeb-gray)] rounded-lg p-4 sm:p-6 mb-6 sm:mb-8 transition-colors">
@@ -266,7 +196,7 @@ export default function BlogDetail() {
               <div className="flex items-center gap-3 sm:gap-4 w-full sm:w-auto">
                 <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden flex-shrink-0">
                   <img
-                    src="/blogOPT/Avatar-image.svg"
+                     src={blog.author.avatar}
                     alt={blog.author.name}
                     className="w-full h-full object-cover"
                   />
