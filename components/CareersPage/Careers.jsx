@@ -679,18 +679,6 @@ export default function Careers() {
     { label: "USA", value: "USA" },
     { label: "India", value: "India" },
   ];
-  const stateOptions = [
-    { label: "California", value: "California" },
-    { label: "Texas", value: "Texas" },
-  ];
-  const remoteOptions = [
-    { label: "Remote", value: "Remote" },
-    { label: "Onsite", value: "office" },
-  ];
-  const moreOptions = [
-    { label: "Full Time", value: "Full Time" },
-    { label: "Intern", value: "Internship" },
-  ];
 
   const filteredJobs = useMemo(() => {
     return jobsData.filter((job) => {
@@ -807,9 +795,8 @@ export default function Careers() {
 
       {/* SEARCH + FILTERS */}
       <div className="section-block-padding bg-white dark:bg-[#555]">
-        <div className="container-padding">
-          {/* Centered search bar and button */}
-          <div className="flex justify-center md:mb-12 mb-6">
+        <div className="container-padding flex justify-center flex-col items-center">
+          <div className="flex justify-center md:mb-8 mb-4">
             <div className="flex flex-row md:flex-row gap-3">
               <div className="relative">
                 <span className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">
@@ -839,9 +826,8 @@ export default function Careers() {
               </button>
             </div>
           </div>
-
-          <div className="flex justify-center">
-            <div className="md:flex md:flex-wrap grid grid-cols-2 gap-3">
+          <div className="w-full flex justify-center">
+            <div className=" gap-3 md:w-[610px] w-[330px]">
               <div className="w-40">
                 <Select
                   options={countryOptions}
@@ -853,39 +839,6 @@ export default function Careers() {
                   isClearable
                 />
               </div>
-              {/* <div className="w-40">
-                <Select
-                  options={stateOptions}
-                  placeholder="State"
-                  value={filters.state}
-                  onChange={(selected) =>
-                    setFilters((prev) => ({ ...prev, state: selected }))
-                  }
-                  isClearable
-                />
-              </div>
-              <div className="w-40">
-                <Select
-                  options={remoteOptions}
-                  placeholder="Remote"
-                  value={filters.remote}
-                  onChange={(selected) =>
-                    setFilters((prev) => ({ ...prev, remote: selected }))
-                  }
-                  isClearable
-                />
-              </div>
-              <div className="w-40">
-                <Select
-                  options={moreOptions}
-                  placeholder="More"
-                  value={filters.more}
-                  onChange={(selected) =>
-                    setFilters((prev) => ({ ...prev, more: selected }))
-                  }
-                  isClearable
-                />
-              </div> */}
             </div>
           </div>
         </div>

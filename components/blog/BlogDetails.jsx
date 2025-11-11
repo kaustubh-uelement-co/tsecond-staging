@@ -7,6 +7,24 @@ import { blogData } from "../../data/blogData";
 import { ArrowLeft, MessageCircle, Share2, ThumbsUp } from "lucide-react";
 
 export default function BlogDetail() {
+  const handleShare = async () => {
+    const shareData = {
+      title: blog.title,
+      text: blog.excerpt || "Check out this post!",
+      url: window.location.href,
+    };
+
+    try {
+      if (navigator.share) {
+        await navigator.share(shareData);
+      } else {
+        alert("Sharing is not supported on this browser.");
+      }
+    } catch (err) {
+      console.error("Error sharing:", err);
+    }
+  };
+
   const params = useParams();
   const slug = params.slug;
 
@@ -36,8 +54,8 @@ export default function BlogDetail() {
       {/* Header */}
       <div className="container-padding mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-12">
         {/* Back Button */}
-        <Link 
-          href="/blog" 
+        <Link
+          href="/blog"
           className="flex items-center gap-2 text-[var(--muted)] hover:text-[var(--foreground)] mb-6 sm:mb-8 transition-colors text-sm sm:text-base"
         >
           <ArrowLeft size={18} className="sm:w-5 sm:h-5" />
@@ -47,10 +65,10 @@ export default function BlogDetail() {
         {/* Author Header */}
         <div className="flex items-center gap-2 sm:gap-3 mb-6 sm:mb-8 justify-center flex-col">
           <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-full overflow-hidden">
-            <img 
-              src="/blogOPT/Avatar-image.svg" 
+            <img
+              src="/blogOPT/Avatar-image.svg"
               alt={blog.author.name}
-              className="w-full h-full object-cover" 
+              className="w-full h-full object-cover"
             />
           </div>
           <div>
@@ -95,7 +113,10 @@ export default function BlogDetail() {
               <span>{blog.comments} Comments</span>
             </button>
           </div>
-          <button className="flex items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors text-sm sm:text-base">
+          <button
+            className="flex items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors text-sm sm:text-base"
+            onClick={handleShare}
+          >
             <Share2 size={18} className="sm:w-5 sm:h-5" />
             <span>Share</span>
           </button>
@@ -145,8 +166,8 @@ export default function BlogDetail() {
       <div className="bg-[var(--eee-gray)] py-8 sm:py-10 md:py-12 mb-6 sm:mb-8 transition-colors">
         <div className="container-padding mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-[var(--foreground)] mb-4 sm:mb-6 leading-tight">
-            The synergy between our BRYCK devices and the AWS DT2 service
-            offers three key advantages:
+            The synergy between our BRYCK devices and the AWS DT2 service offers
+            three key advantages:
           </h2>
 
           <div className="space-y-4 sm:space-y-6">
@@ -167,9 +188,9 @@ export default function BlogDetail() {
                 • Enhanced Security and Compliance:
               </p>
               <p className="text-[var(--muted)] pl-4 sm:pl-6 desc text-sm sm:text-base leading-relaxed">
-                The DT2 facilities provide a secure chain of custody, with
-                data remaining on the encrypted BRYCK device during the
-                physical transfer and upload process.
+                The DT2 facilities provide a secure chain of custody, with data
+                remaining on the encrypted BRYCK device during the physical
+                transfer and upload process.
               </p>
             </div>
 
@@ -178,10 +199,9 @@ export default function BlogDetail() {
                 • Operational and Cost Efficiency:
               </p>
               <p className="text-[var(--muted)] pl-4 sm:pl-6 desc text-sm sm:text-base leading-relaxed">
-                The on-demand, pay-per-use model of the DT2 eliminates the
-                need for maintaining permanent, high-bandwidth network
-                connections, allowing businesses to optimize their operational
-                costs.
+                The on-demand, pay-per-use model of the DT2 eliminates the need
+                for maintaining permanent, high-bandwidth network connections,
+                allowing businesses to optimize their operational costs.
               </p>
             </div>
           </div>
@@ -245,10 +265,10 @@ export default function BlogDetail() {
             <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="flex items-center gap-3 sm:gap-4 w-full sm:w-auto">
                 <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden flex-shrink-0">
-                  <img 
-                    src="/blogOPT/Avatar-image.svg" 
-                    alt={blog.author.name} 
-                    className="w-full h-full object-cover" 
+                  <img
+                    src="/blogOPT/Avatar-image.svg"
+                    alt={blog.author.name}
+                    className="w-full h-full object-cover"
                   />
                 </div>
                 <div className="text-center sm:text-left">
@@ -277,7 +297,13 @@ export default function BlogDetail() {
                 placeholder="Write message"
               />
               <button className="absolute bottom-3 sm:bottom-4 right-3 sm:right-4 w-9 h-9 sm:w-10 sm:h-10 bg-purple-600 hover:bg-purple-700 text-white rounded-full flex items-center justify-center transition-colors">
-                <svg width="18" height="18" viewBox="0 0 20 20" fill="none" className="sm:w-5 sm:h-5">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  className="sm:w-5 sm:h-5"
+                >
                   <path
                     d="M18 2L9 11M18 2L12 18L9 11M18 2L2 8L9 11"
                     stroke="currentColor"
