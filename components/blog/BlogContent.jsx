@@ -258,7 +258,7 @@ export default function BlogContent({ data }) {
           <h2 className="title text-[var(--foreground)] mb-3 md:mb-4">
             Dive into Our Top Blogs
           </h2>
-          <p className="desc text-[var(--muted)] max-w-3xl mx-auto">
+          <p className="desc text-[var(--muted)] mx-auto">
             Your go-to resource for architecture, implementation and strategy in cloud-native
             network functions and mission-critical systems.
           </p>
