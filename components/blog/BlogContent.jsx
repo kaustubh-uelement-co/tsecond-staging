@@ -102,9 +102,9 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300  bg-white ${hoveredArticle === article.id
+                    className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300  bg-white dark:bg-[#1e1e1e] ${hoveredArticle === article.id
                       ? ' scale-[1.01] '
-                      : ' dark:bg-[#1e1e1e]'
+                      : ' '
                       }`}
                   >
                     {/* Image Section */}
@@ -145,7 +145,7 @@ export default function BlogContent({ data }) {
                       <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
                         {article.title}
                       </h3>
-                      <p className="desc text-black dark:text-white line-clamp-3 mb-[16px] flex-1 text-[14px]">
+                      <p className="desc text-[var(--foreground)] line-clamp-3 mb-[16px] flex-1 text-[14px]">
                         {article.description}
                       </p>
 
