@@ -34,7 +34,7 @@ export default function Partners() {
         {/* Partnership Title */}
         <div className="text-center w-full md:w-3/4 lg:w-2/3 px-4">
           <h2
-            className="text-[40px] leading-[1.15] md:text-[40px] font-mont-bold text-black dark:text-white"
+            className="text-[24px] leading-[1.15] md:text-[40px] font-mont-bold text-black dark:text-white"
             style={{
               background:
                 "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",

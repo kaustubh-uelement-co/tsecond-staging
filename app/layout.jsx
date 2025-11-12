@@ -5,6 +5,7 @@ import NavbarV2 from "@components/global/NavbarV2";
 import Footer from "@components/Footer/Footer";
 import ScrollToTop from "@components/global/ScrollToTop";
 import { Toaster } from "react-hot-toast";
+import ClientLayoutWrapper from "@components/global/ClientLayoutWrapper";
 
 export const metadata = {
   title:
@@ -147,7 +148,8 @@ export default function RootLayout({ children }) {
               url: "https://tsecondtest.thedigitaldrift.in/",
               potentialAction: {
                 "@type": "SearchAction",
-                target: "https://tsecondtest.thedigitaldrift.in//search?q={search_term_string}",
+                target:
+                  "https://tsecondtest.thedigitaldrift.in//search?q={search_term_string}",
                 "query-input": "required name=search_term_string",
               },
             }),
@@ -194,30 +196,31 @@ export default function RootLayout({ children }) {
             }),
           }}
         />
-
       </head>
       <body>
-        <Suspense fallback={<div style={{ height: "64px" }}></div>}>
-          <NavbarV2 />
-        </Suspense>
-        <Suspense fallback={null}>
-          <ScrollToTop />
-        </Suspense>
-        <main style={{ paddingTop: "var(--navbar-height)" }}>{children}</main>
-        <Suspense fallback={null}>
-          <Footer />
-        </Suspense>
-         <Toaster
-          position="top-right"
-          toastOptions={{
-            duration: 3000,
-            style: {
-              background: "#333",
-              color: "#fff",
-              borderRadius: "8px",
-            },
-          }}
-        />
+        <ClientLayoutWrapper>
+          <Suspense fallback={<div style={{ height: "64px" }}></div>}>
+            <NavbarV2 />
+          </Suspense>
+          <Suspense fallback={null}>
+            <ScrollToTop />
+          </Suspense>
+          <main style={{ paddingTop: "var(--navbar-height)" }}>{children}</main>
+          <Suspense fallback={null}>
+            <Footer />
+          </Suspense>
+          <Toaster
+            position="top-right"
+            toastOptions={{
+              duration: 3000,
+              style: {
+                background: "#333",
+                color: "#fff",
+                borderRadius: "8px",
+              },
+            }}
+          />
+        </ClientLayoutWrapper>
       </body>
     </html>
   );
