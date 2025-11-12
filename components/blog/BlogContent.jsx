@@ -425,7 +425,7 @@ export default function BlogContent({ data }) {
       {/* ===== RECOMMENDED SECTION ===== */}
       <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[var(--background)]">
         <div className="flex items-center justify-between mb-[24px] md:mb-[32px]">
-          <h2 className="text-[25px] sm:text-inherit title">Recommended for you</h2>
+          <h2 className="!text-[23px] md:!text-[32px] title">Recommended for you</h2>
 
           {/* Desktop Arrows */}
           <div className="flex items-center gap-[16px]">
