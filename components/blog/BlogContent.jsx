@@ -131,11 +131,20 @@ export default function BlogContent({ data }) {
                     <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex-1 flex flex-col">
                       <div className="flex items-center gap-[6px] backdrop-blur-md py-[4px] rounded-md w-fit mb-[8px]">
                         <Image
+                          loading='lazy'
                           src="/blogOPT/time.svg"
                           alt="time icon"
                           width={16}
                           height={16}
-                          className="w-[16px] h-[16px]"
+                          className="w-[16px] h-[16px] dark:hidden"
+                        />
+                        <Image
+                          loading='lazy'
+                          src="/blogOPT/timedark.svg"
+                          alt="time icon"
+                          width={16}
+                          height={16}
+                          className="w-[16px] h-[16px] hidden dark:block"
                         />
                         <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
                           {article.readTime || '5 min'}
@@ -263,12 +272,21 @@ export default function BlogContent({ data }) {
                     {/* Time Badge - Bottom Right */}
                     <div className="relative bottom-[12px] md:top-0 sm:bottom-[16px] sm:right-[16px] flex items-center gap-[6px] px-[10px] sm:px-[12px] py-[4px] rounded-md">
                       <Image
-                        src="/blogOPT/time.svg"
-                        alt="time icon"
-                        width={16}
-                        height={16}
-                        className="w-[16px] h-[16px]"
-                      />
+                          loading='lazy'
+                          src="/blogOPT/time.svg"
+                          alt="time icon"
+                          width={16}
+                          height={16}
+                          className="w-[16px] h-[16px] dark:hidden"
+                        />
+                        <Image
+                          loading='lazy'
+                          src="/blogOPT/timedark.svg"
+                          alt="time icon"
+                          width={16}
+                          height={16}
+                          className="w-[16px] h-[16px] hidden dark:block"
+                        />
                       <span className="text-[#909090] text-[14px] sm:text-[12px] font-medium">
                         {data.topBlogs[0].readTime || '20 min'}
                       </span>
@@ -336,14 +354,24 @@ export default function BlogContent({ data }) {
                         <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]">
                           <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
                           <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
-                            <Image
-                              src="/blogOPT/time.svg"
-                              alt="time icon"
-                              width={16}
-                              height={16}
-                              className="w-[16px] h-[16px]"
-                            />
-                            <span>{blog.readTime || '20 min'}</span>
+                           <Image
+                          loading='lazy'
+                          src="/blogOPT/time.svg"
+                          alt="time icon"
+                          width={16}
+                          height={16}
+                          className="w-[16px] h-[16px] dark:hidden"
+                        />
+                        <Image
+                          loading='lazy'
+                          src="/blogOPT/timedark.svg"
+                          alt="time icon"
+                          width={16}
+                          height={16}
+                          className="w-[16px] h-[16px] hidden dark:block"
+                        />
+                            <span className="text-[#909090] text-[10px] md:text-[12px] font-medium"
+                            >{blog.readTime || '20 min'}</span>
                           </div>
                         </div>
                       </div>
@@ -404,13 +432,23 @@ export default function BlogContent({ data }) {
                         <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
                         <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
                           <Image
-                            src="/blogOPT/time.svg"
-                            alt="time icon"
-                            width={16}
-                            height={16}
-                            className="w-[16px] h-[16px]"
-                          />
-                          <span>{blog.readTime || '20 min'}</span>
+                          loading='lazy'
+                          src="/blogOPT/time.svg"
+                          alt="time icon"
+                          width={16}
+                          height={16}
+                          className="w-[16px] h-[16px] dark:hidden"
+                        />
+                        <Image
+                          loading='lazy'
+                          src="/blogOPT/timedark.svg"
+                          alt="time icon"
+                          width={16}
+                          height={16}
+                          className="w-[16px] h-[16px] hidden dark:block"
+                        />
+                          <span className="text-[#909090] text-[10px] md:text-[12px] font-medium"
+                          >{blog.readTime || '20 min'}</span>
                         </div>
                       </div>
                     </div>
@@ -512,11 +550,20 @@ export default function BlogContent({ data }) {
                     <div className="p-[16px] md:p-[20px] md:pt-0 flex-1 flex flex-col">
                       <div className="w-[64px] flex items-center gap-[4px] backdrop-blur-md py-[4px] rounded-full">
                         <Image
+                          loading='lazy'
                           src="/blogOPT/time.svg"
                           alt="time icon"
                           width={16}
                           height={16}
-                          className="w-[16px] h-[16px]"
+                          className="w-[16px] h-[16px] dark:hidden"
+                        />
+                        <Image
+                          loading='lazy'
+                          src="/blogOPT/timedark.svg"
+                          alt="time icon"
+                          width={16}
+                          height={16}
+                          className="w-[16px] h-[16px] hidden dark:block"
                         />
                         <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
                           {article.readTime || '5 min'}
