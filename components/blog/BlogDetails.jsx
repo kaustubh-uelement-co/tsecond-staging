@@ -136,7 +136,7 @@ export default function BlogDetail() {
       </div>
 
       {/* Key Advantages - Full Width Background */}
-      <div className="bg-[var(--eee-gray)] py-8 sm:py-10 md:py-12 mb-6 sm:mb-8 transition-colors">
+      <div className="bg-[var(--eee-gray)] dark:bg-[#252525] py-8 sm:py-10 md:py-12 mb-6 sm:mb-8 transition-colors">
         <div className="container-padding mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-[var(--foreground)] mb-4 sm:mb-6 leading-tight">
            {blog.content.keyAdvantages.title}
