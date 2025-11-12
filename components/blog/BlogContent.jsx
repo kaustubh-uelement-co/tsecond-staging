@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useRef, useEffect } from 'react';
+import { useState, useRef } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Swiper, SwiperSlide } from 'swiper/react';
@@ -16,37 +16,13 @@ export default function BlogContent({ data }) {
   // Articles Section refs
   const prevArticlesRef = useRef(null);
   const nextArticlesRef = useRef(null);
-  const swiperArticlesRef = useRef(null);
+
 
   // Recommended Section refs
   const prevRecommendedRef = useRef(null);
   const nextRecommendedRef = useRef(null);
-  const swiperRecommendedRef = useRef(null);
 
-  // Setup swiper navigation refs on mount
-  useEffect(() => {
-    if (swiperArticlesRef.current) {
-      const swiper = swiperArticlesRef.current.swiper;
-      if (swiper) {
-        swiper.params.navigation.prevEl = prevArticlesRef.current;
-        swiper.params.navigation.nextEl = nextArticlesRef.current;
-        swiper.navigation.init();
-        swiper.navigation.update();
-      }
-    }
-  }, []);
 
-  useEffect(() => {
-    if (swiperRecommendedRef.current) {
-      const swiper = swiperRecommendedRef.current.swiper;
-      if (swiper) {
-        swiper.params.navigation.prevEl = prevRecommendedRef.current;
-        swiper.params.navigation.nextEl = nextRecommendedRef.current;
-        swiper.navigation.init();
-        swiper.navigation.update();
-      }
-    }
-  }, []);
 
   return (
     <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
@@ -91,28 +67,9 @@ export default function BlogContent({ data }) {
           </div>
         </div>
 
-        {/* Mobile Arrows */}
-        <div className="flex hidden items-center gap-[16px] mb-[16px] relative z-10">
-          <button
-            ref={prevArticlesRef}
-            className="p-[8px] rounded-full w-[40px] h-[40px] flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01]"
-            aria-label="Previous"
-          >
-            <ArrowLeft className="w-[20px] h-[20px] text-gray-800 dark:text-white" />
-          </button>
-          <button
-            ref={nextArticlesRef}
-            className="p-[8px] rounded-full w-[40px] h-[40px] flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01]"
-            aria-label="Next"
-          >
-            <ArrowRight className="w-[20px] h-[20px] text-gray-800 dark:text-white" />
-          </button>
-        </div>
-
         {/* Fixed width container with overflow */}
         <div className="w-full overflow-x-auto scrollbar-hide py-[8px] md:py-[16px]">
           <Swiper
-            ref={swiperArticlesRef}
             modules={[Navigation]}
             spaceBetween={16}
             slidesPerView={1}
@@ -121,6 +78,14 @@ export default function BlogContent({ data }) {
               640: { slidesPerView: 2, spaceBetween: 12 },
               1024: { slidesPerView: 3, spaceBetween: 16 },
               1280: { slidesPerView: 4, spaceBetween: 16 },
+            }}
+            onBeforeInit={(swiper) => {
+              swiper.params.navigation.prevEl = prevArticlesRef.current;
+              swiper.params.navigation.nextEl = nextArticlesRef.current;
+            }}
+            onInit={(swiper) => {
+              swiper.navigation.init();
+              swiper.navigation.update();
             }}
             navigation={{
               prevEl: prevArticlesRef.current,
@@ -222,8 +187,8 @@ export default function BlogContent({ data }) {
       <section className="container-padding section-block-padding bg-[var(--background)]">
         {/* Header */}
         <div className="mb-[32px] text-center">
-          <h2 className="title mb-[16px] ">Dive into Our Top Blogs</h2>
-          <p className="md:w-[70%] w-full mx-auto text-[var(--forground)] text-[14px] md:text-[20px] font-mont-bold">
+          <h2 className="title title-content-gap ">Dive into Our Top Blogs</h2>
+          <p className="md:w-[70%] mx-auto title-content-gap text-[var(--forground)] text-[14px] md:text-[20px] font-mont-bold">
             Your go-to resource for architecture, implementation and strategy in cloud-native
             network functions and mission-critical systems.
           </p>
@@ -296,18 +261,18 @@ export default function BlogContent({ data }) {
                       </div>
                     </div>
                     {/* Time Badge - Bottom Right */}
-                      <div className="relative bottom-[12px] md:top-0 sm:bottom-[16px] sm:right-[16px] flex items-center gap-[6px] px-[10px] sm:px-[12px] py-[4px] rounded-md">
-                        <Image
-                          src="/blogOPT/time.svg"
-                          alt="time icon"
-                          width={16}
-                          height={16}
-                          className="w-[16px] h-[16px]"
-                        />
-                        <span className="text-[#909090] text-[14px] sm:text-[12px] font-medium">
-                          {data.topBlogs[0].readTime || '20 min'}
-                        </span>
-                      </div>
+                    <div className="relative bottom-[12px] md:top-0 sm:bottom-[16px] sm:right-[16px] flex items-center gap-[6px] px-[10px] sm:px-[12px] py-[4px] rounded-md">
+                      <Image
+                        src="/blogOPT/time.svg"
+                        alt="time icon"
+                        width={16}
+                        height={16}
+                        className="w-[16px] h-[16px]"
+                      />
+                      <span className="text-[#909090] text-[14px] sm:text-[12px] font-medium">
+                        {data.topBlogs[0].readTime || '20 min'}
+                      </span>
+                    </div>
                   </div>
                 </div>
               </Link>
@@ -463,7 +428,7 @@ export default function BlogContent({ data }) {
           <h2 className="text-[25px] sm:text-inherit title">Recommended for you</h2>
 
           {/* Desktop Arrows */}
-          <div className="hidden md:flex items-center gap-[16px]">
+          <div className="flex items-center gap-[16px]">
             <button
               ref={prevRecommendedRef}
               className="p-[8px] md:p-[12px] rounded-full w-[40px] h-[40px] md:w-[48px] md:h-[48px] flex items-center justify-center bg-white dark:bg-primary-700 text-gray-800 dark:text-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01]"
@@ -481,28 +446,10 @@ export default function BlogContent({ data }) {
           </div>
         </div>
 
-        {/* Mobile Arrows (absolute, above cards) */}
-        <div className="flex md:hidden items-center justify-between gap-[16px] mb-[16px] relative z-10">
-          <button
-            ref={prevRecommendedRef}
-            className="p-[8px] rounded-full w-[40px] h-[40px] flex items-center justify-center bg-white dark:bg-primary-700 text-gray-800 dark:text-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01]"
-            aria-label="Previous"
-          >
-            <ArrowLeft className="w-[20px] h-[20px]" />
-          </button>
-          <button
-            ref={nextRecommendedRef}
-            className="p-[8px] rounded-full w-[40px] h-[40px] flex items-center justify-center bg-white dark:bg-primary-700 text-gray-800 dark:text-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01]"
-            aria-label="Next"
-          >
-            <ArrowRight className="w-[20px] h-[20px]" />
-          </button>
-        </div>
 
         {/* Fixed width container with overflow */}
         <div className="w-full overflow-x-auto scrollbar-hide py-[8px] md:py-[16px] md:px-[8px]">
           <Swiper
-            ref={swiperRecommendedRef}
             modules={[Navigation]}
             spaceBetween={16}
             slidesPerView={1}
@@ -511,6 +458,15 @@ export default function BlogContent({ data }) {
               640: { slidesPerView: 1.5, spaceBetween: 16 },
               1024: { slidesPerView: 3, spaceBetween: 24 },
               1280: { slidesPerView: 4, spaceBetween: 24 },
+            }}
+            onBeforeInit={(swiper) => {
+              swiper.params.navigation.prevEl = prevRecommendedRef.current;
+              swiper.params.navigation.nextEl = nextRecommendedRef.current;
+            }}
+            onInit={(swiper) => {
+              swiper.navigation.destroy();
+              swiper.navigation.init();
+              swiper.navigation.update();
             }}
             navigation={{
               prevEl: prevRecommendedRef.current,
