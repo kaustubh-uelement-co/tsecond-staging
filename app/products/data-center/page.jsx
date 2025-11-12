@@ -25,7 +25,7 @@ const productsData = {
     description:
       "Massive-capacity storage system engineered for enterprise data centers and petabyte-scale workloads.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/dashboarddemo/bronto-stor(2)v2.jpg",
+      "https://tsecondtest.thedigitaldrift.in/dashboarddemo/bronto-stor (2)v2.jpg",
     url: "https://tsecondtest.thedigitaldrift.in/products/data-center?tab=bronto-stor",
   },
   "t2-fx": {

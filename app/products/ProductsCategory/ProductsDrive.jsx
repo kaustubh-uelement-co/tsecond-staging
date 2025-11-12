@@ -24,7 +24,7 @@ const ProductsDrive = () => {
 
   const tabContent = {
     "BRYCK Block (U.2)": {
-      to: "/products/drive?tab=bryck-block",
+      to: "/products/drive?tab=drive-bryck-block",
       image: "/publicOPT/block-image.webp",
       logoimage: "/productsOPT/BRYCKBlock_Logo.webp",
       datasheet: "/datasheet/BRYCK-block2.pdf",

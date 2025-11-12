@@ -546,7 +546,7 @@ const NavbarV2 = () => {
                       <div className="flex flex-col relative    text-nowrap p-6">
                         <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                         <Link
-                          href="/products/data-center"
+                          href="/products/data-center?tab=ai-rack"
                           className="text-[17px] 3xl:text-[18px] font-mont font-semibold mb-2 py-1 border-b border-white/50 uppercase"
                         >
                           Data Center
