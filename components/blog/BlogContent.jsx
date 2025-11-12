@@ -165,9 +165,11 @@ export default function BlogContent({ data }) {
                     {/* Content Section */}
                     <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex-1 flex flex-col">
                       <div className="flex items-center gap-[6px] backdrop-blur-md py-[4px] rounded-md w-fit mb-[8px]">
-                        <img
+                        <Image
                           src="/blogOPT/time.svg"
                           alt="time icon"
+                          width={16}
+                          height={16}
                           className="w-[16px] h-[16px]"
                         />
                         <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
@@ -295,9 +297,11 @@ export default function BlogContent({ data }) {
                     </div>
                     {/* Time Badge - Bottom Right */}
                       <div className="relative bottom-[12px] md:top-0 sm:bottom-[16px] sm:right-[16px] flex items-center gap-[6px] px-[10px] sm:px-[12px] py-[4px] rounded-md">
-                        <img
+                        <Image
                           src="/blogOPT/time.svg"
                           alt="time icon"
+                          width={16}
+                          height={16}
                           className="w-[16px] h-[16px]"
                         />
                         <span className="text-[#909090] text-[14px] sm:text-[12px] font-medium">
@@ -367,9 +371,11 @@ export default function BlogContent({ data }) {
                         <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]">
                           <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
                           <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
-                            <img
+                            <Image
                               src="/blogOPT/time.svg"
                               alt="time icon"
+                              width={16}
+                              height={16}
                               className="w-[16px] h-[16px]"
                             />
                             <span>{blog.readTime || '20 min'}</span>
@@ -432,9 +438,11 @@ export default function BlogContent({ data }) {
                       <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]">
                         <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
                         <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
-                          <img
+                          <Image
                             src="/blogOPT/time.svg"
                             alt="time icon"
+                            width={16}
+                            height={16}
                             className="w-[16px] h-[16px]"
                           />
                           <span>{blog.readTime || '20 min'}</span>
@@ -547,9 +555,11 @@ export default function BlogContent({ data }) {
                     {/* Content Section */}
                     <div className="p-[16px] md:p-[20px] md:pt-0 flex-1 flex flex-col">
                       <div className="w-[64px] flex items-center gap-[4px] backdrop-blur-md py-[4px] rounded-full">
-                        <img
+                        <Image
                           src="/blogOPT/time.svg"
                           alt="time icon"
+                          width={16}
+                          height={16}
                           className="w-[16px] h-[16px]"
                         />
                         <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
