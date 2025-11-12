@@ -10,9 +10,16 @@ import {
   FaLocationDot,
   FaUser,
 } from "react-icons/fa6";
-import {jobsData} from "../../data/jobsData";
+import { jobsData } from "../../data/jobsData";
+import useSEO from "../../components/global/useSEO";
 
 export default function Careers() {
+  useSEO({
+    title: "Careers at Tsecond | Join Our Mission to Innovate at the Edge",
+    description: "Explore exciting career opportunities at Tsecond. Join our global team driving breakthroughs in AI, data, and edge computing. Build the future with us.",
+    image: "https://tsecond.ai/contact/tsecond-office-1.jpg",
+    url: "https://tsecond.ai/careers",
+  });
   const [searchTerm, setSearchTerm] = useState("");
   const [filters, setFilters] = useState({
     country: null,
@@ -33,11 +40,6 @@ export default function Careers() {
 
   const itemsPerPage = 8;
 
-  useEffect(() => {
-    if (location.state?.page !== undefined) {
-      setCurrentPage(location.state.page);
-    }
-  }, [location.state?.page]);
   console.log("Current Page:", currentPage);
 
   const countryOptions = [
@@ -285,9 +287,9 @@ export default function Careers() {
                   key={job.id}
                   className="bg-white dark:bg-[#555] dark:text-[var(--foreground)] hover:scale-102 transition ease-in-out relative p-8 rounded-[10px] shadow-sm hover:shadow-md transition cursor-pointer"
                   onClick={() => {
-                    const jobIndex = filteredJobs.indexOf(job);
+                    const jobData = encodeURIComponent(JSON.stringify(job));
                     router.push(
-                      `/careers/details?id=${jobIndex}&page=${currentPage + 1}`
+                      `/careers/details?job=${jobData}&page=${currentPage + 1}`
                     );
                   }}
                 >
@@ -316,7 +318,7 @@ export default function Careers() {
                     </div>
 
                     {/* Job Type */}
-                    <div className="flex items-start gap-3">
+                    <div className="flex items-start gap-3 mb-10 md:mb-8">
                       <FaUser className="md:size-5 size-4 text-gray-700 dark:text-gray-200 mt-[2px]" />
                       <div className="flex flex-wrap items-start text-[16px] w-full">
                         <strong className="text-gray-500 text-[14px] md:text-[16px] lg:text-[18px] dark:text-[var(--foreground)] min-w-[70px] sm:min-w-[90px]">
@@ -373,11 +375,13 @@ export default function Careers() {
                 pageCount={pageCount}
                 forcePage={currentPage}
                 containerClassName="flex items-center gap-3"
-                pageClassName="px-3 py-1 rounded-full text-gray-700 border border-transparent hover:bg-gray-300 cursor-pointer dark:bg-[#EEE] transition"
-                activeClassName="bg-gradient-to-r from-[#6D28D9] to-[#3B82F6] text-white font-medium shadow"
-                previousClassName="px-3 py-1 text-gray-700 hover:text-black transition cursor-pointer dark:text-white dark:hover:text-gray-200"
-                nextClassName="px-3 py-1 text-gray-700 hover:text-black transition cursor-pointer dark:text-white dark:hover:text-gray-200"
+                pageClassName="flex items-center justify-center"
+                activeClassName="bg-gradient-to-r from-[#6D28D9] to-[#3B82F6] text-white dark:text-black font-medium shadow rounded-full"
+                pageLinkClassName="w-8 h-8 flex items-center justify-center rounded-full hover:text-black border border-transparent hover:bg-gray-300 cursor-pointer transition"
+                previousLinkClassName="w-8 h-8 flex items-center justify-center rounded-full text-gray-700 hover:text-black transition cursor-pointer dark:text-white dark:hover:text-gray-200"
+                nextLinkClassName="w-8 h-8 flex items-center justify-center rounded-full text-gray-700 hover:text-black transition cursor-pointer dark:text-white dark:hover:text-gray-200"
               />
+
             </div>
           )}
         </div>

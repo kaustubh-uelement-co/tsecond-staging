@@ -7,19 +7,25 @@ import { toast } from "react-hot-toast";
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import "react-phone-input-2/lib/style.css";
 import { FaLocationDot, FaUser, FaBriefcase } from "react-icons/fa6";
-import {jobsData} from "../../data/jobsData";
+import { jobsData } from "../../data/jobsData";
+import useSEO from "../../components/global/useSEO";
 
-const BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL;
+const BASE_URL =
+  process.env.NEXT_PUBLIC_API_BASE_URL ||
+  "https://tsecond-backend-521182552839.us-central1.run.app";
 console.log("API_BASE_URL:", BASE_URL);
 
 const CareerDetails = () => {
   const router = useRouter();
   const searchParams = useSearchParams();
 
-  const jobId = parseInt(searchParams.get("id"));
+
+  const jobParam = searchParams.get("job");
   const fromPage = (parseInt(searchParams.get("page")) || 1) - 1;
 
-  const [jobData, setJobData] = useState(null);
+  const jobData = jobParam ? JSON.parse(decodeURIComponent(jobParam)) : null;
+
+
   const [theme, setTheme] = useState("light");
   const [errors, setErrors] = useState({});
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -28,7 +34,7 @@ const CareerDetails = () => {
     phone: "",
     email: "",
     workPermit: "",
-    jobRole: jobData?.title,
+    jobRole: "",
     city: "",
     state: "",
     country: "",
@@ -37,14 +43,11 @@ const CareerDetails = () => {
     message: "",
     cv: null,
   });
-
   useEffect(() => {
-    if (jobId >= 0 && jobId < jobsData?.length) {
-      setJobData(jobsData[jobId]);
-    } else {
-      router.push(`/careers?page=${fromPage + 1}`);
+    if (jobData?.title) {
+      setFormData(prev => ({ ...prev, jobRole: jobData.title }));
     }
-  }, [jobId, fromPage, router]);
+  }, [jobData]);
 
   useEffect(() => {
     const updateTheme = () => {
@@ -64,6 +67,11 @@ const CareerDetails = () => {
       </div>
     );
   }
+  useEffect(() => {
+    if (!jobData) {
+      router.push(`/careers?page=${fromPage + 1}`);
+    }
+  }, [jobData, fromPage, router]);
 
   console.log("Form Data:", formData);
 
@@ -229,8 +237,12 @@ const CareerDetails = () => {
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    setFormData({ ...formData, [name]: value });
-
+    if (name === "name" || name === "city" || name === "state" || name === "country") {
+      const filtered = value.replace(/[^a-zA-Z\s'-]/g, "");
+      setFormData({ ...formData, [name]: filtered });
+    } else {
+      setFormData({ ...formData, [name]: value });
+    }
     if (isSubmitted) {
       const error = validateField(name, value);
       setErrors({ ...errors, [name]: error });
@@ -346,9 +358,8 @@ const CareerDetails = () => {
                   return (
                     <li
                       key={index}
-                      className={`text-[15px] md:text-[16px] leading-relaxed opacity-90 ${
-                        hasNestedList ? "list-none pl-0" : "flex gap-3"
-                      }`}
+                      className={`text-[15px] md:text-[16px] leading-relaxed opacity-90 ${hasNestedList ? "list-none pl-0" : "flex gap-3"
+                        }`}
                     >
                       {!hasNestedList && (
                         <span className="text-[var(--foreground)] flex-shrink-0">
@@ -449,9 +460,8 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.name}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
-                        isSubmitted && errors.name ? "ring-2 ring-red-500" : ""
-                      }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.name ? "ring-2 ring-red-500" : ""
+                        }`}
                       placeholder="Name"
                     />
                     {isSubmitted && errors.name && (
@@ -537,9 +547,8 @@ const CareerDetails = () => {
                       type="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
-                        isSubmitted && errors.email ? "ring-2 ring-red-500" : ""
-                      }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.email ? "ring-2 ring-red-500" : ""
+                        }`}
                       placeholder="Email"
                     />
                     {isSubmitted && errors.email && (
@@ -571,9 +580,8 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.city}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
-                        isSubmitted && errors.city ? "ring-2 ring-red-500" : ""
-                      }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.city ? "ring-2 ring-red-500" : ""
+                        }`}
                       placeholder="City"
                     />
                     {isSubmitted && errors.city && (
@@ -590,9 +598,8 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.state}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
-                        isSubmitted && errors.state ? "ring-2 ring-red-500" : ""
-                      }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.state ? "ring-2 ring-red-500" : ""
+                        }`}
                       placeholder="State"
                     />
                     {isSubmitted && errors.state && (
@@ -611,11 +618,10 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.country}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
-                        isSubmitted && errors.country
-                          ? "ring-2 ring-red-500"
-                          : ""
-                      }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.country
+                        ? "ring-2 ring-red-500"
+                        : ""
+                        }`}
                       placeholder="Country"
                     />
                     {isSubmitted && errors.country && (
@@ -659,7 +665,7 @@ const CareerDetails = () => {
                     }
                     isClearable
                     classNamePrefix="react-select"
-                    placeholder="How did you hear about Tsecond?"
+                    placeholder="Select an option"
                     menuPortalTarget={document.body}
                     styles={{
                       control: (base, state) => ({
@@ -670,8 +676,8 @@ const CareerDetails = () => {
                         borderColor: state.isFocused
                           ? "#a855f7"
                           : theme === "dark"
-                          ? "#444"
-                          : "#d1d5db",
+                            ? "#444"
+                            : "#d1d5db",
                         boxShadow: state.isFocused ? "0 0 0 2px #a855f7" : "",
                         borderRadius: "0.5rem",
                         minHeight: "2.5rem",
@@ -690,8 +696,8 @@ const CareerDetails = () => {
                             ? "#333"
                             : "#f3f4f6"
                           : theme === "dark"
-                          ? "#232323"
-                          : "#fff",
+                            ? "#232323"
+                            : "#fff",
                         color: theme === "dark" ? "#fff" : "#000",
                         cursor: "pointer",
                       }),
@@ -741,8 +747,8 @@ const CareerDetails = () => {
                         borderColor: state.isFocused
                           ? "#a855f7"
                           : theme === "dark"
-                          ? "#444"
-                          : "#d1d5db",
+                            ? "#444"
+                            : "#d1d5db",
                         boxShadow: state.isFocused ? "0 0 0 2px #a855f7" : "",
                         borderRadius: "0.5rem",
                         minHeight: "2.5rem",
@@ -761,8 +767,8 @@ const CareerDetails = () => {
                             ? "#333"
                             : "#f3f4f6"
                           : theme === "dark"
-                          ? "#232323"
-                          : "#fff",
+                            ? "#232323"
+                            : "#fff",
                         color: theme === "dark" ? "#fff" : "#000",
                         cursor: "pointer",
                       }),

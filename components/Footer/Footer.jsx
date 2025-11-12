@@ -15,7 +15,10 @@ import { useRouter } from "next/navigation";
 import Select from "react-select";
 import toast from "react-hot-toast";
 
-const BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL;
+const BASE_URL =
+  process.env.NEXT_PUBLIC_API_BASE_URL ||
+  "https://tsecond-backend-521182552839.us-central1.run.app";
+console.log("API_BASE_URL:", BASE_URL);
 
 export default function Footer() {
   const router = useRouter();
@@ -324,6 +327,9 @@ export default function Footer() {
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/legal"}>Legal</Link>
                   </li>
+                  <li className="hover:text-white cursor-pointer">
+                    <Link href={"/careers"}>Careers</Link>
+                  </li>
                 </ul>
               </div>
 
@@ -459,9 +465,8 @@ export default function Footer() {
                     value={formData.name}
                     onChange={handleChange}
                     className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 
-      px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
-        errors.name ? "focus:ring-red-500" : "focus:ring-pink-500"
-      }`}
+      px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.name ? "focus:ring-red-500" : "focus:ring-pink-500"
+                      }`}
                     placeholder="Enter Name"
                   />
                   {isSubmitted && errors.phone && (
@@ -479,11 +484,10 @@ export default function Footer() {
                       type="text"
                       value={formData.company}
                       onChange={handleChange}
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
-                        errors.company
-                          ? "focus:ring-red-500"
-                          : "focus:ring-pink-500"
-                      }`}
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.company
+                        ? "focus:ring-red-500"
+                        : "focus:ring-pink-500"
+                        }`}
                       placeholder="Company Name"
                     />
                     {isSubmitted && errors.phone && (
@@ -502,11 +506,10 @@ export default function Footer() {
                       type="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
-                        errors.email
-                          ? "focus:ring-red-500"
-                          : "focus:ring-pink-500"
-                      }`}
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.email
+                        ? "focus:ring-red-500"
+                        : "focus:ring-pink-500"
+                        }`}
                       placeholder="Enter Email"
                     />
                     {isSubmitted && errors.phone && (
@@ -567,11 +570,10 @@ export default function Footer() {
                         }
                       }}
                       maxLength="14"
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
-                        errors.phone
-                          ? "focus:ring-red-500"
-                          : "focus:ring-pink-500"
-                      }`}
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.phone
+                        ? "focus:ring-red-500"
+                        : "focus:ring-pink-500"
+                        }`}
                       placeholder="+XXXX XXXX XXXX"
                     />
                     {isSubmitted && errors.phone && (
