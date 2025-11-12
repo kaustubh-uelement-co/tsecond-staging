@@ -197,7 +197,7 @@ export default function BlogContent({ data }) {
         {/* Header */}
         <div className="mb-[32px] text-center">
           <h2 className="title title-content-gap ">Dive into Our Top Blogs</h2>
-          <p className="md:w-[70%] mx-auto title-content-gap text-[var(--forground)] text-[14px] md:text-[20px] font-mont-bold">
+          <p className="md:w-[70%] mx-auto text-[var(--forground)] text-[14px] md:text-[20px] font-mont-bold md:pb-[25px]">
             Your go-to resource for architecture, implementation and strategy in cloud-native
             network functions and mission-critical systems.
           </p>
