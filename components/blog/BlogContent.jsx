@@ -68,7 +68,7 @@ export default function BlogContent({ data }) {
         </div>
 
         {/* Fixed width container with overflow */}
-        <div className="w-full overflow-x-auto scrollbar-hide py-[8px] md:py-[16px]">
+        <div className="w-full overflow-x-auto scrollbar-hide">
           <Swiper
             modules={[Navigation]}
             spaceBetween={16}
@@ -102,14 +102,12 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300  bg-white dark:bg-[#1e1e1e] ${hoveredArticle === article.id
-                      ? ' scale-[1.01] '
-                      : ' '
+                    className={`rounded-lg overflow-hidden h-[420px] sm:h-[440px] md:h-[500px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] ${hoveredArticle === article.id ? 'scale-[1.01]' : ''
                       }`}
                   >
-                    {/* Image Section */}
-                    <div className="p-[12px] sm:p-[14px] md:p-[16px]">
-                      <div className="relative w-full aspect-video bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-lg">
+                    {/* Image Section - Fixed Height */}
+                    <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-shrink-0">
+                      <div className="relative w-full h-[180px] sm:h-[200px] md:h-[220px] bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-lg">
                         {article.image ? (
                           <Image
                             src={article.image}
@@ -127,39 +125,46 @@ export default function BlogContent({ data }) {
                       </div>
                     </div>
 
-                    {/* Content Section */}
-                    <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex-1 flex flex-col">
-                      <div className="flex items-center gap-[6px] backdrop-blur-md py-[4px] rounded-md w-fit mb-[8px]">
-                        <Image
-                          loading='lazy'
-                          src="/blogOPT/time.svg"
-                          alt="time icon"
-                          width={16}
-                          height={16}
-                          className="w-[16px] h-[16px] dark:hidden"
-                        />
-                        <Image
-                          loading='lazy'
-                          src="/blogOPT/timedark.svg"
-                          alt="time icon"
-                          width={16}
-                          height={16}
-                          className="w-[16px] h-[16px] hidden dark:block"
-                        />
-                        <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
-                          {article.readTime || '5 min'}
-                        </span>
+
+                    <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex-1 flex flex-col justify-between">
+
+                      <div>
+
+                        <div className="flex items-center gap-[6px] backdrop-blur-md py-[4px] rounded-md w-fit mb-[8px] flex-shrink-0  ">
+                          <Image
+                            loading="lazy"
+                            src="/blogOPT/time.svg"
+                            alt="time icon"
+                            width={16}
+                            height={16}
+                            className="w-[16px] h-[16px] dark:hidden"
+                          />
+                          <Image
+                            loading="lazy"
+                            src="/blogOPT/timedark.svg"
+                            alt="time icon"
+                            width={16}
+                            height={16}
+                            className="w-[16px] h-[16px] hidden dark:block"
+                          />
+                          <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
+                            {article.readTime || '5 min'}
+                          </span>
+                        </div>
+
+
+                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2  ">
+                          {article.title}
+                        </h3>
+
+
+                        <p className="desc text-[var(--foreground)] line-clamp-3 mb-[16px] text-[14px]  ">
+                          {article.description}
+                        </p>
                       </div>
 
-                      <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
-                        {article.title}
-                      </h3>
-                      <p className="desc text-[var(--foreground)] line-clamp-3 mb-[16px] flex-1 text-[14px]">
-                        {article.description}
-                      </p>
 
-                      {/* Author Info */}
-                      <div className="flex items-center gap-[8px] md:gap-[12px] mt-auto pt-[12px] md:pt-[16px] ">
+                      <div className="flex items-center gap-[8px] md:gap-[12px]  ">
                         <div className="relative w-[28px] h-[28px] md:w-[32px] md:h-[32px] rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
                           {article.author?.avatar ? (
                             <Image
@@ -187,6 +192,8 @@ export default function BlogContent({ data }) {
                   </div>
                 </Link>
               </SwiperSlide>
+
+
             ))}
           </Swiper>
         </div>
@@ -219,12 +226,12 @@ export default function BlogContent({ data }) {
                     : ''
                     }`}
                 >
-                  {/* TITLE + DESCRIPTION ABOVE IMAGE */}
+                  
                   <div className="px-[16px] pt-[24px] pb-[8px] sm:px-[24px] sm:pt-[32px] sm:pb-[12px] flex flex-col">
-                    <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
+                    <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2  ">
                       {data.topBlogs[0].title}
                     </h3>
-                    <p className="desc text-black dark:text-white line-clamp-3 mb-[16px] flex-1">
+                    <p className="desc text-black dark:text-white line-clamp-3 mb-[16px] flex-1  ">
                       {data.topBlogs[0].description}
                     </p>
                   </div>
@@ -272,21 +279,21 @@ export default function BlogContent({ data }) {
                     {/* Time Badge - Bottom Right */}
                     <div className="relative bottom-[12px] md:top-0 sm:bottom-[16px] sm:right-[16px] flex items-center gap-[6px] px-[10px] sm:px-[12px] py-[4px] rounded-md">
                       <Image
-                          loading='lazy'
-                          src="/blogOPT/time.svg"
-                          alt="time icon"
-                          width={16}
-                          height={16}
-                          className="w-[16px] h-[16px] dark:hidden"
-                        />
-                        <Image
-                          loading='lazy'
-                          src="/blogOPT/timedark.svg"
-                          alt="time icon"
-                          width={16}
-                          height={16}
-                          className="w-[16px] h-[16px] hidden dark:block"
-                        />
+                        loading='lazy'
+                        src="/blogOPT/time.svg"
+                        alt="time icon"
+                        width={16}
+                        height={16}
+                        className="w-[16px] h-[16px] dark:hidden"
+                      />
+                      <Image
+                        loading='lazy'
+                        src="/blogOPT/timedark.svg"
+                        alt="time icon"
+                        width={16}
+                        height={16}
+                        className="w-[16px] h-[16px] hidden dark:block"
+                      />
                       <span className="text-[#909090] text-[14px] sm:text-[12px] font-medium">
                         {data.topBlogs[0].readTime || '20 min'}
                       </span>
@@ -297,12 +304,12 @@ export default function BlogContent({ data }) {
             </div>
           )}
 
-          {/* RIGHT SIDE CARDS - Varying Layouts */}
+          
           <div className="flex flex-col gap-[16px] md:gap-[24px]">
             {data.topBlogs?.slice(1, 4).map((blog, index) => {
               const isLastCard = index === 2;
 
-              // Cards 1 & 2: Horizontal (Image Left + Text Right)
+              
               if (!isLastCard) {
                 return (
                   <Link
@@ -338,38 +345,38 @@ export default function BlogContent({ data }) {
                         </div>
                       </div>
 
-                      {/* TEXT - RIGHT Side */}
+                     
                       <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-1 flex flex-col">
                         {/* Title */}
                         <h4 className="font-poppins-bold text-[var(--foreground)] text-[12px] sm:text-[14px] mb-[8px] line-clamp-2">
                           {blog.title}
                         </h4>
 
-                        {/* Description */}
+                       
                         <p className="desc text-[var(--muted)] line-clamp-2 mb-[8px] flex-1 text-[12px] sm:text-[14px]">
                           {blog.description}
                         </p>
 
-                        {/* Meta Info */}
+                        
                         <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]">
                           <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
                           <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
-                           <Image
-                          loading='lazy'
-                          src="/blogOPT/time.svg"
-                          alt="time icon"
-                          width={16}
-                          height={16}
-                          className="w-[16px] h-[16px] dark:hidden"
-                        />
-                        <Image
-                          loading='lazy'
-                          src="/blogOPT/timedark.svg"
-                          alt="time icon"
-                          width={16}
-                          height={16}
-                          className="w-[16px] h-[16px] hidden dark:block"
-                        />
+                            <Image
+                              loading='lazy'
+                              src="/blogOPT/time.svg"
+                              alt="time icon"
+                              width={16}
+                              height={16}
+                              className="w-[16px] h-[16px] dark:hidden"
+                            />
+                            <Image
+                              loading='lazy'
+                              src="/blogOPT/timedark.svg"
+                              alt="time icon"
+                              width={16}
+                              height={16}
+                              className="w-[16px] h-[16px] hidden dark:block"
+                            />
                             <span className="text-[#909090] text-[10px] md:text-[12px] font-medium"
                             >{blog.readTime || '20 min'}</span>
                           </div>
@@ -415,38 +422,38 @@ export default function BlogContent({ data }) {
                       </div>
                     </div>
 
-                    {/* TEXT - BOTTOM */}
+
                     <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex flex-col">
-                      {/* Title */}
-                      <h4 className="font-poppins-bold text-[var(--foreground)] text-[12px] sm:text-[14px] mb-[8px] line-clamp-2">
+
+                      <h4 className="font-poppins-bold text-[var(--foreground)] text-[12px] sm:text-[14px] mb-[8px] line-clamp-2  ">
                         {blog.title}
                       </h4>
 
-                      {/* Description */}
-                      <p className="desc text-[var(--muted)] line-clamp-2 mb-[8px] flex-1 text-[12px] sm:text-[14px]">
+
+                      <p className="desc text-[var(--muted)] line-clamp-2 mb-[8px] flex-1 text-[12px] sm:text-[14px]  ">
                         {blog.description}
                       </p>
 
-                      {/* Meta Info */}
-                      <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]">
+
+                      <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]  ">
                         <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
                         <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
                           <Image
-                          loading='lazy'
-                          src="/blogOPT/time.svg"
-                          alt="time icon"
-                          width={16}
-                          height={16}
-                          className="w-[16px] h-[16px] dark:hidden"
-                        />
-                        <Image
-                          loading='lazy'
-                          src="/blogOPT/timedark.svg"
-                          alt="time icon"
-                          width={16}
-                          height={16}
-                          className="w-[16px] h-[16px] hidden dark:block"
-                        />
+                            loading='lazy'
+                            src="/blogOPT/time.svg"
+                            alt="time icon"
+                            width={16}
+                            height={16}
+                            className="w-[16px] h-[16px] dark:hidden"
+                          />
+                          <Image
+                            loading='lazy'
+                            src="/blogOPT/timedark.svg"
+                            alt="time icon"
+                            width={16}
+                            height={16}
+                            className="w-[16px] h-[16px] hidden dark:block"
+                          />
                           <span className="text-[#909090] text-[10px] md:text-[12px] font-medium"
                           >{blog.readTime || '20 min'}</span>
                         </div>
@@ -460,12 +467,12 @@ export default function BlogContent({ data }) {
         </div>
       </section>
 
-      {/* ===== RECOMMENDED SECTION ===== */}
+
       <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[var(--background)]">
         <div className="flex items-center justify-between mb-[24px] md:mb-[32px]">
           <h2 className="!text-[23px] md:!text-[32px] title">Recommended for you</h2>
 
-          {/* Desktop Arrows */}
+
           <div className="flex items-center gap-[16px]">
             <button
               ref={prevRecommendedRef}
@@ -485,8 +492,8 @@ export default function BlogContent({ data }) {
         </div>
 
 
-        {/* Fixed width container with overflow */}
-        <div className="w-full overflow-x-auto scrollbar-hide py-[8px] md:py-[16px] md:px-[8px]">
+
+        <div className="w-full overflow-x-auto scrollbar-hide md:py-[16px] md:px-[8px]">
           <Swiper
             modules={[Navigation]}
             spaceBetween={16}
@@ -521,14 +528,12 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] ${hoveredArticle === `rec-${article.id}`
-                      ? 'scale-[1.01]'
-                      : ''
+                    className={`rounded-lg overflow-hidden h-[440px] sm:h-[460px] md:h-[520px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] ${hoveredArticle === `rec-${article.id}` ? 'scale-[1.01]' : ''
                       }`}
                   >
-                    {/* Image Section */}
-                    <div className="p-[12px] sm:p-[14px] md:p-[16px]">
-                      <div className="relative w-full aspect-video bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden">
+
+                    <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-shrink-0">
+                      <div className="relative w-full h-[180px] sm:h-[200px] md:h-[220px] overflow-hidden rounded-lg">
                         {article.image ? (
                           <Image
                             src={article.image}
@@ -546,39 +551,46 @@ export default function BlogContent({ data }) {
                       </div>
                     </div>
 
-                    {/* Content Section */}
-                    <div className="p-[16px] md:p-[20px] md:pt-0 flex-1 flex flex-col">
-                      <div className="w-[64px] flex items-center gap-[4px] backdrop-blur-md py-[4px] rounded-full">
-                        <Image
-                          loading='lazy'
-                          src="/blogOPT/time.svg"
-                          alt="time icon"
-                          width={16}
-                          height={16}
-                          className="w-[16px] h-[16px] dark:hidden"
-                        />
-                        <Image
-                          loading='lazy'
-                          src="/blogOPT/timedark.svg"
-                          alt="time icon"
-                          width={16}
-                          height={16}
-                          className="w-[16px] h-[16px] hidden dark:block"
-                        />
-                        <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
-                          {article.readTime || '5 min'}
-                        </span>
+
+                    <div className="p-[16px] md:p-[20px] md:pt-[16px] flex-1 flex flex-col justify-between">
+
+                      <div className=' '>
+
+                        <div className="w-[64px] flex items-center gap-[4px] backdrop-blur-md py-[4px] rounded-full flex-shrink-0 mb-[8px]">
+                          <Image
+                            loading="lazy"
+                            src="/blogOPT/time.svg"
+                            alt="time icon"
+                            width={16}
+                            height={16}
+                            className="w-[16px] h-[16px] dark:hidden"
+                          />
+                          <Image
+                            loading="lazy"
+                            src="/blogOPT/timedark.svg"
+                            alt="time icon"
+                            width={16}
+                            height={16}
+                            className="w-[16px] h-[16px] hidden dark:block"
+                          />
+                          <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
+                            {article.readTime || '5 min'}
+                          </span>
+                        </div>
+
+
+                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
+                          {article.title}
+                        </h3>
+
+
+                        <p className="desc text-[var(--foreground)] line-clamp-3 mb-[16px]">
+                          {article.description}
+                        </p>
                       </div>
 
-                      <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
-                        {article.title}
-                      </h3>
-                      <p className="desc text-[var(--foreground)] line-clamp-3 mb-[16px] flex-1">
-                        {article.description}
-                      </p>
 
-                      {/* Author Info */}
-                      <div className="flex items-center gap-[8px] md:gap-[12px] mt-auto pt-[12px] md:pt-[16px]">
+                      <div className="flex items-center gap-[8px] md:gap-[12px]  ">
                         <div className="relative w-[28px] h-[28px] md:w-[32px] md:h-[32px] rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
                           {article.author?.avatar ? (
                             <Image
@@ -606,6 +618,8 @@ export default function BlogContent({ data }) {
                   </div>
                 </Link>
               </SwiperSlide>
+
+
             ))}
           </Swiper>
         </div>
