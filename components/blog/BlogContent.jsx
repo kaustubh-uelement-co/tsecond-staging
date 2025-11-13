@@ -30,7 +30,7 @@ export default function BlogContent({ data }) {
       {/* Hero Section */}
       <div
         className="relative bg-cover bg-center h-[350px] flex items-center justify-center text-white"
-        style={{ backgroundImage: "url('/blogOPT/main.webp')" }}
+        style={{ backgroundImage: "url('/blogOPT/blogmain.webp')" }}
       >
         <div className="absolute inset-0 bg-black/80"></div>
         <div className="relative text-center px-[24px]">
