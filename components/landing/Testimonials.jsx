@@ -18,6 +18,7 @@ const testimonials = [
     image:"/publicOPT/director.webp",
     text: "BRYCK's integration with RED Connect streamlines workflows and enables high-resolution, high-framerate multicamera, line-to-tape volumetric projects.",
     logo: "/logosOPT/red.webp",
+    darklogo: "/logosOPT/dark/red.webp",
   },
   {
     id: 2,
@@ -26,6 +27,7 @@ const testimonials = [
     image:"/publicOPT/director.webp",
     text: "Data is obviously critical to how companies operate today and we can differentiate several products by accelerating our access to data from edge environments",
     logo: "/logosOPT/boeing.webp",
+    darklogo: "/logosOPT/dark/boeing.webp",
   },
   {
     id: 3,
@@ -34,6 +36,7 @@ const testimonials = [
     image:"/publicOPT/director.webp",
     text: "The velocity at which BRYCK gets all data into the hands of customers will change industries. I'm excited that AEI HorizonX is going to be along for the ride",
     logo: "/logosOPT/horizon.webp",
+    darklogo: "/logosOPT/dark/horizon.webp",
   },
   {
     id: 4,
@@ -42,6 +45,7 @@ const testimonials = [
     image:"/publicOPT/director.webp",
     text: "BRYCK Platform enables parallel dailies management workflow (QC, Sound, Color Correction) along with ingestion; reducing processing time by 50%",
     logo: "/logosOPT/picture.webp",
+    darklogo: "/logosOPT/dark/picture.webp",
   },
   {
     id: 5,
@@ -50,6 +54,7 @@ const testimonials = [
     image:"/publicOPT/director.webp",
     text: "TD Synnex Capital is thrilled to support the launch of BRYCK in our channel by offering extended payment solutions that match how customers want to purchase",
     logo: "/logosOPT/tds.webp",
+    darklogo: "/logosOPT/dark/tds.webp",
   },
   {
     id: 6,
@@ -58,6 +63,7 @@ const testimonials = [
     image:"/publicOPT/director.webp",
     text: "RED Connect, the BRYCK storage and RED Control App allowed instant access to R3D files, speeding up rendering and post production tasks in Chile",
     logo: "/logosOPT/be4post.webp",
+    darklogo: "/logosOPT/dark/be4post.webp",
   },
 ];
 
@@ -152,9 +158,19 @@ export default function Testimonials() {
                         alt="testimonial"
                         width={200}
                         height={60}
-                        className="md:w-[50%] 3xl:w-[45%] w-[60%] object-contain max-h-[60px]"
+                        className="dark:hidden md:w-[50%] 3xl:w-[45%] w-[60%] object-contain max-h-[60px]"
                         style={{ height: "auto"  }}
                       />
+                      <Image
+                        loading="lazy"
+                        src={t.darklogo}
+                        alt="testimonial"
+                        width={200}
+                        height={60}
+                        className="hidden dark:block md:w-[50%] 3xl:w-[45%] w-[60%] object-contain max-h-[60px]"
+                        style={{ height: "auto"  }}
+                      />
+
                     </div>
                   </div>
                 </div>

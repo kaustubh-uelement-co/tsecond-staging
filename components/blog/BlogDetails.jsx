@@ -75,6 +75,9 @@ export default function BlogDetail() {
             <p className="font-semibold text-[var(--foreground)] text-sm sm:text-base">
               {blog.author.name}
             </p>
+            <p className="desc text-[var(--muted)] text-[12px] md:text-[14px] text-center">
+              {blog.author.date || 'Jan 24, 2025'}
+            </p>
           </div>
         </div>
 
@@ -139,20 +142,20 @@ export default function BlogDetail() {
       <div className="bg-[var(--eee-gray)] dark:bg-[#252525] py-8 sm:py-10 md:py-12 mb-6 sm:mb-8 transition-colors">
         <div className="container-padding mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-[var(--foreground)] mb-4 sm:mb-6 leading-tight">
-           {blog.content.keyAdvantages.title}
+            {blog.content.keyAdvantages.title}
           </h2>
 
           <div className="space-y-4 sm:space-y-6">
             {blog.content.keyAdvantages.points.map((point, index) => (
-                <div key={index}>
-                  <p className="text-[var(--foreground)] font-semibold mb-2 desc text-sm sm:text-base md:text-lg">
-                    • {point.title}
-                  </p>
-                  <p className="text-[var(--muted)] pl-4 sm:pl-6 desc text-sm sm:text-base leading-relaxed">
-                    {point.description}
-                  </p>
-                </div>
-              ))}
+              <div key={index}>
+                <p className="text-[var(--foreground)] font-semibold mb-2 desc text-sm sm:text-base md:text-lg">
+                  • {point.title}
+                </p>
+                <p className="text-[var(--muted)] pl-4 sm:pl-6 desc text-sm sm:text-base leading-relaxed">
+                  {point.description}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </div>
@@ -160,7 +163,7 @@ export default function BlogDetail() {
       {/* Continue Article Content */}
       <div className="container-padding mx-auto px-4 sm:px-6 lg:px-8 pb-8 sm:pb-12 lg:pb-16">
         <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none">
-         {/* Continuation Paragraphs */}
+          {/* Continuation Paragraphs */}
           {blog.content?.continuation?.map((paragraph, index) => (
             <p
               key={index}
@@ -196,7 +199,7 @@ export default function BlogDetail() {
               <div className="flex items-center gap-3 sm:gap-4 w-full sm:w-auto">
                 <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden flex-shrink-0">
                   <img
-                     src={blog.author.avatar}
+                    src={blog.author.avatar}
                     alt={blog.author.name}
                     className="w-full h-full object-cover"
                   />
