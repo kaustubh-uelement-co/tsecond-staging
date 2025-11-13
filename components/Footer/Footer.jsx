@@ -132,7 +132,13 @@ export default function Footer() {
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    setFormData((prev) => ({ ...prev, [name]: value }));
+    if( name === "name" || name === "company" || name === "product of"){
+      const filtered = value.replace(/[^a-zA-Z\s]/g, "");
+      setFormData((prev) => ({ ...prev, [name] : filtered}));
+    }
+    else{
+      setFormData((prev) => ({ ...prev, [name] : value}));
+    }
     validateForm(name, value);
   };
 
