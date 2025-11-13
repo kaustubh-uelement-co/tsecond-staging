@@ -284,9 +284,9 @@ export default function Careers() {
                   key={job.id}
                   className="bg-white dark:bg-[#555] dark:text-[var(--foreground)] hover:scale-102 transition ease-in-out relative p-8 rounded-[10px] shadow-sm hover:shadow-md transition cursor-pointer"
                   onClick={() => {
-                    const jobData = encodeURIComponent(JSON.stringify(job));
+                    const jobIndex = filteredJobs.indexOf(job);
                     router.push(
-                      `/careers/details?job=${jobData}&page=${currentPage + 1}`
+                      `/careers/details?id=${jobIndex}&page=${currentPage + 1}`
                     );
                   }}
                 >
