@@ -133,7 +133,7 @@ export default function Footer() {
   const handleChange = (e) => {
     const { name, value } = e.target;
     if( name === "name" || name === "company" || name === "product of"){
-      const filtered = value.replace(/[^a-zA-Z\s]/g, "");
+      const filtered = value.replace(/[^a-zA-Z\s'-]/g, "");
       setFormData((prev) => ({ ...prev, [name] : filtered}));
     }
     else{
