@@ -8,7 +8,6 @@ import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import "react-phone-input-2/lib/style.css";
 import { FaLocationDot, FaUser, FaBriefcase } from "react-icons/fa6";
 import { jobsData } from "../../data/jobsData";
-import useSEO from "../../components/global/useSEO";
 
 const BASE_URL =
   process.env.NEXT_PUBLIC_API_BASE_URL ||
@@ -19,13 +18,10 @@ const CareerDetails = () => {
   const router = useRouter();
   const searchParams = useSearchParams();
 
-
-  const jobParam = searchParams.get("job");
+  const jobId = parseInt(searchParams.get("id"));
   const fromPage = (parseInt(searchParams.get("page")) || 1) - 1;
 
-  const jobData = jobParam ? JSON.parse(decodeURIComponent(jobParam)) : null;
-
-
+  const [jobData, setJobData] = useState(null);
   const [theme, setTheme] = useState("light");
   const [errors, setErrors] = useState({});
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -34,7 +30,7 @@ const CareerDetails = () => {
     phone: "",
     email: "",
     workPermit: "",
-    jobRole: "",
+    jobRole: jobData?.title,
     city: "",
     state: "",
     country: "",
@@ -43,11 +39,14 @@ const CareerDetails = () => {
     message: "",
     cv: null,
   });
+
   useEffect(() => {
-    if (jobData?.title) {
-      setFormData(prev => ({ ...prev, jobRole: jobData.title }));
+    if (jobId >= 0 && jobId < jobsData?.length) {
+      setJobData(jobsData[jobId]);
+    } else {
+      router.push(`/careers?page=${fromPage + 1}`);
     }
-  }, [jobData]);
+  }, [jobId, fromPage, router]);
 
   useEffect(() => {
     const updateTheme = () => {
@@ -67,11 +66,7 @@ const CareerDetails = () => {
       </div>
     );
   }
-  useEffect(() => {
-    if (!jobData) {
-      router.push(`/careers?page=${fromPage + 1}`);
-    }
-  }, [jobData, fromPage, router]);
+ 
 
   console.log("Form Data:", formData);
 

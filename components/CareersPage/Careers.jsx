@@ -11,15 +11,8 @@ import {
   FaUser,
 } from "react-icons/fa6";
 import { jobsData } from "../../data/jobsData";
-import useSEO from "../../components/global/useSEO";
 
 export default function Careers() {
-  useSEO({
-    title: "Careers at Tsecond | Join Our Mission to Innovate at the Edge",
-    description: "Explore exciting career opportunities at Tsecond. Join our global team driving breakthroughs in AI, data, and edge computing. Build the future with us.",
-    image: "https://tsecond.ai/contact/tsecond-office-1.jpg",
-    url: "https://tsecond.ai/careers",
-  });
   const [searchTerm, setSearchTerm] = useState("");
   const [filters, setFilters] = useState({
     country: null,
@@ -39,7 +32,11 @@ export default function Careers() {
   }, [pageFromURL]);
 
   const itemsPerPage = 8;
-
+  useEffect(() => {
+    if (location.state?.page !== undefined) {
+      setCurrentPage(location.state.page);
+    }
+  }, [location.state?.page]);
   console.log("Current Page:", currentPage);
 
   const countryOptions = [
