@@ -45,7 +45,7 @@ export default function BlogContent({ data }) {
 
       {/* ===== ARTICLES SECTION ===== */}
       <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[var(--background)]">
-        <div className="flex items-center justify-between mb-[24px] md:mb-[32px]">
+        <div className="flex items-center justify-between mb-[24px] md:mb-[32px] px-[8px] md:px-0">
           <h2 className="title ">Articles</h2>
 
           {/* Desktop Arrows */}
@@ -102,7 +102,7 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-[420px] sm:h-[440px] md:h-[500px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] ${hoveredArticle === article.id ? 'scale-[1.01]' : ''
+                    className={`rounded-lg overflow-hidden h-[420px] sm:h-[440px] md:h-[500px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] px-[8px] md:px-0 ${hoveredArticle === article.id ? 'scale-[1.01]' : ''
                       }`}
                   >
                     {/* Image Section - Fixed Height */}
@@ -204,7 +204,7 @@ export default function BlogContent({ data }) {
         {/* Header */}
         <div className="mb-[32px] text-center">
           <h2 className="title title-content-gap ">Dive into Our Top Blogs</h2>
-          <p className="md:w-[70%] mx-auto text-[var(--forground)] text-[14px] md:text-[20px] font-mont-bold md:pb-[25px]">
+          <p className="md:w-[70%] mx-auto text-[var(--forground)] text-[14px] md:text-[20px] font-mont-bold md:pb-[25px] px-[8px] md:px-0">
             Your go-to resource for architecture, implementation and strategy in cloud-native
             network functions and mission-critical systems.
           </p>
@@ -221,7 +221,7 @@ export default function BlogContent({ data }) {
                 onMouseLeave={() => setHoveredArticle(null)}
               >
                 <div
-                  className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#252525] transition-all duration-300 h-full ${hoveredArticle === 'featured'
+                  className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#252525] transition-all duration-300 h-full px-[8px] md:px-0 ${hoveredArticle === 'featured'
                     ? 'scale-[1.01]  '
                     : ''
                     }`}
@@ -320,7 +320,7 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex  transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] ${hoveredArticle === `side-${blog.id}`
+                      className={`rounded-lg overflow-hidden h-full flex  transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
                         ? 'scale-[1.01] '
                         : ''
                         }`}
@@ -397,7 +397,7 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] ${hoveredArticle === `side-${blog.id}`
+                    className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
                       ? ' scale-[1.01] '
                       : ''
                       }`}
@@ -470,7 +470,7 @@ export default function BlogContent({ data }) {
 
       <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[var(--background)]">
         <div className="flex items-center justify-between mb-[24px] md:mb-[32px]">
-          <h2 className="!text-[23px] md:!text-[32px] title">Recommended for you</h2>
+          <h2 className="!text-[23px] md:!text-[32px] title  px-[8px] md:px-0">Recommended for you</h2>
 
 
           <div className="flex items-center gap-[16px]">
@@ -528,7 +528,7 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-[440px] sm:h-[460px] md:h-[520px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] ${hoveredArticle === `rec-${article.id}` ? 'scale-[1.01]' : ''
+                    className={`rounded-lg overflow-hidden h-[440px] sm:h-[460px] md:h-[520px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] px-[8px] md:px-0 ${hoveredArticle === `rec-${article.id}` ? 'scale-[1.01]' : ''
                       }`}
                   >
 
