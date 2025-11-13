@@ -8,7 +8,7 @@ const grid = {
     { light: "/logosOPT/dell.webp", dark: "/logosOPT/dark/dell.webp" },
     { light: "/logosOPT/curtiss.webp", dark: "/logosOPT/dark/curtiss.webp" },
     { light: "/logosOPT/aws (1).webp", dark: "/logosOPT/dark/aws.webp" },
-    { light: "/logosOPT/boeing.webp", dark: "/logosOPT/dark/boeing.webp" },
+    { light: "/logosOPT/boeing.webp", dark: "/logosOPT/dark/bbb.webp" },
     { light: "/logosOPT/ditto.webp", dark: "/logosOPT/dark/ditto.webp" },
     { light: "/logosOPT/ecs.webp", dark: "/logosOPT/dark/ecs.webp" },
   ],

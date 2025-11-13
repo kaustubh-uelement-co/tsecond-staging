@@ -27,7 +27,7 @@ const testimonials = [
     image:"/publicOPT/director.webp",
     text: "Data is obviously critical to how companies operate today and we can differentiate several products by accelerating our access to data from edge environments",
     logo: "/logosOPT/boeing.webp",
-    darklogo: "/logosOPT/dark/boeing.webp",
+    darklogo: "/logosOPT/dark/bbb.webp",
   },
   {
     id: 3,
@@ -45,7 +45,7 @@ const testimonials = [
     image:"/publicOPT/director.webp",
     text: "BRYCK Platform enables parallel dailies management workflow (QC, Sound, Color Correction) along with ingestion; reducing processing time by 50%",
     logo: "/logosOPT/picture.webp",
-    darklogo: "/logosOPT/dark/picture.webp",
+    darklogo: "/logosOPT/dark/picthure.webp",
   },
   {
     id: 5,
@@ -54,7 +54,7 @@ const testimonials = [
     image:"/publicOPT/director.webp",
     text: "TD Synnex Capital is thrilled to support the launch of BRYCK in our channel by offering extended payment solutions that match how customers want to purchase",
     logo: "/logosOPT/tds.webp",
-    darklogo: "/logosOPT/dark/tds.webp",
+    darklogo: "/logosOPT/dark/Td.webp",
   },
   {
     id: 6,
