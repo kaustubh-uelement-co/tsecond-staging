@@ -6,6 +6,7 @@ import Footer from "@components/Footer/Footer";
 import ScrollToTop from "@components/global/ScrollToTop";
 import { Toaster } from "react-hot-toast";
 import ClientLayoutWrapper from "@components/global/ClientLayoutWrapper";
+import { ThemeProvider } from "@components/context/ThemeContext";
 
 export const metadata = {
   title:
@@ -199,29 +200,31 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
-        <ClientLayoutWrapper>
-          <Suspense fallback={<div style={{ height: "64px" }}></div>}>
-            <NavbarV2 />
-          </Suspense>
-          <Suspense fallback={null}>
-            <ScrollToTop />
-          </Suspense>
-          <main style={{ paddingTop: "var(--navbar-height)" }}>{children}</main>
-          <Suspense fallback={null}>
-            <Footer />
-          </Suspense>
-          <Toaster
-            position="top-right"
-            toastOptions={{
-              duration: 3000,
-              style: {
-                background: "#333",
-                color: "#fff",
-                borderRadius: "8px",
-              },
-            }}
-          />
-        </ClientLayoutWrapper>
+        <ThemeProvider>
+          <ClientLayoutWrapper>
+            <Suspense fallback={<div style={{ height: "64px" }}></div>}>
+              <NavbarV2 />
+            </Suspense>
+            <Suspense fallback={null}>
+              <ScrollToTop />
+            </Suspense>
+            <main style={{ paddingTop: "var(--navbar-height)" }}>{children}</main>
+            <Suspense fallback={null}>
+              <Footer />
+            </Suspense>
+            <Toaster
+              position="top-right"
+              toastOptions={{
+                duration: 3000,
+                style: {
+                  background: "#333",
+                  color: "#fff",
+                  borderRadius: "8px",
+                },
+              }}
+            />
+          </ClientLayoutWrapper>
+        </ThemeProvider>
       </body>
     </html>
   );
