@@ -20,9 +20,9 @@ function getJobById(id) {
 function buildJsonLd(job, url) {
   return {
     "@context": "https://schema.org/",
-    "@type": "jobPosting",
+    "@type": "JobPosting",
     title: job.title,
-    description: String(job.description || job.summary || job.title || "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim(),
+    description: String(job.description || job.title || job.summary || "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim(),
     datePosted: job.datePosted || new Date().toISOString(),
     employmentType: job.jobType || "FULL_TIME",
     hiringOrganization: {
@@ -59,32 +59,38 @@ export async function generateMetadata({ searchParams }) {
   }
 
   const url = `${siteUrl}/careers/details?id=${id}`;
-  const description = String(job.description || job.summary || job.title || "").trim();
-
   const title = `${job.title} | Careers at TSecond`;
+  const description = job.description || job.summary || job.title;
   const ogImage = `${siteUrl}/contact/tsecond-office-1.jpg`;
 
   return {
     title,
-    description:
+    description,
+
+    openGraph: {
+      title,
+      description,
       url,
-    siteName: "TSecond",
-    images: [
-      {
-        url: ogImage,
-        width: 1200,
-        height: 630,
-        alt: title,
-      },
-    ],
-    locale: "en_US",
-    type: "article",
+      siteName: "TSecond",
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt: title,
+        },
+      ],
+      locale: "en_US",
+      type: "article",
+    },
+
     twitter: {
       card: "summary_large_image",
       title,
       description,
       images: [ogImage],
     },
+
     robots: {
       index: true,
       follow: true,
@@ -92,25 +98,25 @@ export async function generateMetadata({ searchParams }) {
   }
 };
 
-  export default function Page({ searchParams }) {
-    const id = parseInt(searchParams?.id);
-    const job = getJobById(id);
+export default function Page({ searchParams }) {
+  const id = parseInt(searchParams?.id);
+  const job = getJobById(id);
 
-    if (!job) return notFound();
+  if (!job) return notFound();
 
-    const url = `${siteUrl}/careers/details?id=${id}`;
-    const jsonLd = buildJsonLd(job, url);
+  const url = `${siteUrl}/careers/details?id=${id}`;
+  const jsonLd = buildJsonLd(job, url);
 
-    return (
-      <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
+  return (
+    <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
 
-        <Suspense fallback={<PageLoader />}>
-          <CareerDetails initialJob={job} />
-        </Suspense>
-      </main>
-    );
-  }
+      <Suspense fallback={<PageLoader />}>
+        <CareerDetails initialJob={job} />
+      </Suspense>
+    </main>
+  );
+}
