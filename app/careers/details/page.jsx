@@ -1,46 +1,116 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
+import { notFound } from "next/navigation";
 import PageLoader from "@components/global/PageLoder";
+import { jobsData } from "../../../data/jobsData";
 
-const CareerDetails = dynamic(() => import("../../../components/CareersPage/CareerDetails"), { ssr: false });
+const CareerDetails = dynamic(
+  () => import("../../../components/CareersPage/CareerDetails"),
+  { ssr: false }
+);
 
-export const metadata = {
-  title: "Career Details | TSecond",
-  description:
-    "Discover more about exciting opportunities at TSecond. Explore detailed job descriptions, requirements, and how you can join our innovative team.",
-  alternates: {
-    canonical: "https://tsecondtest.thedigitaldrift.in/careers/details",
-  },
-  openGraph: {
-    title: "Career Details | TSecond",
+const siteUrl = "https://tsecondtest.thedigitaldrift.in"; // change if different
+
+function getJobById(id) {
+  const idx = Number.isFinite(id) ? id : NaN;
+  if (Number.isNaN(idx) || idx < 0 || idx >= jobsData.length) return null;
+  return jobsData[idx];
+}
+
+function buildJsonLd(job, url) {
+  return {
+    "@context": "https://schema.org/",
+    "@type": "jobPosting",
+    title: job.title,
+    description: String(job.description || job.summary || job.title || "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim(),
+    datePosted: job.datePosted || new Date().toISOString(),
+    employmentType: job.jobType || "FULL_TIME",
+    hiringOrganization: {
+      "@type": "Organization",
+      name: "TSecond",
+      sameAs: siteUrl,
+      logo: `${siteUrl}/contact/tsecond-office-1.jpg`,
+    },
+    jobLocation: {
+      "@type": "Place",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: job.location || "",
+        addressCountry: job.country || "",
+      },
+    },
+    url,
+  };
+}
+
+export async function generateMetadata({ searchParams }) {
+  const id = parseInt(searchParams?.id);
+  const job = getJobById(id);
+
+  if (!job) {
+    return {
+      title: "Career Details | TSecond",
+      description: "Job not found.",
+      robots: {
+        index: false,
+        follow: false,
+      },
+    };
+  }
+
+  const url = `${siteUrl}/careers/details?id=${id}`;
+  const description = String(job.description || job.summary || job.title || "").trim();
+
+  const title = `${job.title} | Careers at TSecond`;
+  const ogImage = `${siteUrl}/contact/tsecond-office-1.jpg`;
+
+  return {
+    title,
     description:
-      "Discover more about exciting opportunities at TSecond. Explore detailed job descriptions, requirements, and how you can join our innovative team.",
-    url: "https://tsecondtest.thedigitaldrift.in/careers/details",
+      url,
     siteName: "TSecond",
     images: [
       {
-        url: "https://tsecondtest.thedigitaldrift.in/contact/tsecond-office-1.jpg",
+        url: ogImage,
         width: 1200,
         height: 630,
-        alt: "Career Details at TSecond",
+        alt: title,
       },
     ],
     locale: "en_US",
     type: "article",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Career Details | TSecond",
-    description:
-      "Learn more about open roles at TSecond and see how you can contribute to our mission of innovation and impact.",
-    images: ["https://tsecondtest.thedigitaldrift.in/contact/tsecond-office-1.jpg"],
-  },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [ogImage],
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
+  }
 };
 
-export default function Page() {
-  return (
-    <Suspense fallback={<PageLoader />}>
-      <CareerDetails />
-    </Suspense>
-  );
-}
+  export default function Page({ searchParams }) {
+    const id = parseInt(searchParams?.id);
+    const job = getJobById(id);
+
+    if (!job) return notFound();
+
+    const url = `${siteUrl}/careers/details?id=${id}`;
+    const jsonLd = buildJsonLd(job, url);
+
+    return (
+      <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+
+        <Suspense fallback={<PageLoader />}>
+          <CareerDetails initialJob={job} />
+        </Suspense>
+      </main>
+    );
+  }

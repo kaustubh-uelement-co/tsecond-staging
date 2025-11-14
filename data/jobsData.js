@@ -7,7 +7,7 @@ export const jobsData = [
     experience: "7+ Years",
     jobType: "Full Time",
     reporting: "President – Global Public Sector Markets",
-
+    description: "Lead TSecond’s federal sales in the U.S.; grow strategic accounts, navigate government procurement, and close high-value deals. (7+ yrs)",
     summary: `As a <strong>Federal Account Executive</strong>, you will play a pivotal role in expanding Tsecond’s presence in the U.S. Federal Government Sector. 
 This high-impact, client-facing position is ideal for an experienced professional with strong federal contacts, deep knowledge of public sector procurement, 
 and a proven track record of selling advanced technology solutions to government agencies.`,
@@ -52,7 +52,7 @@ and a proven track record of selling advanced technology solutions to government
     experience: "7+ years",
     jobType: "Full Time",
     reporting: "President – Global Public Sector Markets",
-
+    description: "Drive federal-focused demand generation and thought leadership; craft messaging and campaigns that win U.S. government audiences. (7+ yrs)",
     summary: `We are seeking a <strong>Federal Marketing Lead</strong> to drive strategic, high-impact marketing initiatives targeted at U.S. federal government clients. This role will focus on brand positioning, demand generation, and thought leadership that resonates with federal agencies, partners, and influencers in the public sector space.
     <br/><br/>
     This role is perfect for someone who understands federal government audiences, procurement cycles, policy influences, and the nuances of public sector messaging.`,
@@ -98,7 +98,7 @@ and a proven track record of selling advanced technology solutions to government
     experience: "3–5+ Years",
     jobType: "Full Time",
     reporting: "AI Engineering Lead",
-
+    description: "Build and deploy CV, NLP, OCR and LLM systems for edge devices; optimize models for production on hardware platforms. (3–5+ yrs, Bangalore)",
     summary: `We are seeking a skilled and motivated <strong>AI/ML Software Engineer</strong> with <strong>3–5+ years</strong> of experience to join our dynamic team in <strong>Bangalore</strong>. 
 This role requires strong expertise in <strong>Computer Vision (CV)</strong>, <strong>Natural Language Processing (NLP)</strong>, 
 <strong>Optical Character Recognition (OCR)</strong>, <strong>Large Language Models (LLMs)</strong>,and
@@ -149,7 +149,7 @@ high-performance systems such as storage, servers, and embedded platforms.<br/>
     experience: "3–5+ Years",
     jobType: "Full Time",
     reporting: "Engineering Leadership",
-
+    description: "Develop high-performance C++ system software for storage and server platforms; optimize low-latency data paths and drivers. (Onsite, Bangalore)",
     summary: `We are looking for a <strong>C++ Developer</strong> with strong expertise in <strong>system-level programming</strong> for storage and server platforms. You will design, develop, and optimize high-performance, low-latency software components that interface directly with our custom storage hardware and edge servers. 
     <br/><br/>
     This is a full-time, <strong>onsite role in Bangalore</strong>, where you'll be part of a cross-functional engineering team solving real-world data and performance problems at scale.`,
@@ -191,7 +191,7 @@ high-performance systems such as storage, servers, and embedded platforms.<br/>
     experience: "3+ Years",
     jobType: "Full Time",
     reporting: "Engineering Leadership",
-
+    description: "Build scalable Python backend services and APIs powering data and hardware products; design resilient microservices. (3+ yrs)",
     summary: `We are hiring a skilled <strong>Backend Python Developer</strong> to join our core software engineering team. You'll build scalable APIs, services, and platform components that power our data-driven products and hardware systems.`,
 
     responsibilities: [
@@ -228,10 +228,8 @@ high-performance systems such as storage, servers, and embedded platforms.<br/>
     experience: "3–6 Years",
     jobType: "Full Time",
     reporting: "CEO",
-
-    summary: `
-
-We are seeking a highly organized and proactive <strong>Executive Assistant</strong> to support <strong>CEO, Tsecond</strong>. This role will be based out of our <strong>Bangalore office </strong> and will combine <strong>executive assistance, project coordination, and internal communication responsibilities</strong>.
+    description: "Provide high-level executive support to the CEO: calendar, communications, project coordination and confidential operations. (Bangalore)",
+    summary: `We are seeking a highly organized and proactive <strong>Executive Assistant</strong> to support <strong>CEO, Tsecond</strong>. This role will be based out of our <strong>Bangalore office </strong> and will combine <strong>executive assistance, project coordination, and internal communication responsibilities</strong>.
 <br/><br/>
 The ideal candidate should have strong organizational skills, attention to detail, and the ability to manage multiple priorities while maintaining confidentiality and professionalism.`,
 
@@ -296,9 +294,8 @@ The ideal candidate should have strong organizational skills, attention to detai
     experience: "3–5 years",
     jobType: "Full Time",
     reporting: "Chief Financial Officer (CFO)",
-
-    summary: `
-We are seeking a detail-oriented and proactive <strong>Finance Executive</strong> to manage day-to-day financial operations while also contributing to <strong>strategic financial planning and investor reporting</strong>. The ideal candidate will have experience working in <strong>startups that have raised external funding</strong> and should be capable of handling <strong>funding utilization, compliance, and financial modeling</strong> to support business growth.`,
+    description: "Manage day-to-day finance operations and support strategic financial planning, reporting, and investor readiness for a fast-scaling startup. (3–5 yrs)",
+    summary: `We are seeking a detail-oriented and proactive <strong>Finance Executive</strong> to manage day-to-day financial operations while also contributing to <strong>strategic financial planning and investor reporting</strong>. The ideal candidate will have experience working in <strong>startups that have raised external funding</strong> and should be capable of handling <strong>funding utilization, compliance, and financial modeling</strong> to support business growth.`,
 
     responsibilities: [
       `<strong>Finance Operations</strong>
@@ -350,7 +347,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     experience: "8+ Years",
     jobType: "Full Time",
     reporting: "Engineering Leadership Team",
-
+    description: "Design and deliver production-ready enclosures and SFF systems; lead CAD, thermal simulation, and DFM for hardware products. (8+ yrs)",
     summary: `We are looking for a highly skilled <strong>Mechanical Design Engineer</strong> with strong experience in <strong>electronic enclosure design and small form factor (SFF) systems</strong>. The ideal candidate will be responsible for developing enclosure solutions for Tsecond's hardware products, collaborating closely with electrical and manufacturing teams to create world-class, production-ready designs.`,
 
     responsibilities: [
@@ -402,7 +399,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     experience: "8+ Years",
     jobType: "Full Time",
     reporting: "Hardware Design Lead",
-
+    description: "Design high-speed, multi-layer PCBs for data and AI hardware; perform SI/PI analysis and create manufacturable layouts and documentation. (8+ yrs)",
     summary: `We are seeking an experienced <strong>PCB Design Engineer</strong> to join our hardware engineering team. The ideal candidate will be responsible for translating complex electrical schematics into optimized PCB layouts for high-speed, high-density electronic systems. You will collaborate closely with electrical, mechanical, and manufacturing teams to develop reliable and manufacturable printed circuit boards for Tsecond's cutting-edge data and AI hardware products.`,
 
     responsibilities: [
@@ -448,7 +445,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     experience: "3+ Years",
     jobType: "Full Time",
     reporting: "Lead – Software Automation",
-
+    description: "Build Python automation and test frameworks for hardware validation, CI/CD and system diagnostics; improve QA and release workflows. (3+ yrs)",
     summary: `We are looking for an <strong>Automation-focused Python Developer</strong> to design and implement software automation solutions for hardware validation, system testing, diagnostics, and CI/CD processes.`,
 
     responsibilities: [
@@ -484,7 +481,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     experience: "3–5 Years",
     jobType: "Full Time",
     reporting: "Sales Director",
-
+    description: "Create sales enablement programs, playbooks and training empowering field teams to win storage, AI and government deals. (3–5 yrs)",
     summary: `We are looking for an experienced <strong>Sales Enablement Lead</strong> who will play a key role in empowering our sales teams to succeed in storage and Government sectors. This role involves creating effective enablement strategies, training programs, and sales tools while working closely with sales, marketing, and product teams to ensure consistent messaging and successful customer engagement.`,
 
     responsibilities: [
@@ -538,7 +535,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     experience: "10+ Years",
     jobType: "Full Time",
     reporting: "Director – Strategic Solutions Engineering",
-
+    description: "Act as technical lead in pre-sales: demos, POCs, architecture and customer engagements for servers, storage and AI solutions. (10+ yrs)",
     summary: `We are seeking a dynamic and technically strong <strong>Solution Engineer (Pre-Sales)</strong> who can act as a bridge between our product, engineering, and customer teams. This role is critical to articulating the technical value of our solutions—including <strong>servers, storage platforms, operating systems, and AI/Big Data workflows</strong>—to prospective customers. 
     <br/><br/>
     This role involves <strong>extensive travel across India</strong> and occasionally to international locations, supporting product demos, proof-of-concepts, and solution architecture.`,
@@ -583,7 +580,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     experience: "0–1 Year",
     jobType: "Internship",
     reporting: "Engineering Team Lead",
-
+    description: "Hands-on internship building storage software on the Bryck platform: implementation, testing, and performance analysis. (0–1 yr)",
     summary: `We are seeking a <strong>Storage Development Engineer Intern</strong> for our revolutionary platform <strong>Bryck</strong>. The intern will be responsible for designing, implementing, testing, and deploying software on the Bryck platform. They will also work on performance analysis and troubleshooting, data recovery strategies, and backup measures. A bachelor’s degree in Computer Science, Electronics, or Electrical Engineering is preferred. Experience or knowledge about data storage applications and cloud-based systems is also desirable.`,
 
     responsibilities: [
@@ -624,7 +621,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     experience: "6–10 Years",
     jobType: "Full Time",
     reporting: "Director – Sales, Tsecond India",
-
+    description: "Drive enterprise adoption of storage, server and AI infrastructure; manage pipeline and close strategic commercial deals. (6–10 yrs)",
     summary: `We are seeking a dynamic <strong>Sales Manager (Enterprise Sales)</strong> to expand Tsecond's footprint in the <strong>enterprise and commercial sector</strong>. This role focuses on driving adoption of <strong>storage, server, and big data/AI infrastructure solutions</strong> across enterprises, with responsibility for <strong>end-to-end sales cycle management</strong>.`,
 
     responsibilities: [
@@ -660,7 +657,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     experience: "6–12 Years",
     jobType: "Full Time",
     reporting: "Director – Sales, Tsecond India",
-
+    description: "Lead business development for defence and government accounts; navigate procurement and close large, regulated deals. (6–12 yrs)",
     summary: `We are looking for an experienced <strong>Sales Manager (Government & Defence)</strong> to lead Tsecond's business development efforts across <strong>defence, aerospace, and public sector customers</strong>. This role requires strong knowledge of <strong>government procurement cycles</strong>, proven ability to navigate <strong>MoD, DRDO, ISRO, PSUs, and system integrators</strong>, and a track record of closing large, complex deals in regulated environments.`,
 
     responsibilities: [
