@@ -30,12 +30,12 @@ const OurMission = () => {
           Edge AI, Storage & Compute solutions
         </h1>
 
-        <h2 className="md:text-[20px] text-[14px] font-poppins-bold font-bold mb-6 text-center w-full">
+        <h2 className="md:text-[20px] text-[14px] font-poppins-bold font-bold mb-6 text-center w-full text-[var(--foreground)]">
           Engineered for mission-critical operations in disconnected, power-and
           communication-denied environments
         </h2>
 
-        <p className="text-lg text-black mb-8 mx-auto font-medium">
+        <p className="text-lg text-[var(--foreground)] mb-8 mx-auto font-medium">
           Low-SWaP | Petabyte-scale | Air Gapped Compute & Inferencing
         </p>
         <div className="mt-8">

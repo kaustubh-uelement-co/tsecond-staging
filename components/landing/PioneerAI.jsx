@@ -36,7 +36,7 @@ export default function PioneerAI() {
   return (
     <div className=" w-full flex flex-col items-center justify-center bg-[var(--white-gray)] section-block-padding  px-4">
       <div className="title-content-gap">
-        <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[38px] !text-[28px]">
+        <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[38px] !text-[28px] text-[var(--foreground)]">
           Enabling AI-driven
         </h2>
         <h2
