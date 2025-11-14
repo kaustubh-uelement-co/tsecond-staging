@@ -52,7 +52,7 @@ export default function BlogDetail() {
   return (
     <div className="min-h-screen bg-[var(--background)] transition-colors">
       {/* Header */}
-      <div className="container-padding mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-12">
+      <div className="container-padding mx-auto py-6 sm:py-8 lg:py-12">
         {/* Back Button */}
         <Link
           href="/blog"
@@ -76,14 +76,14 @@ export default function BlogDetail() {
               {blog.author.name}
             </p>
             <p className="desc text-[var(--muted)] text-[12px] md:text-[14px] text-center">
-              {blog.author.date || 'Jan 24, 2025'}
+              {blog.author.date || "Jan 24, 2025"}
             </p>
           </div>
         </div>
 
         {/* Title */}
         <div className="flex justify-center items-center flex-col px-2 sm:px-4">
-          <h1 className="title title-content-gap w-full sm:w-[90%] md:w-[75%] lg:w-[70%] text-center text-2xl sm:text-3xl md:text-4xl lg:text-5xl dark:text-white mb-4 sm:mb-6">
+          <h1 className="title title-content-gap w-full sm:w-[90%] md:w-[75%] lg:w-[80%] text-center dark:text-white mb-4 sm:mb-6">
             {blog.title}
           </h1>
 
@@ -105,8 +105,8 @@ export default function BlogDetail() {
         </div>
 
         {/* Engagement Bar */}
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between py-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0">
-          <div className="flex items-center gap-4 sm:gap-6 flex-wrap">
+        <div className="flex flex-col sm:flex-row items-start sm:items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0">
+          {/* <div className="flex items-center gap-4 sm:gap-6 flex-wrap">
             <button className="flex items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors text-sm sm:text-base">
               <ThumbsUp size={18} className="sm:w-5 sm:h-5" />
               <span>{blog.likes} Likes</span>
@@ -115,7 +115,7 @@ export default function BlogDetail() {
               <MessageCircle size={18} className="sm:w-5 sm:h-5" />
               <span>{blog.comments} Comments</span>
             </button>
-          </div>
+          </div> */}
           <button
             className="flex items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors text-sm sm:text-base"
             onClick={handleShare}
@@ -139,35 +139,33 @@ export default function BlogDetail() {
       </div>
 
       {/* Key Advantages - Full Width Background */}
-      <div className="bg-[var(--eee-gray)] dark:bg-[#252525] py-8 sm:py-10 md:py-12 mb-6 sm:mb-8 transition-colors">
-        <div className="container-padding mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-[var(--foreground)] mb-4 sm:mb-6 leading-tight">
-            {blog.content.keyAdvantages.title}
-          </h2>
+      <div className="bg-[var(--eee-gray)] dark:bg-[#252525] section-block-padding transition-colors container-padding mx-auto">
+        <h2 className="sub-title font-poppins-bold font-bold text-[var(--foreground)] mb-4 sm:mb-6 leading-tight">
+          {blog?.content?.keyAdvantages?.title}
+        </h2>
 
-          <div className="space-y-4 sm:space-y-6">
-            {blog.content.keyAdvantages.points.map((point, index) => (
-              <div key={index}>
-                <p className="text-[var(--foreground)] font-semibold mb-2 desc text-sm sm:text-base md:text-lg">
-                  • {point.title}
-                </p>
-                <p className="text-[var(--muted)] pl-4 sm:pl-6 desc text-sm sm:text-base leading-relaxed">
-                  {point.description}
-                </p>
-              </div>
-            ))}
-          </div>
+        <div className="space-y-4 sm:space-y-6">
+          {blog?.content?.keyAdvantages?.points.map((point, index) => (
+            <div key={index}>
+              <p className="text-[var(--foreground)] font-semibold mb-2 desc text-sm sm:text-base md:text-lg">
+                • {point.title}
+              </p>
+              <p className="text-[var(--muted)] pl-4 sm:pl-6 desc text-sm sm:text-base leading-relaxed text-justify">
+                {point.description}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
 
       {/* Continue Article Content */}
-      <div className="container-padding mx-auto px-4 sm:px-6 lg:px-8 pb-8 sm:pb-12 lg:pb-16">
+      <div className="container-padding mx-auto section-block-padding">
         <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none">
           {/* Continuation Paragraphs */}
           {blog.content?.continuation?.map((paragraph, index) => (
             <p
               key={index}
-              className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6 desc text-sm sm:text-base"
+              className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6 desc text-justify md:text-left"
             >
               {paragraph}
             </p>
@@ -175,7 +173,7 @@ export default function BlogDetail() {
 
           {/* Call to Action */}
           {blog.content?.callToAction && (
-            <div className="text-center py-6 sm:py-8 border-t border-[var(--ebeb-gray)] mb-6 sm:mb-8">
+            <div className="text-center pt-6 sm:pt-8 border-t border-[var(--ebeb-gray)]">
               <p className="text-base sm:text-lg desc dark:text-white leading-relaxed px-2">
                 {blog.content.callToAction.text}{" "}
                 {blog.content.callToAction.links.map((link, index) => (
@@ -186,7 +184,8 @@ export default function BlogDetail() {
                     >
                       {link.text}
                     </a>
-                    {index < blog.content.callToAction.links.length - 1 && " or "}
+                    {index < blog.content.callToAction.links.length - 1 &&
+                      " or "}
                   </span>
                 ))}
               </p>
@@ -194,7 +193,7 @@ export default function BlogDetail() {
           )}
 
           {/* Author Bio */}
-          <div className="bg-[var(--card)] border border-[var(--ebeb-gray)] rounded-lg p-4 sm:p-6 mb-6 sm:mb-8 transition-colors">
+          {/* <div className="bg-[var(--card)] border border-[var(--ebeb-gray)] rounded-lg p-4 sm:p-6 mb-6 sm:mb-8 transition-colors">
             <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="flex items-center gap-3 sm:gap-4 w-full sm:w-auto">
                 <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden flex-shrink-0">
@@ -217,10 +216,10 @@ export default function BlogDetail() {
                 Follow
               </button>
             </div>
-          </div>
+          </div> */}
 
           {/* Add Comment Section */}
-          <div className="border-t border-[var(--ebeb-gray)] pt-6 sm:pt-8 pb-8 sm:pb-12">
+          {/* <div className="border-t border-[var(--ebeb-gray)] pt-6 sm:pt-8 pb-8 sm:pb-12">
             <h3 className="text-lg sm:text-xl md:text-2xl font-poppins-bold text-[var(--foreground)] mb-3 sm:mb-4">
               Add Comment
             </h3>
@@ -247,7 +246,7 @@ export default function BlogDetail() {
                 </svg>
               </button>
             </div>
-          </div>
+          </div> */}
         </article>
       </div>
     </div>

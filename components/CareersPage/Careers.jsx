@@ -108,13 +108,23 @@ export default function Careers() {
   const handlePageClick = (event) => {
     const newPage = event.selected;
     setCurrentPage(newPage);
-    router.push(`/careers?page=${newPage + 1}`);
+    router.push(`/careers?page=${newPage + 1}`, { scroll: false });
 
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
+    setTimeout(() => {
+      const jobSection = document.getElementById("job-section");
+      if (jobSection) {
+        const yOffset = -80;
+        const y =
+          jobSection.getBoundingClientRect().top + window.pageYOffset + yOffset;
+
+        window.scrollTo({ top: y, behavior: "smooth" });
+      }
+    }, 200);
   };
+
+  useEffect(() => {
+    setCurrentPage(0);
+  }, [filters, searchTerm]);
 
   const paginatedJobs = filteredJobs.slice(
     currentPage * itemsPerPage,
@@ -269,7 +279,10 @@ export default function Careers() {
       </div>
 
       {/* JOBS LIST AREA */}
-      <div className="bg-[#EEE] dark:bg-[var(--background)] dark:text-[var(--foreground)] section-block-padding">
+      <div
+        className="bg-[#EEE] dark:bg-[var(--background)] dark:text-[var(--foreground)] section-block-padding"
+        id="job-section"
+      >
         <div className="container-padding">
           <div className="mb-6">
             <div className="inline-block bg-white dark:bg-[#555] dark:text-[var(--foreground)] rounded-[10px] p-4 w-[220px] text-[14px] md:text-[16px] text-gray-500">
@@ -378,7 +391,6 @@ export default function Careers() {
                 previousLinkClassName="w-8 h-8 flex items-center justify-center rounded-full text-gray-700 hover:text-black transition cursor-pointer dark:text-white dark:hover:text-gray-200"
                 nextLinkClassName="w-8 h-8 flex items-center justify-center rounded-full text-gray-700 hover:text-black transition cursor-pointer dark:text-white dark:hover:text-gray-200"
               />
-
             </div>
           )}
         </div>

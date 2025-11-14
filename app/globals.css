@@ -169,7 +169,7 @@
 /* Utilities */
 @layer utilities {
   .container-padding {
-    @apply px-3 md:px-14 2xl:px-16 3xl:px-20;
+    @apply px-4 md:px-14 2xl:px-16 3xl:px-20;
   }
 
   .section-gap {
@@ -296,7 +296,7 @@
 }
 
 .desc {
-  @apply text-[14px] md:text-[16px] font-roboto;
+  @apply text-[14px] md:text-[16px] 3xl:text-[18px] font-roboto;
 }
 
 #footer {

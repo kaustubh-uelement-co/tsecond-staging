@@ -165,7 +165,7 @@ export default function BlogContent({ data }) {
 
 
                       <div className="flex items-center gap-[8px] md:gap-[12px]  ">
-                        <div className="relative w-[28px] h-[28px] md:w-[32px] md:h-[32px] rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
+                        <div className="relative size-7 md:size-9 rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
                           {article.author?.avatar ? (
                             <Image
                               src={article.author.avatar}
@@ -180,10 +180,10 @@ export default function BlogContent({ data }) {
                           )}
                         </div>
                         <div className="flex-1 min-w-0">
-                          <p className="text-[var(--foreground)] font-medium text-[12px] md:text-[14px] truncate">
+                          <p className="text-[var(--foreground)] font-medium text-[12px] md:text-[14px]">
                             {article.author?.name || 'Dr. Bhakti Reddy'}
                           </p>
-                          <p className="desc text-[var(--muted)] text-[12px] md:text-[14px]">
+                          <p className="text-[var(--muted)] text-[12px] md:text-[14px]">
                             {article.date || 'Jan 24, 2025'}
                           </p>
                         </div>
@@ -211,7 +211,7 @@ export default function BlogContent({ data }) {
         </div>
 
         {/* Main Grid - X-Axis Aligned */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-[24px] md:gap-[32px]">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-[16px] md:gap-[24px]">
           {data.topBlogs && data.topBlogs[0] && (
             <div className="lg:col-span-2 flex flex-col h-full">
               <Link
@@ -253,7 +253,7 @@ export default function BlogContent({ data }) {
                   {/* Author */}
                   <div className="flex justify-between px-[16px] sm:px-[24px] pb-[16px] pt-[12px] md:pt-[16px] mt-auto">
                     <div className="flex items-center gap-[12px]">
-                      <div className="relative w-[28px] h-[28px] sm:w-[32px] sm:h-[32px] rounded-full bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0 overflow-hidden">
+                      <div className="relative size-7 md:size-9 rounded-full bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0 overflow-hidden">
                         {data.topBlogs[0].author?.avatar ? (
                           <Image
                             src={data.topBlogs[0].author.avatar}
@@ -271,7 +271,7 @@ export default function BlogContent({ data }) {
                         <p className="text-[var(--foreground)] font-medium text-[12px] sm:text-[14px] truncate">
                           {data.topBlogs[0].author?.name || 'Dr. Bhakti Reddy'}
                         </p>
-                        <p className="desc text-[var(--muted)] text-[12px] sm:text-[14px]">
+                        <p className="text-[var(--muted)] text-[12px] sm:text-[14px]">
                           {data.topBlogs[0].date || 'Jan 24, 2025'}
                         </p>
                       </div>
@@ -303,8 +303,6 @@ export default function BlogContent({ data }) {
               </Link>
             </div>
           )}
-
-          
           <div className="flex flex-col gap-[16px] md:gap-[24px]">
             {data.topBlogs?.slice(1, 4).map((blog, index) => {
               const isLastCard = index === 2;
@@ -320,7 +318,7 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex  transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
+                      className={`rounded-lg overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
                         ? 'scale-[1.01] '
                         : ''
                         }`}
@@ -553,9 +551,7 @@ export default function BlogContent({ data }) {
 
 
                     <div className="p-[16px] md:p-[20px] md:pt-[16px] flex-1 flex flex-col justify-between">
-
-                      <div className=' '>
-
+                      <div className=''>
                         <div className="w-[64px] flex items-center gap-[4px] backdrop-blur-md py-[4px] rounded-full flex-shrink-0 mb-[8px]">
                           <Image
                             loading="lazy"
@@ -591,10 +587,10 @@ export default function BlogContent({ data }) {
 
 
                       <div className="flex items-center gap-[8px] md:gap-[12px]  ">
-                        <div className="relative w-[28px] h-[28px] md:w-[32px] md:h-[32px] rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
+                        <div className="relative size-7 md:size-9 rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
                           {article.author?.avatar ? (
                             <Image
-                              src={article.author.avatar}
+                              src={article?.author?.avatar}
                               alt={article.author.name}
                               fill
                               className="object-cover"
@@ -607,9 +603,9 @@ export default function BlogContent({ data }) {
                         </div>
                         <div className="flex-1 min-w-0">
                           <p className="text-[var(--foreground)] font-medium text-[12px] md:text-[14px] truncate">
-                            {article.author?.name || 'Dr. Bhakti Reddy'}
+                            {article?.author?.name || 'Dr. Bhakti Reddy'}
                           </p>
-                          <p className="desc text-[var(--muted)] text-[12px] md:text-[14px]">
+                          <p className="text-[var(--muted)] text-[12px] md:text-[14px]">
                             {article.date || 'Jan 24, 2025'}
                           </p>
                         </div>
