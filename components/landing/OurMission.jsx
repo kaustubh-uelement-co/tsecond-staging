@@ -8,7 +8,7 @@ const OurMission = () => {
     <section className="w-full bg-[#EEEEEE] dark:bg-[#323232] text-black py-16 px-4 sm:px-6 lg:px-8">
       <div className=" mx-auto text-center">
         <h1
-          className="title leading-tight text-center break-words mb-6 md:w-[80%] w-full mx-auto"
+          className="text-[26px] font-mont-bold leading-[1.15] md:text-[38px] text-center break-words mb-6 md:w-[80%] w-full mx-auto"
           style={{
             background:
               "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -30,12 +30,12 @@ const OurMission = () => {
           Edge AI, Storage & Compute solutions
         </h1>
 
-        <h2 className="md:text-[20px] text-[14px] font-poppins-bold font-bold mb-6 text-center w-full text-[var(--foreground)]">
+        <h2 className="md:text-[20px] text-[17px] font-poppins-bold font-bold mb-6 text-center text-black dark:text-white w-full">
           Engineered for mission-critical operations in disconnected, power-and
           communication-denied environments
         </h2>
 
-        <p className="text-lg text-[var(--foreground)] mb-8 mx-auto font-medium">
+        <p className="md:text-[19px] text-[16px] text-black mb-8 mx-auto font-medium dark:text-white">
           Low-SWaP | Petabyte-scale | Air Gapped Compute & Inferencing
         </p>
         <div className="mt-8">

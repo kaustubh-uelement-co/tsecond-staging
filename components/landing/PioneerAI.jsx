@@ -1,34 +1,32 @@
-import Image from "next/image";
-
 const steps = [
   {
     title: "Capture",
     description: "Large volumes of data in any format from any source",
-    icon: "/imagesOPT/pioneer/tsecond-circle-īcon-0.webp",
+    icon: "/images/pioneer/tsecond-circle-īcon-0.png",
   },
   {
     title: "Inference",
     description:
       "At the edge, leverage AI for the fastest data-driven decision-making",
-    icon: "/imagesOPT/pioneer/tsecond-circle-icon-1.webp",
+    icon: "/images/pioneer/tsecond-circle-icon-1.png",
   },
   {
     title: "Process",
     description:
       "At blazing speed, bypassing internet connectivity and its challenges",
-    icon: "/imagesOPT/pioneer/tsecond-circle-icon-2.webp",
+    icon: "/images/pioneer/tsecond-circle-icon-2.png",
   },
   {
     title: "Move",
     description:
       "Move data simply, safely and securely via physical transit",
-    icon: "/imagesOPT/pioneer/tsecond-circle-icon-3.webp",
+    icon: "/images/pioneer/tsecond-circle-icon-3.png",
   },
   {
     title: "Upload",
     description:
       "To the infrastructure of your choice — cloud or on-premise",
-    icon: "/imagesOPT/pioneer/tsecond-circle-icon-4.webp",
+    icon: "/images/pioneer/tsecond-circle-icon-4.png",
   },
 ];
 
@@ -66,18 +64,15 @@ export default function PioneerAI() {
               className="rounded-full relative z-10 w-30 h-30 flex items-center justify-center mb-3"
               style={{}}
             >
-              <Image
+              <img
                 loading="lazy"
                 src={step.icon}
                 alt={step.title}
-                width={100}
-                height={100}
                 className="w-25 h-25 object-contain"
-                style={{ width: 'auto', height: 'auto' }}
               />
             </div>
-            <h3 className="font-bold font-mont text-lg mb-1">{step.title}</h3>
-            <p className="text-sm font-medium text-center max-w-[170px] md:h-[120px]">
+            <h3 className="font-bold font-poppins-bold text-[15px] md:text-[17px] 3xl:text-[19px] mb-1">{step.title}</h3>
+            <p className="text-[13px] md:text-[15px] 3xl:text-[17px] font-medium text-center max-w-[170px] md:h-[120px]">
               {step.description}
             </p>
             {idx < steps.length - 1 && (
