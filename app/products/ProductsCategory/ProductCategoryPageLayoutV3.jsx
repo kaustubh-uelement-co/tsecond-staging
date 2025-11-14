@@ -128,23 +128,20 @@ const ProductsCategoryPageLayout = ({
             <section className="w-full text-center p-6 md:px-20 max-w-[1200px]">
               {/* Image & Description */}
               <div className="grid place-content-center py-3 bg-[url('/productsOPT/circles.webp')] bg-no-repeat bg-center relative">
-                <Image
-                  loading="lazy"
-                  src={tabContent[activeTab.label]?.image}
-                  alt={activeTab.label}
-                  width={tabContent[activeTab.label]?.id === "t2fx" ? 500 : 250}
-                  height={
-                    tabContent[activeTab.label]?.id === "t2fx" ? 200 : 250
+                <img
+                loading="lazy"
+                src={tabContent[activeTab.label]?.image}
+                alt={activeTab.label}
+                className={`
+                  drop-shadow-md h-auto
+                  ${tabContent[activeTab.label]?.isCube
+                    ? "mx-auto md:h-16 h-8 md:my-8 my-6"
+                    : tabContent[activeTab.label]?.id === "t2fx"
+                     ? "md:h-[200px] h-[100px] md:w-[500px] w-[300px]"
+                     : "md:h-[250px] h-[170px]"
                   }
-                  className={`drop-shadow-md
-    ${tabContent[activeTab.label]?.isCube
-                      ? "mx-auto md:h-16 h-8 md:my-8 my-6"
-                      : tabContent[activeTab.label]?.id === "t2fx"
-                        ? "h-[100px] md:h-[200px] md:w-[500px] w-[300px]"
-                        : "h-[170px] md:h-[250px]"
-                    }
-  `}
-                />
+                `}
+              />
 
                 {tabContent[activeTab?.label]?.isAi && (
                   <div className="absolute -top-2 right-1/3 -translate-x-1/2">
