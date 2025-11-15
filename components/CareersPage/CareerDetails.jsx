@@ -8,11 +8,7 @@ import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import "react-phone-input-2/lib/style.css";
 import { FaLocationDot, FaUser, FaBriefcase } from "react-icons/fa6";
 import { jobsData } from "../../data/jobsData";
-
-const BASE_URL =
-  process.env.NEXT_PUBLIC_API_BASE_URL ||
-  "https://tsecond-backend-521182552839.us-central1.run.app";
-console.log("API_BASE_URL:", BASE_URL);
+import { buildApiUrl, INTERNAL_SECRET } from "utils/runtimeENV";
 
 const CareerDetails = () => {
   const router = useRouter();
@@ -197,8 +193,17 @@ const CareerDetails = () => {
         }
       });
 
-      const response = await fetch(`${BASE_URL}/api/job-applications`, {
+      const headers = {
+        "Content-Type": "application/json",
+      };
+
+      if (INTERNAL_SECRET) {
+        headers["X-Internal-Secret"] = INTERNAL_SECRET;
+      }
+
+      const response = await fetch(buildApiUrl("/api/job-applications"), {
         method: "POST",
+        headers,
         body: submitData,
       });
 

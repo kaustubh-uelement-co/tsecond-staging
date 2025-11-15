@@ -7,6 +7,7 @@ import ScrollToTop from "@components/global/ScrollToTop";
 import { Toaster } from "react-hot-toast";
 import ClientLayoutWrapper from "@components/global/ClientLayoutWrapper";
 import { ThemeProvider } from "@components/context/ThemeContext";
+import Script from "next/script";
 
 export const metadata = {
   title:
@@ -208,7 +209,9 @@ export default function RootLayout({ children }) {
             <Suspense fallback={null}>
               <ScrollToTop />
             </Suspense>
-            <main style={{ paddingTop: "var(--navbar-height)" }}>{children}</main>
+            <main style={{ paddingTop: "var(--navbar-height)" }}>
+              {children}
+            </main>
             <Suspense fallback={null}>
               <Footer />
             </Suspense>
@@ -225,6 +228,7 @@ export default function RootLayout({ children }) {
             />
           </ClientLayoutWrapper>
         </ThemeProvider>
+        <Script src="/env-config.js" strategy="beforeInteractive" />
       </body>
     </html>
   );

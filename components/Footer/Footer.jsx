@@ -14,11 +14,7 @@ import { useRouter } from "next/navigation";
 
 import Select from "react-select";
 import toast from "react-hot-toast";
-
-const BASE_URL =
-  process.env.NEXT_PUBLIC_API_BASE_URL ||
-  "https://tsecond-backend-521182552839.us-central1.run.app";
-console.log("API_BASE_URL:", BASE_URL);
+import { buildApiUrl,INTERNAL_SECRET } from "utils/runtimeENV";
 
 export default function Footer() {
   const router = useRouter();
@@ -182,9 +178,17 @@ export default function Footer() {
         payload[apiKey] = formData[key];
       });
 
-      const res = await fetch(`${BASE_URL}/api/contact`, {
+      const headers = {
+        "Content-Type": "application/json",
+      };
+
+      if (INTERNAL_SECRET) {
+        headers["X-Internal-Secret"] = INTERNAL_SECRET;
+      }
+
+      const res = await fetch(buildApiUrl("/api/contact"), {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers,
         body: JSON.stringify(payload),
       });
 
