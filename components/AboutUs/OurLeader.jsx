@@ -214,7 +214,7 @@ const salesTeam = [
   },
   {
     name: "Manpreet Ahluwalia",
-    designation: "Business Development Advisor",
+    designation: "Advisor",
     departments: ["Sales", "Development"],
     avatar: "/aboutimages/optimise/manpreet.webp",
     linkedin: "https://www.linkedin.com/in/manpreet-ahluwalia-a9a21452",
