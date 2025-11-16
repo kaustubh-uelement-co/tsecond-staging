@@ -381,6 +381,10 @@ const BryBlockV2 = () => {
                       minHeight: "40px",
                       zIndex: 20,
                     }),
+                    singleValue: (base) => ({
+                      ...base,
+                      color: isDark ? "white" : "black",
+                    }),
                     menuPortal: (base) => ({
                       ...base,
                       zIndex: 9999, // ensures it shows above everything
