@@ -8,7 +8,7 @@ import Breadcrumb from "@components/global/Breadcrumb";
 const applicationData = {
   "distributed-command-control": {
     title: "Use Cases",
-    breadcrumbPath: "/solutions/uses",
+    breadcrumbPath: "/solutions",
     sections: [
       {
         imgTitle: "Distributed Command and Control",
@@ -91,7 +91,7 @@ const UseCasesPage = () => {
   const breadObj = {
     home: "/",
     solutions: "/solutions",
-    uses: "/solutions/uses",
+    uses: "/solutions",
   };
 
   const data = applicationData["distributed-command-control"];
