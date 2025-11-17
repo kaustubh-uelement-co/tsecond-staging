@@ -277,8 +277,8 @@ const ProductCard = ({
         {/* Title */}
         <h3
           className={`text-black font-bold text-center flex-shrink-0 ${
-            isMobile ? "text-[20px] mb-3" : "text-[22px] mb-3"
-          }`}
+            isMobile ? "text-[20px] mb-3" : "text-[22px] "
+          } ${isExpanded ? "my-3" : "my-8"}`}
         >
           {slide.subtitle}
         </h3>
@@ -286,7 +286,7 @@ const ProductCard = ({
         {/* Description - Always visible */}
         <p
           className={`text-gray-600 text-center leading-relaxed flex-shrink-0 ${
-            isMobile ? "text-[14px] mb-4" : "text-[14px] mb-4"
+            isMobile ? "text-[14px] mb-4" : "text-[14px] mb-3"
           }`}
         >
           {slide.description}

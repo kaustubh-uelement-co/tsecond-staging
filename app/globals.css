@@ -914,3 +914,76 @@ body {
     height: 240px;
   }
 }
+
+/* Product Swiper Styles */
+.product-swiper {
+  padding-bottom: 0px !important;
+}
+
+.product-swiper .swiper-pagination {
+  position: static !important;
+  margin-top: 20px;
+  margin-bottom: 24px;
+}
+
+/* Hollow dots with black border */
+.product-bullet {
+  width: 12px;
+  height: 12px;
+  background: transparent !important;
+  border: 2px solid #000000;
+  opacity: 1 !important;
+  margin: 0 6px !important;
+  transition: all 0.3s ease;
+}
+
+/* Filled black dot for active */
+.product-bullet-active {
+  background: #000000 !important;
+  border: 2px solid #000000;
+}
+
+/* Override Swiper default blue color */
+.product-swiper .swiper-pagination-bullet {
+  background: transparent !important;
+}
+
+.product-swiper .swiper-pagination-bullet-active {
+  background: #000000 !important;
+}
+
+/* Mobile swipe support */
+.product-swiper .swiper-wrapper {
+  cursor: grab;
+}
+
+.product-swiper .swiper-wrapper:active {
+  cursor: grabbing;
+}
+
+/* Alternate Product Swiper Styles */
+.product-swiper-alt {
+  padding-bottom: 80px !important;
+}
+
+.product-swiper-alt .swiper-pagination {
+  bottom: 20px !important;
+  position: absolute !important;
+}
+
+/* Hollow dots with black border - Alternate */
+.product-bullet-alt {
+  width: 12px;
+  height: 12px;
+  background: transparent !important;
+  border: 2px solid #000000;
+  opacity: 1 !important;
+  margin: 0 6px !important;
+  transition: all 0.3s ease;
+}
+
+/* Filled black dot for active - Alternate */
+.product-bullet-active-alt {
+  background: #000000 !important;
+  border: 2px solid #000000;
+}
