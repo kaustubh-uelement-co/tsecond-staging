@@ -1029,3 +1029,24 @@ body {
 .category-bullet-active {
   background: #000000 !important;
 }
+
+/* Other Use Case Swiper Styles */
+.other-use-case-swiper {
+  padding-bottom: 50px !important;
+}
+
+.other-use-case-swiper .swiper-pagination {
+  bottom: 10px !important;
+}
+
+.other-use-case-bullet {
+  width: 10px;
+  height: 10px;
+  background: #d1d5db !important;
+  opacity: 1 !important;
+  margin: 0 5px !important;
+}
+
+.other-use-case-bullet-active {
+  background: #000000 !important;
+}
