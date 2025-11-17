@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import React, { Suspense, useEffect, useRef, useState } from "react";
 import { Canvas } from "@react-three/fiber";
@@ -46,8 +46,7 @@ const BryBlockV2 = () => {
       img: "/productsOPT/BRYCK-Logo.webp",
       name: "BRYCK",
       activelink: "/products/edge-storage?tab=bryck",
-      content:
-        "Activating the Data that runs the world",
+      content: "Activating the Data that runs the world",
       highlights: ["Up to 1PB Storage", "14 lbs", "Up to 40GB/s"],
       specs: {
         Capacity: "Up to 1PB raw capacity",
@@ -83,8 +82,7 @@ const BryBlockV2 = () => {
       img: "/productsOPT/BRYCKBlock_Logo.webp",
       activelink: "/products/edge-storage?tab=bryck-block",
       name: "BRYCK Block (U.2)",
-      content:
-        "World's First 128 TB Fault Tolerance U.2 SSD",
+      content: "World's First 128 TB Fault Tolerance U.2 SSD",
       highlights: ["Up to 128TB", "3.5GB/s", "3PB in 2U"],
       specs: {
         Capacity: "Up to 128TB",
@@ -102,8 +100,7 @@ const BryBlockV2 = () => {
       name: "AI Drive (U.2)",
       activelink: "/products/edge-ai?tab=ai-drive",
       AI: true,
-      content:
-        "World's First AI + Storage U.2 SSD",
+      content: "World's First AI + Storage U.2 SSD",
       highlights: ["Up to 64TB", "Up to 160 TOPS", "Operates at just 25W"],
       specs: {
         Capacity: "64TB",
@@ -182,12 +179,11 @@ const BryBlockV2 = () => {
   }, [activeTabIndex, tabs]);
 
   useEffect(() => {
-    tabs.forEach(tab => {
+    tabs.forEach((tab) => {
       const imgElement = new window.Image();
       imgElement.src = tab.src;
     });
   }, [tabs]);
-
 
   const options = tabs.map((tab, index) => ({
     value: index,
@@ -232,7 +228,7 @@ const BryBlockV2 = () => {
                     className="md:w-13 w-7 h-auto"
                     width={52}
                     height={28}
-                    style={{ width: 'auto', height: 'auto' }}
+                    style={{ width: "auto", height: "auto" }}
                   />
                 )}
               </div>
@@ -252,12 +248,13 @@ const BryBlockV2 = () => {
                       key={activeTab.src}
                       src={activeTab.src}
                       alt={activeTab.name}
-                      className={`w-full h-full object-contain transition-opacity duration-300 ${isImageLoaded ? "opacity-100" : "opacity-0"
-                        }`}
+                      className={`w-full h-full object-contain transition-opacity duration-300 ${
+                        isImageLoaded ? "opacity-100" : "opacity-0"
+                      }`}
                       onLoad={() => setIsImageLoaded(true)}
                       fill={true}
                       sizes="(min-width: 768px) 384px, 100vw"
-                      style={{ objectFit: 'contain' }}
+                      style={{ objectFit: "contain" }}
                     />
                   </div>
                 </div>
@@ -289,10 +286,13 @@ const BryBlockV2 = () => {
                         <img
                           src={activeTab.img}
                           alt={activeTab.name}
-                          className="h-16 -ml-3" />
+                          className="h-16 -ml-3"
+                        />
                       )}
                     </h3>
-                    <p className="mb-4 leading-relaxed sub-title !text-[18px] md:!text-[24px] !font-mont">{activeTab.content}</p>
+                    <p className="mb-4 leading-relaxed sub-title !text-[18px] md:!text-[24px] !font-mont">
+                      {activeTab.content}
+                    </p>
                     <div className="grid md:grid-cols-3 grid-cols-1 gap-4 mt-6 mr-6">
                       {activeTab.highlights?.map((highlight, idx) => (
                         <div
@@ -303,7 +303,6 @@ const BryBlockV2 = () => {
                         </div>
                       ))}
                     </div>
-
                   </div>
 
                   <div>
@@ -381,6 +380,10 @@ const BryBlockV2 = () => {
                       minHeight: "40px",
                       zIndex: 20,
                     }),
+                    singleValue: (base) => ({
+                      ...base,
+                      color: "black",
+                    }),
                     menuPortal: (base) => ({
                       ...base,
                       zIndex: 9999, // ensures it shows above everything
@@ -398,8 +401,8 @@ const BryBlockV2 = () => {
                       backgroundColor: state.isSelected
                         ? "#667eea"
                         : state.isFocused
-                          ? "#E0E7FF"
-                          : "white",
+                        ? "#E0E7FF"
+                        : "white",
                       color: state.isSelected ? "white" : "#111827",
                       cursor: "pointer",
                     }),
@@ -419,15 +422,17 @@ const BryBlockV2 = () => {
                         type="button"
                         onClick={() => setActiveTabIndex(index)}
                         aria-selected={activeTabIndex === index}
-                        className={`py-2 px-3 w-full flex items-center justify-center focus:outline-none focus-visible:underline h-10 relative z-10 rounded-[10px] ${activeTabIndex === index &&
+                        className={`py-2 px-3 w-full flex items-center justify-center focus:outline-none focus-visible:underline h-10 relative z-10 rounded-[10px] ${
+                          activeTabIndex === index &&
                           "active bg-[var(--white-gray)]"
-                          }`}
+                        }`}
                       >
                         <span
-                          className={`text-sm ${activeTabIndex === index
-                            ? "font-bold"
-                            : "font-medium"
-                            } capitalize text-[var(--gray-white)]`}
+                          className={`text-sm ${
+                            activeTabIndex === index
+                              ? "font-bold"
+                              : "font-medium"
+                          } capitalize text-[var(--gray-white)]`}
                         >
                           {tab.name}
                         </span>

@@ -1,46 +1,75 @@
-import Image from "next/image";
+import { useState } from "react";
+import { Plus, Minus } from "lucide-react";
 
-const SolutionIntro = ({ title, description, imageSrc,features }) => {
+const SolutionIntro = ({ title, description, imageSrc, features }) => {
+  const [openIndex, setOpenIndex] = useState(0);
+
+  const toggle = (index) => {
+    setOpenIndex(openIndex === index ? null : index);
+  };
+
   return (
-    <section className="container-padding py-10 md:py-16 3xl:py-20">
-      <div className="flex md:flex-row flex-col w-full gap-4">
-        <div className=" w-full flex flex-col flex-1">
-          <span className="title dark:text-white title-content-gap">
-            {title}
-          </span>
-          <span className="text-[14px] text-[var(--muted)] md:text-[20px] font-bold font-poppins 3xl:max-w-[90%] 3xl:leading-[1.75] leading-[1.5] md:max-w-[95%]">
-            {description}
-          </span>
+    <div className="container-padding section-block-padding">
+      <div className="mx-auto">
+        {/* Hero Section */}
+        <div className="flex flex-col lg:flex-row gap-8 mb-12">
+          {/* Image - 50% width */}
+          <div className="w-full lg:w-1/2">
+            <img
+              src={imageSrc}
+              alt="Solution illustration"
+              className="w-full h-[200px] md:h-[300px] object-cover rounded-lg"
+            />
+          </div>
 
-          {/* Features Section */}
-          {features && features.length > 0 && (
-            <div className="grid grid-cols-1 md:grid-cols-1 gap-6 mt-4">
-              {features.map((feature, index) => (
-                <div key={index} className="flex flex-col">
-                  <h3 className="text-[16px] md:text-[19px] font-bold font-poppins-bold text-black dark:text-white mb-2">
-                    {feature.title}
-                  </h3>
-                  <p className="text-[14px] dark:text-white md:text-[18px] text-black font-poppins leading-[1.5]">
-                    {feature.description}
-                  </p>
-                </div>
-              ))}
-            </div>
-          )}
+          {/* Content - 50% width */}
+          <div className="w-full lg:w-1/2 flex flex-col">
+            <h1 className="sub-title font-bold !font-poppins-bold text-gray-900 mb-6">
+              {title}
+            </h1>
+            <p className="desc text-gray-600 leading-relaxed whitespace-pre-line">
+              {description}
+            </p>
+          </div>
         </div>
-        {/* <div className="md:w-1/2 w-full flex-1 items-end justify-end flex">
-          <Image
-           loding="lazy"
-            src={imageSrc}
-            className="object-contain w-auto md:max-h-screen rounded-[10px]"
-            width={500}
-            height={800}
-            alt="Solution illustration"
-          />
 
-        </div> */}
+        {/* Accordion Section */}
+        <div className="space-y-0">
+          {features && features.length > 0 && features.map((feature, index) => (
+            <div
+              key={index}
+              className="border-b border-[#23232350]"
+            >
+              <button
+                onClick={() => toggle(index)}
+                className="w-full flex justify-between items-center py-6 text-left hover:bg-gray-50 transition-colors duration-200"
+              >
+                <h3 className="text-xl lg:text-2xl font-bold font-poppins-bold text-gray-900">
+                  {feature.title}
+                </h3>
+                <div className="flex-shrink-0 ml-4">
+                  {openIndex === index ? (
+                    <Minus className="w-6 h-6" strokeWidth={3} />
+                  ) : (
+                    <Plus className="w-6 h-6" strokeWidth={3} />
+                  )}
+                </div>
+              </button>
+
+              <div
+                className={`overflow-hidden transition-all duration-500 ease-in-out ${
+                  openIndex === index ? "max-h-40 opacity-100" : "max-h-0 opacity-0"
+                }`}
+              >
+                <p className="text-gray-600 text-base lg:text-lg pb-6 leading-relaxed">
+                  {feature.description}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
-    </section>
+    </div>
   );
 };
 

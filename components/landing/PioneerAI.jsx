@@ -32,7 +32,7 @@ const steps = [
 
 export default function PioneerAI() {
   return (
-    <div className=" w-full flex flex-col items-center justify-center bg-[var(--white-gray)] section-block-padding  px-4">
+    <div className=" w-full flex flex-col items-center justify-center bg-[var(--white-gray)] pb-10 md:pb-16 3xl:pb-20 pt-6 md:pt-12 3xl:pt-16 px-4">
       <div className="title-content-gap">
         <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[38px] !text-[28px] text-[var(--foreground)]">
           Enabling AI-driven

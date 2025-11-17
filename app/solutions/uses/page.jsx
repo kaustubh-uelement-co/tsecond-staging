@@ -16,13 +16,13 @@ export const metadata = {
   description:
     "Explore how TSecond's AI-driven platforms power distributed command, autonomous navigation, and mission-critical intelligence at the edge — across air, land, sea, space, and cyber domains.",
     alternates: {
-    canonical: "https://tsecondtest.thedigitaldrift.in/solutions/uses",
+    canonical: "https://tsecondtest.thedigitaldrift.in/solutions",
   },
   openGraph: {
     title: "Defense & Intelligence Applications | TSecond Use Cases",
     description:
       "Explore how TSecond's AI-driven platforms power distributed command, autonomous navigation, and mission-critical intelligence at the edge — across air, land, sea, space, and cyber domains.",
-    url: "https://tsecondtest.thedigitaldrift.in/solutions/uses",
+    url: "https://tsecondtest.thedigitaldrift.in/solutions",
     siteName: "TSecond",
     images: [
       {

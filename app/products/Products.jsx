@@ -1,100 +1,497 @@
 "use client";
-import Breadcrumb from "@components/global/Breadcrumb"
-import TeamCarousel from "@components/TeamCarousel/TeamCarousel";
+
+import React, { useState, useRef } from "react";
+import Image from "next/image";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation, Pagination, Autoplay } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
+import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { useRouter } from "next/navigation";
+import Breadcrumb from "@components/global/Breadcrumb";
+
+const allProducts = [
+  {
+    name: "ai-drive",
+    displayName: "AI Drive",
+    category: "Edge AI",
+    description:
+      "AI Drive's U.2 form factor brings AI and storage together for seamless edge operations",
+    img: "https://tsecondtest.thedigitaldrift.in/ai-drive-front.png",
+    logoImg: "/productsOPT/ai-drive-logo.webp",
+    link: "/products/edge-ai?tab=ai-drive",
+  },
+  {
+    name: "bryck-ai-cube",
+    displayName: "BRYCK AI CUBE",
+    category: "Edge AI",
+    description:
+      "Delivering unmatched AI compute and storage at the tactical edge",
+    img: "https://tsecondtest.thedigitaldrift.in/products/bryck-ai-cube.jpeg",
+    logoImg: "/productsOPT/Bryck Ai Cube.webp",
+    link: "/products/edge-ai?tab=bryck-ai-cube",
+  },
+  {
+    name: "bryck-ai-mini",
+    displayName: "BRYCK AI Mini",
+    category: "Edge AI",
+    description:
+      "Real-time AI inferencing and massive local storage - engineered for edge environments",
+    img: "https://tsecondtest.thedigitaldrift.in/BRYCK-Mini.png",
+    logoImg: "/productsOPT/BRYCKAIMini_Logo.webp",
+    link: "/products/edge-ai?tab=bryck-ai-mini",
+  },
+  {
+    name: "bryck-ai-mini-gpu",
+    displayName: "BRYCK AI Mini GPU",
+    category: "Edge AI",
+    description:
+      "High-performance GPU server optimized for real-time AI inferencing at the tactical edge",
+    img: "https://tsecondtest.thedigitaldrift.in/products/BRYCK-AI-Mini-GPU.png",
+    logoImg: "/productsOPT/BRYCK-AI-Gpu-logo.webp",
+    link: "/products/edge-ai?tab=bryck-ai-mini-gpu",
+  },
+  {
+    name: "bryck-ai",
+    displayName: "BRYCK AI",
+    category: "Edge AI",
+    description:
+      "High-speed, rugged storage solution built for AI pipelines and edge data capture",
+    img: "https://tsecondtest.thedigitaldrift.in/BRYCK_isolated.png",
+    logoImg: "/productsOPT/BRYCKAI_Logo.webp",
+    link: "/products/edge-ai?tab=bryck-ai",
+  },
+
+  // EDGE STORAGE
+  {
+    name: "bryck-block",
+    displayName: "BRYCK Block",
+    category: "Edge Storage",
+    description:
+      "In the demanding world of mission-critical operations, where data integrity define success",
+    img: "https://tsecondtest.thedigitaldrift.in/block-image.png",
+    logoImg: "/productsOPT/BRYCKBlock_Logo.webp",
+    link: "/products/edge-storage?tab=bryck-block",
+  },
+  {
+    name: "bryck-cube",
+    displayName: "BRYCK CUBE",
+    category: "Edge Storage",
+    description:
+      "High-density edge storage system engineered for secure, deployable data centers",
+    img: "https://tsecondtest.thedigitaldrift.in/products/bryck-ai-cube.png",
+    logoImg: "/productsOPT/Bryck Cube.webp",
+    link: "/products/edge-storage?tab=bryck-cube",
+  },
+  {
+    name: "bryck-mini",
+    displayName: "BRYCK Mini",
+    category: "Edge Storage",
+    description:
+      "BRYCK Mini: rugged, portable storage up to 512TB with low power use and seamless data transfer",
+    img: "https://tsecondtest.thedigitaldrift.in/BRYCK-Mini.png",
+    logoImg: "/productsOPT/BRYCKMini_Logo.webp",
+    link: "/products/edge-storage?tab=bryck-mini",
+  },
+  {
+    name: "bryck",
+    displayName: "BRYCK",
+    category: "Edge Storage",
+    description:
+      "Scalable petabyte-class edge storage for air-gapped and DDIL environments",
+    img: "https://tsecondtest.thedigitaldrift.in/BRYCK_isolated.png",
+    logoImg: "/productsOPT/BRYCK-Logo.webp",
+    link: "/products/edge-storage?tab=bryck",
+  },
+
+  // DATA CENTER
+  {
+    name: "ai-rack",
+    displayName: "AI Rack",
+    category: "Data Center",
+    description:
+      "Enterprise-grade AI rack servers designed for scalable, high-performance inferencing and model training",
+    img: "https://tsecondtest.thedigitaldrift.in/landing/ai-rack.png",
+    logoImg: "/productsOPT/Ai rack.webp",
+    link: "/products/data-center?tab=ai-rack",
+  },
+  {
+    name: "bronto-stor",
+    displayName: "BRONTO STOR",
+    category: "Data Center",
+    description:
+      "Massive-capacity storage system engineered for enterprise data centers and petabyte-scale workloads",
+    img: "https://tsecondtest.thedigitaldrift.in/dashboarddemo/bronto-stor (2)v2.jpg",
+    logoImg: "/productsOPT/BRONTO_STORlogo.webp",
+    link: "/products/data-center?tab=bronto-stor",
+  },
+  {
+    name: "t2-fx",
+    displayName: "T2-FX",
+    category: "Data Center",
+    description:
+      "High-density compute node optimized for performance, energy efficiency, and enterprise-grade reliability",
+    img: "https://tsecondtest.thedigitaldrift.in/landing/bronto-stor11.png",
+    logoImg: "/productsOPT/T2-FX.webp",
+    link: "/products/data-center?tab=t2-fx",
+  },
+  {
+    name: "t2-hx",
+    displayName: "T2-HX",
+    category: "Data Center",
+    description:
+      "Powerful hybrid compute node for data center AI and HPC workloads, supporting GPU acceleration and scalability",
+    img: "https://tsecondtest.thedigitaldrift.in/products/t2hx.png",
+    logoImg: "/productsOPT/T2-HX.webp",
+    link: "/products/data-center?tab=t2-hx",
+  },
+
+  // DRIVE
+  {
+    name: "drive-bryck-ai-block",
+    displayName: "BRYCK AI Block",
+    category: "Drive",
+    description:
+      "AI-accelerated U.2 drive built for high-speed data movement and edge inferencing in rugged environments",
+    img: "https://tsecondtest.thedigitaldrift.in/ai-drive-front.png",
+    logoImg: "/productsOPT/ai-drive-logo.webp",
+    link: "/products/drive?tab=drive-bryck-ai-block",
+  },
+  {
+    name: "bryck-block-drive",
+    displayName: "BRYCK Block",
+    category: "Drive",
+    description:
+      "Rugged U.2 portable storage drive designed for secure data transport in mission-critical operations",
+    img: "https://tsecondtest.thedigitaldrift.in/products/subpage/block-image.png",
+    logoImg: "/productsOPT/BRYCKBlock_Logo.webp",
+    link: "/products/drive?tab=bryck-block",
+  },
+];
 
 const Products = () => {
   const router = useRouter();
-  console.log("in products component");
-  
-
   const breadObj = {
     home: "/",
     products: "/products",
   };
 
+  // Group products by category
+  const categories = ["Edge AI", "Edge Storage", "Data Center", "Drive"];
+  const productsByCategory = categories.reduce((acc, category) => {
+    acc[category] = allProducts.filter((p) => p.category === category);
+    return acc;
+  }, {});
+
+  // Get first product from each category for hero
+  const heroProducts = categories
+    .map((cat) => productsByCategory[cat][0])
+    .filter(Boolean);
+
   return (
-    <div className=" bg-[var(--white-gray)]">
-      <div className="pt-10 mb-12">
+    <div className="bg-white">
+      <div className="pt-10 mb-12 container-padding">
         <Breadcrumb breadObj={breadObj} />
       </div>
 
-      <section className="w-full text-[var(--darkGray-white)] px-6 md:px-20 flex flex-col md:flex-row items-start md:items-center justify-between gap-5 md:gap-12 max-w-7xl mx-auto py-6 sm:py-10 mb-6">
-        <div className="flex-1">
-          <h1 className="title sm:pb-3">
-            Our <span className="">Solutions</span>
-          </h1>
-          <h5 className="mt-2 text-[18px] md:text-[24px] font-semibold leading-tight">
-            Where Tsecond delivers impact with innovation and reliability.
-          </h5>
-        </div>
-        <div className="flex-1 space-y-4 md:space-y-6">
-          <p className="text-gray-600 dark:text-gray-400">
-            Tsecond delivers impactful solutions across diverse sectors,
-            including Media &amp; Entertainment, Enterprise, Federal &amp;
-            Defence, Manufacturing, and Aerospace.
-          </p>
-          <p className="text-gray-600 dark:text-gray-400">
-            Focus on innovation, security, and scalability, our technology
-            empowers organizations to manage critical data efficiently, enhance
-            performance, and drive digital transformation tailored to their
-            industry needs.
-          </p>
+      {/* Hero Section */}
+      <HeroSection products={heroProducts} />
+
+      {/* Category Sections */}
+      <section className="py-16">
+        {categories.map((category) => (
+          <CategorySection
+            key={category}
+            category={category}
+            products={productsByCategory[category]}
+          />
+        ))}
+      </section>
+    </div>
+  );
+};
+
+// Hero Section Component
+const HeroSection = ({ products }) => {
+  const router = useRouter();
+  const [activeIndex, setActiveIndex] = useState(0);
+  const swiperRef = useRef(null);
+
+  return (
+    <div className="w-full bg-[#eeeeee] py-12">
+      <div className="container-padding">
+        <Swiper
+          modules={[Pagination, Autoplay]}
+          spaceBetween={30}
+          slidesPerView={1}
+          autoplay={{
+            delay: 5000,
+            disableOnInteraction: false,
+          }}
+          pagination={{
+            clickable: true,
+            bulletClass: "swiper-pagination-bullet hero-bullet",
+            bulletActiveClass:
+              "swiper-pagination-bullet-active hero-bullet-active",
+          }}
+          onSlideChange={(swiper) => setActiveIndex(swiper.activeIndex)}
+          onSwiper={(swiper) => (swiperRef.current = swiper)}
+          className="hero-swiper"
+        >
+          {products.map((product, index) => (
+            <SwiperSlide key={index}>
+              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 py-8">
+                {/* Left - Content */}
+                <div className="flex-1 text-center md:text-left pl-2">
+                  <div className="mb-4 flex flex-row">
+                    <span className="text-2xl md:text-3xl font-poppins-bold  text-black">
+                      {product.category}
+                    </span>
+                    <div className="w-[1px] h-12 bg-gray-500 mx-4"></div>
+                    <div className="mb-4 h-10 flex items-center">
+                      {product.logoImg ? (
+                        <div className="relative h-full w-32">
+                          <Image
+                            src={product.logoImg}
+                            alt={product.displayName}
+                            fill
+                            className="object-contain object-left"
+                          />
+                        </div>
+                      ) : (
+                        <span className="px-3 py-1 bg-blue-100 text-blue-600 rounded text-sm font-semibold">
+                          {product.displayName}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                  <h2 className="text-2xl md:text-4xl font-bold mb-4 text-black">
+                    COMPACT. INTELLIGENT. FAST.
+                  </h2>
+                  <p className="text-gray-600 mb-6 max-w-xl">
+                    {product.description}
+                  </p>
+                  <button
+                    className="gradient-bg-btn min-w-[200px]"
+                    onClick={() => router.push(product.link)}
+                  >
+                    Know more
+                  </button>
+                </div>
+
+                {/* Right - Image */}
+                <div className="flex-1 flex justify-center">
+                  <div className="relative w-full max-w-md h-64 md:h-80">
+                    <Image
+                      src={product.img}
+                      alt={product.displayName}
+                      fill
+                      className="object-contain"
+                      priority={index === 0}
+                    />
+                  </div>
+                </div>
+              </div>
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
+    </div>
+  );
+};
+
+// Category Section Component
+const CategorySection = ({ category, products }) => {
+  const prevRef = useRef(null);
+  const nextRef = useRef(null);
+  const [isBeginning, setIsBeginning] = useState(true);
+  const [isEnd, setIsEnd] = useState(false);
+
+  const isDrive = category === "Drive";
+  const slidesPerView = isDrive ? 2 : 3.2;
+
+  return (
+    <div className="container-padding mb-16">
+      <div className="flex items-center justify-between mb-6">
+        <h2 className="sub-title !font-poppins-bold font-bold text-black">
+          {category}
+        </h2>
+
+        <div className="flex gap-2">
           <button
-            className="gradient-bg-btn"
-            onClick={() => router.push("/solutions")}
+            ref={prevRef}
+            className={`w-10 h-10 flex items-center justify-center rounded-full bg-gray-300 text-gray-700 hover:bg-gray-400 transition ${
+              isBeginning ? "opacity-50 cursor-not-allowed" : ""
+            }`}
+            disabled={isBeginning}
           >
-            Know More
+            <FiChevronLeft />
+          </button>
+          <button
+            ref={nextRef}
+            className={`w-10 h-10 flex items-center justify-center rounded-full bg-gray-300 text-gray-700 hover:bg-gray-400 transition ${
+              isEnd ? "opacity-50 cursor-not-allowed" : ""
+            }`}
+            disabled={isEnd}
+          >
+            <FiChevronRight />
           </button>
         </div>
-      </section>
+      </div>
 
-      <section className="flex flex-col items-center justify-center bg-gray-100 dark:bg-black relative overflow-hidden py-16 transition-colors duration-300">
-        <h1 className="title capitalize tracking-tight text-center dark:text-white">
-          our products
-        </h1>
-        <p className="mt-2 md:mt-4 text-gray-600 dark:text-gray-400 desc max-w-2xl text-center px-4">
-          BRYCK is a low SWaP, high-performance, petabyte-scale mobile data
-          solution, that weighs only 14 lbs. It captures an impressive 1
-          petabyte of data in the compact form factor of a construction brick.
+      <Swiper
+        modules={[Navigation, Pagination]}
+        spaceBetween={20}
+        slidesPerView={1}
+        breakpoints={{
+          640: {
+            slidesPerView: isDrive ? 1 : 2,
+          },
+          1024: {
+            slidesPerView: slidesPerView,
+          },
+        }}
+        onBeforeInit={(swiper) => {
+          swiper.params.navigation.prevEl = prevRef.current;
+          swiper.params.navigation.nextEl = nextRef.current;
+        }}
+        onSlideChange={(swiper) => {
+          setIsBeginning(swiper.isBeginning);
+          setIsEnd(swiper.isEnd);
+        }}
+        onInit={(swiper) => {
+          swiper.navigation.init();
+          swiper.navigation.update();
+          setIsBeginning(swiper.isBeginning);
+          setIsEnd(swiper.isEnd);
+        }}
+        navigation={{
+          prevEl: prevRef.current,
+          nextEl: nextRef.current,
+        }}
+        pagination={{
+          clickable: true,
+          bulletClass: "swiper-pagination-bullet category-bullet",
+          bulletActiveClass:
+            "swiper-pagination-bullet-active category-bullet-active",
+        }}
+        className="category-swiper"
+      >
+        {products.map((product, index) => (
+          <SwiperSlide key={index}>
+            {isDrive ? (
+              <DriveCard product={product} />
+            ) : (
+              <StandardCard product={product} />
+            )}
+          </SwiperSlide>
+        ))}
+      </Swiper>
+    </div>
+  );
+};
+
+// Standard Card (Edge AI, Edge Storage, Data Center)
+const StandardCard = ({ product }) => {
+  const router = useRouter();
+
+  return (
+    <div className="bg-white rounded-lg overflow-hidden shadow-lg h-[500px] flex flex-col border border-gray-200">
+      <div className="h-48 bg-white flex items-center justify-center p-4 flex-shrink-0">
+        <div className="relative w-full h-full">
+          <Image
+            src={product.img}
+            alt={product.displayName}
+            fill
+            className="object-contain"
+          />
+        </div>
+      </div>
+
+      <div className="p-6 flex-1 flex flex-col bg-[#eeeeee] justify-between">
+        <div className="mb-6 h-10 flex items-center flex-shrink-0">
+          {product.logoImg ? (
+            <div className="relative h-full w-32">
+              <Image
+                src={product.logoImg}
+                alt={product.displayName}
+                fill
+                className="object-contain object-left"
+              />
+            </div>
+          ) : (
+            <span className="px-3 py-1 bg-blue-100 text-blue-600 rounded text-sm font-semibold">
+              {product.displayName}
+            </span>
+          )}
+        </div>
+
+        <p className="text-gray-600 text-sm mb-6 flex-1 line-clamp-4">
+          {product.description}
         </p>
 
-        <div className="container-padding w-full">
-          <TeamCarousel />
-        </div>
-      </section>
-
-      <section className="relative w-full flex items-center justify-center text-white px-6 md:px-20 bg-cover bg-center bg-[url(/publicOPT/cloud-bg.webp)] py-10 border-b border-b-gray-700">
-        <div className="absolute inset-0 bg-black/60"></div>
-        <div className="relative z-10 w-full flex flex-col items-start gap-6 sm:gap-8">
-          <div className="title">
-            Our <span className="text-purple-400">Applications</span>
-          </div>
-          <div className="sub-title">
-            Capture. Store. Move. <br /> Without limits.
-          </div>
-          <div className="bg-white/20 p-2 rounded-[10px] backdrop-blur-[4px]">
-            <div className="p-6 rounded-[10px] bg-black/50 backdrop-blur-md max-w-md">
-              <p className="text-gray-200">
-                Bridge the gap between legacy data and modern infrastructure by
-                enabling seamless integration, secure migration, and real-time
-                accessibility.
-              </p>
-              <p className="text-gray-200 mt-4">
-                Empowering organizations to unlock the full value of their
-                information assets and accelerate transformation with
-                confidence.
-              </p>
-            </div>
-          </div>
+        <div className="flex justify-center">
           <button
-            className="gradient-bg-btn"
-            onClick={() => router.push("/applications")}
+            className="px-8 py-2 border-2 border-black rounded-full hover:bg-black hover:text-white transition min-w-[200px]"
+            onClick={() => router.push(product.link)}
           >
-            Learn more
+            Know more
           </button>
         </div>
-      </section>
+      </div>
+    </div>
+  );
+};
+
+// Drive Card (Larger format)
+const DriveCard = ({ product }) => {
+  const router = useRouter();
+
+  return (
+    <div className="bg-white rounded-lg overflow-hidden shadow-lg h-[600px] flex flex-col border border-gray-200">
+      <div className="h-72 bg-white flex items-center justify-center p-6 flex-shrink-0">
+        <div className="relative w-full h-full">
+          <Image
+            src={product.img}
+            alt={product.displayName}
+            fill
+            className="object-contain"
+          />
+        </div>
+      </div>
+
+      <div className="p-6 flex-1 flex flex-col bg-[#eeeeee] justify-between">
+        <div className="mb-6 h-10 flex items-center flex-shrink-0">
+          {product.logoImg ? (
+            <div className="relative h-full w-32">
+              <Image
+                src={product.logoImg}
+                alt={product.displayName}
+                fill
+                className="object-contain object-left"
+              />
+            </div>
+          ) : (
+            <span className="px-3 py-1 bg-blue-100 text-blue-600 rounded text-sm font-semibold">
+              {product.displayName}
+            </span>
+          )}
+        </div>
+
+        <p className="text-gray-600 mb-6 flex-1 line-clamp-3">
+          {product.description}
+        </p>
+
+        <div className="flex justify-center">
+          <button
+            className="px-8 py-2 border-2 border-black rounded-full hover:bg-black hover:text-white transition min-w-[200px]"
+            onClick={() => router.push(product.link)}
+          >
+            Know more
+          </button>
+        </div>
+      </div>
     </div>
   );
 };

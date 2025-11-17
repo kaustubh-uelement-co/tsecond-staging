@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useSearchParams, usePathname } from "next/navigation";
-import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV3";
+import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV4";
 
 const tabs = [
   { label: "AI Drive (U.2)", value: "ai-drive" },
@@ -26,13 +26,14 @@ const ProductsEdgeAi = () => {
 
   const tabContent = {
     "AI Drive (U.2)": {
+      category: "Edge AI",
       to: "/products/edge-ai?tab=ai-drive",
       image: "/publicOPT/ai-drive-front.webp",
       logoimage: "/productsOPT/ai-drive-logo.webp",
       isAi: true,
       isCube:false,
       datasheet: "/datasheet/AI_Drive2.pdf",
-      atasheet: "/datasheet/BRYCK Block Data Sheet.pdf",
+      datasheet: "/datasheet/BRYCK Block Data Sheet.pdf",
       description: `AI Drive combines 160 TOPS of AI inferencing with 64TB of fault-tolerant NVMe storage, enabling high-throughput data capture, processing, and analysis directly at the edge. Whether deployed in disconnected environments or integrated into enterprise workflows, it delivers unmatched performance without relying on cloud infrastructure.`,
       accordionData: [
         {
@@ -55,10 +56,6 @@ const ProductsEdgeAi = () => {
           title: "Encryption",
           content: "AES-256 (TCG Opal 2.0)",
         },
-        // {
-        //   title: "Enclosure",
-        //   content: "Metal Block Cabinet",
-        // },
         {
           title: "Power",
           content: "25W",
@@ -187,6 +184,7 @@ const ProductsEdgeAi = () => {
     },
 
     "BRYCK AI Mini": {
+      category: "Edge AI",
       to: "/products/edge-ai?tab=bryck-ai-mini",
       image: "/productsOPT/BRYCK-Mini.webp",
       logoimage: "/productsOPT/BRYCKAIMini_Logo.webp",
@@ -348,6 +346,7 @@ const ProductsEdgeAi = () => {
     },
 
     "BRYCK AI Mini GPU": {
+      category: "Edge AI",
       to: "/products/edge-ai?tab=bryck-ai-mini-gpu",
       image: "/productsOPT/BRYCK-AI-Mini-GPU.webp",
       logoimage: "/productsOPT/BRYCK-AI-Gpu-logo.webp",
@@ -495,6 +494,7 @@ const ProductsEdgeAi = () => {
     },
 
     "BRYCK AI": {
+      category: "Edge AI",
       to: "/products/edge-ai?tab=bryck-ai",
       isAI: true,
       image: "/publicOPT/BRYCK_isolated.webp",
@@ -648,6 +648,7 @@ const ProductsEdgeAi = () => {
     },
 
     "BRYCK AI CUBE": {
+      category: "Edge AI",
       to: "/products/edge-ai?tab=bryck-ai-cube",
       image: "/productsOPT/Bryck Ai Cube.webp",
       logoimage: "/landingOPT/cube-logos.webp",
