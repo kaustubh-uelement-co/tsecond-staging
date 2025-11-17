@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useSearchParams, usePathname } from "next/navigation";
-import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV3";
+import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV4";
 
 const tabs = [
   { label: "AI Drive (U.2)", value: "ai-drive" },

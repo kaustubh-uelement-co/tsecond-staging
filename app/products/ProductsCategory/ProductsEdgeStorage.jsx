@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import Breadcrumb from "@components/global/Breadcrumb";
 import { Plus, Minus } from "lucide-react"; // icons
 import { useSearchParams, usePathname } from "next/navigation";
-import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV3";
+import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV4";
 
 const tabs = [
   { label: "BRYCK Block (U.2)", value: "bryck-block" },
