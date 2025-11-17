@@ -124,6 +124,7 @@
   body {
     font-family: "Roboto", sans-serif;
     background-color: var(--background);
+    overflow-x: hidden;
   }
 
   button {
@@ -851,8 +852,65 @@ input:-webkit-autofill:focus {
   z-index: 0;
 }
 
-/* Swiper custom styles */
+/* Case Study Section Styles */
 .swiper-slide {
+  height: auto;
   display: flex;
-  align-items: stretch;
+}
+
+/* Case Study Section - Better Proportioned Heights */
+.case-study-swiper .swiper-slide {
+  height: auto;
+  display: flex;
+}
+
+/* Card height - Taller and more balanced */
+.case-study-card {
+  height: 550px; /* Good respectable size */
+}
+
+/* Image height - proportional to card */
+.case-study-image {
+  height: 220px; /* Taller image for better visual impact */
+}
+
+/* Line clamp utilities */
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-4 {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Prevent horizontal overflow */
+body {
+  overflow-x: hidden;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .case-study-card {
+    height: 500px; /* Slightly shorter on mobile but still good */
+  }
+
+  .case-study-image {
+    height: 180px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .case-study-card {
+    height: 600px; /* Slightly taller on large screens */
+  }
+
+  .case-study-image {
+    height: 240px;
+  }
 }
