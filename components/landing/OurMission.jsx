@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 const OurMission = () => {
   const router = useRouter();
   return (
-    <section className="w-full bg-[#EEEEEE] dark:bg-[#323232] text-black py-16 px-4 sm:px-6 lg:px-8">
+    <section className="w-full bg-[var(--white-gray)] text-black pt-10 md:pt-16 3xl:pt-20">
       <div className=" mx-auto text-center">
         <h1
           className="text-[26px] font-mont-bold leading-[1.15] md:text-[38px] text-center break-words mb-6 md:w-[80%] w-full mx-auto"

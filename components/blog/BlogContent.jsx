@@ -1,14 +1,14 @@
-'use client';
+"use client";
 
-import { useState, useRef } from 'react';
-import Image from 'next/image';
-import Link from 'next/link';
-import { Swiper, SwiperSlide } from 'swiper/react';
-import { Navigation } from 'swiper/modules';
-import 'swiper/css';
-import 'swiper/css/navigation';
-import ArrowLeft from '../icons/ArrowLeft';
-import ArrowRight from '../icons/ArrowRight';
+import { useState, useRef } from "react";
+import Image from "next/image";
+import Link from "next/link";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/navigation";
+import ArrowLeft from "../icons/ArrowLeft";
+import ArrowRight from "../icons/ArrowRight";
 
 export default function BlogContent({ data }) {
   const [hoveredArticle, setHoveredArticle] = useState(null);
@@ -17,31 +17,330 @@ export default function BlogContent({ data }) {
   const prevArticlesRef = useRef(null);
   const nextArticlesRef = useRef(null);
 
-
   // Recommended Section refs
   const prevRecommendedRef = useRef(null);
   const nextRecommendedRef = useRef(null);
 
-
-
   return (
     <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
-
       {/* Hero Section */}
-      <div
-        className="relative bg-cover bg-center h-[350px] flex items-center justify-center text-white"
-        style={{ backgroundImage: "url('/blogOPT/blogmain.webp')" }}
-      >
-        <div className="absolute inset-0 bg-black/80"></div>
-        <div className="relative text-center px-[24px]">
-          <h2 className="text-[26px] md:text-[38px] font-poppins-bold mb-[16px] font-bold">
-            Unlock Insights, Drive Intelligence
-          </h2>
-          <p className="md:w-[70%] w-full mx-auto text-gray-200 text-[14px] md:text-[20px] font-mont-bold">
-            Explore deep-dive articles, case studies and perspectives on cloud-native networking, security, and cutting-edge AI.
+ 
+ <div className="container-padding mt-6 md:mt-10 3xl:mt-16">
+    <div className="w-full container-padding bg-[#EEE] p-4 md:p-8 3xl:p-14 rounded-[12px]">
+      <div className="flex flex-col lg:flex-row gap-8">
+        <div className="w-full lg:w-1/2 space-y-6">
+          <h1 className="title">
+            From the Edge to the Cloud: A Strategic Imperative for Data-Centric Organizations
+          </h1>
+          
+          <p className="md:text-[22px] text-[16px] font-poppins-bold">
+            Tsecond delivers faster transfer times, enhanced security, and superior cost efficiency for data-centric organizations.
           </p>
+
+          <div className="flex items-center gap-3">
+            <img
+              src="/blogOPT/Avatar-image.svg"
+              alt="author img"
+              className="w-12 h-12 rounded-full object-cover"
+            />
+            <div>
+              <p className="font-semibold text-gray-900">Bhakti reddy</p>
+              <p className="text-sm mt-1 text-gray-500">23 Oct 2025</p>
+            </div>
+          </div>
+
+          <button className="gradient-bg-btn mt-4">
+            Know More
+          </button>
+        </div>
+
+        <div className="w-full lg:w-1/2">
+          <img
+            src="/blogOPT/blog-image.webp"
+            alt="Banner"
+            className="w-full md:h-[350px] h-[250px] 3xl:h-[450px] object-cover rounded-[12px]"
+          />
         </div>
       </div>
+      </div>
+    </div>
+
+      {/* ===== DIVE INTO TOP BLOGS SECTION ===== */}
+      <section className="container-padding section-block-padding bg-[var(--background)]">
+        {/* Header */}
+        <div className="mb-[32px] text-center">
+          <h2 className="title title-content-gap ">Dive into Our Top Blogs</h2>
+          <p className="md:w-[70%] mx-auto text-[var(--forground)] text-[14px] md:text-[20px] font-mont-bold md:pb-[25px] px-[8px] md:px-0">
+            Your go-to resource for architecture, implementation and strategy in
+            cloud-native network functions and mission-critical systems.
+          </p>
+        </div>
+
+        {/* Main Grid - X-Axis Aligned */}
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-[16px] md:gap-[24px]">
+          <div className="lg:col-span-2 flex flex-col h-full">
+            {data.topBlogs.map(
+              (blog, idx) =>
+                idx === 0 && (
+                  <Link
+                    key={blog.id}
+                    href={`/blog/${blog.slug}`}
+                    className="block h-full"
+                    onMouseEnter={() => setHoveredArticle(blog.id)}
+                    onMouseLeave={() => setHoveredArticle(null)}
+                  >
+                    <div
+                      className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#252525] transition-all duration-300 h-full px-[8px] md:px-0 ${
+                        hoveredArticle === blog.id ? "scale-[1.01]  " : ""
+                      }`}
+                    >
+                      <div className="px-[16px] pt-[24px] pb-[8px] sm:px-[24px] sm:pt-[32px] sm:pb-[12px] flex flex-col">
+                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2  ">
+                          {blog.title}
+                        </h3>
+                        <p className="desc text-black dark:text-white line-clamp-3 mb-[16px] flex-1  ">
+                          {blog.description}
+                        </p>
+                      </div>
+
+                      {/* IMAGE */}
+                      <div className="px-[16px] sm:px-[24px] pb-[16px] flex-grow flex flex-col">
+                        <div className="relative h-full aspect-video overflow-hidden rounded-xl bg-gradient-to-br from-purple-900/20 to-blue-900/20">
+                          <Image
+                            src={blog.image}
+                            alt={blog.title}
+                            fill
+                            className={`object-cover transition-transform duration-500 rounded-xl ${
+                              hoveredArticle === blog.id
+                                ? "scale-[1.01]"
+                                : "scale-100"
+                            }`}
+                            quality={75}
+                          />
+                        </div>
+                      </div>
+
+                      {/* Author */}
+                      <div className="flex justify-between px-[16px] sm:px-[24px] pb-[16px] pt-[12px] md:pt-[16px] mt-auto">
+                        <div className="flex items-center gap-[12px]">
+                          <div className="relative size-7 md:size-9 rounded-full bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0 overflow-hidden">
+                            {blog.author?.avatar ? (
+                              <Image
+                                src={blog.author.avatar}
+                                alt={blog.author.name}
+                                fill
+                                className="object-cover"
+                              />
+                            ) : (
+                              <div className="w-full h-full flex items-center justify-center text-white text-[14px] font-bold">
+                                {blog.author?.name?.charAt(0) || "T"}
+                              </div>
+                            )}
+                          </div>
+                          <div className="flex-1 min-w-0">
+                            <p className="text-[var(--foreground)] font-medium text-[12px] sm:text-[14px] truncate">
+                              {blog.author?.name || "Dr. Bhakti Reddy"}
+                            </p>
+                            <p className="text-[var(--muted)] text-[12px] sm:text-[14px]">
+                              {blog.date || "Jan 24, 2025"}
+                            </p>
+                          </div>
+                        </div>
+                        {/* Time Badge - Bottom Right */}
+                        <div className="relative bottom-[12px] md:top-0 sm:bottom-[16px] sm:right-[16px] flex items-center gap-[6px] px-[10px] sm:px-[12px] py-[4px] rounded-md">
+                          <Image
+                            loading="lazy"
+                            src="/blogOPT/time.svg"
+                            alt="time icon"
+                            width={16}
+                            height={16}
+                            className="w-[16px] h-[16px] dark:hidden"
+                          />
+                          <Image
+                            loading="lazy"
+                            src="/blogOPT/timedark.svg"
+                            alt="time icon"
+                            width={16}
+                            height={16}
+                            className="w-[16px] h-[16px] hidden dark:block"
+                          />
+                          <span className="text-[#909090] text-[14px] sm:text-[12px] font-medium">
+                            {blog.readTime || "20 min"}
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </Link>
+                )
+            )}
+          </div>
+
+          <div className="flex flex-col gap-[16px] md:gap-[24px]">
+            {data.topBlogs.map((blog, idx) => {
+              if (idx === 1 || idx === 2) {
+                return (
+                  <Link
+                    key={blog.id}
+                    href={`/blog/${blog.slug}`}
+                    className="block flex-1"
+                    onMouseEnter={() => setHoveredArticle(`side-${blog.id}`)}
+                    onMouseLeave={() => setHoveredArticle(null)}
+                  >
+                    <div
+                      className={`rounded-lg overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] px-[8px] md:px-0 ${
+                        hoveredArticle === `side-${blog.id}`
+                          ? "scale-[1.01] "
+                          : ""
+                      }`}
+                    >
+                      {/* IMAGE - LEFT Side */}
+                      <div className="p-[12px] sm:p-[14px] md:p-[16px] w-[128px] sm:w-[144px] md:w-[160px] flex-shrink-0">
+                        <div className="relative w-full h-full bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-lg">
+                          {blog.image ? (
+                            <Image
+                              src={blog.image}
+                              alt={blog.title}
+                              fill
+                              className={`object-cover transition-transform duration-500 rounded-lg ${
+                                hoveredArticle === `side-${blog.id}`
+                                  ? "scale-[1.01]"
+                                  : "scale-100"
+                              }`}
+                              quality={75}
+                            />
+                          ) : (
+                            <div className="w-full h-full flex items-center justify-center text-xl opacity-50">
+                              📝
+                            </div>
+                          )}
+                        </div>
+                      </div>
+
+                      <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-1 flex flex-col">
+                        {/* Title */}
+                        <h4 className="font-poppins-bold text-[var(--foreground)] text-[12px] sm:text-[14px] mb-[8px] line-clamp-2">
+                          {blog.title}
+                        </h4>
+                        <p className="desc text-[var(--muted)] line-clamp-2 mb-[8px] flex-1 text-[12px] sm:text-[14px]">
+                          {blog.description}
+                        </p>
+
+                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]">
+                          <span className="truncate flex-1">
+                            {blog.author?.name || "Dr. Bhakti Reddy"}
+                          </span>
+                          <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
+                            <Image
+                              loading="lazy"
+                              src="/blogOPT/time.svg"
+                              alt="time icon"
+                              width={16}
+                              height={16}
+                              className="w-[16px] h-[16px] dark:hidden"
+                            />
+                            <Image
+                              loading="lazy"
+                              src="/blogOPT/timedark.svg"
+                              alt="time icon"
+                              width={16}
+                              height={16}
+                              className="w-[16px] h-[16px] hidden dark:block"
+                            />
+                            <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
+                              {blog.readTime || "20 min"}
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </Link>
+                );
+              }
+
+              // Card 3: Vertical (Image Top + Text Below)
+              if (idx === 3) {
+                return (
+                  <Link
+                    key={blog.id}
+                    href={`/blog/${blog.slug}`}
+                    className="block flex-1"
+                    onMouseEnter={() => setHoveredArticle(`side-${blog.id}`)}
+                    onMouseLeave={() => setHoveredArticle(null)}
+                  >
+                    <div
+                      className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] px-[8px] md:px-0 ${
+                        hoveredArticle === `side-${blog.id}`
+                          ? " scale-[1.01] "
+                          : ""
+                      }`}
+                    >
+                      {/* IMAGE - TOP */}
+                      <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-1 flex flex-col">
+                        <div className="relative w-full aspect-video bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-lg flex-1">
+                          {blog.image ? (
+                            <Image
+                              src={blog.image}
+                              alt={blog.title}
+                              fill
+                              className={`object-cover transition-transform duration-500 rounded-lg ${
+                                hoveredArticle === `side-${blog.id}`
+                                  ? "scale-[1.01]"
+                                  : "scale-100"
+                              }`}
+                              quality={75}
+                            />
+                          ) : (
+                            <div className="w-full h-full flex items-center justify-center text-xl opacity-50">
+                              📝
+                            </div>
+                          )}
+                        </div>
+                      </div>
+
+                      <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex flex-col">
+                        <h4 className="font-poppins-bold text-[var(--foreground)] text-[12px] sm:text-[14px] mb-[8px] line-clamp-2  ">
+                          {blog.title}
+                        </h4>
+
+                        <p className="desc text-[var(--muted)] line-clamp-2 mb-[8px] flex-1 text-[12px] sm:text-[14px]  ">
+                          {blog.description}
+                        </p>
+
+                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]  ">
+                          <span className="truncate flex-1">
+                            {blog.author?.name || "Dr. Bhakti Reddy"}
+                          </span>
+                          <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
+                            <Image
+                              loading="lazy"
+                              src="/blogOPT/time.svg"
+                              alt="time icon"
+                              width={16}
+                              height={16}
+                              className="w-[16px] h-[16px] dark:hidden"
+                            />
+                            <Image
+                              loading="lazy"
+                              src="/blogOPT/timedark.svg"
+                              alt="time icon"
+                              width={16}
+                              height={16}
+                              className="w-[16px] h-[16px] hidden dark:block"
+                            />
+                            <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
+                              {blog.readTime || "20 min"}
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </Link>
+                );
+              }
+            })}
+          </div>
+        </div>
+      </section>
 
       {/* ===== ARTICLES SECTION ===== */}
       <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[var(--background)]">
@@ -102,8 +401,9 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-[420px] sm:h-[440px] md:h-[500px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] px-[8px] md:px-0 ${hoveredArticle === article.id ? 'scale-[1.01]' : ''
-                      }`}
+                    className={`rounded-lg overflow-hidden h-[420px] sm:h-[440px] md:h-[500px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] px-[8px] md:px-0 ${
+                      hoveredArticle === article.id ? "scale-[1.01]" : ""
+                    }`}
                   >
                     {/* Image Section - Fixed Height */}
                     <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-shrink-0">
@@ -113,23 +413,25 @@ export default function BlogContent({ data }) {
                             src={article.image}
                             alt={article.title}
                             fill
-                            className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === article.id ? 'scale-[1.01]' : 'scale-100'
-                              }`}
+                            className={`object-cover transition-transform duration-500 rounded-lg ${
+                              hoveredArticle === article.id
+                                ? "scale-[1.01]"
+                                : "scale-100"
+                            }`}
                             quality={75}
                           />
                         ) : (
                           <div className="w-full h-full flex items-center justify-center">
-                            <div className="text-[40px] md:text-[50px] opacity-50">📄</div>
+                            <div className="text-[40px] md:text-[50px] opacity-50">
+                              📄
+                            </div>
                           </div>
                         )}
                       </div>
                     </div>
 
-
                     <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex-1 flex flex-col justify-between">
-
                       <div>
-
                         <div className="flex items-center gap-[6px] backdrop-blur-md py-[4px] rounded-md w-fit mb-[8px] flex-shrink-0  ">
                           <Image
                             loading="lazy"
@@ -148,21 +450,18 @@ export default function BlogContent({ data }) {
                             className="w-[16px] h-[16px] hidden dark:block"
                           />
                           <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
-                            {article.readTime || '5 min'}
+                            {article.readTime || "5 min"}
                           </span>
                         </div>
-
 
                         <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2  ">
                           {article.title}
                         </h3>
 
-
                         <p className="desc text-[var(--foreground)] line-clamp-3 mb-[16px] text-[14px]  ">
                           {article.description}
                         </p>
                       </div>
-
 
                       <div className="flex items-center gap-[8px] md:gap-[12px]  ">
                         <div className="relative size-7 md:size-9 rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
@@ -175,16 +474,16 @@ export default function BlogContent({ data }) {
                             />
                           ) : (
                             <div className="w-full h-full flex items-center justify-center text-white text-[14px] font-bold">
-                              {article.author?.name?.charAt(0) || 'T'}
+                              {article.author?.name?.charAt(0) || "T"}
                             </div>
                           )}
                         </div>
                         <div className="flex-1 min-w-0">
                           <p className="text-[var(--foreground)] font-medium text-[12px] md:text-[14px]">
-                            {article.author?.name || 'Dr. Bhakti Reddy'}
+                            {article.author?.name || "Dr. Bhakti Reddy"}
                           </p>
                           <p className="text-[var(--muted)] text-[12px] md:text-[14px]">
-                            {article.date || 'Jan 24, 2025'}
+                            {article.date || "Jan 24, 2025"}
                           </p>
                         </div>
                       </div>
@@ -192,283 +491,17 @@ export default function BlogContent({ data }) {
                   </div>
                 </Link>
               </SwiperSlide>
-
-
             ))}
           </Swiper>
         </div>
       </section>
 
-      {/* ===== DIVE INTO TOP BLOGS SECTION ===== */}
-      <section className="container-padding section-block-padding bg-[var(--background)]">
-        {/* Header */}
-        <div className="mb-[32px] text-center">
-          <h2 className="title title-content-gap ">Dive into Our Top Blogs</h2>
-          <p className="md:w-[70%] mx-auto text-[var(--forground)] text-[14px] md:text-[20px] font-mont-bold md:pb-[25px] px-[8px] md:px-0">
-            Your go-to resource for architecture, implementation and strategy in cloud-native
-            network functions and mission-critical systems.
-          </p>
-        </div>
-
-        {/* Main Grid - X-Axis Aligned */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-[16px] md:gap-[24px]">
-
-          <div className="lg:col-span-2 flex flex-col h-full">
-            {
-              data.topBlogs.map((blog, idx) =>
-                idx === 0 && (
-                  <Link
-                    key={blog.id}
-                    href={`/blog/${blog.slug}`}
-                    className="block h-full"
-                    onMouseEnter={() => setHoveredArticle(blog.id)}
-                    onMouseLeave={() => setHoveredArticle(null)}
-                  >
-                    <div
-                      className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#252525] transition-all duration-300 h-full px-[8px] md:px-0 ${hoveredArticle === blog.id
-                        ? 'scale-[1.01]  '
-                        : ''
-                        }`}
-                    >
-                      <div className="px-[16px] pt-[24px] pb-[8px] sm:px-[24px] sm:pt-[32px] sm:pb-[12px] flex flex-col">
-                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2  ">
-                          {blog.title}
-                        </h3>
-                        <p className="desc text-black dark:text-white line-clamp-3 mb-[16px] flex-1  ">
-                          {blog.description}
-                        </p>
-                      </div>
-
-                      {/* IMAGE */}
-                      <div className="px-[16px] sm:px-[24px] pb-[16px] flex-grow flex flex-col">
-                        <div className="relative h-full aspect-video overflow-hidden rounded-xl bg-gradient-to-br from-purple-900/20 to-blue-900/20">
-                          <Image
-                            src={blog.image}
-                            alt={blog.title}
-                            fill
-                            className={`object-cover transition-transform duration-500 rounded-xl ${hoveredArticle === blog.id ? 'scale-[1.01]' : 'scale-100'
-                              }`}
-                            quality={75}
-                          />
-                        </div>
-                      </div>
-
-                      {/* Author */}
-                      <div className="flex justify-between px-[16px] sm:px-[24px] pb-[16px] pt-[12px] md:pt-[16px] mt-auto">
-                        <div className="flex items-center gap-[12px]">
-                          <div className="relative size-7 md:size-9 rounded-full bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0 overflow-hidden">
-                            {blog.author?.avatar ? (
-                              <Image
-                                src={blog.author.avatar}
-                                alt={blog.author.name}
-                                fill
-                                className="object-cover"
-                              />
-                            ) : (
-                              <div className="w-full h-full flex items-center justify-center text-white text-[14px] font-bold">
-                                {blog.author?.name?.charAt(0) || 'T'}
-                              </div>
-                            )}
-                          </div>
-                          <div className="flex-1 min-w-0">
-                            <p className="text-[var(--foreground)] font-medium text-[12px] sm:text-[14px] truncate">
-                              {blog.author?.name || 'Dr. Bhakti Reddy'}
-                            </p>
-                            <p className="text-[var(--muted)] text-[12px] sm:text-[14px]">
-                              {blog.date || 'Jan 24, 2025'}
-                            </p>
-                          </div>
-                        </div>
-                        {/* Time Badge - Bottom Right */}
-                        <div className="relative bottom-[12px] md:top-0 sm:bottom-[16px] sm:right-[16px] flex items-center gap-[6px] px-[10px] sm:px-[12px] py-[4px] rounded-md">
-                          <Image
-                            loading='lazy'
-                            src="/blogOPT/time.svg"
-                            alt="time icon"
-                            width={16}
-                            height={16}
-                            className="w-[16px] h-[16px] dark:hidden"
-                          />
-                          <Image
-                            loading='lazy'
-                            src="/blogOPT/timedark.svg"
-                            alt="time icon"
-                            width={16}
-                            height={16}
-                            className="w-[16px] h-[16px] hidden dark:block"
-                          />
-                          <span className="text-[#909090] text-[14px] sm:text-[12px] font-medium">
-                            {blog.readTime || '20 min'}
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                  </Link>
-                )
-              )}
-          </div>
-
-          <div className="flex flex-col gap-[16px] md:gap-[24px]">
-            {data.topBlogs.map((blog, idx) => {
-              if (idx === 1 || idx === 2) {
-                return (
-                  <Link
-                    key={blog.id}
-                    href={`/blog/${blog.slug}`}
-                    className="block flex-1"
-                    onMouseEnter={() => setHoveredArticle(`side-${blog.id}`)}
-                    onMouseLeave={() => setHoveredArticle(null)}
-                  >
-                    <div
-                      className={`rounded-lg overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
-                        ? 'scale-[1.01] '
-                        : ''
-                        }`}
-                    >
-                      {/* IMAGE - LEFT Side */}
-                      <div className="p-[12px] sm:p-[14px] md:p-[16px] w-[128px] sm:w-[144px] md:w-[160px] flex-shrink-0">
-                        <div className="relative w-full h-full bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-lg">
-                          {blog.image ? (
-                            <Image
-                              src={blog.image}
-                              alt={blog.title}
-                              fill
-                              className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === `side-${blog.id}` ? 'scale-[1.01]' : 'scale-100'
-                                }`}
-                              quality={75}
-                            />
-                          ) : (
-                            <div className="w-full h-full flex items-center justify-center text-xl opacity-50">
-                              📝
-                            </div>
-                          )}
-                        </div>
-                      </div>
-
-
-                      <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-1 flex flex-col">
-                        {/* Title */}
-                        <h4 className="font-poppins-bold text-[var(--foreground)] text-[12px] sm:text-[14px] mb-[8px] line-clamp-2">
-                          {blog.title}
-                        </h4>
-                        <p className="desc text-[var(--muted)] line-clamp-2 mb-[8px] flex-1 text-[12px] sm:text-[14px]">
-                          {blog.description}
-                        </p>
-
-
-                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]">
-                          <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
-                          <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
-                            <Image
-                              loading='lazy'
-                              src="/blogOPT/time.svg"
-                              alt="time icon"
-                              width={16}
-                              height={16}
-                              className="w-[16px] h-[16px] dark:hidden"
-                            />
-                            <Image
-                              loading='lazy'
-                              src="/blogOPT/timedark.svg"
-                              alt="time icon"
-                              width={16}
-                              height={16}
-                              className="w-[16px] h-[16px] hidden dark:block"
-                            />
-                            <span className="text-[#909090] text-[10px] md:text-[12px] font-medium"
-                            >{blog.readTime || '20 min'}</span>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </Link>
-                );
-              }
-
-              // Card 3: Vertical (Image Top + Text Below)
-              if (idx === 3) {
-                return (
-                  <Link
-                    key={blog.id}
-                    href={`/blog/${blog.slug}`}
-                    className="block flex-1"
-                    onMouseEnter={() => setHoveredArticle(`side-${blog.id}`)}
-                    onMouseLeave={() => setHoveredArticle(null)}
-                  >
-                    <div
-                      className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
-                        ? ' scale-[1.01] '
-                        : ''
-                        }`}
-                    >
-                      {/* IMAGE - TOP */}
-                      <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-1 flex flex-col">
-                        <div className="relative w-full aspect-video bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-lg flex-1">
-                          {blog.image ? (
-                            <Image
-                              src={blog.image}
-                              alt={blog.title}
-                              fill
-                              className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === `side-${blog.id}` ? 'scale-[1.01]' : 'scale-100'
-                                }`}
-                              quality={75}
-                            />
-                          ) : (
-                            <div className="w-full h-full flex items-center justify-center text-xl opacity-50">
-                              📝
-                            </div>
-                          )}
-                        </div>
-                      </div>
-
-
-                      <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex flex-col">
-
-                        <h4 className="font-poppins-bold text-[var(--foreground)] text-[12px] sm:text-[14px] mb-[8px] line-clamp-2  ">
-                          {blog.title}
-                        </h4>
-
-                        <p className="desc text-[var(--muted)] line-clamp-2 mb-[8px] flex-1 text-[12px] sm:text-[14px]  ">
-                          {blog.description}
-                        </p>
-
-
-                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]  ">
-                          <span className="truncate flex-1">{blog.author?.name || 'Dr. Bhakti Reddy'}</span>
-                          <div className="flex items-center gap-[4px] ml-[4px] flex-shrink-0">
-                            <Image
-                              loading='lazy'
-                              src="/blogOPT/time.svg"
-                              alt="time icon"
-                              width={16}
-                              height={16}
-                              className="w-[16px] h-[16px] dark:hidden"
-                            />
-                            <Image
-                              loading='lazy'
-                              src="/blogOPT/timedark.svg"
-                              alt="time icon"
-                              width={16}
-                              height={16}
-                              className="w-[16px] h-[16px] hidden dark:block"
-                            />
-                            <span className="text-[#909090] text-[10px] md:text-[12px] font-medium"
-                            >{blog.readTime || '20 min'}</span>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </Link>
-                );
-              }
-            })}
-          </div>
-        </div>
-      </section>
+      {/* ===== RECOMMENDED SECTION ===== */}
       <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[var(--background)]">
         <div className="flex items-center justify-between mb-[24px] md:mb-[32px]">
-          <h2 className="!text-[23px] md:!text-[32px] title  px-[8px] md:px-0">Recommended for you</h2>
-
+          <h2 className="!text-[23px] md:!text-[32px] title  px-[8px] md:px-0">
+            Recommended for you
+          </h2>
 
           <div className="flex items-center gap-[16px]">
             <button
@@ -487,8 +520,6 @@ export default function BlogContent({ data }) {
             </button>
           </div>
         </div>
-
-
 
         <div className="w-full overflow-x-auto scrollbar-hide md:py-[16px] md:px-[8px]">
           <Swiper
@@ -525,10 +556,12 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-[440px] sm:h-[460px] md:h-[520px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] px-[8px] md:px-0 ${hoveredArticle === `rec-${article.id}` ? 'scale-[1.01]' : ''
-                      }`}
+                    className={`rounded-lg overflow-hidden h-[440px] sm:h-[460px] md:h-[520px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] px-[8px] md:px-0 ${
+                      hoveredArticle === `rec-${article.id}`
+                        ? "scale-[1.01]"
+                        : ""
+                    }`}
                   >
-
                     <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-shrink-0">
                       <div className="relative w-full h-[180px] sm:h-[200px] md:h-[220px] overflow-hidden rounded-lg">
                         {article.image ? (
@@ -536,21 +569,25 @@ export default function BlogContent({ data }) {
                             src={article.image}
                             alt={article.title}
                             fill
-                            className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === `rec-${article.id}` ? 'scale-[1.01]' : 'scale-100'
-                              }`}
+                            className={`object-cover transition-transform duration-500 rounded-lg ${
+                              hoveredArticle === `rec-${article.id}`
+                                ? "scale-[1.01]"
+                                : "scale-100"
+                            }`}
                             quality={75}
                           />
                         ) : (
                           <div className="w-full h-full flex items-center justify-center">
-                            <div className="text-[40px] md:text-[50px] opacity-50">📄</div>
+                            <div className="text-[40px] md:text-[50px] opacity-50">
+                              📄
+                            </div>
                           </div>
                         )}
                       </div>
                     </div>
 
-
                     <div className="p-[16px] md:p-[20px] md:pt-[16px] flex-1 flex flex-col justify-between">
-                      <div className=''>
+                      <div className="">
                         <div className="w-[64px] flex items-center gap-[4px] backdrop-blur-md py-[4px] rounded-full flex-shrink-0 mb-[8px]">
                           <Image
                             loading="lazy"
@@ -569,21 +606,18 @@ export default function BlogContent({ data }) {
                             className="w-[16px] h-[16px] hidden dark:block"
                           />
                           <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
-                            {article.readTime || '5 min'}
+                            {article.readTime || "5 min"}
                           </span>
                         </div>
-
 
                         <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
                           {article.title}
                         </h3>
 
-
                         <p className="desc text-[var(--foreground)] line-clamp-3 mb-[16px]">
                           {article.description}
                         </p>
                       </div>
-
 
                       <div className="flex items-center gap-[8px] md:gap-[12px]  ">
                         <div className="relative size-7 md:size-9 rounded-full overflow-hidden bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0">
@@ -596,16 +630,16 @@ export default function BlogContent({ data }) {
                             />
                           ) : (
                             <div className="w-full h-full flex items-center justify-center text-white text-[14px] font-bold">
-                              {article.author?.name?.charAt(0) || 'T'}
+                              {article.author?.name?.charAt(0) || "T"}
                             </div>
                           )}
                         </div>
                         <div className="flex-1 min-w-0">
                           <p className="text-[var(--foreground)] font-medium text-[12px] md:text-[14px] truncate">
-                            {article?.author?.name || 'Dr. Bhakti Reddy'}
+                            {article?.author?.name || "Dr. Bhakti Reddy"}
                           </p>
                           <p className="text-[var(--muted)] text-[12px] md:text-[14px]">
-                            {article.date || 'Jan 24, 2025'}
+                            {article.date || "Jan 24, 2025"}
                           </p>
                         </div>
                       </div>
@@ -613,8 +647,6 @@ export default function BlogContent({ data }) {
                   </div>
                 </Link>
               </SwiperSlide>
-
-
             ))}
           </Swiper>
         </div>
