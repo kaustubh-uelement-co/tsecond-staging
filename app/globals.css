@@ -987,3 +987,45 @@ body {
   background: #000000 !important;
   border: 2px solid #000000;
 }
+
+/* Hero Swiper */
+.hero-swiper {
+  padding-bottom: 50px !important;
+}
+
+.hero-swiper .swiper-pagination {
+  bottom: 10px !important;
+}
+
+.hero-bullet {
+  width: 10px;
+  height: 10px;
+  background: #d1d5db !important;
+  opacity: 1 !important;
+  margin: 0 5px !important;
+}
+
+.hero-bullet-active {
+  background: #000000 !important;
+}
+
+/* Category Swiper */
+.category-swiper {
+  padding-bottom: 50px !important;
+}
+
+.category-swiper .swiper-pagination {
+  bottom: 10px !important;
+}
+
+.category-bullet {
+  width: 10px;
+  height: 10px;
+  background: #d1d5db !important;
+  opacity: 1 !important;
+  margin: 0 5px !important;
+}
+
+.category-bullet-active {
+  background: #000000 !important;
+}
