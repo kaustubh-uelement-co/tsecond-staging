@@ -27,6 +27,7 @@ const ProductsDataCenter = () => {
 
   const tabContent = {
     "AI Rack": {
+      category: "Data Center",
       to: "/products/data-center?tab=ai-rack",
       image: "/landingOPT/ai-rack.webp",
       logoimage: "/productsOPT/Ai-racklogo.webp",
@@ -144,6 +145,7 @@ const ProductsDataCenter = () => {
     },
 
     "BRONTO STOR": {
+      category: "Data Center",
       to: "/products/data-center?tab=bronto-stor",
       image: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
       logoimage: "/productsOPT/BRONTO_STORlogo.webp",
@@ -307,6 +309,7 @@ const ProductsDataCenter = () => {
     },
 
     "T2-FX": {
+      category: "Data Center",
       id: "t2fx",
       to: "/products/data-center?tab=t2-fx",
       image: "/landingOPT/bronto-stor11.webp",
@@ -453,6 +456,7 @@ const ProductsDataCenter = () => {
     },
 
     "T2-HX": {
+      category: "Data Center",
       id: "t2fx",
       to: "/products/data-center?tab=t2-hx",
       image: "/productsOPT/t2hx.webp",

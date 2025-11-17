@@ -24,6 +24,7 @@ const ProductsDrive = () => {
 
   const tabContent = {
     "BRYCK Block (U.2)": {
+       category: "Drive",
       to: "/products/drive?tab=drive-bryck-block",
       image: "/publicOPT/block-image.webp",
       logoimage: "/productsOPT/BRYCKBlock_Logo.webp",
@@ -173,6 +174,7 @@ const ProductsDrive = () => {
     },
 
     "AI Drive (U.2)": {
+       category: "Drive",
       to: "/products/drive?tab=drive-bryck-ai-block",
       image: "/publicOPT/ai-drive-front.webp",
       logoimage: "/productsOPT/ai-drive-logo.webp",

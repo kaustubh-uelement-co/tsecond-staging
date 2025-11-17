@@ -15,6 +15,26 @@ const ProductsCategoryPageLayoutV4 = ({
   setActiveTab,
 }) => {
   const [openIndex, setOpenIndex] = useState(null);
+  const [openSectionTwo, setOpenSectionTwo] = useState(0);
+  const [openDropdown, setOpenDropdown] = useState(false);
+  console.log("activeTab", activeTab);
+  console.log("tabContent", tabContent);
+
+  const customDropdownOptions = tabs.map((t) => ({
+    ...t,
+    label: (
+      <div className="flex items-center gap-3">
+        <span
+          className={`text-base font-semibold ${
+            t.label === activeTab.label ? "text-black" : "text-gray-700"
+          }`}
+        >
+          {t.label}
+        </span>
+      </div>
+    ),
+  }));
+
   const router = useRouter();
 
   const toggleAccordion = (index) => {
@@ -120,31 +140,78 @@ const ProductsCategoryPageLayoutV4 = ({
             <div className="flex flex-col bg-[#EEE] container-padding section-block-padding">
               <section className="w-full text-center flex md:flex-row flex-col ">
                 {/* Image & Description */}
-                <div className="text-left md:w-1/2 w-full">
-                  <img
-                    loading="lazy"
-                    src={tabContent[activeTab?.label]?.logoimage}
-                    alt={`${activeTab?.label} logo`}
-                    className={`
-                 md:my-8 my-6 
-                    ${
-                      tabContent[activeTab?.label]?.isCube
-                        ? "md:h-24 h-14 md:w-auto w-auto"
-                        : "md:h-16 h-8 md:w-auto w-auto"
-                    }
-                `}
-                  />
+                <div className="text-left md:w-[60%] w-full">
+                  <div className="hidden lg:flex w-fit items-center justify-between border border-[#00000080] title-content-gap rounded-[4px] p-1 px-3">
+                    <h1 className="text-xl font-bold text-black font-poppins-bold">
+                      {tabContent[activeTab?.label]?.category}
+                    </h1>
+
+                    <div className="w-[2px] mx-4 h-12 bg-black opacity-40"></div>
+
+                    <div className="relative">
+                      <div
+                        onClick={() => setOpenDropdown(!openDropdown)}
+                        className="cursor-pointer p-2 rounded-[4px] text-xl font-semibold
+      border-2 border-transparent
+      bg-clip-padding
+      hover:opacity-90
+      flex items-center gap-3
+      relative
+      "
+                      >
+                        <img
+                          src={tabContent[activeTab?.label]?.logoimage}
+                          alt=""
+                          className="w-auto max-w-[200px] h-[50px]"
+                        />
+
+                        {/* Arrow Icon */}
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="black"
+                          strokeWidth="3"
+                          className={`transition-transform ${
+                            openDropdown ? "rotate-180" : "rotate-0"
+                          }`}
+                        >
+                          <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                      </div>
+
+                      {/* DROPDOWN MENU */}
+                      {openDropdown && (
+                        <div className="absolute right-0 mt-3 w-56 bg-white shadow-xl rounded-xl border border-gray-200 z-50">
+                          {tabs.map((tab) => (
+                            <div
+                              key={tab.value}
+                              onClick={() => {
+                                setOpenDropdown(false);
+                                tabActiveHandler(tab); // ← works with your existing logic
+                              }}
+                              className="px-4 py-3 text-lg hover:bg-gray-100 cursor-pointer"
+                            >
+                              {tab.label}
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  </div>
+
                   <h1 className="text-xl md:text-3xl font-mont-bold text-[var(--black-white)]">
                     {tabContent[activeTab?.label]?.hero?.title}
                   </h1>
-                  <p className="mt-3 text-[var(--black-white)] md:w-[85%] text-xl md:text-2xl w-full font-poppins font-bold">
+                  <p className="mt-5 title-content-gap text-[var(--black-white)] md:w-[85%] text-xl md:text-2xl w-full font-poppins font-bold">
                     {tabContent[activeTab?.label]?.hero?.desc}
                   </p>
-                  <p className="mt-5 font-poppins-bold text-[var(--black-white)] md:text-[18px] text-[15px] md:w-[85%] w-full font-bold">
+                  <p className="font-poppins-bold text-[var(--black-white)] md:text-[18px] text-[15px] md:w-[85%] w-full font-bold">
                     {tabContent[activeTab?.label]?.hero?.desc2}
                   </p>
                 </div>
-                <div className="flex items-end justify-end py-3 relative md:w-1/2 w-full">
+                <div className="flex items-center justify-end py-3 relative md:w-[40%] w-full">
                   <img
                     loading="lazy"
                     src={tabContent[activeTab.label]?.image}
@@ -153,10 +220,10 @@ const ProductsCategoryPageLayoutV4 = ({
                   drop-shadow-md h-auto
                   ${
                     tabContent[activeTab.label]?.isCube
-                      ? "mx-auto md:h-16 h-8 md:my-8 my-6"
+                      ? "md:h-16 h-8 w-auto"
                       : tabContent[activeTab.label]?.id === "t2fx"
-                      ? "md:h-[200px] h-[100px] md:w-[500px] w-[300px]"
-                      : "md:h-[250px] h-[170px]"
+                      ? "md:h-[200px] h-[100px] md:w-[600px] w-[300px]"
+                      : "md:h-[250px] 3xl:h-[300px] h-[170px]"
                   }
                 `}
                   />
@@ -181,20 +248,40 @@ const ProductsCategoryPageLayoutV4 = ({
             </div>
 
             <div className="container-padding section-block-padding">
-              <section className="w-full flex flex-col gap-6">
-                {tabContent[activeTab.label]?.sectionTwo?.map((data) => (
-                  <div key={data.title}>
-                    <h1 className="text-lg sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)]">
-                      {data.title}
-                    </h1>
-                    <p className="mt-1 text-[var(--black-white)]">
-                      {data.desc}
-                    </p>
+              <section className="w-full flex flex-col gap-4 md:gap-6">
+                {tabContent[activeTab.label]?.sectionTwo?.map((item, index) => (
+                  <div key={index} className="border-[#23222350] border-b">
+                    <button
+                      onClick={() =>
+                        setOpenSectionTwo(
+                          openSectionTwo === index ? null : index
+                        )
+                      }
+                      className="text-[16px] sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)] flex justify-between items-center w-full bg-white dark:bg-[#323232] py-3 rounded-[10px]"
+                    >
+                      {item.title}
+
+                      {openSectionTwo === index ? (
+                        <Minus className="w-5 h-5 text-gray-500 dark:text-white" />
+                      ) : (
+                        <Plus className="w-5 h-5 text-gray-500 dark:text-white" />
+                      )}
+                    </button>
+
+                    <div
+                      className={`overflow-hidden rounded-[10px] transition-all duration-500 ease-in-out bg-white dark:bg-[#323232] ${
+                        openSectionTwo === index ? "max-h-40" : "max-h-0"
+                      }`}
+                    >
+                      <div className="mt-1 text-[var(--black-white)] mb-3 md:mb-6">
+                        {item.desc}
+                      </div>
+                    </div>
                   </div>
                 ))}
               </section>
 
-              <section className="w-full section-block-pading flex flex-col gap-6 mt-6 md:mt-10">
+              <section className="w-full section-block-pading flex flex-col gap-6 pt-10 md:pt-16 3xl:pt-20">
                 <h6
                   className="text-lg sm:text-3xl font-bold font-poppins-bold text-[var(--black-white)]"
                   style={{
@@ -233,58 +320,54 @@ const ProductsCategoryPageLayoutV4 = ({
                 >
                   Deployment-Ready Platforms
                 </h6>
-                <div className="grid grid-cols-4 gap-4">
-                {tabContent[activeTab.label]?.deploymentReadyPlatforms.map(
-                  (data) => (
-                    <div key={data.title} className="bg-white p-4 rounded-[12px] flex flex-col justify-between items-center">
-                      <h1 className="text-lg sm:text-2xl mb-2 font-poppins-bold font-bold text-[var(--black-white)]">
-                        {data.title}
-                      </h1>
-                      <p className="mt-1 font-poppins text-center">{data.desc}</p>
-                    </div>
-                  )
-                )}
+                <div className="grid md:grid-cols-4 grid-cols-1 gap-4">
+                  {tabContent[activeTab.label]?.deploymentReadyPlatforms.map(
+                    (data) => (
+                      <div
+                        key={data.title}
+                        className="bg-white p-4 rounded-[12px] flex flex-col justify-between items-center"
+                      >
+                        <h1 className="text-lg sm:text-2xl mb-2 font-poppins-bold text-center font-bold text-[var(--black-white)]">
+                          {data.title}
+                        </h1>
+                        <p className="mt-1 font-poppins text-center">
+                          {data.desc}
+                        </p>
+                      </div>
+                    )
+                  )}
                 </div>
               </section>
             )}
 
             {tabContent[activeTab.label]?.accordionData && (
-              <section className="w-full p-6 md:px-20 min-h-[450px] section-block-padding">
-                <h4 className="text-lg sm:text-3xl font-semibold text-[var(--black-white)] text-center">
+              <section className="w-full container-padding min-h-[450px] section-block-padding">
+                <h4
+                  className="text-lg sm:text-3xl font-bold font-poppins-bold"
+                  style={{
+                    background: "linear-gradient(90deg, #7214FF, #14B7FF)",
+                    WebkitBackgroundClip: "text",
+                    WebkitTextFillColor: "transparent",
+                    backgroundClip: "text",
+                  }}
+                >
                   Technical Specification
                 </h4>
-                <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-3 items-start ">
+                <div className="mt-8 grid grid-cols-1">
                   {tabContent[activeTab.label]?.accordionData?.map(
                     (item, index) => (
                       <div
                         key={index}
-                        style={{
-                          boxShadow: "var(--shadow-neomorphism--white-bg)",
-                        }}
-                        className=" rounded-[10px] shadow-sm  "
+                        className={`flex w-full items-center p-3 md:p-5 ${
+                          index === 0 ? "border-t md:py-5 py-3" : ""
+                        } border-b border-[#00000050]`}
                       >
-                        {/* Accordion Header */}
-                        <button
-                          onClick={() => toggleAccordion(index)}
-                          className="flex rounded-[10px] justify-between items-center bg-white dark:bg-[#323232] w-full px-4 py-3 text-left text-gray-800 dark:text-white font-bold font-poppins"
-                        >
+                        <span className="md:w-2/5 w-full font-bold font-poppins-bold md:text-[22px] text-[16px]">
                           {item.title}
-                          {openIndex === index ? (
-                            <Minus className="w-5 h-5 text-gray-500 dark:text-white" />
-                          ) : (
-                            <Plus className="w-5 h-5 text-gray-500 dark:text-white" />
-                          )}
-                        </button>
+                        </span>
 
-                        {/* Accordion Content with Smooth Animation */}
-                        <div
-                          className={`overflow-hidden rounded-[10px] transition-all duration-500 ease-in-out bg-white dark:bg-[#323232] ${
-                            openIndex === index ? "max-h-40" : "max-h-0"
-                          }`}
-                        >
-                          <div className="px-4 pb-4 text-gray-600 dark:text-gray-300 text-sm text-left">
-                            {item.content}
-                          </div>
+                        <div className="text-gray-600 dark:text-gray-300 text-[15px] md:text-[17px] text-left w-full md:w-3/5">
+                          {item.content}
                         </div>
                       </div>
                     )
