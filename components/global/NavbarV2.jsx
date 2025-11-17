@@ -4,7 +4,14 @@ import { useState, useEffect, useRef } from "react";
 import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import Image from "next/image";
 
-import { FiArrowRight, FiChevronDown, FiMenu, FiMinus, FiPlus, FiX } from "react-icons/fi";
+import {
+  FiArrowRight,
+  FiChevronDown,
+  FiMenu,
+  FiMinus,
+  FiPlus,
+  FiX,
+} from "react-icons/fi";
 import DarkModeToggle from "./DarkModeToggle"; // assuming this is your own component
 import DarkModeToggleV2 from "./DarkModeToggleV2"; // assuming this is your own component
 import NavbarImageDropdown from "./NavbarImageDropdown";
@@ -676,7 +683,7 @@ const NavbarV2 = () => {
                                         subItem.id
                                           ? `/${item.name
                                               .replace(/\s+/g, "-")
-                                              .toLowerCase()}`
+                                              .toLowerCase()}/${subItem.id}`
                                           : `/${item.name
                                               .replace(/\s+/g, "-")
                                               .toLowerCase()}`
@@ -809,67 +816,67 @@ const NavbarV2 = () => {
                 </Link>
                 {item.name === "Products" ? (
                   <>
-                  <div
-                        className="pt-4 text-[16px] hover:underline cursor-pointer flex items-center gap-2"
-                        onClick={() => router.push("/products")}
-                      >
-                        View All Products <FiArrowRight />
-                      </div>
-                  <div>
-                    {dropdownData[item.name]?.categories?.map((category) => (
-                      <div className="mt-3" key={category.category}>
-                        {category.category === "Data Movement" ? (
-                          <a
-                            href="https://datadart.services"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="py-2 text-sm border-b border-white/20 block"
-                          >
-                            {category.category}
-                          </a>
-                        ) : (
-                          <Link
-                            href={`/products/${category.id}`}
-                            onClick={() => setMobileMenu(false)}
-                            className="py-2 text-sm border-b border-white/20 block"
-                          >
-                            {category.category}
-                          </Link>
-                        )}
+                    <div
+                      className="pt-4 text-[16px] hover:underline cursor-pointer flex items-center gap-2"
+                      onClick={() => router.push("/products")}
+                    >
+                      View All Products <FiArrowRight />
+                    </div>
+                    <div>
+                      {dropdownData[item.name]?.categories?.map((category) => (
+                        <div className="mt-3" key={category.category}>
+                          {category.category === "Data Movement" ? (
+                            <a
+                              href="https://datadart.services"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="py-2 text-sm border-b border-white/20 block"
+                            >
+                              {category.category}
+                            </a>
+                          ) : (
+                            <Link
+                              href={`/products/${category.id}`}
+                              onClick={() => setMobileMenu(false)}
+                              className="py-2 text-sm border-b border-white/20 block"
+                            >
+                              {category.category}
+                            </Link>
+                          )}
 
-                        <div className="pl-4 py-2 flex flex-col gap-2 mt-2">
-                          {category.items.map((subItem) => (
-                            <div key={subItem.id}>
-                              {category.category === "Data Movement" ? (
-                                <a
-                                  href="https://datadart.services"
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                  className="py-2 text-sm"
-                                >
-                                  {subItem.name}
-                                </a>
-                              ) : (
-                                <Link
-                                  href={`/products/${category.id}?tab=${subItem.id}`}
-                                  onClick={() => setMobileMenu(false)}
-                                  className="py-2 text-sm"
-                                >
-                                  {subItem.name}
-                                </Link>
-                              )}
+                          <div className="pl-4 py-2 flex flex-col gap-2 mt-2">
+                            {category.items.map((subItem) => (
+                              <div key={subItem.id}>
+                                {category.category === "Data Movement" ? (
+                                  <a
+                                    href="https://datadart.services"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="py-2 text-sm"
+                                  >
+                                    {subItem.name}
+                                  </a>
+                                ) : (
+                                  <Link
+                                    href={`/products/${category.id}?tab=${subItem.id}`}
+                                    onClick={() => setMobileMenu(false)}
+                                    className="py-2 text-sm"
+                                  >
+                                    {subItem.name}
+                                  </Link>
+                                )}
 
-                              {subItem.desc && (
-                                <div className="text-sm text-gray-300">
-                                  {subItem.desc}
-                                </div>
-                              )}
-                            </div>
-                          ))}
+                                {subItem.desc && (
+                                  <div className="text-sm text-gray-300">
+                                    {subItem.desc}
+                                  </div>
+                                )}
+                              </div>
+                            ))}
+                          </div>
                         </div>
-                      </div>
-                    ))}
-                  </div>
+                      ))}
+                    </div>
                   </>
                 ) : (
                   dropdownData[item.name]?.items && (
