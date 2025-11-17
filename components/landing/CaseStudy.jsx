@@ -147,9 +147,11 @@ const CaseStudy = () => {
     const currentIndex = swiper.activeIndex;
     const maxIndex = totalSlides - slidesPerView;
 
-    // Calculate percentage (0-100)
+    // Calculate percentage (starts at initial value, not 0)
     const progressPercentage =
-      maxIndex > 0 ? Math.min((currentIndex / maxIndex) * 100, 100) : 100;
+      maxIndex > 0
+        ? Math.min(((currentIndex + 1) / (maxIndex + 1)) * 100, 100)
+        : 100;
 
     setProgress(progressPercentage);
 
@@ -169,7 +171,8 @@ const CaseStudy = () => {
           : swiper.params.slidesPerView;
 
       const maxIndex = totalSlides - slidesPerView;
-      const initialProgress = maxIndex > 0 ? 0 : 100;
+      // Initial progress shows first segment (e.g., 1/7 = ~14%)
+      const initialProgress = maxIndex > 0 ? (1 / (maxIndex + 1)) * 100 : 100;
       setProgress(initialProgress);
 
       // Set initial beginning/end states
@@ -293,7 +296,7 @@ const CaseStudyCard = ({ study }) => {
   return (
     <div className="bg-white rounded-[12px] overflow-hidden shadow-lg flex flex-col case-study-card">
       {/* Category Header */}
-      <div className="px-4 md:px-6 pt-4 md:pt-5 pb-2 flex-shrink-0">
+      <div className="px-4 md:px-6 pt-4 md:pt-5 pb-5 flex-shrink-0">
         <h3
           className="text-lg md:text-xl lg:text-2xl font-poppins-bold text-black"
           style={{ fontWeight: 900 }}
