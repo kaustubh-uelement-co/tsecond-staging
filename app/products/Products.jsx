@@ -244,14 +244,27 @@ const HeroSection = ({ products }) => {
               <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 py-8">
                 {/* Left - Content */}
                 <div className="flex-1 text-center md:text-left">
-                  <div className="mb-4">
-                    <span className="text-2xl md:text-3xl font-bold text-black">
+                  <div className="mb-4 flex flex-row">
+                    <span className="text-2xl md:text-3xl font-poppins-bold  text-black">
                       {product.category}
                     </span>
-                    <span className="mx-2 text-gray-400">|</span>
-                    <span className="px-3 py-1 border-2 border-blue-500 rounded text-blue-500 font-semibold">
-                      {product.displayName}
-                    </span>
+                    <div className="w-[1px] h-12 bg-gray-500 mx-4"></div>
+                    <div className="mb-4 h-10 flex items-center">
+                      {product.logoImg ? (
+                        <div className="relative h-full w-32">
+                          <Image
+                            src={product.logoImg}
+                            alt={product.displayName}
+                            fill
+                            className="object-contain object-left"
+                          />
+                        </div>
+                      ) : (
+                        <span className="px-3 py-1 bg-blue-100 text-blue-600 rounded text-sm font-semibold">
+                          {product.displayName}
+                        </span>
+                      )}
+                    </div>
                   </div>
                   <h2 className="text-2xl md:text-4xl font-bold mb-4 text-black">
                     COMPACT. INTELLIGENT. FAST.
@@ -301,7 +314,7 @@ const CategorySection = ({ category, products }) => {
   return (
     <div className="container-padding mb-16">
       <div className="flex items-center justify-between mb-6">
-        <h2 className="text-2xl md:text-3xl font-bold text-black">
+        <h2 className="sub-title !font-poppins-bold font-bold text-black">
           {category}
         </h2>
 
