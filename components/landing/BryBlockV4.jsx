@@ -241,7 +241,7 @@ const BryBlockV4 = () => {
                   <div className="flex items-center justify-center gap-0 w-full max-w-3xl mb-6 px-4">
                     {tab.highlights?.map((highlight, idx) => (
                       <React.Fragment key={idx}>
-                        <div className="bg-white rounded-lg px-4 py-3 text-center shadow-md border border-gray-200 flex-1">
+                        <div className="bg-white px-4 py-3 text-center shadow-md border border-gray-200 flex-1">
                           <span className="text-sm md:text-base font-medium text-gray-800">
                             {highlight}
                           </span>
@@ -259,7 +259,7 @@ const BryBlockV4 = () => {
                   </p>
 
                   {/* Buttons */}
-                  <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                  <div className="flex flex-row gap-4 justify-center">
                     <button
                       className="gradient-bg-btn min-w-[170px]"
                       onClick={() => router.push(tab.activelink)}
@@ -279,13 +279,13 @@ const BryBlockV4 = () => {
             ))}
           </Swiper>
 
-          {/* Navigation Arrows */}
+          {/* Navigation Arrows - Positioned at image height only */}
           <div
             ref={prevRef}
-            className="absolute top-1/2 -translate-y-1/2 left-4 md:left-8 z-20 
-              w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
-              rounded-full text-white text-xl md:text-2xl 
-              cursor-pointer hover:scale-110   transition shadow-lg "
+            className="absolute top-[35%] md:top-1/2 -translate-y-1/2 left-2 md:left-8 z-20 
+    w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
+    rounded-full text-white text-xl md:text-2xl 
+    cursor-pointer hover:scale-110 transition shadow-lg"
             style={{
               background:
                 "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -296,10 +296,10 @@ const BryBlockV4 = () => {
 
           <div
             ref={nextRef}
-            className="absolute top-1/2 -translate-y-1/2 right-4 md:right-8 z-20 
-              w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
-              rounded-full text-white text-xl md:text-2xl 
-              cursor-pointer hover:scale-110 transition shadow-lg"
+            className="absolute top-[35%] md:top-1/2 -translate-y-1/2 right-2 md:right-8 z-20 
+    w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
+    rounded-full text-white text-xl md:text-2xl 
+    cursor-pointer hover:scale-110 transition shadow-lg"
             style={{
               background:
                 "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
