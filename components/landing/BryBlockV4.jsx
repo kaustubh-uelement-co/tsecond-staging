@@ -219,7 +219,7 @@ const BryBlockV4 = () => {
                   </div>
 
                   {/* Product Image */}
-                  <div className="relative w-full max-w-md md:max-w-lg h-64 md:h-80 mb-2">
+                  <div className="relative w-full max-w-md md:max-w-lg h-64 md:h-80 mb-6">
                     {!loadedImages[index] && (
                       <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10">
                         <div className="w-10 h-10 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
@@ -236,9 +236,6 @@ const BryBlockV4 = () => {
                       priority={index === 0}
                     />
                   </div>
-
-                  {/* Pagination dots - right below image */}
-                  <div className="swiper-pagination-custom flex justify-center gap-2 mb-6"></div>
 
                   {/* Highlights - Single Row with Vertical Separators */}
                   <div className="flex items-center justify-center gap-0 w-full max-w-3xl mb-6 px-4">

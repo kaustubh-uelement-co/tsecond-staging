@@ -917,31 +917,39 @@ body {
 
 /* Product Swiper Styles */
 .product-swiper {
-  padding-bottom: 20px !important;
+  padding-bottom: 0px !important;
 }
 
 .product-swiper .swiper-pagination {
-  position: relative !important;
-  bottom: auto !important;
-  margin-top: 16px;
-  margin-bottom: 16px;
+  position: static !important;
+  margin-top: 20px;
+  margin-bottom: 24px;
 }
 
 /* Hollow dots with black border */
 .product-bullet {
   width: 12px;
   height: 12px;
-  background: transparent;
+  background: transparent !important;
   border: 2px solid #000000;
-  opacity: 1;
+  opacity: 1 !important;
   margin: 0 6px !important;
   transition: all 0.3s ease;
 }
 
 /* Filled black dot for active */
 .product-bullet-active {
-  background: #000000;
+  background: #000000 !important;
   border: 2px solid #000000;
+}
+
+/* Override Swiper default blue color */
+.product-swiper .swiper-pagination-bullet {
+  background: transparent !important;
+}
+
+.product-swiper .swiper-pagination-bullet-active {
+  background: #000000 !important;
 }
 
 /* Mobile swipe support */
