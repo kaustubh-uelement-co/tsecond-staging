@@ -243,7 +243,7 @@ const HeroSection = ({ products }) => {
             <SwiperSlide key={index}>
               <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 py-8">
                 {/* Left - Content */}
-                <div className="flex-1 text-center md:text-left">
+                <div className="flex-1 text-center md:text-left pl-2">
                   <div className="mb-4 flex flex-row">
                     <span className="text-2xl md:text-3xl font-poppins-bold  text-black">
                       {product.category}
@@ -273,7 +273,7 @@ const HeroSection = ({ products }) => {
                     {product.description}
                   </p>
                   <button
-                    className="gradient-bg-btn"
+                    className="gradient-bg-btn min-w-[200px]"
                     onClick={() => router.push(product.link)}
                   >
                     Know more
@@ -397,8 +397,8 @@ const StandardCard = ({ product }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white rounded-lg overflow-hidden shadow-lg h-full flex flex-col border border-gray-200">
-      <div className="h-48 bg-white flex items-center justify-center p-4">
+    <div className="bg-white rounded-lg overflow-hidden shadow-lg h-[500px] flex flex-col border border-gray-200">
+      <div className="h-48 bg-white flex items-center justify-center p-4 flex-shrink-0">
         <div className="relative w-full h-full">
           <Image
             src={product.img}
@@ -409,8 +409,8 @@ const StandardCard = ({ product }) => {
         </div>
       </div>
 
-      <div className="p-6 flex-1 flex flex-col bg-[#eeeeee]">
-        <div className="mb-4 h-10 flex items-center">
+      <div className="p-6 flex-1 flex flex-col bg-[#eeeeee] justify-between">
+        <div className="mb-6 h-10 flex items-center flex-shrink-0">
           {product.logoImg ? (
             <div className="relative h-full w-32">
               <Image
@@ -427,16 +427,18 @@ const StandardCard = ({ product }) => {
           )}
         </div>
 
-        <p className="text-gray-600 text-sm mb-6 flex-1">
+        <p className="text-gray-600 text-sm mb-6 flex-1 line-clamp-4">
           {product.description}
         </p>
 
-        <button
-          className="w-full py-2 border-2 border-black rounded-full hover:bg-black hover:text-white transition"
-          onClick={() => router.push(product.link)}
-        >
-          Know more
-        </button>
+        <div className="flex justify-center">
+          <button
+            className="px-8 py-2 border-2 border-black rounded-full hover:bg-black hover:text-white transition min-w-[200px]"
+            onClick={() => router.push(product.link)}
+          >
+            Know more
+          </button>
+        </div>
       </div>
     </div>
   );
@@ -447,8 +449,8 @@ const DriveCard = ({ product }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white rounded-lg overflow-hidden shadow-lg h-full flex flex-col border border-gray-200">
-      <div className="h-72 bg-white flex items-center justify-center p-6">
+    <div className="bg-white rounded-lg overflow-hidden shadow-lg h-[600px] flex flex-col border border-gray-200">
+      <div className="h-72 bg-white flex items-center justify-center p-6 flex-shrink-0">
         <div className="relative w-full h-full">
           <Image
             src={product.img}
@@ -459,8 +461,8 @@ const DriveCard = ({ product }) => {
         </div>
       </div>
 
-      <div className="p-6 flex-1 flex flex-col bg-[#eeeeee]">
-        <div className="mb-4 h-10 flex items-center">
+      <div className="p-6 flex-1 flex flex-col bg-[#eeeeee] justify-between">
+        <div className="mb-6 h-10 flex items-center flex-shrink-0">
           {product.logoImg ? (
             <div className="relative h-full w-32">
               <Image
@@ -477,14 +479,18 @@ const DriveCard = ({ product }) => {
           )}
         </div>
 
-        <p className="text-gray-600 mb-6 flex-1">{product.description}</p>
+        <p className="text-gray-600 mb-6 flex-1 line-clamp-3">
+          {product.description}
+        </p>
 
-        <button
-          className="w-full py-2 border-2 border-black rounded-full hover:bg-black hover:text-white transition"
-          onClick={() => router.push(product.link)}
-        >
-          Know more
-        </button>
+        <div className="flex justify-center">
+          <button
+            className="px-8 py-2 border-2 border-black rounded-full hover:bg-black hover:text-white transition min-w-[200px]"
+            onClick={() => router.push(product.link)}
+          >
+            Know more
+          </button>
+        </div>
       </div>
     </div>
   );
