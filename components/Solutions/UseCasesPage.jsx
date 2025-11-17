@@ -223,18 +223,26 @@ const IntroSection = () => {
             </p>
 
             {/* Feature Boxes */}
-            <div className="flex flex-col md:flex-row gap-0 mb-8 bg-gray-100 rounded-lg overflow-hidden">
-              <div className="flex-1 p-6 border-r border-gray-300">
+            <div className="flex flex-col md:flex-row items-center gap-0 mb-8 bg-[#eeeeee] rounded-lg overflow-hidden p-6">
+              <div className="flex-1">
                 <p className="text-gray-800 font-medium">
                   Onboard AI inferencing for instant insights
                 </p>
               </div>
-              <div className="flex-1 p-6 border-r border-gray-300">
+
+              {/* Separator */}
+              <div className="w-px h-16 bg-gray-400 mx-4"></div>
+
+              <div className="flex-1">
                 <p className="text-gray-800 font-medium">
                   Massive local storage for uninterrupted data capture
                 </p>
               </div>
-              <div className="flex-1 p-6">
+
+              {/* Separator */}
+              <div className="w-px h-16 bg-gray-400 mx-4"></div>
+
+              <div className="flex-1">
                 <p className="text-gray-800 font-medium">
                   Seamless data mobility across domains
                 </p>
@@ -242,11 +250,11 @@ const IntroSection = () => {
             </div>
 
             <button
-              className="px-8 py-3 rounded-full bg-white border-2 border-purple-600 text-purple-600
-                  hover:bg-purple-50 transition-colors font-semibold min-w-[180px]"
+              className={`px-8 py-3 rounded-full bg-white border-2 border-purple-600 text-purple-600
+                  hover:bg-purple-50 transition-colors font-semibold min-w-[180px]`}
               onClick={() => router.push("/products")}
             >
-              Know More
+              <span>Know More</span>
             </button>
           </div>
 
@@ -294,8 +302,10 @@ const UseCaseSection = ({ section, index, router }) => {
 
           {/* Content */}
           <div className="flex-1">
-            <h2 className="sub-title text-black mb-4">{section.imgTitle}</h2>
-            <h3 className="text-xl md:text-2xl font-semibold text-black mb-4">
+            <h2 className="sub-title !font-poppins-bold font-bold text-black mb-6">
+              {section.imgTitle}
+            </h2>
+            <h3 className="!font-poppins-bold font-bold text-[19px] md:text-[25x] text-black mb-6">
               {section.title}
             </h3>
             <p className="text-gray-600 mb-6 leading-relaxed">{section.text}</p>
@@ -340,13 +350,13 @@ const OtherUseCasesSection = ({ useCases, router }) => {
               </div>
 
               <div className="p-6 flex-1 flex flex-col">
-                <h3 className="text-xl font-bold text-black mb-3">
+                <h3 className="!font-poppins-bold font-bold text-[22px] md:text-[28x] text-black mb-3">
                   {useCase.imgTitle}
                 </h3>
-                <h4 className="text-lg font-semibold text-gray-800 mb-3">
+                <h4 className="!font-poppins-bold font-bold text-[16px] md:text-[22x] text-black mb-3">
                   {useCase.title}
                 </h4>
-                <p className="text-gray-600 text-sm mb-6 flex-1 line-clamp-3">
+                <p className="text-gray-600 text-sm mb-6 flex-1 ">
                   {useCase.text}
                 </p>
 
