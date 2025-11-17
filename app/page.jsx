@@ -9,7 +9,7 @@ import OurMission from "@components/landing/OurMission";
 import PioneerAI from "@components/landing/PioneerAI";
 import Testimonials from "@components/landing/Testimonials";
 import TrustedBy from "@components/landing/TrustedBy";
-import VideoDemoSection from "@components/landing/VideoDemoSection";
+import VideoDemoSection from "@components/landing/VideoDemoSectionV2";
 
 export default function HomePage() {
   return (

@@ -383,7 +383,7 @@ const BryBlockV2 = () => {
                     }),
                     singleValue: (base) => ({
                       ...base,
-                      color: isDark ? "white" : "black",
+                      color: "black",
                     }),
                     menuPortal: (base) => ({
                       ...base,
