@@ -240,13 +240,13 @@ const BryBlockV4Alternate = () => {
                     <div className="flex items-center gap-0 mb-8">
                       {tab.highlights?.map((highlight, idx) => (
                         <React.Fragment key={idx}>
-                          <div className="bg-white rounded-lg px-4 py-3 text-center shadow-md border border-gray-200 flex-1">
-                            <span className="text-sm font-medium text-gray-800">
+                          <div className="bg-white rounded-lg px-3 py-2 text-center shadow-md border border-gray-200 w-[150px] h-[60px] flex items-center justify-center">
+                            <span className="text-xs font-medium text-gray-800 leading-tight">
                               {highlight}
                             </span>
                           </div>
                           {idx < tab.highlights.length - 1 && (
-                            <div className="w-px h-12 bg-gray-400 mx-3"></div>
+                            <div className="w-px h-16 bg-gray-400 mx-3"></div>
                           )}
                         </React.Fragment>
                       ))}
@@ -276,7 +276,7 @@ const BryBlockV4Alternate = () => {
                   </div>
 
                   {/* Right Side - Image */}
-                  <div className="w-1/2 relative h-[500px]">
+                  <div className="w-1/2 relative h-[300px]">
                     {!loadedImages[index] && (
                       <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10">
                         <div className="w-10 h-10 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
