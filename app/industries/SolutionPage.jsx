@@ -2,11 +2,11 @@
 import { useParams, useRouter } from "next/navigation";
 import { useState } from "react";
 import Breadcrumb from "@components/global/Breadcrumb";
-import SolutionHero from "@components/Solutions/SolutionHero";
 import SolutionContent from "@components/Solutions/SolutionContent";
 import SolutionIntro from "@components/Solutions/SolutionIntro";
 import UseCases from "@components/Solutions/UseCases";
 import RecommendedProducts from "@components/Solutions/RecommendedProducts";
+import SolutionHeroV2 from "@components/Solutions/SolutionHeroV2";
 
 const SolutionPage = () => {
   const { id } = useParams();
@@ -16,11 +16,12 @@ const SolutionPage = () => {
     {
       id: "media-entertainment",
       title: "Media & Entertainment",
+      subtitle: "Empowering National Security with Intelligent data solutions",
       heroImage: "/industriesOPT/media-banner2.webp",
       features: [
         "Ultra-fast media ingest",
         "Content delivery acceleration",
-        "AI-based video analytics",
+        "AI-based video analytics"
       ],
       heading: "Move Petabytes. Accelerate Insights",
       iswhitepaper:true,
@@ -114,6 +115,8 @@ const SolutionPage = () => {
     {
       id: "enterprise",
       title: "Enterprise",
+            subtitle: "Empowering National Security with Intelligent data solutions",
+
       heroImage: "/industriesOPT/enterprise-banner.webp",
       features: [
         "Hybrid cloud data acceleration",
@@ -188,6 +191,8 @@ const SolutionPage = () => {
     {
       id: "federal-defence",
       title: "Federal & Defense",
+            subtitle: "Empowering National Security with Intelligent data solutions",
+
       heroImage: "/landingOPT/aircraft1.webp",
       features: [
         "Mission-critical data resiliency",
@@ -206,7 +211,7 @@ const SolutionPage = () => {
         title: "Mission-Critical Edge AI for Defense Operations",
         description:
           "Deliver critical intelligence and operational data securely to the edge. Tsecond's defense-grade platforms ensure reliability, speed, and tactical AI support in the most demanding environments. Safeguard sensitive data, accelerate mission decision-making, and maintain operational superiority under extreme conditions.",
-        image: "/landingOPT/fnd2.jwebp",
+        image: "/landingOPT/fnd2.webp",
         features: [
           {
             title: "Air-Gapped Security",
@@ -266,6 +271,8 @@ const SolutionPage = () => {
     {
       id: "manufacturing",
       title: "Manufacturing",
+            subtitle: "Empowering National Security with Intelligent data solutions",
+
       heroImage: "/industriesOPT/manufacturing-hero.webp",
       features: [
         "Smart factory IoT integration",
@@ -364,6 +371,8 @@ const SolutionPage = () => {
     {
       id: "aerospace",
       title: "Aerospace",
+            subtitle: "Empowering National Security with Intelligent data solutions",
+
       heroImage: "/industriesOPT/aerohero.webp",
       features: [
         "In-flight sensor data logging",
@@ -442,6 +451,8 @@ const SolutionPage = () => {
     {
       id: "energy",
       title: "Energy",
+            subtitle: "Empowering National Security with Intelligent data solutions",
+
       heroImage: "/landingOPT/energynew.webp",
       features: [
         "Real-time monitoring of grid infrastructure",
@@ -586,8 +597,9 @@ const SolutionPage = () => {
         <Breadcrumb breadObj={breadObj} />
       </div>
 
-      <SolutionHero
+      <SolutionHeroV2
         title={solution.title}
+        subtitle={solution?.subtitle}
         imageSrc={solution.heroImage}
         features={solution.features}
         activeFeature={0}
