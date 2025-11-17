@@ -224,44 +224,44 @@ const NavbarV2 = () => {
       items: [
         {
           // id: "distributed-command-control",
-          id: "uses",
+          // id: "uses",
           name: "Distributed Command & Control",
           desc: "Enabling autonomous, secure & coordinated decision-making.",
         },
         {
           // id: "guidance-navigation",
-          id: "uses",
+          // id: "uses",
           name: "Guidance & Navigation",
           desc: "Real-time autonomous management of unmanned systems.",
         },
         {
           // id: "national-security-data",
-          id: "uses",
+          // id: "uses",
           name: "Safeguarding National Security Data",
           desc: "Air-gapped protection for sensitive information.",
         },
         {
           // id: "infrastructure-protection",
-          id: "uses",
+          // id: "uses",
           name: "Critical Infrastructure Protection",
           desc: "Secure, real-time monitoring and anomaly detection.",
         },
         {
           // id: "telemetry-intelligence",
-          id: "uses",
+          // id: "uses",
           name: "Telemetry Intelligence",
           desc: "Multi-domain sensor data collection, analysis & forecasting at the Edge.",
         },
         {
           // id: "object-detection",
           name: "Object Detection",
-          id: "uses",
+          // id: "uses",
           desc: "Edge AI application using Computer Vision for real-time, localized Object Detection.",
         },
         {
           // id: "more-use-cases",
           name: "More Use-cases ...",
-          id: "uses",
+          // id: "uses",
           desc: "Explore other Edge AI applications here ...",
         },
         {
