@@ -121,6 +121,8 @@ const caseStudiesData = {
 
 const CaseStudy = () => {
   const [progress, setProgress] = useState(0);
+  const [isBeginning, setIsBeginning] = useState(true);
+  const [isEnd, setIsEnd] = useState(false);
   const prevRef = useRef(null);
   const nextRef = useRef(null);
   const swiperRef = useRef(null);
@@ -150,6 +152,10 @@ const CaseStudy = () => {
       maxIndex > 0 ? Math.min((currentIndex / maxIndex) * 100, 100) : 100;
 
     setProgress(progressPercentage);
+
+    // Update beginning/end states
+    setIsBeginning(swiper.isBeginning);
+    setIsEnd(swiper.isEnd);
   };
 
   useEffect(() => {
@@ -165,6 +171,10 @@ const CaseStudy = () => {
       const maxIndex = totalSlides - slidesPerView;
       const initialProgress = maxIndex > 0 ? 0 : 100;
       setProgress(initialProgress);
+
+      // Set initial beginning/end states
+      setIsBeginning(swiper.isBeginning);
+      setIsEnd(swiper.isEnd);
     }
   }, []);
 
@@ -238,15 +248,17 @@ const CaseStudy = () => {
       {/* Progress Bar Section */}
       <div className="container-padding mt-6">
         <div className="flex items-center gap-4">
-          {/* Left Arrow Next to Progress Bar */}
-          <button
-            onClick={() => swiperRef.current?.slidePrev()}
-            className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
-        rounded-full bg-white shadow-lg text-gray-800 text-xl md:text-2xl 
-        cursor-pointer hover:scale-110 transition flex-shrink-0"
-          >
-            <FiChevronLeft />
-          </button>
+          {/* Left Arrow - Hidden at start */}
+          {!isBeginning && (
+            <button
+              onClick={() => swiperRef.current?.slidePrev()}
+              className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
+                rounded-full bg-white shadow-lg text-gray-800 text-xl md:text-2xl 
+                cursor-pointer hover:scale-110 transition flex-shrink-0"
+            >
+              <FiChevronLeft />
+            </button>
+          )}
 
           {/* Progress Bar */}
           <div className="flex-1 h-2 bg-gray-300 rounded-full overflow-hidden">
@@ -259,15 +271,17 @@ const CaseStudy = () => {
             />
           </div>
 
-          {/* Right Arrow Next to Progress Bar */}
-          <button
-            onClick={() => swiperRef.current?.slideNext()}
-            className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
-        rounded-full bg-white shadow-lg text-gray-800 text-xl md:text-2xl 
-        cursor-pointer hover:scale-110 transition flex-shrink-0"
-          >
-            <FiChevronRight />
-          </button>
+          {/* Right Arrow - Hidden at end */}
+          {!isEnd && (
+            <button
+              onClick={() => swiperRef.current?.slideNext()}
+              className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
+                rounded-full bg-white shadow-lg text-gray-800 text-xl md:text-2xl 
+                cursor-pointer hover:scale-110 transition flex-shrink-0"
+            >
+              <FiChevronRight />
+            </button>
+          )}
         </div>
       </div>
     </div>
@@ -280,7 +294,10 @@ const CaseStudyCard = ({ study }) => {
     <div className="bg-white rounded-[12px] overflow-hidden shadow-lg flex flex-col case-study-card">
       {/* Category Header */}
       <div className="px-4 md:px-6 pt-4 md:pt-5 pb-2 flex-shrink-0">
-        <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-black">
+        <h3
+          className="text-lg md:text-xl lg:text-2xl font-poppins-bold text-black"
+          style={{ fontWeight: 900 }}
+        >
           {study.category}
         </h3>
       </div>
