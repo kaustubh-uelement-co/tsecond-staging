@@ -240,8 +240,8 @@ const BryBlockV4Alternate = () => {
                     <div className="flex items-center gap-0 mb-8">
                       {tab.highlights?.map((highlight, idx) => (
                         <React.Fragment key={idx}>
-                          <div className="bg-white rounded-lg px-3 py-2 text-center shadow-md border border-gray-200 w-[150px] h-[60px] flex items-center justify-center">
-                            <span className="text-xs font-medium text-gray-800 leading-tight">
+                          <div className="bg-white rounded-lg px-3 py-4 text-center shadow-md border border-gray-200 w-[170px] h-[70px] flex items-center justify-center">
+                            <span className="text-base font-medium text-gray-800 leading-tight">
                               {highlight}
                             </span>
                           </div>
