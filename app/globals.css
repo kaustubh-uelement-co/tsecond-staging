@@ -17,17 +17,21 @@
   --eee-black: #eee;
   --product-tab: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
   --darkGray-white: #1e2939;
-  --gradient-line: linear-gradient(90deg,
-      transparent 70%,
-      rgba(255, 255, 255, 0.2) 100%);
+  --gradient-line: linear-gradient(
+    90deg,
+    transparent 70%,
+    rgba(255, 255, 255, 0.2) 100%
+  );
   --seprator-y: linear-gradient(to right, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0));
   --threesixty-content-shadow: 4px 4px 12px #c5c5c5, -5px -5px 6px #ffffff;
   --threesixty-button-shadow: 4px 4px 12px #c5c5c5, -4px -4px 6px #ffffff;
   --threesixty-button-hover-shadow: inset 4px 4px 12px #c5c5c5,
     inset -4px -4px 12px #ffffff;
-  --threesixty-selected-text: -webkit-linear-gradient(135deg,
-      #667eea 0%,
-      #764ba2 100%);
+  --threesixty-selected-text: -webkit-linear-gradient(
+    135deg,
+    #667eea 0%,
+    #764ba2 100%
+  );
   --toggle-boxshadow: -8px -4px 8px 0px #e8e8e890, 8px 4px 12px 0px #d1d9e6,
     4px 4px 4px 0px #d1d9e6 inset, -4px -4px 4px 0px #ffffff inset;
   --indicator-boxshadow: -8px -4px 8px 0px #ffffff, 8px 4px 12px 0px #d1d9e6;
@@ -51,19 +55,25 @@
   --eee-black: #000;
   --product-tab: linear-gradient(135deg, #22222280 0%, #22222280 100%);
   --darkGray-white: #fff;
-  --gradient-line: linear-gradient(90deg,
-      transparent 70%,
-      rgba(0, 0, 0, 0.2) 100%);
-  --seprator-y: linear-gradient(to right,
-      rgba(255, 255, 255, 0.01),
-      rgba(255, 255, 255, 255));
+  --gradient-line: linear-gradient(
+    90deg,
+    transparent 70%,
+    rgba(0, 0, 0, 0.2) 100%
+  );
+  --seprator-y: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.01),
+    rgba(255, 255, 255, 255)
+  );
   --threesixty-content-shadow: 5px 5px 14px #00000050, -5px -5px 14px #00000050;
   --threesixty-button-shadow: 1px 1px 12px #00000050, -1px -1px 12px #00000005;
   --threesixty-button-hover-shadow: inset 4px 4px 12px #00000050,
     inset -4px -4px 12px #00000005;
-  --threesixty-selected-text: -webkit-linear-gradient(135deg,
-      #4facfe 0%,
-      #00f2fe 100%);
+  --threesixty-selected-text: -webkit-linear-gradient(
+    135deg,
+    #4facfe 0%,
+    #00f2fe 100%
+  );
   --toggle-boxshadow: -8px -4px 8px 0px rgb(50, 50, 50),
     8px 4px 12px 0px rgb(25, 25, 25), 4px 4px 4px 0px rgb(25, 25, 25) inset,
     -4px -4px 4px 0px rgb(50, 50, 50) inset;
@@ -83,7 +93,7 @@
     font-display: swap;
   }
 
-   @font-face {
+  @font-face {
     font-family: "PoppinsBold";
     src: url("/fonts/Poppins-Regular.woff2");
     font-weight: 300;
@@ -149,8 +159,8 @@
   }
 }
 
-/* Theme Tokens*/ 
- @theme {
+/* Theme Tokens*/
+@theme {
   --breakpoint-sm: 600px;
   --breakpoint-md: 768px;
   --breakpoint-lg: 992px;
@@ -204,9 +214,11 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at var(--x, 50%) var(--y, 50%),
-      rgba(255, 255, 255, 0.1) 0%,
-      transparent 50%);
+  background: radial-gradient(
+    circle at var(--x, 50%) var(--y, 50%),
+    rgba(255, 255, 255, 0.1) 0%,
+    transparent 50%
+  );
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -234,9 +246,11 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at var(--x, 50%) var(--y, 50%),
-      rgba(255, 255, 255, 0.1) 0%,
-      transparent 50%);
+  background: radial-gradient(
+    circle at var(--x, 50%) var(--y, 50%),
+    rgba(255, 255, 255, 0.1) 0%,
+    transparent 50%
+  );
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -248,9 +262,11 @@
   backdrop-filter: blur(16px);
   mask-image: linear-gradient(to bottom, black 0% 50%, transparent 50% 100%);
   -webkit-backdrop-filter: blur(16px);
-  -webkit-mask-image: linear-gradient(to bottom,
-      black 0% 50%,
-      transparent 50% 100%);
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    black 0% 50%,
+    transparent 50% 100%
+  );
 }
 
 .gradient-text {
@@ -386,7 +402,6 @@
   position: relative;
   /* box-shadow: var(--shadow-neomorphism--white-bg); */
   box-shadow: 0px 0px 14px 1px rgba(0, 0, 0, 0.2);
-
 }
 
 .dark #tabs a {
@@ -579,12 +594,14 @@
   inset: -20px;
   /* how far the glow spreads */
   border-radius: 50%;
-  background: conic-gradient(from 0deg,
-      rgba(255, 0, 255, 0.45),
-      rgba(0, 255, 255, 0.6),
-      rgba(108, 194, 74, 0.9),
-      rgba(255, 255, 255, 0.4),
-      rgba(255, 0, 255, 0.45));
+  background: conic-gradient(
+    from 0deg,
+    rgba(255, 0, 255, 0.45),
+    rgba(0, 255, 255, 0.6),
+    rgba(108, 194, 74, 0.9),
+    rgba(255, 255, 255, 0.4),
+    rgba(255, 0, 255, 0.45)
+  );
   z-index: 2;
   filter: blur(30px);
   opacity: 0;
@@ -741,7 +758,6 @@
   animation-play-state: paused;
 } */
 
-
 .my-swiper .swiper-pagination-bullet {
   background: white;
   opacity: 0.5;
@@ -756,7 +772,7 @@
 .gradient-border {
   position: relative;
   border: 2px solid transparent;
-  border-image: linear-gradient(90deg, #7214FF, #14B7FF) 1;
+  border-image: linear-gradient(90deg, #7214ff, #14b7ff) 1;
   border-radius: 0.5rem; /* same as rounded-md */
 }
 
@@ -764,7 +780,7 @@
   position: relative;
   border: 2px solid transparent;
   border-radius: 9999px; /* fully rounded */
-  background-image: linear-gradient(white, white), 
+  background-image: linear-gradient(white, white),
     linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%);
   background-origin: border-box;
   background-clip: padding-box, border-box;
@@ -790,4 +806,53 @@
 input:-webkit-autofill,
 input:-webkit-autofill:focus {
   transition: background-color 0s 600000s, color 0s 600000s !important;
+}
+
+/* Add to your global.css */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-in-out;
+}
+
+/* Gradient Shadow Effect - Pink to Blue Horizontal */
+.gradient-shadow-wrapper {
+  position: relative;
+}
+
+.gradient-shadow-wrapper::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #ff1cf7,
+    #b249f8,
+    #7214ff,
+    #14b7ff,
+    #00d4ff
+  );
+  border-radius: 10px;
+  filter: blur(25px);
+  opacity: 0.3;
+  z-index: 0;
+}
+
+/* Swiper custom styles */
+.swiper-slide {
+  display: flex;
+  align-items: stretch;
 }
