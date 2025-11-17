@@ -290,7 +290,7 @@ const UseCaseSection = ({ section, index, router }) => {
         >
           {/* Image */}
           <div className="flex-1">
-            <div className="relative w-full h-[300px] md:h-[400px]">
+            <div className="relative w-full h-[300px] md:h-[400px] 3xl:h-[300px]">
               <Image
                 src={section.img}
                 alt={section.imgTitle}
@@ -330,7 +330,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
   return (
     <div className="bg-gray-100 py-16">
       <div className="container-padding">
-        <h2 className="sub-title text-black text-center mb-12">
+        <h2 className="sub-title !font-poppins-bold font-bold text-black text-center mb-12">
           Other Use Cases
         </h2>
 
