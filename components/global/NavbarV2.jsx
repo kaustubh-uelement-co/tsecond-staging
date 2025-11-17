@@ -668,7 +668,7 @@ const NavbarV2 = () => {
                                         subItem.id
                                           ? `/${item.name
                                               .replace(/\s+/g, "-")
-                                              .toLowerCase()}/${subItem.id}`
+                                              .toLowerCase()}`
                                           : `/${item.name
                                               .replace(/\s+/g, "-")
                                               .toLowerCase()}`
