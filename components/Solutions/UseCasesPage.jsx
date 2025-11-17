@@ -129,7 +129,7 @@ const UseCasesPage = () => {
   return (
     <div className="bg-white min-h-screen">
       {/* Breadcrumb */}
-      <div className="pt-10 mb-6 container-padding">
+      <div className="pt-10 mb-16">
         <Breadcrumb breadObj={breadObj} />
       </div>
 
