@@ -1,9 +1,8 @@
 "use client";
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
-import { useRouter, usePathname, useSearchParams } from 'next/navigation';
+import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import Image from "next/image";
-
 
 import { FiChevronDown, FiMenu, FiMinus, FiPlus, FiX } from "react-icons/fi";
 import DarkModeToggle from "./DarkModeToggle"; // assuming this is your own component
@@ -39,7 +38,9 @@ const NavbarV2 = () => {
   // Initialize currentLang from localStorage on mount
   useEffect(() => {
     // Build a mutable URLSearchParams from the readonly searchParams
-    const params = new URLSearchParams(Array.from(searchParams?.entries ? searchParams.entries() : []));
+    const params = new URLSearchParams(
+      Array.from(searchParams?.entries ? searchParams.entries() : [])
+    );
     const langParam = params.get("lang");
     if (langParam === "IN" || langParam === "US" || langParam === "GB") {
       setCurrentLang(langParam);
@@ -356,7 +357,9 @@ const NavbarV2 = () => {
     localStorage.setItem("selectedCountry", langCode);
 
     // Build new params from current searchParams
-    const params = new URLSearchParams(Array.from(searchParams?.entries ? searchParams.entries() : []));
+    const params = new URLSearchParams(
+      Array.from(searchParams?.entries ? searchParams.entries() : [])
+    );
     params.set("lang", langCode);
     // Push full pathname + query so we don't lose the current path
     router.push(`${pathname}?${params.toString()}`);
@@ -378,7 +381,6 @@ const NavbarV2 = () => {
         {/* Logo */}
         <div className="flex items-center">
           <Link href="/">
-
             <Image
               src="/publicOPT/tsecond-logo.webp"
               alt="Logo"
@@ -388,7 +390,6 @@ const NavbarV2 = () => {
               loading="lazy"
               quality={75}
             />
-
           </Link>
         </div>
 
@@ -411,8 +412,9 @@ const NavbarV2 = () => {
             >
               <Link
                 href={item.href}
-                className={`flex items-center gap-1 relative pt-[2px] hover:opacity-80 h-full ${item?.disabled && "pointer-events-none"
-                  }`}
+                className={`flex items-center gap-1 relative pt-[2px] hover:opacity-80 h-full ${
+                  item?.disabled && "pointer-events-none"
+                }`}
               >
                 <span className="">{item.name}</span>
                 {dropdownData[item.name] && (
@@ -436,10 +438,12 @@ const NavbarV2 = () => {
                                border-b-[4.02px] border-transparent
                                [border-image:linear-gradient(90.05deg,#AA00F8_-11.07%,#008DFF_105.59%)_1]
                                transition-all duration-300
-                               ${pathname === item.href || pathname.startsWith(item.href + '/')
-                      ? "w-full"
-                      : "group-hover:w-full"
-                    }`}
+                               ${
+                                 pathname === item.href ||
+                                 pathname.startsWith(item.href + "/")
+                                   ? "w-full"
+                                   : "group-hover:w-full"
+                               }`}
                 ></span>
               </Link>
 
@@ -452,14 +456,15 @@ const NavbarV2 = () => {
     overflow-hidden
     transform transition-all duration-500 ease-[cubic-bezier(0.25,0.8,0.25,1)]
     origin-top
-    ${hoveredItem === item.name
-                      ? "opacity-100 visible translate-y-0 scale-y-100"
-                      : "opacity-0 invisible translate-y-3 scale-y-95 pointer-events-none"
-                    }
+    ${
+      hoveredItem === item.name
+        ? "opacity-100 visible translate-y-0 scale-y-100"
+        : "opacity-0 invisible translate-y-3 scale-y-95 pointer-events-none"
+    }
     left-1/2 -translate-x-1/2 z-50`}
                 >
                   {item.name === "Products" &&
-                    dropdownData.Products.categories ? (
+                  dropdownData.Products.categories ? (
                     <div className="grid grid-cols-4  w-full min-w-[1200px] ">
                       {/* Column 1 */}
                       <div className="flex flex-col  text-nowrap p-6">
@@ -611,9 +616,7 @@ const NavbarV2 = () => {
                             </a>
                           ))}
                       </div>
-                      <NavbarImageDropdown
-                        {...defaultImageData}
-                      />
+                      <NavbarImageDropdown {...defaultImageData} />
                     </div>
                   ) : (
                     <div className="flex min-w-[1100px]">
@@ -637,8 +640,9 @@ const NavbarV2 = () => {
                               (subItem, i) => (
                                 <div
                                   key={subItem.id || subItem.name + i}
-                                  className={`${i % 2 !== 0 ? "ps-6" : ""
-                                    } cursor-pointer transition text-left pe-6`}
+                                  className={`${
+                                    i % 2 !== 0 ? "ps-6" : ""
+                                  } cursor-pointer transition text-left pe-6`}
                                 >
                                   {subItem.external ? (
                                     // External link (e.g., Medium blogs)
@@ -663,11 +667,11 @@ const NavbarV2 = () => {
                                       href={
                                         subItem.id
                                           ? `/${item.name
-                                            .replace(/\s+/g, "-")
-                                            .toLowerCase()}/${subItem.id}`
+                                              .replace(/\s+/g, "-")
+                                              .toLowerCase()}`
                                           : `/${item.name
-                                            .replace(/\s+/g, "-")
-                                            .toLowerCase()}`
+                                              .replace(/\s+/g, "-")
+                                              .toLowerCase()}`
                                       }
                                       className="p-3 rounded-md hover:bg-white/10 font-mont h-full w-full flex flex-col"
                                     >
@@ -691,7 +695,10 @@ const NavbarV2 = () => {
                       {/* Right Column with Images */}
                       <NavbarImageDropdown
                         {...(item.name === "Solutions"
-                          ? { ...solutionsImageData, link: "/solutions/partners" }
+                          ? {
+                              ...solutionsImageData,
+                              link: "/solutions/partners",
+                            }
                           : defaultImageData)}
                       />
                     </div>
@@ -719,14 +726,15 @@ const NavbarV2 = () => {
                   loading="lazy"
                   sizes="14px"
                   quality={75}
-                  style={{ objectFit: 'contain' }}
+                  style={{ objectFit: "contain" }}
                 />
               </div>
               {selectedLang.name}
               <FiChevronDown
                 size={14}
-                className={`transition-transform duration-200 ${showLangDesktop ? "rotate-180" : ""
-                  }`}
+                className={`transition-transform duration-200 ${
+                  showLangDesktop ? "rotate-180" : ""
+                }`}
               />
             </button>
 
@@ -747,7 +755,6 @@ const NavbarV2 = () => {
                         loading="lazy"
                         sizes="18px"
                         quality={75}
-                        
                       />
                     </div>
                     {lang.name}
@@ -769,8 +776,9 @@ const NavbarV2 = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`fixed inset-0 z-50 md:hidden transition-all duration-500 ease-in-out ${mobileMenu ? "translate-x-0" : "translate-x-full"
-          } `}
+        className={`fixed inset-0 z-50 md:hidden transition-all duration-500 ease-in-out ${
+          mobileMenu ? "translate-x-0" : "translate-x-full"
+        } `}
       >
         <div className="absolute top-0 left-0 w-screen h-full bg-[var(--megamenu-bg)] backdrop-blur-2xl text-white shadow-lg p-6 flex flex-col overflow-y-auto">
           <button
@@ -785,8 +793,9 @@ const NavbarV2 = () => {
                 <Link
                   href={item.href}
                   onClick={() => setMobileMenu(false)}
-                  className={`py-2 text-lg border-b border-white/20 ${item.disabled && "pointer-events-none"
-                    }`}
+                  className={`py-2 text-lg border-b border-white/20 ${
+                    item.disabled && "pointer-events-none"
+                  }`}
                 >
                   {item.name}
                 </Link>
@@ -861,8 +870,9 @@ const NavbarV2 = () => {
                             </Link>
                           ) : (
                             <Link
-                              href={`/${item.name.toLowerCase()}/${subItem.id || ""
-                                }`}
+                              href={`/${item.name.toLowerCase()}/${
+                                subItem.id || ""
+                              }`}
                               onClick={() => setMobileMenu(false)}
                               className="font-medium"
                             >

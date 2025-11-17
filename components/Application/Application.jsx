@@ -96,7 +96,7 @@ const Application = () => {
                         <div
                             key={index}
                             className="relative group overflow-hidden cursor-pointer"
-                            onClick={() => router.push('/solutions/uses')}
+                            onClick={() => router.push('/solutions')}
                         >
                             <div className="relative w-full md:h-60 h-40">
                                 <Image
