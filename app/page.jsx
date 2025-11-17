@@ -1,8 +1,5 @@
 "use client";
 import dynamic from "next/dynamic";
-const BryBlockV2 = dynamic(() => import("@components/landing/BryBlockV2"), {
-  ssr: false,
-});
 import CaseStudy from "@components/landing/CaseStudy";
 import DashboardDemo from "@components/landing/DashboardDemo";
 import Hero from "@components/landing/Hero";
