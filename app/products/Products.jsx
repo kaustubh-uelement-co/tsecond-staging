@@ -338,7 +338,7 @@ const CategorySection = ({ category, products }) => {
         <div className="flex gap-2">
           <button
             ref={prevRef}
-            className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
+            className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-black shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
               isBeginning ? "opacity-50 cursor-not-allowed" : ""
             }`}
             disabled={isBeginning}
@@ -347,7 +347,7 @@ const CategorySection = ({ category, products }) => {
           </button>
           <button
             ref={nextRef}
-            className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
+            className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-black shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
               isEnd ? "opacity-50 cursor-not-allowed" : ""
             }`}
             disabled={isEnd}

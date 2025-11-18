@@ -257,16 +257,17 @@ const IntroSection = () => {
             </div>
           </div>
 
-          <div className="flex-1 order-1 md:order-2">
-            <div className="relative w-full h-[300px] md:h-[400px] rounded-lg overflow-hidden">
+          <div className="flex-1 order-1 md:order-2 w-full">
+            <div className="relative w-full h-[300px] md:h-[400px] rounded-lg overflow-hidden bg-gray-200 dark:bg-gray-700">
               <Image
                 src="/applicationsOPT/solutionIntroSectionimg.png"
                 alt="Edge AI Platform"
                 fill
                 className="object-cover"
-                loading="eager"
+                priority
                 sizes="(max-width: 768px) 100vw, 50vw"
                 quality={80}
+                unoptimized={false}
               />
             </div>
           </div>
