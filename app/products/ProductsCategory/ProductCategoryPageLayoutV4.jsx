@@ -276,7 +276,7 @@ const ProductsCategoryPageLayoutV4 = ({
                 ))}
               </section>
 
-              <section className="w-full section-block-pading flex flex-col gap-6 pt-10 md:pt-16 3xl:pt-20">
+              <section className="w-full flex flex-col gap-6 pt-10 md:pt-16 3xl:pt-20">
                 <h6
                   className="text-lg sm:text-3xl font-bold font-poppins-bold text-[var(--black-white)]"
                   style={{
@@ -336,32 +336,59 @@ const ProductsCategoryPageLayoutV4 = ({
             )}
 
             {tabContent[activeTab.label]?.accordionData && (
-              <section className="w-full container-padding min-h-[450px] section-block-padding">
+              <section
+                className={`w-full container-padding min-h-[450px] ${
+                  tabContent[activeTab.label]?.deploymentReadyPlatforms
+                    ?.length > 0
+                    ? "section-block-padding"
+                    : "pb-10 md:pb-16 3xl:pb-20"
+                }`}
+              >
                 <h4
-                  className="text-lg sm:text-3xl font-bold font-poppins-bold"
+                  className="text-lg sm:text-3xl font-bold font-poppins-bold text-[var(--black-white)]"
                   style={{
                     background: "linear-gradient(90deg, #7214FF, #14B7FF)",
                     WebkitBackgroundClip: "text",
                     WebkitTextFillColor: "transparent",
-                    backgroundClip: "text",
                   }}
                 >
                   Technical Specification
                 </h4>
-                <div className="mt-8 grid grid-cols-1">
+
+                <div className="mt-8 w-full">
                   {tabContent[activeTab.label]?.accordionData?.map(
                     (item, index) => (
                       <div
                         key={index}
-                        className={`flex w-full md:items-center items-start p-3 md:p-5 ${
-                          index === 0 ? "border-t md:py-5 py-3" : ""
-                        } border-b border-[#00000050]`}
+                        className="
+            grid grid-cols-[45%_55%]   /* 2 columns always */
+            py-4
+            border-b border-[#00000030]
+          "
                       >
-                        <span className="md:w-2/5 w-full font-bold font-poppins-bold md:text-[22px] dark:text-white text-[16px]">
+                        {/* TITLE */}
+                        <div
+                          className="
+              font-poppins-bold 
+              text-[15px] sm:text-[18px] md:text-[20px]
+              text-black dark:text-white
+              pr-4
+              border-r border-[#00000030]
+              flex items-center
+            "
+                        >
                           {item.title}
-                        </span>
+                        </div>
 
-                        <div className="text-gray-600 dark:text-gray-300 text-[15px] md:text-[17px] text-left w-full md:w-3/5">
+                        {/* VALUE */}
+                        <div
+                          className="
+              text-gray-700 dark:text-gray-300 
+              text-[14px] sm:text-[16px] md:text-[17px]
+              md:pl-20 pl-6
+              flex items-center
+            "
+                        >
                           {item.content}
                         </div>
                       </div>

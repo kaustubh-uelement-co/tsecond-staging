@@ -52,7 +52,7 @@ export default function BlogContent({ data }) {
               </div>
 
               <div className="flex w-full justify-center lg:justify-start">
-                <button className="gradient-bg-btn mt-4">Know More</button>
+                <button className="gradient-bg-btn mt-4 !min-w-[200px]">Know More</button>
               </div>
             </div>
 
