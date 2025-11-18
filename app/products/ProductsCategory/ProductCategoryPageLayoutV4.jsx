@@ -252,7 +252,7 @@ const ProductsCategoryPageLayoutV4 = ({
                           openSectionTwo === index ? null : index
                         )
                       }
-                      className="text-[16px] sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)] flex justify-between items-center w-full bg-white dark:bg-[#323232] py-3 rounded-[10px]"
+                      className="text-[18px] text-left sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)] flex justify-between items-center w-full bg-white dark:bg-[#323232] py-3 rounded-[10px]"
                     >
                       {item.title}
 
@@ -363,7 +363,7 @@ const ProductsCategoryPageLayoutV4 = ({
                         className="
             grid grid-cols-[45%_55%]   /* 2 columns always */
             py-4
-            border-b border-[#00000030]
+            border-b dark:border-[#6b6b6b] border-[#00000030]
           "
                       >
                         {/* TITLE */}
@@ -373,7 +373,7 @@ const ProductsCategoryPageLayoutV4 = ({
               text-[15px] sm:text-[18px] md:text-[20px]
               text-black dark:text-white
               pr-4
-              border-r border-[#00000030]
+              border-r border-[#00000030] dark:border-[#6b6b6b]
               flex items-center
             "
                         >
