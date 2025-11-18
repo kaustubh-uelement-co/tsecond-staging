@@ -15,6 +15,7 @@ const allProducts = [
   {
     name: "ai-drive",
     displayName: "AI Drive",
+    title: "COMPACT. INTELLIGENT. FAST.",
     category: "Edge AI",
     description:
       "AI Drive's U.2 form factor brings AI and storage together for seamless edge operations",
@@ -25,6 +26,7 @@ const allProducts = [
   {
     name: "bryck-ai-cube",
     displayName: "BRYCK AI CUBE",
+    title: "COMPACT. RUGGED. MISSION-READY.",
     category: "Edge AI",
     description:
       "Delivering unmatched AI compute and storage at the tactical edge",
@@ -35,6 +37,7 @@ const allProducts = [
   {
     name: "bryck-ai-mini",
     displayName: "BRYCK AI Mini",
+    title: "RUGGED. PORTABLE. INTELLIGENT.",
     category: "Edge AI",
     description:
       "Real-time AI inferencing and massive local storage - engineered for edge environments",
@@ -45,6 +48,7 @@ const allProducts = [
   {
     name: "bryck-ai-mini-gpu",
     displayName: "BRYCK AI Mini GPU",
+    title: "BRING AI TO YOUR DATA",
     category: "Edge AI",
     description:
       "High-performance GPU server optimized for real-time AI inferencing at the tactical edge",
@@ -55,6 +59,7 @@ const allProducts = [
   {
     name: "bryck-ai",
     displayName: "BRYCK AI",
+    title: "AI. Storage. Anywhere.",
     category: "Edge AI",
     description:
       "High-speed, rugged storage solution built for AI pipelines and edge data capture",
@@ -67,6 +72,7 @@ const allProducts = [
   {
     name: "bryck-block",
     displayName: "BRYCK Block",
+    title: "EDGE-READY 128TB NVMe SSD",
     category: "Edge Storage",
     description:
       "In the demanding world of mission-critical operations, where data integrity define success",
@@ -77,6 +83,7 @@ const allProducts = [
   {
     name: "bryck-cube",
     displayName: "BRYCK CUBE",
+    title: "Rugged Edge Storage: 256 TB Unbreakable in the Heat of Battle",
     category: "Edge Storage",
     description:
       "High-density edge storage system engineered for secure, deployable data centers",
@@ -87,6 +94,7 @@ const allProducts = [
   {
     name: "bryck-mini",
     displayName: "BRYCK Mini",
+    title: "Capture and Transport Massive Data Securely at the Edge",
     category: "Edge Storage",
     description:
       "BRYCK Mini: rugged, portable storage up to 512TB with low power use and seamless data transfer",
@@ -97,6 +105,7 @@ const allProducts = [
   {
     name: "bryck",
     displayName: "BRYCK",
+    title: "PETABYTE-CLASS STORAGE, EDGE-READY",
     category: "Edge Storage",
     description:
       "Scalable petabyte-class edge storage for air-gapped and DDIL environments",
@@ -109,6 +118,7 @@ const allProducts = [
   {
     name: "ai-rack",
     displayName: "AI Rack",
+    title: "Enterprise to Edge AI Powerhouse",
     category: "Data Center",
     description:
       "Enterprise-grade AI rack servers designed for scalable, high-performance inferencing and model training",
@@ -119,6 +129,8 @@ const allProducts = [
   {
     name: "bronto-stor",
     displayName: "BRONTO STOR",
+    title:
+      "Scale Exabytes, Ignite AI: BRONTOSTOR – Unified Storage for the Edge Revolution",
     category: "Data Center",
     description:
       "Massive-capacity storage system engineered for enterprise data centers and petabyte-scale workloads",
@@ -129,6 +141,7 @@ const allProducts = [
   {
     name: "t2-fx",
     displayName: "T2-FX",
+    title: "T2-FX: Unified NVMe Storage for Mission-Critical Environments",
     category: "Data Center",
     description:
       "High-density compute node optimized for performance, energy efficiency, and enterprise-grade reliability",
@@ -139,6 +152,7 @@ const allProducts = [
   {
     name: "t2-hx",
     displayName: "T2-HX",
+    title: "Cost-Optimized, Universally Compatible File & Object Storage",
     category: "Data Center",
     description:
       "Powerful hybrid compute node for data center AI and HPC workloads, supporting GPU acceleration and scalability",
@@ -151,6 +165,7 @@ const allProducts = [
   {
     name: "drive-bryck-ai-block",
     displayName: "BRYCK AI Block",
+    title: "COMPACT. INTELLIGENT. FAST.",
     category: "Drive",
     description:
       "AI-accelerated U.2 drive built for high-speed data movement and edge inferencing in rugged environments",
@@ -161,6 +176,7 @@ const allProducts = [
   {
     name: "bryck-block-drive",
     displayName: "BRYCK Block",
+    title: "EDGE-READY 128TB NVMe SSD",
     category: "Drive",
     description:
       "Rugged U.2 portable storage drive designed for secure data transport in mission-critical operations",
@@ -190,7 +206,7 @@ const Products = () => {
     .filter(Boolean);
 
   return (
-    <div className="bg-white">
+    <div className="bg-[var(--background)] text-[var(--foreground)] min-h-screen transition-colors">
       <div className="pt-10 mb-12 container-padding">
         <Breadcrumb breadObj={breadObj} />
       </div>
@@ -199,7 +215,7 @@ const Products = () => {
       <HeroSection products={heroProducts} />
 
       {/* Category Sections */}
-      <section className="py-16">
+      <section className="py-16 bg-[#EEEEEE] dark:bg-[var(--background)]">
         {categories.map((category) => (
           <CategorySection
             key={category}
@@ -219,7 +235,7 @@ const HeroSection = ({ products }) => {
   const swiperRef = useRef(null);
 
   return (
-    <div className="w-full bg-[#eeeeee] py-12">
+    <div className="w-full bg-white dark:bg-[#1e1e1e] py-12 transition-colors">
       <div className="container-padding">
         <Swiper
           modules={[Pagination, Autoplay]}
@@ -245,10 +261,10 @@ const HeroSection = ({ products }) => {
                 {/* Left - Content */}
                 <div className="flex-1 text-center md:text-left pl-2">
                   <div className="mb-4 flex flex-row">
-                    <span className="text-2xl md:text-3xl font-poppins-bold  text-black">
+                    <span className="text-2xl md:text-3xl font-poppins-bold text-[var(--foreground)]">
                       {product.category}
                     </span>
-                    <div className="w-[1px] h-12 bg-gray-500 mx-4"></div>
+                    <div className="w-[1px] h-12 bg-gray-500 dark:bg-gray-400 mx-4"></div>
                     <div className="mb-4 h-10 flex items-center">
                       {product.logoImg ? (
                         <div className="relative h-full w-32">
@@ -266,10 +282,10 @@ const HeroSection = ({ products }) => {
                       )}
                     </div>
                   </div>
-                  <h2 className="text-2xl md:text-4xl font-bold mb-4 text-black">
-                    COMPACT. INTELLIGENT. FAST.
+                  <h2 className="text-2xl md:text-4xl font-bold mb-4 text-[var(--foreground)]">
+                    {product.title}
                   </h2>
-                  <p className="text-gray-600 mb-6 max-w-xl">
+                  <p className="text-[var(--muted)] mb-6 max-w-xl">
                     {product.description}
                   </p>
                   <button
@@ -314,28 +330,28 @@ const CategorySection = ({ category, products }) => {
   return (
     <div className="container-padding mb-16">
       <div className="flex items-center justify-between mb-6">
-        <h2 className="sub-title !font-poppins-bold font-bold text-black">
+        <h2 className="sub-title !font-poppins-bold font-bold text-[var(--foreground)]">
           {category}
         </h2>
 
         <div className="flex gap-2">
           <button
             ref={prevRef}
-            className={`w-10 h-10 flex items-center justify-center rounded-full bg-gray-300 text-gray-700 hover:bg-gray-400 transition ${
+            className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
               isBeginning ? "opacity-50 cursor-not-allowed" : ""
             }`}
             disabled={isBeginning}
           >
-            <FiChevronLeft />
+            <FiChevronLeft className="w-[20px] h-[20px]" />
           </button>
           <button
             ref={nextRef}
-            className={`w-10 h-10 flex items-center justify-center rounded-full bg-gray-300 text-gray-700 hover:bg-gray-400 transition ${
+            className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
               isEnd ? "opacity-50 cursor-not-allowed" : ""
             }`}
             disabled={isEnd}
           >
-            <FiChevronRight />
+            <FiChevronRight className="w-[20px] h-[20px]" />
           </button>
         </div>
       </div>
@@ -397,8 +413,8 @@ const StandardCard = ({ product }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white rounded-lg overflow-hidden shadow-lg h-[500px] flex flex-col border border-gray-200">
-      <div className="h-48 bg-white flex items-center justify-center p-4 flex-shrink-0">
+    <div className="bg-white dark:bg-[#1e1e1e] rounded-lg overflow-hidden shadow-lg h-[500px] flex flex-col transition-colors">
+      <div className="h-48 bg-white dark:bg-[#1e1e1e] flex items-center justify-center p-4 flex-shrink-0">
         <div className="relative w-full h-full">
           <Image
             src={product.img}
@@ -409,7 +425,7 @@ const StandardCard = ({ product }) => {
         </div>
       </div>
 
-      <div className="p-6 flex-1 flex flex-col bg-[#eeeeee] justify-between">
+      <div className="p-6 flex-1 flex flex-col bg-[#f3f3f3] dark:bg-[#252525] justify-between transition-colors">
         <div className="mb-6 h-10 flex items-center flex-shrink-0">
           {product.logoImg ? (
             <div className="relative h-full w-32">
@@ -427,13 +443,13 @@ const StandardCard = ({ product }) => {
           )}
         </div>
 
-        <p className="text-gray-600 text-sm mb-6 flex-1 line-clamp-4">
+        <p className="text-[var(--muted)] text-sm mb-6 flex-1 line-clamp-4">
           {product.description}
         </p>
 
         <div className="flex justify-center">
           <button
-            className="px-8 py-2 border-2 border-black rounded-full hover:bg-black hover:text-white transition min-w-[200px]"
+            className="px-8 py-2 border-2 border-black dark:border-white text-black dark:text-white rounded-full hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition min-w-[200px]"
             onClick={() => router.push(product.link)}
           >
             Know more
@@ -449,8 +465,8 @@ const DriveCard = ({ product }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white rounded-lg overflow-hidden shadow-lg h-[600px] flex flex-col border border-gray-200">
-      <div className="h-72 bg-white flex items-center justify-center p-6 flex-shrink-0">
+    <div className="bg-white dark:bg-[#1e1e1e] rounded-lg overflow-hidden shadow-lg h-[600px] flex flex-col transition-colors">
+      <div className="h-72 bg-white dark:bg-[#1e1e1e] flex items-center justify-center p-6 flex-shrink-0">
         <div className="relative w-full h-full">
           <Image
             src={product.img}
@@ -461,7 +477,7 @@ const DriveCard = ({ product }) => {
         </div>
       </div>
 
-      <div className="p-6 flex-1 flex flex-col bg-[#eeeeee] justify-between">
+      <div className="p-6 flex-1 flex flex-col bg-[#f3f3f3] dark:bg-[#252525] justify-between transition-colors">
         <div className="mb-6 h-10 flex items-center flex-shrink-0">
           {product.logoImg ? (
             <div className="relative h-full w-32">
@@ -479,13 +495,13 @@ const DriveCard = ({ product }) => {
           )}
         </div>
 
-        <p className="text-gray-600 mb-6 flex-1 line-clamp-3">
+        <p className="text-[var(--muted)] mb-6 flex-1 line-clamp-3">
           {product.description}
         </p>
 
         <div className="flex justify-center">
           <button
-            className="px-8 py-2 border-2 border-black rounded-full hover:bg-black hover:text-white transition min-w-[200px]"
+            className="px-8 py-2 border-2 border-black dark:border-white text-black dark:text-white rounded-full hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition min-w-[200px]"
             onClick={() => router.push(product.link)}
           >
             Know more
