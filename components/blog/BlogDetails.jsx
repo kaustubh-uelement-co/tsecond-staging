@@ -31,7 +31,7 @@ export default function BlogDetail() {
   const allBlogs = [
     ...blogData.articles,
     ...blogData.topBlogs,
-    ...blogData.recommendations,
+    // ...blogData.recommendations,
   ];
   const blog = allBlogs.find((b) => b.slug === slug);
 

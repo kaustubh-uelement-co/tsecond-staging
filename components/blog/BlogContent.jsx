@@ -21,51 +21,63 @@ export default function BlogContent({ data }) {
   const prevRecommendedRef = useRef(null);
   const nextRecommendedRef = useRef(null);
 
+  const mainhero = data.blogmain[0];
+
   return (
     <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
       {/* Hero Section */}
 
-      <div className="container-padding mt-6 md:mt-10 3xl:mt-16">
-        <div className="w-full container-padding bg-[#EEE] dark:bg-[#555] p-4 md:p-8 3xl:p-14 rounded-[12px]">
-          <div className="flex flex-col-reverse lg:flex-row gap-8">
-            <div className="w-full lg:w-1/2 space-y-6">
-              <h1 className="title lg:text-left text-center">
-                From the Edge to the Cloud: A Strategic Imperative for
-                Data-Centric Organizations
-              </h1>
 
-              <p className="md:text-[22px] text-[16px] font-poppins-bold lg:text-left text-center">
-                Tsecond delivers faster transfer times, enhanced security, and
-                superior cost efficiency for data-centric organizations.
-              </p>
+      {mainhero && (
 
-              <div className="flex items-center justify-center lg:justify-start gap-3">
-                <img
-                  src="/blogOPT/Avatar-image.svg"
-                  alt="author img"
-                  className="w-12 h-12 rounded-full object-cover"
-                />
-                <div>
-                  <p className="font-semibold text-gray-900 dark:text-white">Bhakti reddy</p>
-                  <p className="text-sm mt-1 text-gray-500 dark:text-white">23 Oct 2025</p>
+
+        <div className="container-padding mt-6 md:mt-10 3xl:mt-16">
+
+          <Link
+            href={`/blog/${mainhero.slug}`}
+            className='block w-full'
+          >
+            <div className="w-full container-padding bg-[#EEE] dark:bg-[#555] p-4 md:p-8 3xl:p-14 rounded-[12px]">
+              <div className="flex flex-col-reverse lg:flex-row gap-8">
+                <div className="w-full lg:w-1/2 space-y-6">
+                  <h1 className="title lg:text-left text-center">
+                   {mainhero.title}
+                  </h1>
+
+                  <p className="md:text-[22px] text-[16px] font-poppins-bold lg:text-left text-center line-clamp-3">
+                   {mainhero.description}
+                  </p>
+
+                  <div className="flex items-center justify-center lg:justify-start gap-3">
+                    <img
+                      src={mainhero.author.avatar}
+                      alt={mainhero.author.name}
+                      className="w-12 h-12 rounded-full object-cover"
+                    />
+                    <div>
+                      <p className="font-semibold text-gray-900 dark:text-white">{mainhero.author.name}</p>
+                      <p className="text-sm mt-1 text-gray-500 dark:text-white">{mainhero.date}</p>
+                     
+                    </div>
+                  </div>
+
+                  <div className="flex w-full justify-center lg:justify-start">
+                    <button className="gradient-bg-btn mt-4 !min-w-[200px]">Know More</button>
+                  </div>
+                </div>
+
+                <div className="w-full lg:w-1/2">
+                  <img
+                    src={mainhero.image}
+                    alt={mainhero.title}
+                    className="w-full md:h-[406px] h-[250px] 3xl:h-[329px] object-cover rounded-[12px]"
+                  />
                 </div>
               </div>
-
-              <div className="flex w-full justify-center lg:justify-start">
-                <button className="gradient-bg-btn mt-4 !min-w-[200px]">Know More</button>
-              </div>
             </div>
-
-            <div className="w-full lg:w-1/2">
-              <img
-                src="/blogOPT/blog-image.webp"
-                alt="Banner"
-                className="w-full md:h-[300px] h-[250px] 3xl:h-[375px] object-cover rounded-[12px]"
-              />
-            </div>
-          </div>
+          </Link>
         </div>
-      </div>
+      )}
 
       {/* ===== DIVE INTO TOP BLOGS SECTION ===== */}
       <section className="container-padding section-block-padding bg-[var(--background)]">
@@ -92,15 +104,14 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#323232] transition-all duration-300 h-full px-[8px] md:px-0 ${
-                        hoveredArticle === blog.id ? "scale-[1.01]  " : ""
-                      }`}
+                      className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#323232] transition-all duration-300 h-full px-[8px] md:px-0 ${hoveredArticle === blog.id ? "scale-[1.01]  " : ""
+                        }`}
                     >
                       <div className="px-[16px] pt-[24px] pb-[8px] sm:px-[24px] sm:pt-[32px] sm:pb-[12px] flex flex-col">
-                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2  ">
+                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
                           {blog.title}
                         </h3>
-                        <p className="desc text-black dark:text-white line-clamp-3 mb-[16px] flex-1  ">
+                        <p className="desc text-black dark:text-white line-clamp-2 mb-[16px] flex-1  ">
                           {blog.description}
                         </p>
                       </div>
@@ -112,11 +123,10 @@ export default function BlogContent({ data }) {
                             src={blog.image}
                             alt={blog.title}
                             fill
-                            className={`object-cover transition-transform duration-500 rounded-xl ${
-                              hoveredArticle === blog.id
+                            className={`object-cover transition-transform duration-500 rounded-xl ${hoveredArticle === blog.id
                                 ? "scale-[1.01]"
                                 : "scale-100"
-                            }`}
+                              }`}
                             quality={75}
                           />
                         </div>
@@ -189,11 +199,10 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#323232] px-[8px] md:px-0 ${
-                        hoveredArticle === `side-${blog.id}`
+                      className={`rounded-lg overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#323232] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
                           ? "scale-[1.01] "
                           : ""
-                      }`}
+                        }`}
                     >
                       {/* IMAGE - LEFT Side */}
                       <div className="p-[12px] sm:p-[14px] md:p-[16px] w-[128px] sm:w-[144px] md:w-[160px] flex-shrink-0">
@@ -203,11 +212,10 @@ export default function BlogContent({ data }) {
                               src={blog.image}
                               alt={blog.title}
                               fill
-                              className={`object-cover transition-transform duration-500 rounded-lg ${
-                                hoveredArticle === `side-${blog.id}`
+                              className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === `side-${blog.id}`
                                   ? "scale-[1.01]"
                                   : "scale-100"
-                              }`}
+                                }`}
                               quality={75}
                             />
                           ) : (
@@ -220,10 +228,10 @@ export default function BlogContent({ data }) {
 
                       <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-1 flex flex-col">
                         {/* Title */}
-                        <h4 className="font-poppins-bold text-[var(--foreground)] text-[12px] sm:text-[14px] mb-[8px] line-clamp-2">
+                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
                           {blog.title}
-                        </h4>
-                        <p className="desc text-[var(--muted)] line-clamp-2 mb-[8px] flex-1 text-[12px] sm:text-[14px]">
+                        </h3>
+                        <p className="desc text-[var(--foreground)] line-clamp-2 mb-[16px] text-[14px]">
                           {blog.description}
                         </p>
 
@@ -270,11 +278,10 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#323232] px-[8px] md:px-0 ${
-                        hoveredArticle === `side-${blog.id}`
+                      className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#323232] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
                           ? " scale-[1.01] "
                           : ""
-                      }`}
+                        }`}
                     >
                       {/* IMAGE - TOP */}
                       <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-1 flex flex-col">
@@ -284,11 +291,10 @@ export default function BlogContent({ data }) {
                               src={blog.image}
                               alt={blog.title}
                               fill
-                              className={`object-cover transition-transform duration-500 rounded-lg ${
-                                hoveredArticle === `side-${blog.id}`
+                              className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === `side-${blog.id}`
                                   ? "scale-[1.01]"
                                   : "scale-100"
-                              }`}
+                                }`}
                               quality={75}
                             />
                           ) : (
@@ -300,11 +306,11 @@ export default function BlogContent({ data }) {
                       </div>
 
                       <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex flex-col">
-                        <h4 className="font-poppins-bold text-[var(--foreground)] text-[12px] sm:text-[14px] mb-[8px] line-clamp-2  ">
+                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
                           {blog.title}
-                        </h4>
+                        </h3>
 
-                        <p className="desc text-[var(--muted)] line-clamp-2 mb-[8px] flex-1 text-[12px] sm:text-[14px]  ">
+                        <p className="desc text-[var(--foreground)] line-clamp-2 mb-[16px] text-[14px]">
                           {blog.description}
                         </p>
 
@@ -403,9 +409,8 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-[420px] sm:h-[440px] md:h-[500px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] px-[8px] md:px-0 ${
-                      hoveredArticle === article.id ? "scale-[1.01]" : ""
-                    }`}
+                    className={`rounded-lg overflow-hidden h-[420px] sm:h-[440px] md:h-[500px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] px-[8px] md:px-0 ${hoveredArticle === article.id ? "scale-[1.01]" : ""
+                      }`}
                   >
                     {/* Image Section - Fixed Height */}
                     <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-shrink-0">
@@ -415,11 +420,10 @@ export default function BlogContent({ data }) {
                             src={article.image}
                             alt={article.title}
                             fill
-                            className={`object-cover transition-transform duration-500 rounded-lg ${
-                              hoveredArticle === article.id
+                            className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === article.id
                                 ? "scale-[1.01]"
                                 : "scale-100"
-                            }`}
+                              }`}
                             quality={75}
                           />
                         ) : (
@@ -456,11 +460,11 @@ export default function BlogContent({ data }) {
                           </span>
                         </div>
 
-                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2  ">
+                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
                           {article.title}
                         </h3>
 
-                        <p className="desc text-[var(--foreground)] line-clamp-3 mb-[16px] text-[14px]  ">
+                        <p className="desc text-[var(--foreground)] line-clamp-3 mb-[16px] text-[14px]">
                           {article.description}
                         </p>
                       </div>
@@ -499,7 +503,7 @@ export default function BlogContent({ data }) {
       </section>
 
       {/* ===== RECOMMENDED SECTION ===== */}
-      <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[var(--background)]">
+      {/* <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[var(--background)]">
         <div className="flex items-center justify-between mb-[24px] md:mb-[32px]">
           <h2 className="!text-[23px] md:!text-[32px] title  px-[8px] md:px-0">
             Recommended for you
@@ -652,7 +656,7 @@ export default function BlogContent({ data }) {
             ))}
           </Swiper>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }
