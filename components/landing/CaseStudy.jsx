@@ -338,7 +338,7 @@ const CaseStudyCard = ({ study }) => {
         <div className="grid grid-cols-4 gap-2 md:gap-3 pb-4 md:pb-5 flex-shrink-0">
           {study.labels.map((label, idx) => (
             <div key={idx} className="flex flex-col items-center text-center">
-              <div className="relative w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden mb-1.5 border-2 border-purple-500">
+              <div className="relative w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden mb-1.5 ">
                 <Image
                   src={study.images[idx]}
                   alt={label}
