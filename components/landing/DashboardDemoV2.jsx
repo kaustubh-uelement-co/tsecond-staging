@@ -315,7 +315,7 @@ const ProductCard = ({
 
         {/* Buttons Section */}
         <div
-          className={`flex flex-col md:flex-row gap-2 md:gap-10 pt-4 flex-shrink-0 ${
+          className={`flex flex-col md:flex-row gap-4 md:gap-10 pt-4 flex-shrink-0 ${
             isExpanded ? "" : "mt-auto"
           }`}
         >

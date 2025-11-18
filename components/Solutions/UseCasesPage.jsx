@@ -181,6 +181,9 @@ const HeroSection = () => {
         fill
         className="object-cover"
         priority
+        loading="eager"
+        sizes="100vw"
+        quality={85}
       />
 
       <div className="absolute inset-0 bg-black/60 dark:bg-black/70"></div>
@@ -261,6 +264,9 @@ const IntroSection = () => {
                 alt="Edge AI Platform"
                 fill
                 className="object-cover"
+                loading="eager"
+                sizes="(max-width: 768px) 100vw, 50vw"
+                quality={80}
               />
             </div>
           </div>
@@ -288,13 +294,16 @@ const UseCaseSection = ({ section, index, router }) => {
             isEven ? "md:flex-row" : "md:flex-row-reverse"
           } gap-12 items-center`}
         >
-          <div className="flex-1">
+          <div className="flex-1 w-full">
             <div className="relative w-full h-[250px] md:h-[400px] 3xl:h-[300px]">
               <Image
                 src={section.img}
                 alt={section.imgTitle}
                 fill
                 className="object-cover rounded-lg"
+                sizes="(max-width: 768px) 100vw, 50vw"
+                quality={80}
+                loading={index < 2 ? "eager" : "lazy"}
               />
             </div>
           </div>
@@ -367,13 +376,15 @@ const OtherUseCasesSection = ({ useCases, router }) => {
 
 const OtherUseCaseCard = ({ useCase, router }) => {
   return (
-    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg dark:shadow-black/50 p-6 flex flex-col">
-      <div className="relative h-64">
+    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg dark:shadow-black/50 p-6 flex flex-col h-full">
+      <div className="relative h-64 w-full flex-shrink-0">
         <Image
           src={useCase.img}
           alt={useCase.imgTitle}
           fill
           className="object-cover rounded-[12px]"
+          sizes="(max-width: 768px) 100vw, 33vw"
+          quality={75}
         />
       </div>
 

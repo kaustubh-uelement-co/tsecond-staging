@@ -207,7 +207,7 @@ const Products = () => {
 
   return (
     <div className="bg-[var(--background)] text-[var(--foreground)] min-h-screen transition-colors">
-      <div className="pt-10 mb-12 container-padding">
+      <div className="pt-6 mb-12 container-padding">
         <Breadcrumb breadObj={breadObj} />
       </div>
 
@@ -215,7 +215,7 @@ const Products = () => {
       <HeroSection products={heroProducts} />
 
       {/* Category Sections */}
-      <section className="py-16 bg-[#EEEEEE] dark:bg-[var(--background)]">
+      <section className="py-8 bg-[#EEEEEE] dark:bg-[var(--background)]">
         {categories.map((category) => (
           <CategorySection
             key={category}
@@ -235,7 +235,7 @@ const HeroSection = ({ products }) => {
   const swiperRef = useRef(null);
 
   return (
-    <div className="w-full bg-white dark:bg-[#1e1e1e] py-12 transition-colors">
+    <div className="w-full bg-white dark:bg-[#1e1e1e] py-0 transition-colors">
       <div className="container-padding">
         <Swiper
           modules={[Pagination, Autoplay]}

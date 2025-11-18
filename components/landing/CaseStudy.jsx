@@ -294,11 +294,11 @@ const CaseStudy = () => {
 // Case Study Card Component with Viewport-Based Height
 const CaseStudyCard = ({ study }) => {
   return (
-    <div className="bg-white rounded-[12px] overflow-hidden shadow-lg flex flex-col case-study-card">
+    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg flex flex-col case-study-card">
       {/* Category Header */}
       <div className="px-4 md:px-6 pt-4 md:pt-5 pb-5 flex-shrink-0">
         <h3
-          className="text-lg md:text-xl lg:text-2xl font-poppins-bold text-black"
+          className="text-lg md:text-xl lg:text-2xl font-poppins-bold text-black dark:text-white"
           style={{ fontWeight: 900 }}
         >
           {study.category}
@@ -322,12 +322,12 @@ const CaseStudyCard = ({ study }) => {
       {/* Content */}
       <div className="px-4 md:px-6 flex-1 flex flex-col min-h-0">
         {/* Title */}
-        <h4 className="text-base md:text-lg lg:text-xl font-semibold text-black mb-2 flex-shrink-0">
+        <h4 className="text-base md:text-lg lg:text-xl font-semibold text-black dark:text-white mb-2 flex-shrink-0">
           {study.title}
         </h4>
 
         {/* Description */}
-        <p className="text-xs md:text-sm text-gray-600 leading-relaxed mb-3 line-clamp-3 flex-shrink-0">
+        <p className="text-xs md:text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-3 line-clamp-3 flex-shrink-0">
           {study.desc}
         </p>
 
