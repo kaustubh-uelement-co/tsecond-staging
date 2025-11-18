@@ -315,7 +315,7 @@ const ProductCard = ({
 
         {/* Buttons Section */}
         <div
-          className={`flex flex-row gap-3 pt-4 flex-shrink-0 ${
+          className={`flex flex-row gap-10 pt-4 flex-shrink-0 ${
             isExpanded ? "" : "mt-auto"
           }`}
         >
@@ -336,18 +336,20 @@ const ProductCard = ({
                 {slide.primaryBtn}
               </button>
 
-              <button
-                className="w-full py-3 rounded-full font-semibold text-[15px]
-                  bg-white border-2 border-purple-600 text-purple-600
-                  hover:bg-purple-50 transition-colors flex items-center justify-center gap-2"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  router.push("/contact");
-                }}
-              >
-                <span className="text-purple-600">▶</span>
-                {slide.secondaryBtn}
-              </button>
+              <div className="flex justify-center w-full">
+                <div className="gradient-border md:py-2 py-1 md:px-5 px-4 rounded-full flex gap-2 items-center justify-center text-center font-bold w-full">
+                  <button
+                    className={`text-transparent bg-clip-text bg-gradient-to-r from-[#aa00f8] to-[#2080f9] dark:text-white dark:bg-none text-center gap-2`}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      router.push("/contact");
+                    }}
+                  >
+                    <span className="text-purple-600">▶</span>{" "}
+                    {slide.secondaryBtn}
+                  </button>
+                </div>
+              </div>
             </>
           ) : (
             <button
