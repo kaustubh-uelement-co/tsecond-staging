@@ -1,4 +1,50 @@
 export const blogData = {
+  categories: [
+  {
+    id: 1,
+    name: "Aerospace",
+    slug: "aerospace",
+    image: "/blogOPT/aerospace.webp",
+    articleCount: 12
+  },
+  {
+    id: 2,
+    name: "Entertainment",
+    slug: "entertainment",
+    image: "/blogOPT/entertainment.webp",
+    articleCount: 13
+  },
+  {
+    id: 3,
+    name: "Robotics",
+    slug: "robotics",
+    image: "/blogOPT/robotics.webp",
+    articleCount: 11
+  },
+  {
+    id: 4,
+    name: "Manufacturing",
+    slug: "manufacturing",
+    image: "/blogOPT/manufacturing.webp",
+    articleCount: 10
+  },
+  {
+    id: 5,
+    name: "Entertainment",
+    slug: "entertainment",
+    image: "/blogOPT/entertainment.webp",
+    articleCount: 13
+  },
+  {
+    id: 6,
+    name: "Manufacturing",
+    slug: "manufacturing",
+    image: "/blogOPT/manufacturing.webp",
+    articleCount: 10
+  },
+  
+  
+],
   blogmain: [
     {
       "id": 8,

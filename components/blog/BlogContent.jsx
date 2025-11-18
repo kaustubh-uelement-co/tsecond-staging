@@ -21,6 +21,9 @@ export default function BlogContent({ data }) {
   const prevRecommendedRef = useRef(null);
   const nextRecommendedRef = useRef(null);
 
+  const prevCategoriesRef = useRef(null);
+  const nextCategoriesRef = useRef(null);
+
   const mainhero = data.blogmain[0];
 
   return (
@@ -29,8 +32,6 @@ export default function BlogContent({ data }) {
 
 
       {mainhero && (
-
-
         <div className="container-padding mt-6 md:mt-10 3xl:mt-16">
 
           <Link
@@ -41,11 +42,11 @@ export default function BlogContent({ data }) {
               <div className="flex flex-col-reverse lg:flex-row gap-8">
                 <div className="w-full lg:w-1/2 space-y-6">
                   <h1 className="title lg:text-left text-center">
-                   {mainhero.title}
+                    {mainhero.title}
                   </h1>
 
                   <p className="md:text-[22px] text-[16px] font-poppins-bold lg:text-left text-center line-clamp-3">
-                   {mainhero.description}
+                    {mainhero.description}
                   </p>
 
                   <div className="flex items-center justify-center lg:justify-start gap-3">
@@ -57,7 +58,7 @@ export default function BlogContent({ data }) {
                     <div>
                       <p className="font-semibold text-gray-900 dark:text-white">{mainhero.author.name}</p>
                       <p className="text-sm mt-1 text-gray-500 dark:text-white">{mainhero.date}</p>
-                     
+
                     </div>
                   </div>
 
@@ -78,6 +79,99 @@ export default function BlogContent({ data }) {
           </Link>
         </div>
       )}
+
+      {/* TOP CATEGORIES SECTION  */}
+      {/* <section className="container-padding section-gap bg-[var(--background)]">
+        <div className="flex items-center justify-between mb-[24px] md:mb-[32px] px-[8px] md:px-0">
+          <h2 className="title">Top Categories</h2>
+
+          <div className="flex items-center gap-[16px]">
+            <button
+              ref={prevCategoriesRef}
+              className="p-[8px] md:p-[12px] rounded-full w-[40px] h-[40px] md:w-[48px] md:h-[48px] flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01]"
+              aria-label="Previous"
+            >
+              <ArrowLeft className="w-[20px] h-[20px] text-gray-800 dark:text-white" />
+            </button>
+            <button
+              ref={nextCategoriesRef}
+              className="p-[8px] md:p-[12px] rounded-full w-[40px] h-[40px] md:w-[48px] md:h-[48px] flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01]"
+              aria-label="Next"
+            >
+              <ArrowRight className="w-[20px] h-[20px] text-gray-800 dark:text-white" />
+            </button>
+          </div>
+        </div>
+
+        <div className="w-full overflow-x-auto scrollbar-hide">
+          <Swiper
+            modules={[Navigation]}
+            spaceBetween={16}
+            slidesPerView={1}
+            speed={600}
+            breakpoints={{
+              640: { slidesPerView: 2, spaceBetween: 16 },
+              1024: { slidesPerView: 3, spaceBetween: 20 },
+              1280: { slidesPerView: 4, spaceBetween: 24 },
+            }}
+            onBeforeInit={(swiper) => {
+              swiper.params.navigation.prevEl = prevCategoriesRef.current;
+              swiper.params.navigation.nextEl = nextCategoriesRef.current;
+            }}
+            onInit={(swiper) => {
+              swiper.navigation.init();
+              swiper.navigation.update();
+            }}
+            navigation={{
+              prevEl: prevCategoriesRef.current,
+              nextEl: nextCategoriesRef.current,
+              disabledClass: "opacity-30 cursor-not-allowed",
+            }}
+            className="!overflow-visible"
+          >
+            {data.categories.map((category) => (
+              <SwiperSlide key={category.id}>
+                <Link
+                  href={`/blog/category/${category.slug}`}
+                  onMouseEnter={() => setHoveredArticle(`cat-${category.id}`)}
+                  onMouseLeave={() => setHoveredArticle(null)}
+                >
+                  <div
+                    className={`rounded-[12px] overflow-hidden bg-[#EEEEEE] dark:bg-[#555] transition-all duration-300 px-[8px] md:px-0 ${hoveredArticle === `cat-${category.id}` ? "scale-[1.02]" : ""
+                      }`}
+                  >
+                    <div className="flex items-center gap-4 p-4">
+                      
+                      <div className="relative w-[80px] h-[80px] md:w-[90px] md:h-[90px] rounded-[12px] overflow-hidden flex-shrink-0">
+                        <Image
+                          src={category.image}
+                          alt={category.name}
+                          fill
+                          className="object-cover"
+                          quality={75}
+                        />
+                      </div>
+
+                      
+                      <div className="flex-1 min-w-0">
+                        <h3 className="font-mont-bold text-[var(--foreground)] text-[16px] md:text-[18px] mb-1 truncate">
+                          {category.name}
+                        </h3>
+                        <div className="flex items-center gap-2 text-[var(--muted)]">
+                          <span className="text-[12px] md:text-[14px] font-medium">
+                            {category.articleCount} Articles
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </Link>
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
+      </section> */}
+
 
       {/* ===== DIVE INTO TOP BLOGS SECTION ===== */}
       <section className="container-padding section-block-padding bg-[var(--background)]">
@@ -104,7 +198,7 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#323232] transition-all duration-300 h-full px-[8px] md:px-0 ${hoveredArticle === blog.id ? "scale-[1.01]  " : ""
+                      className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#555] transition-all duration-300 h-full px-[8px] md:px-0 ${hoveredArticle === blog.id ? "scale-[1.01]  " : ""
                         }`}
                     >
                       <div className="px-[16px] pt-[24px] pb-[8px] sm:px-[24px] sm:pt-[32px] sm:pb-[12px] flex flex-col">
@@ -124,8 +218,8 @@ export default function BlogContent({ data }) {
                             alt={blog.title}
                             fill
                             className={`object-cover transition-transform duration-500 rounded-xl ${hoveredArticle === blog.id
-                                ? "scale-[1.01]"
-                                : "scale-100"
+                              ? "scale-[1.01]"
+                              : "scale-100"
                               }`}
                             quality={75}
                           />
@@ -199,9 +293,9 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#323232] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
-                          ? "scale-[1.01] "
-                          : ""
+                      className={`rounded-lg overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#555] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
+                        ? "scale-[1.01] "
+                        : ""
                         }`}
                     >
                       {/* IMAGE - LEFT Side */}
@@ -213,8 +307,8 @@ export default function BlogContent({ data }) {
                               alt={blog.title}
                               fill
                               className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === `side-${blog.id}`
-                                  ? "scale-[1.01]"
-                                  : "scale-100"
+                                ? "scale-[1.01]"
+                                : "scale-100"
                                 }`}
                               quality={75}
                             />
@@ -278,9 +372,9 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#323232] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
-                          ? " scale-[1.01] "
-                          : ""
+                      className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#555] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
+                        ? " scale-[1.01] "
+                        : ""
                         }`}
                     >
                       {/* IMAGE - TOP */}
@@ -292,8 +386,8 @@ export default function BlogContent({ data }) {
                               alt={blog.title}
                               fill
                               className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === `side-${blog.id}`
-                                  ? "scale-[1.01]"
-                                  : "scale-100"
+                                ? "scale-[1.01]"
+                                : "scale-100"
                                 }`}
                               quality={75}
                             />
@@ -409,7 +503,7 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-[420px] sm:h-[440px] md:h-[500px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] px-[8px] md:px-0 ${hoveredArticle === article.id ? "scale-[1.01]" : ""
+                    className={`rounded-lg overflow-hidden h-[420px] sm:h-[440px] md:h-[500px] flex flex-col transition-all duration-300 bg-white dark:bg-[#555] px-[8px] md:px-0 ${hoveredArticle === article.id ? "scale-[1.01]" : ""
                       }`}
                   >
                     {/* Image Section - Fixed Height */}
@@ -421,8 +515,8 @@ export default function BlogContent({ data }) {
                             alt={article.title}
                             fill
                             className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === article.id
-                                ? "scale-[1.01]"
-                                : "scale-100"
+                              ? "scale-[1.01]"
+                              : "scale-100"
                               }`}
                             quality={75}
                           />
