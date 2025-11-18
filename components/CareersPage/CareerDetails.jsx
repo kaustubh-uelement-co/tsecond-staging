@@ -8,7 +8,7 @@ import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import "react-phone-input-2/lib/style.css";
 import { FaLocationDot, FaUser, FaBriefcase } from "react-icons/fa6";
 import { jobsData } from "../../data/jobsData";
-import { buildApiUrl, INTERNAL_SECRET } from "utils/runtimeENV";
+import { buildApiUrl, INTERNAL_SECRET } from "utils/runtimeEnv";
 
 const CareerDetails = () => {
   const router = useRouter();
