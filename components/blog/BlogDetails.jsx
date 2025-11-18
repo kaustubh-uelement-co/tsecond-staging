@@ -171,7 +171,7 @@ export default function BlogDetail() {
             </p>
           ))}
         </article>
-        <section className="w-full bg-[#EDEDED] rounded-lg container-padding section-block-padding">
+        <section className="w-full bg-[#EDEDED] dark:bg-[#323232] rounded-lg container-padding section-block-padding">
           {/* Heading */}
           <h2 className="text-xl md:text-3xl font-bold leading-snug font-poppins-bold font-bold mb-8">
             For more information about BRYCK Platform visit our{" "}
@@ -184,7 +184,7 @@ export default function BlogDetail() {
             </a>
           </h2>
 
-          <div className="flex gap-4 border-l-2 border-black pl-4 flex-col">
+          <div className="flex gap-6 border-l-2 border-black dark:border-white pl-4 flex-col">
             <div className="desc !font-poppins-bold">Article Written By</div>
             <div className="flex gap-2 items-center">
               <Image

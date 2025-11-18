@@ -33,7 +33,7 @@ const SolutionIntro = ({
             <h1 className="sub-title font-bold !font-poppins-bold text-black mb-6 dark:text-white">
               {title}
             </h1>
-            <h1 className="!font-poppins-bold font-bold text-[16px] md:text-[18px] text-gray-900 dark:text-white mb-6">
+            <h1 className="!font-poppins-bold font-bold text-[16px] md:text-[18px] md:w-[80%] w-full text-gray-900 dark:text-white mb-6">
               {subtitle}
             </h1>
             <p className="desc text-gray-600 leading-relaxed whitespace-pre-line dark:text-[#ccc]">

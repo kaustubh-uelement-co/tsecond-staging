@@ -24,46 +24,48 @@ export default function BlogContent({ data }) {
   return (
     <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
       {/* Hero Section */}
- 
- <div className="container-padding mt-6 md:mt-10 3xl:mt-16">
-    <div className="w-full container-padding bg-[#EEE] dark:bg-[#555] p-4 md:p-8 3xl:p-14 rounded-[12px]">
-      <div className="flex flex-col lg:flex-row gap-8">
-        <div className="w-full lg:w-1/2 space-y-6">
-          <h1 className="title">
-            From the Edge to the Cloud: A Strategic Imperative for Data-Centric Organizations
-          </h1>
-          
-          <p className="md:text-[22px] text-[16px] font-poppins-bold">
-            Tsecond delivers faster transfer times, enhanced security, and superior cost efficiency for data-centric organizations.
-          </p>
 
-          <div className="flex items-center gap-3">
-            <img
-              src="/blogOPT/Avatar-image.svg"
-              alt="author img"
-              className="w-12 h-12 rounded-full object-cover"
-            />
-            <div>
-              <p className="font-semibold text-gray-900">Bhakti reddy</p>
-              <p className="text-sm mt-1 text-gray-500">23 Oct 2025</p>
+      <div className="container-padding mt-6 md:mt-10 3xl:mt-16">
+        <div className="w-full container-padding bg-[#EEE] dark:bg-[#555] p-4 md:p-8 3xl:p-14 rounded-[12px]">
+          <div className="flex flex-col-reverse lg:flex-row gap-8">
+            <div className="w-full lg:w-1/2 space-y-6">
+              <h1 className="title lg:text-left text-center">
+                From the Edge to the Cloud: A Strategic Imperative for
+                Data-Centric Organizations
+              </h1>
+
+              <p className="md:text-[22px] text-[16px] font-poppins-bold lg:text-left text-center">
+                Tsecond delivers faster transfer times, enhanced security, and
+                superior cost efficiency for data-centric organizations.
+              </p>
+
+              <div className="flex items-center justify-center lg:justify-start gap-3">
+                <img
+                  src="/blogOPT/Avatar-image.svg"
+                  alt="author img"
+                  className="w-12 h-12 rounded-full object-cover"
+                />
+                <div>
+                  <p className="font-semibold text-gray-900 dark:text-white">Bhakti reddy</p>
+                  <p className="text-sm mt-1 text-gray-500 dark:text-white">23 Oct 2025</p>
+                </div>
+              </div>
+
+              <div className="flex w-full justify-center lg:justify-start">
+                <button className="gradient-bg-btn mt-4">Know More</button>
+              </div>
+            </div>
+
+            <div className="w-full lg:w-1/2">
+              <img
+                src="/blogOPT/blog-image.webp"
+                alt="Banner"
+                className="w-full md:h-[300px] h-[250px] 3xl:h-[375px] object-cover rounded-[12px]"
+              />
             </div>
           </div>
-
-          <button className="gradient-bg-btn mt-4">
-            Know More
-          </button>
-        </div>
-
-        <div className="w-full lg:w-1/2">
-          <img
-            src="/blogOPT/blog-image.webp"
-            alt="Banner"
-            className="w-full md:h-[350px] h-[250px] 3xl:h-[450px] object-cover rounded-[12px]"
-          />
         </div>
       </div>
-      </div>
-    </div>
 
       {/* ===== DIVE INTO TOP BLOGS SECTION ===== */}
       <section className="container-padding section-block-padding bg-[var(--background)]">

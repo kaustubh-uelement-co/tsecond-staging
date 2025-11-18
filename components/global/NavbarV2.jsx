@@ -347,7 +347,7 @@ const NavbarV2 = () => {
     { name: "Careers", href: "/careers" },
     // { name: "Resources", href: "/resources", disabled: true },
     { name: "Contact", href: "/contact" },
-    { name: "Blog", href: "https://medium.com/@tsecond.inc", external: true },
+    { name: "Blog", href: "/blog", external: false },
   ];
 
   const languages = [
