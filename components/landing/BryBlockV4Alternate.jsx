@@ -206,7 +206,7 @@ const BryBlockV4Alternate = () => {
                       Learn More
                     </button>
                     <button
-                      className="px-6 py-3 rounded-full bg-black text-white font-semibold flex items-center justify-center gap-2 hover:bg-gray-800 transition min-w-[170px]"
+                      className="px-6 py-2 rounded-full bg-black text-white font-semibold flex items-center justify-center gap-2 hover:bg-gray-800 transition min-w-[170px]"
                       onClick={() => window.open(tab.datasheet, "_blank")}
                     >
                       <FiDownloadCloud />
