@@ -136,7 +136,7 @@ const ProductsCategoryPageLayoutV4 = ({
               <section className="w-full text-center flex md:flex-row flex-col gap-10 md:gap-2">
                 {/* Image & Description */}
                 <div className="text-left md:w-[60%] w-full">
-                  <div className="flex w-fit items-center justify-between border border-[#00000080] title-content-gap rounded-[4px] p-1 px-3">
+                  <div className="flex w-fit items-center justify-between mx-auto md:mx-0 border border-[#00000080] title-content-gap rounded-[4px] p-1 px-3">
                     <h1 className="text-[16px] md:text-[22px] font-bold text-black dark:text-white font-poppins-bold">
                       {tabContent[activeTab?.label]?.category}
                     </h1>
@@ -196,13 +196,13 @@ const ProductsCategoryPageLayoutV4 = ({
                     </div>
                   </div>
 
-                  <h1 className="text-xl md:text-3xl font-mont-bold text-[var(--black-white)]">
+                  <h1 className="text-xl md:text-3xl font-mont-bold text-center md:text-left text-[var(--black-white)]">
                     {tabContent[activeTab?.label]?.hero?.title}
                   </h1>
-                  <p className="mt-5 title-content-gap text-[var(--black-white)] md:w-[85%] text-xl md:text-2xl w-full font-poppins font-bold">
+                  <p className="mt-5 title-content-gap text-[var(--black-white)] text-center md:text-left md:w-[85%] text-xl md:text-2xl w-full font-poppins font-bold">
                     {tabContent[activeTab?.label]?.hero?.desc}
                   </p>
-                  <p className="font-poppins-bold text-[var(--black-white)] md:text-[18px] text-[15px] md:w-[85%] w-full font-bold">
+                  <p className="font-poppins-bold text-[var(--black-white)] text-center md:text-left md:text-[18px] text-[15px] md:w-[85%] w-full font-bold">
                     {tabContent[activeTab?.label]?.hero?.desc2}
                   </p>
                 </div>
@@ -217,14 +217,14 @@ const ProductsCategoryPageLayoutV4 = ({
                     tabContent[activeTab.label]?.isCube
                       ? "md:h-16 h-8 w-auto"
                       : tabContent[activeTab.label]?.id === "t2fx"
-                      ? "md:h-[200px] h-[100px] md:w-[600px] w-[300px]"
-                      : "md:h-[250px] 3xl:h-[300px] h-[150px]"
+                      ? "md:h-[200px] h-[100px] md:w-[600px] w-[200px]"
+                      : "md:h-[250px] 3xl:h-[350px] h-[125px]"
                   }
                 `}
                   />
 
                   {tabContent[activeTab?.label]?.isAi && (
-                    <div className="absolute -top-2 right-1/3 -translate-x-1/2">
+                    <div className="absolute -top-2 right-1 -translate-x-1/2">
                       <Image
                         loading="lazy"
                         src="/landingOPT/Ailogo.webp"
