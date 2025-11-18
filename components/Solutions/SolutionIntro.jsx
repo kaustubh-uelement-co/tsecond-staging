@@ -29,14 +29,14 @@ const SolutionIntro = ({
           </div>
 
           {/* Content - 50% width */}
-          <div className="w-full lg:w-1/2 flex flex-col">
-            <h1 className="sub-title font-bold !font-poppins-bold text-black mb-6">
+          <div className="w-full lg:w-1/2 flex flex-col ">
+            <h1 className="sub-title font-bold !font-poppins-bold text-black mb-6 dark:text-white">
               {title}
             </h1>
-            <h1 className="!font-poppins-bold font-bold text-[16px] md:text-[18px] text-gray-900 mb-6">
+            <h1 className="!font-poppins-bold font-bold text-[16px] md:text-[18px] text-gray-900 dark:text-white mb-6">
               {subtitle}
             </h1>
-            <p className="desc text-gray-600 leading-relaxed whitespace-pre-line">
+            <p className="desc text-gray-600 leading-relaxed whitespace-pre-line dark:text-[#ccc]">
               {description}
             </p>
           </div>
@@ -50,16 +50,16 @@ const SolutionIntro = ({
               <div key={index} className="border-b border-[#23232350]">
                 <button
                   onClick={() => toggle(index)}
-                  className="w-full flex justify-between items-center py-6 text-left hover:bg-gray-50 transition-colors duration-200"
+                  className="w-full flex justify-between items-center py-6 text-left transition-colors duration-200"
                 >
-                  <h3 className="text-xl lg:text-2xl font-bold font-poppins-bold text-gray-900">
+                  <h3 className="text-xl lg:text-2xl font-bold font-poppins-bold text-gray-900 dark:text-white">
                     {feature.title}
                   </h3>
                   <div className="flex-shrink-0 ml-4">
                     {openIndex === index ? (
-                      <Minus className="w-6 h-6" strokeWidth={3} />
+                      <Minus className="w-6 h-6 dark:text-white" strokeWidth={3} />
                     ) : (
-                      <Plus className="w-6 h-6" strokeWidth={3} />
+                      <Plus className="w-6 h-6 dark:text-white" strokeWidth={3} />
                     )}
                   </div>
                 </button>
@@ -67,11 +67,11 @@ const SolutionIntro = ({
                 <div
                   className={`overflow-hidden transition-all duration-500 ease-in-out ${
                     openIndex === index
-                      ? "max-h-40 opacity-100"
+                      ? "max-h-50 opacity-100"
                       : "max-h-0 opacity-0"
                   }`}
                 >
-                  <p className="text-gray-600 text-base lg:text-lg pb-6 leading-relaxed">
+                  <p className="text-gray-600 dark:text-[#ccc] text-base lg:text-lg pb-6 leading-relaxed">
                     {feature.description}
                   </p>
                 </div>

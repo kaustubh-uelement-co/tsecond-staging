@@ -131,13 +131,13 @@ const ProductsCategoryPageLayoutV4 = ({
 
         {/* Content */}
         <div className="">
-          <div className="flex flex-col items-center bg-white dark:bg-[#555]">
-            <div className="flex flex-col bg-[#EEE] container-padding section-block-padding">
+          <div className="flex flex-col items-center">
+            <div className="flex flex-col bg-[#EEE] dark:bg-[#555] container-padding section-block-padding">
               <section className="w-full text-center flex md:flex-row flex-col gap-10 md:gap-2">
                 {/* Image & Description */}
                 <div className="text-left md:w-[60%] w-full">
                   <div className="flex w-fit items-center justify-between border border-[#00000080] title-content-gap rounded-[4px] p-1 px-3">
-                    <h1 className="text-[16px] md:text-[22px] font-bold text-black font-poppins-bold">
+                    <h1 className="text-[16px] md:text-[22px] font-bold text-black dark:text-white font-poppins-bold">
                       {tabContent[activeTab?.label]?.category}
                     </h1>
 
@@ -237,7 +237,7 @@ const ProductsCategoryPageLayoutV4 = ({
                   )}
                 </div>
               </section>
-              <p className="md:mt-20 mt-10 text-[var(--black-white)] bg-[#FBFBFB] p-8 rounded-[12px] font-poppins md:text-[20px] text-[16px]">
+              <p className="md:mt-20 mt-10 text-[var(--black-white)] bg-[#FBFBFB] dark:bg-[#323232] p-8 rounded-[12px] font-poppins md:text-[20px] text-[16px]">
                 {tabContent[activeTab?.label]?.hero?.desc3}
               </p>
             </div>
@@ -303,7 +303,7 @@ const ProductsCategoryPageLayoutV4 = ({
 
             {tabContent[activeTab.label]?.deploymentReadyPlatforms?.length >
               0 && (
-              <section className="w-full p-6 md:px-20 flex flex-col gap-6 bg-[#EEE] container-padding section-block-padding">
+              <section className="w-full p-6 md:px-20 flex flex-col gap-6 bg-[#EEE] dark:bg-[#555] container-padding section-block-padding">
                 <h6
                   className="text-lg sm:text-3xl font-bold font-poppins-bold text-[var(--black-white)]"
                   style={{
@@ -320,12 +320,12 @@ const ProductsCategoryPageLayoutV4 = ({
                     (data) => (
                       <div
                         key={data.title}
-                        className="bg-white p-4 rounded-[12px] flex flex-col justify-between items-center"
+                        className="bg-white dark:bg-[#323232] p-4 rounded-[12px] flex flex-col justify-between items-center"
                       >
                         <h1 className="text-lg sm:text-2xl mb-2 font-poppins-bold text-center font-bold text-[var(--black-white)]">
                           {data.title}
                         </h1>
-                        <p className="mt-1 font-poppins text-center">
+                        <p className="mt-1 font-poppins text-center dark:text-white">
                           {data.desc}
                         </p>
                       </div>
@@ -357,7 +357,7 @@ const ProductsCategoryPageLayoutV4 = ({
                           index === 0 ? "border-t md:py-5 py-3" : ""
                         } border-b border-[#00000050]`}
                       >
-                        <span className="md:w-2/5 w-full font-bold font-poppins-bold md:text-[22px] text-[16px]">
+                        <span className="md:w-2/5 w-full font-bold font-poppins-bold md:text-[22px] dark:text-white text-[16px]">
                           {item.title}
                         </span>
 

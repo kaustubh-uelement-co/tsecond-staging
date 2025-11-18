@@ -41,8 +41,8 @@ function SolutionHeroV2({
               shadow-lg
               flex flex-col items-center
               w-full 
-              max-w-full sm:max-w-md
-              min-h-[300px] sm:h-80 md:h-100
+              max-w-full sm:max-w-md mb-6 md:mb-0
+              min-h-[250px] sm:h-80 md:h-100
               border-2 border-[#fff]
             "
           >

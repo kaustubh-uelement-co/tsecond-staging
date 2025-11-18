@@ -26,7 +26,7 @@ export default function BlogContent({ data }) {
       {/* Hero Section */}
  
  <div className="container-padding mt-6 md:mt-10 3xl:mt-16">
-    <div className="w-full container-padding bg-[#EEE] p-4 md:p-8 3xl:p-14 rounded-[12px]">
+    <div className="w-full container-padding bg-[#EEE] dark:bg-[#555] p-4 md:p-8 3xl:p-14 rounded-[12px]">
       <div className="flex flex-col lg:flex-row gap-8">
         <div className="w-full lg:w-1/2 space-y-6">
           <h1 className="title">
