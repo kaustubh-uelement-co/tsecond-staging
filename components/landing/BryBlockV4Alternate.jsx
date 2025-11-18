@@ -134,11 +134,11 @@ const BryBlockV4Alternate = () => {
             }}
             pagination={{
               clickable: true,
-              bulletClass: "swiper-pagination-bullet product-bullet-alt",
+              bulletClass: "swiper-pagination-bullet hero-bullet",
               bulletActiveClass:
-                "swiper-pagination-bullet-active product-bullet-active-alt",
+                "swiper-pagination-bullet-active hero-bullet-active",
             }}
-            className="product-swiper-alt"
+            className="hero-swiper"
           >
             {tabs.map((tab, index) => (
               <SwiperSlide key={index}>

@@ -12,8 +12,8 @@ import {
   FiPlus,
   FiX,
 } from "react-icons/fi";
-import DarkModeToggle from "./DarkModeToggle"; // assuming this is your own component
-import DarkModeToggleV2 from "./DarkModeToggleV2"; // assuming this is your own component
+import DarkModeToggle from "./DarkModeToggle";
+import DarkModeToggleV2 from "./DarkModeToggleV2";
 import NavbarImageDropdown from "./NavbarImageDropdown";
 
 const NavbarV2 = () => {
@@ -22,6 +22,7 @@ const NavbarV2 = () => {
   const [mobileMenu, setMobileMenu] = useState(false);
   const [currentLang, setCurrentLang] = useState(null);
   const [hoveredItem, setHoveredItem] = useState(null);
+  const [expandedMobileItem, setExpandedMobileItem] = useState(null); // NEW: Track expanded mobile menu
   const navRef = useRef(null);
 
   useEffect(() => {
@@ -36,15 +37,12 @@ const NavbarV2 = () => {
     };
   }, []);
 
-  // const location = useLocation();
-  // const navigate = useNavigate();
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
 
   // Initialize currentLang from localStorage on mount
   useEffect(() => {
-    // Build a mutable URLSearchParams from the readonly searchParams
     const params = new URLSearchParams(
       Array.from(searchParams?.entries ? searchParams.entries() : [])
     );
@@ -60,7 +58,6 @@ const NavbarV2 = () => {
       if (!saved) {
         const fetchCountry = async () => {
           try {
-            // Fetch country info from IP
             const res = await fetch("https://ipapi.co/json/");
             const data = await res.json();
             const countryCode = data?.country?.toUpperCase();
@@ -223,83 +220,45 @@ const NavbarV2 = () => {
       alignment: "center",
       items: [
         {
-          // id: "distributed-command-control",
-          // id: "uses",
           name: "Distributed Command & Control",
           desc: "Enabling autonomous, secure & coordinated decision-making.",
         },
         {
-          // id: "guidance-navigation",
-          // id: "uses",
           name: "Guidance & Navigation",
           desc: "Real-time autonomous management of unmanned systems.",
         },
         {
-          // id: "national-security-data",
-          // id: "uses",
           name: "Safeguarding National Security Data",
           desc: "Air-gapped protection for sensitive information.",
         },
         {
-          // id: "infrastructure-protection",
-          // id: "uses",
           name: "Critical Infrastructure Protection",
           desc: "Secure, real-time monitoring and anomaly detection.",
         },
         {
-          // id: "telemetry-intelligence",
-          // id: "uses",
           name: "Telemetry Intelligence",
           desc: "Multi-domain sensor data collection, analysis & forecasting at the Edge.",
         },
         {
-          // id: "object-detection",
           name: "Object Detection",
-          // id: "uses",
           desc: "Edge AI application using Computer Vision for real-time, localized Object Detection.",
         },
         {
-          // id: "more-use-cases",
           name: "More Use-cases ...",
-          // id: "uses",
           desc: "Explore other Edge AI applications here ...",
         },
         {
-          // id: "Tsecond-NVIDIA",
           name: "Tsecond-NVIDIA",
           id: "partners",
           desc: "Solutions built for Autonomy, Security, and Speed.",
         },
       ],
     },
-    // "About Us": {
-    //   title: "About TSecond",
-    //   alignment: "center",
-    //   items: [
-    //     { name: "Company", desc: "Redefining Data Mobility and Edge AI" },
-    //     {
-    //       name: "What we do",
-    //       desc: "Empowering Smarter Decisions at the Edge",
-    //     },
-    //     {
-    //       name: "Branding",
-    //       desc: "Redefining Data Mobility and Edge Intelligence",
-    //     },
-    //     { name: "Careers", desc: "Innovate, Learn, Grow" },
-    //     { name: "Investor Relation", desc: "Partnering for Growth" },
-    //   ],
-    // },
     Resources: {
       title: "Resources",
       alignment: "center",
       disabled: true,
       items: [
-        // {
-        //   id: "blogs",
-        //   name: "Blogs",
-        //   desc: "Insights & Updates",
-        //   external: "https://medium.com/@tsecond.inc",
-        // },
         {
           id: "case-studies",
           name: "Case Studies",
@@ -327,7 +286,7 @@ const NavbarV2 = () => {
 
   const defaultImageData = {
     imageSrc: "/productsOPT/subpage/block-image.webp",
-    title: "TSECOND IS THE TRUSTED FORCE BEHIND TOMORROW’S TECHNOLOGY.",
+    title: "TSECOND IS THE TRUSTED FORCE BEHIND TOMORROW'S TECHNOLOGY.",
     description:
       "With innovation as our compass and integrity as our foundation, we engineer impact that lasts.",
   };
@@ -345,7 +304,6 @@ const NavbarV2 = () => {
     { name: "Solutions", href: "/solutions", disabled: true },
     { name: "About Us", href: "/about-us" },
     { name: "Careers", href: "/careers" },
-    // { name: "Resources", href: "/resources", disabled: true },
     { name: "Contact", href: "/contact" },
     { name: "Blog", href: "/blog", external: false },
   ];
@@ -363,12 +321,10 @@ const NavbarV2 = () => {
     setCurrentLang(langCode);
     localStorage.setItem("selectedCountry", langCode);
 
-    // Build new params from current searchParams
     const params = new URLSearchParams(
       Array.from(searchParams?.entries ? searchParams.entries() : [])
     );
     params.set("lang", langCode);
-    // Push full pathname + query so we don't lose the current path
     router.push(`${pathname}?${params.toString()}`);
 
     window.dispatchEvent(
@@ -377,10 +333,17 @@ const NavbarV2 = () => {
     setShowLangDesktop(false);
     setShowLangMobile(false);
   };
+
   useEffect(() => {
     setHoveredItem(null);
     setMobileMenu(false);
+    setExpandedMobileItem(null); // Reset mobile expansion on route change
   }, [pathname]);
+
+  // NEW: Toggle mobile dropdown
+  const toggleMobileDropdown = (itemName) => {
+    setExpandedMobileItem((prev) => (prev === itemName ? null : itemName));
+  };
 
   return (
     <nav className="h-[var(--navbar-height)] container-padding flex items-center fixed w-full top-0 z-50  bg-[var(--background)] text-[var(--foreground)] shadow-[0_2px_8px_rgba(0,0,0,0.12)] transition-colors duration-300">
@@ -407,8 +370,6 @@ const NavbarV2 = () => {
         >
           {navItems.map((item) => (
             <div
-              // onMouseEnter={() => setHoveredItem(item.name)}
-              // onMouseLeave={() => setHoveredItem(null)}
               onClick={() =>
                 setHoveredItem((prev) =>
                   prev === item.name ? null : item.name
@@ -454,21 +415,22 @@ const NavbarV2 = () => {
                 ></span>
               </Link>
 
-              {/* Dropdown */}
+              {/* Desktop Dropdown - keeping existing code */}
+              {/* Desktop Dropdown */}
               {dropdownData[item.name] && (
                 <div
                   className={`absolute top-full w-fit
-    bg-[var(--megamenu-bg)] backdrop-blur-2xl backdrop-saturate-150
-    text-white shadow-xl border border-white/30 rounded-md
-    overflow-hidden
-    transform transition-all duration-500 ease-[cubic-bezier(0.25,0.8,0.25,1)]
-    origin-top
-    ${
-      hoveredItem === item.name
-        ? "opacity-100 visible translate-y-0 scale-y-100"
-        : "opacity-0 invisible translate-y-3 scale-y-95 pointer-events-none"
-    }
-    left-1/2 -translate-x-1/2 z-50`}
+bg-[var(--megamenu-bg)] backdrop-blur-2xl backdrop-saturate-150
+text-white shadow-xl border border-white/30 rounded-md
+overflow-hidden
+transform transition-all duration-500 ease-[cubic-bezier(0.25,0.8,0.25,1)]
+origin-top
+${
+  hoveredItem === item.name
+    ? "opacity-100 visible translate-y-0 scale-y-100"
+    : "opacity-0 invisible translate-y-3 scale-y-95 pointer-events-none"
+}
+left-1/2 -translate-x-1/2 z-50`}
                 >
                   {item.name === "Products" &&
                   dropdownData.Products.categories ? (
@@ -599,20 +561,6 @@ const NavbarV2 = () => {
                           {dropdownData.Products.categories
                             .find((cat) => cat.category === "Data Movement")
                             ?.items.map((subItem) => (
-                              // <Link
-                              //   key={subItem.id}
-                              //   to={`/products/data-movement?tab=${subItem.id}`}
-                              //   className="py-2 hover:bg-white/10 rounded-md px-2 block"
-                              // >
-                              //   <div className="text-base font-mont font-medium">
-                              //     {subItem.name}
-                              //   </div>
-                              //   {subItem.desc && (
-                              //     <div className="text-sm text-gray-300">
-                              //       {subItem.desc}
-                              //     </div>
-                              //   )}
-                              // </Link>
                               <a
                                 key={subItem.id}
                                 href="https://datadart.services/"
@@ -647,7 +595,7 @@ const NavbarV2 = () => {
                           {/* Divider Line */}
                           <div
                             className="w-[1px] h-[90%] absolute left-1/2 -translate-x-1/2 
-                       border-r border-white/50 top-1/2 -translate-y-1/2"
+         border-r border-white/50 top-1/2 -translate-y-1/2"
                           ></div>
 
                           <div className="grid grid-cols-2">
@@ -660,7 +608,6 @@ const NavbarV2 = () => {
                                   } cursor-pointer transition text-left pe-6`}
                                 >
                                   {subItem.external ? (
-                                    // External link (e.g., Medium blogs)
                                     <a
                                       href={subItem.external}
                                       target="_blank"
@@ -677,7 +624,6 @@ const NavbarV2 = () => {
                                       )}
                                     </a>
                                   ) : (
-                                    // Internal link
                                     <Link
                                       href={
                                         subItem.id
@@ -728,7 +674,6 @@ const NavbarV2 = () => {
         <div className="flex items-center gap-3 md:gap-6">
           <div className="relative">
             <button
-              // style={{ boxShadow: "var(--toggle-boxshadow)" }}
               onClick={() => setShowLangDesktop(!showLangDesktop)}
               className="flex items-center gap-1 h-[28px] w-[76px] hover:cursor-pointer px-2 text-xs font-medium rounded-full bg-[var(--indicator-background)] text-[var(--gray-white)] justify-center"
             >
@@ -778,7 +723,6 @@ const NavbarV2 = () => {
               </div>
             )}
           </div>
-          {/* <DarkModeToggle /> */}
           <DarkModeToggle />
           <button
             onClick={() => setMobileMenu(true)}
@@ -795,7 +739,7 @@ const NavbarV2 = () => {
           mobileMenu ? "translate-x-0" : "translate-x-full"
         } `}
       >
-        <div className="absolute top-0 left-0 w-screen h-full bg-[var(--megamenu-bg)] backdrop-blur-2xl text-white shadow-lg p-6 flex flex-col overflow-y-auto">
+        <div className="absolute top-0 left-0 w-screen h-full bg-[var(--megamenu-bg)] backdrop-blur-2xl text-white shadow-lg p-6 flex flex-col overflow-y-auto scrollbar-hide">
           <button
             onClick={() => setMobileMenu(false)}
             className="self-end text-2xl mb-6"
@@ -805,114 +749,166 @@ const NavbarV2 = () => {
           <div className="flex flex-col gap-4">
             {navItems.map((item) => (
               <div key={item.name} className="flex flex-col">
-                <Link
-                  href={item.href}
-                  onClick={() => setMobileMenu(false)}
-                  className={`py-2 text-lg border-b border-white/20 ${
-                    item.disabled && "pointer-events-none"
+                {/* Main Item with +/- icon - Clickable entire row */}
+                <div
+                  onClick={() => {
+                    if (dropdownData[item.name]) {
+                      toggleMobileDropdown(item.name);
+                    } else {
+                      router.push(item.href);
+                      setMobileMenu(false);
+                    }
+                  }}
+                  className="flex items-center justify-between py-2 border-b border-white/20 cursor-pointer"
+                >
+                  <span
+                    className={`flex-1 text-lg ${
+                      item.disabled && "pointer-events-none"
+                    }`}
+                  >
+                    {item.name}
+                  </span>
+
+                  {/* Plus/Minus Icon for items with dropdowns */}
+                  {dropdownData[item.name] && (
+                    <span className="ml-2">
+                      {expandedMobileItem === item.name ? (
+                        <FiMinus size={20} />
+                      ) : (
+                        <FiPlus size={20} />
+                      )}
+                    </span>
+                  )}
+                </div>
+
+                {/* Collapsible Dropdown Content */}
+                <div
+                  className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                    expandedMobileItem === item.name
+                      ? "max-h-[2000px] opacity-100"
+                      : "max-h-0 opacity-0"
                   }`}
                 >
-                  {item.name}
-                </Link>
-                {item.name === "Products" ? (
-                  <>
-                    <div
-                      className="pt-4 text-[16px] cursor-pointer font-poppins-bold flex items-center gap-2"
-                      onClick={() => router.push("/products")}
-                    >
-                      View All Products <FiArrowRight />
-                    </div>
-                    <div>
-                      {dropdownData[item.name]?.categories?.map((category) => (
-                        <div className="mt-3" key={category.category}>
-                          {category.category === "Data Movement" ? (
-                            <a
-                              href="https://datadart.services"
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="py-2 text-sm border-b border-white/20 block"
-                            >
-                              {category.category}
-                            </a>
-                          ) : (
-                            <Link
-                              href={`/products/${category.id}`}
-                              onClick={() => setMobileMenu(false)}
-                              className="py-2 text-sm border-b border-white/20 block"
-                            >
-                              {category.category}
-                            </Link>
-                          )}
+                  {item.name === "Products" ? (
+                    <>
+                      <div
+                        className="pt-4 text-[16px] cursor-pointer font-poppins-bold flex items-center gap-2 pl-4"
+                        onClick={() => {
+                          router.push("/products");
+                          setMobileMenu(false);
+                        }}
+                      >
+                        View All Products <FiArrowRight />
+                      </div>
+                      <div>
+                        {dropdownData[item.name]?.categories?.map(
+                          (category) => (
+                            <div className="mt-3 pl-4" key={category.category}>
+                              {category.category === "Data Movement" ? (
+                                <a
+                                  href="https://datadart.services"
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="py-2 text-sm border-b border-white/20 block"
+                                >
+                                  {category.category}
+                                </a>
+                              ) : (
+                                <Link
+                                  href={`/products/${category.id}`}
+                                  onClick={() => setMobileMenu(false)}
+                                  className="py-2 text-sm border-b border-white/20 block"
+                                >
+                                  {category.category}
+                                </Link>
+                              )}
 
-                          <div className="pl-4 py-2 flex flex-col gap-2 mt-2">
-                            {category.items.map((subItem) => (
-                              <div key={subItem.id}>
-                                {category.category === "Data Movement" ? (
-                                  <a
-                                    href="https://datadart.services"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="py-2 text-sm"
-                                  >
-                                    {subItem.name}
-                                  </a>
-                                ) : (
-                                  <Link
-                                    href={`/products/${category.id}?tab=${subItem.id}`}
-                                    onClick={() => setMobileMenu(false)}
-                                    className="py-2 text-sm"
-                                  >
-                                    {subItem.name}
-                                  </Link>
-                                )}
+                              <div className="pl-4 py-2 flex flex-col gap-2 mt-2">
+                                {category.items.map((subItem) => (
+                                  <div key={subItem.id}>
+                                    {category.category === "Data Movement" ? (
+                                      <a
+                                        href="https://datadart.services"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="py-2 text-sm"
+                                      >
+                                        {subItem.name}
+                                      </a>
+                                    ) : (
+                                      <Link
+                                        href={`/products/${category.id}?tab=${subItem.id}`}
+                                        onClick={() => setMobileMenu(false)}
+                                        className="py-2 text-sm"
+                                      >
+                                        {subItem.name}
+                                      </Link>
+                                    )}
 
-                                {subItem.desc && (
-                                  <div className="text-sm text-gray-300">
-                                    {subItem.desc}
+                                    {subItem.desc && (
+                                      <div className="text-sm text-gray-300">
+                                        {subItem.desc}
+                                      </div>
+                                    )}
                                   </div>
-                                )}
+                                ))}
                               </div>
-                            ))}
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  </>
-                ) : (
-                  dropdownData[item.name]?.items && (
-                    <div className="pl-4 py-2 flex flex-col gap-2 mt-2">
-                      {dropdownData[item.name]?.items.map((subItem) => (
-                        <div key={subItem.name} className="py-2 text-sm">
-                          {item.name === "About Us" ? (
-                            <Link
-                              href="/about-us"
-                              onClick={() => setMobileMenu(false)}
-                              className="font-medium"
-                            >
-                              {subItem.name}
-                            </Link>
-                          ) : (
-                            <Link
-                              href={`/${item.name.toLowerCase()}/${
-                                subItem.id || ""
-                              }`}
-                              onClick={() => setMobileMenu(false)}
-                              className="font-medium"
-                            >
-                              {subItem.name}
-                            </Link>
-                          )}
-
-                          {subItem.desc && (
-                            <div className="text-xs text-gray-300">
-                              {subItem.desc}
                             </div>
-                          )}
-                        </div>
-                      ))}
-                    </div>
-                  )
-                )}
+                          )
+                        )}
+                      </div>
+                    </>
+                  ) : (
+                    dropdownData[item.name]?.items && (
+                      <div className="pl-4 py-2 flex flex-col gap-2 mt-2">
+                        {dropdownData[item.name]?.items.map((subItem) => (
+                          <div key={subItem.name} className="py-2 text-sm">
+                            {item.name === "About Us" ? (
+                              <Link
+                                href="/about-us"
+                                onClick={() => setMobileMenu(false)}
+                                className="font-medium"
+                              >
+                                {subItem.name}
+                              </Link>
+                            ) : subItem.external ? (
+                              <a
+                                href={subItem.external}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="font-medium"
+                              >
+                                {subItem.name}
+                              </a>
+                            ) : (
+                              <Link
+                                href={
+                                  subItem.id
+                                    ? `/${item.name
+                                        .replace(/\s+/g, "-")
+                                        .toLowerCase()}/${subItem.id}`
+                                    : `/${item.name
+                                        .replace(/\s+/g, "-")
+                                        .toLowerCase()}`
+                                }
+                                onClick={() => setMobileMenu(false)}
+                                className="font-medium"
+                              >
+                                {subItem.name}
+                              </Link>
+                            )}
+
+                            {subItem.desc && (
+                              <div className="text-xs text-gray-300">
+                                {subItem.desc}
+                              </div>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    )
+                  )}
+                </div>
               </div>
             ))}
           </div>

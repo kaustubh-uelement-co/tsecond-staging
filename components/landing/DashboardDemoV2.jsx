@@ -337,18 +337,24 @@ const ProductCard = ({
               </button>
 
               <div className="flex justify-center w-full">
-                <div className="gradient-border  py-2 md:py-2 md:px-5 px-4 rounded-full flex gap-2 items-center justify-center text-center font-bold w-full">
-                  <button
-                    className={`text-transparent bg-clip-text bg-gradient-to-r from-[#aa00f8] to-[#2080f9] dark:text-white dark:bg-none text-center gap-2`}
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      router.push("/contact");
-                    }}
+                <button
+                  className="px-6 py-3 md:px-8 md:py-3 rounded-full border-2 border-black  bg-white  text-black  font-normal flex items-center gap-3 hover:bg-gray-50  transition-all"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    router.push("/contact");
+                  }}
+                >
+                  <svg
+                    className="w-4 h-4 md:w-5 md:h-5"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
                   >
-                    <span className="text-purple-600">▶</span>{" "}
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                  <span className="text-base md:text-lg">
                     {slide.secondaryBtn}
-                  </button>
-                </div>
+                  </span>
+                </button>
               </div>
             </>
           ) : (
