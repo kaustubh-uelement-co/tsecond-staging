@@ -1,11 +1,15 @@
 "use client";
 import Image from "next/image";
-import { useState } from "react";
+import { useState, useRef } from "react";
 import Breadcrumb from "@components/global/Breadcrumb";
-import { Plus, Minus } from "lucide-react"; // icons
+import { Plus, Minus } from "lucide-react";
 import { useRouter } from "next/navigation";
 import Select from "react-select";
 import { FiDownloadCloud } from "react-icons/fi";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Pagination, Autoplay } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/pagination";
 
 const ProductsCategoryPageLayoutV4 = ({
   tabs,
@@ -17,8 +21,6 @@ const ProductsCategoryPageLayoutV4 = ({
   const [openIndex, setOpenIndex] = useState(null);
   const [openSectionTwo, setOpenSectionTwo] = useState(0);
   const [openDropdown, setOpenDropdown] = useState(false);
-  console.log("activeTab", activeTab);
-  console.log("tabContent", tabContent);
 
   const customDropdownOptions = tabs.map((t) => ({
     ...t,
@@ -47,6 +49,12 @@ const ProductsCategoryPageLayoutV4 = ({
     router.push(activeTabCont?.to);
   };
 
+  // Check if pagination is needed
+  const deploymentPlatforms =
+    tabContent[activeTab.label]?.deploymentReadyPlatforms || [];
+  const showPaginationDesktop = deploymentPlatforms.length > 4;
+  const showPaginationMobile = deploymentPlatforms.length > 1;
+
   return (
     <div>
       <div className="pt-10 mb-12">
@@ -54,81 +62,6 @@ const ProductsCategoryPageLayoutV4 = ({
       </div>
 
       <div className="pb-8 sm:pb-10 ">
-        {/* Tabs (Desktop) */}
-        {/* <div className="hidden lg:block pt-4 w-full overflow-x-auto container-padding ">
-          <ul id="tabs" className="dark:!bg-[#333] min-w-[700px] flex">
-            {tabs.map((cat) => (
-              <li
-                key={cat.value}
-                id={cat.value === activeTab.value ? "current" : ""}
-              >
-                <a
-                  href="#"
-                  data-id={cat.label}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    tabActiveHandler(cat);
-                  }}
-                  className="px-4 py-2 whitespace-nowrap"
-                >
-                  {cat.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div> */}
-
-        {/* Dropdown (Mobile) */}
-        {/* <div className="block lg:hidden  w-full container-padding">
-          <div className="my-4">
-            <Select
-              value={activeTab}
-              onChange={(selected) => tabActiveHandler(selected)}
-              options={tabs}
-              className="w-full"
-              isSearchable={false}
-              classNamePrefix="custom-select"
-              menuPortalTarget={document.body}
-              styles={{
-                control: (base, state) => ({
-                  ...base,
-                  borderRadius: "0.5rem",
-                  borderColor: state.isFocused ? "#667eea" : "#D1D5DB",
-                  padding: "2px 4px",
-                  fontSize: "0.875rem",
-                  backgroundColor: "var(--white-gray)",
-                  boxShadow: state.isFocused ? "0 0 0 2px #667eea33" : "none",
-                  "&:hover": { borderColor: "#667eea" },
-                  minHeight: "40px",
-                  zIndex: 20,
-                }),
-                menuPortal: (base) => ({
-                  ...base,
-                  zIndex: 9999,
-                }),
-                menu: (base) => ({
-                  ...base,
-                  borderRadius: "0.5rem",
-                  marginTop: "4px",
-                  backgroundColor: "white",
-                  border: "1px solid #D1D5DB",
-                }),
-                option: (base, state) => ({
-                  ...base,
-                  fontSize: "0.875rem",
-                  backgroundColor: state.isSelected
-                    ? "#667eea"
-                    : state.isFocused
-                    ? "#E0E7FF"
-                    : "white",
-                  color: state.isSelected ? "white" : "#111827",
-                  cursor: "pointer",
-                }),
-              }}
-            />
-          </div>
-        </div> */}
-
         {/* Content */}
         <div className="">
           <div className="flex flex-col items-center">
@@ -184,7 +117,7 @@ const ProductsCategoryPageLayoutV4 = ({
                               key={tab.value}
                               onClick={() => {
                                 setOpenDropdown(false);
-                                tabActiveHandler(tab); // ← works with your existing logic
+                                tabActiveHandler(tab);
                               }}
                               className="px-4 py-3 text-lg hover:bg-gray-100 cursor-pointer"
                             >
@@ -301,8 +234,8 @@ const ProductsCategoryPageLayoutV4 = ({
               </section>
             </div>
 
-            {tabContent[activeTab.label]?.deploymentReadyPlatforms?.length >
-              0 && (
+            {/* Deployment-Ready Platforms with Swiper */}
+            {deploymentPlatforms.length > 0 && (
               <section className="w-full p-6 md:px-20 flex flex-col gap-6 bg-[#EEE] dark:bg-[#555] container-padding section-block-padding">
                 <h6
                   className="text-lg sm:text-3xl font-bold font-poppins-bold text-[var(--black-white)]"
@@ -315,21 +248,118 @@ const ProductsCategoryPageLayoutV4 = ({
                 >
                   Deployment-Ready Platforms
                 </h6>
-                <div className="grid md:grid-cols-4 grid-cols-1 gap-4">
-                  {tabContent[activeTab.label]?.deploymentReadyPlatforms.map(
-                    (data) => (
-                      <div
-                        key={data.title}
-                        className="bg-white dark:bg-[#323232] p-4 rounded-[12px] flex flex-col justify-between items-center"
-                      >
-                        <h1 className="text-lg sm:text-2xl mb-2 font-poppins-bold text-center font-bold text-[var(--black-white)]">
-                          {data.title}
-                        </h1>
-                        <p className="mt-1 font-poppins text-center dark:text-white">
-                          {data.desc}
-                        </p>
-                      </div>
-                    )
+
+                {/* Desktop - Show grid if 4 or less, Swiper if more */}
+                <div className="hidden md:block">
+                  {deploymentPlatforms.length <= 4 ? (
+                    <div className="grid grid-cols-4 gap-4">
+                      {deploymentPlatforms.map((data) => (
+                        <div
+                          key={data.title}
+                          className="bg-white dark:bg-[#323232] p-4 rounded-[12px] flex flex-col items-center h-full"
+                        >
+                          {/* Title - Fixed at top with min-height */}
+                          <h1 className="text-lg sm:text-2xl font-poppins-bold text-center font-bold text-[var(--black-white)] min-h-[80px] flex items-center justify-center">
+                            {data.title}
+                          </h1>
+
+                          {/* Description - Starts at same level with line spacing */}
+                          <p className="mt-1 font-poppins text-center dark:text-white leading-relaxed">
+                            {data.desc}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  ) : (
+                    <Swiper
+                      modules={[Pagination, Autoplay]}
+                      spaceBetween={16}
+                      slidesPerView={4}
+                      autoplay={{
+                        delay: 3000,
+                        disableOnInteraction: false,
+                      }}
+                      pagination={{
+                        clickable: true,
+                        bulletClass: "swiper-pagination-bullet hero-bullet",
+                        bulletActiveClass:
+                          "swiper-pagination-bullet-active hero-bullet-active",
+                      }}
+                      className="hero-swiper"
+                    >
+                      {deploymentPlatforms.map((data, idx) => (
+                        <SwiperSlide key={idx}>
+                          <div className="bg-white dark:bg-[#323232] p-4 rounded-[12px] flex flex-col items-center h-full">
+                            {/* Title - Fixed at top with min-height */}
+                            <h1 className="text-lg sm:text-2xl font-poppins-bold text-center font-bold text-[var(--black-white)] min-h-[80px] flex items-center justify-center">
+                              {data.title}
+                            </h1>
+
+                            {/* Description - Starts at same level with line spacing */}
+                            <p className="mt-1 font-poppins text-center dark:text-white leading-relaxed">
+                              {data.desc}
+                            </p>
+                          </div>
+                        </SwiperSlide>
+                      ))}
+                    </Swiper>
+                  )}
+                </div>
+
+                {/* Mobile - Show single card if 1, Swiper if more */}
+                <div className="block md:hidden">
+                  {deploymentPlatforms.length <= 1 ? (
+                    <div className="flex justify-center">
+                      {deploymentPlatforms.map((data) => (
+                        <div
+                          key={data.title}
+                          className="bg-white dark:bg-[#323232] pb-8 rounded-[12px] flex flex-col items-center justify-center w-full min-h-[200px] mx-8"
+                        >
+                          {/* Title - Fixed at top with min-height */}
+                          <h1 className="text-lg sm:text-2xl font-poppins-bold text-center font-bold text-[var(--black-white)] min-h-[60px] flex items-center justify-center">
+                            {data.title}
+                          </h1>
+
+                          {/* Description - Starts at same level with line spacing */}
+                          <p className="mt-1 font-poppins text-center dark:text-white leading-relaxed">
+                            {data.desc}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  ) : (
+                    <Swiper
+                      modules={[Pagination, Autoplay]}
+                      spaceBetween={16}
+                      slidesPerView={1}
+                      autoplay={{
+                        delay: 3000,
+                        disableOnInteraction: false,
+                      }}
+                      pagination={{
+                        clickable: true,
+                        bulletClass: "swiper-pagination-bullet hero-bullet",
+                        bulletActiveClass:
+                          "swiper-pagination-bullet-active hero-bullet-active",
+                      }}
+                      className="hero-swiper"
+                    >
+                      {deploymentPlatforms.map((data, idx) => (
+                        <SwiperSlide key={idx}>
+                          <div className="bg-white dark:bg-[#323232] pb-8 rounded-[12px] flex flex-col items-center justify-center min-h-[200px] mx-8">
+                            {/* Title - Fixed at top with min-height */}
+                            <h1 className="text-lg sm:text-2xl font-poppins-bold text-center font-bold text-[var(--black-white)] min-h-[60px]  flex items-center justify-center">
+                              {data.title}
+                            </h1>
+
+                            {/* Description - Starts at same level with line spacing */}
+                            <p className="mt-1 font-poppins text-center dark:text-white leading-relaxed">
+                              {data.desc}
+                            </p>
+                          </div>
+                        </SwiperSlide>
+                      ))}
+                    </Swiper>
                   )}
                 </div>
               </section>
@@ -361,7 +391,7 @@ const ProductsCategoryPageLayoutV4 = ({
                       <div
                         key={index}
                         className="
-            grid grid-cols-[45%_55%]   /* 2 columns always */
+            grid grid-cols-[45%_55%]
             py-4
             border-b dark:border-[#6b6b6b] border-[#00000030]
           "
