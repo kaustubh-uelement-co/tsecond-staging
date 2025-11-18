@@ -1009,6 +1009,15 @@ body {
   background: #000000 !important;
 }
 
+/* Hero Swiper - Dark Mode */
+.dark .hero-bullet {
+  background: #555555 !important;
+}
+
+.dark .hero-bullet-active {
+  background: #ffffff !important;
+}
+
 /* Category Swiper */
 .category-swiper {
   padding-bottom: 50px !important;
@@ -1028,6 +1037,15 @@ body {
 
 .category-bullet-active {
   background: #000000 !important;
+}
+
+/* Category Swiper - Dark Mode */
+.dark .category-bullet {
+  background: #555555 !important;
+}
+
+.dark .category-bullet-active {
+  background: #ffffff !important;
 }
 
 /* Other Use Case Swiper Styles */
