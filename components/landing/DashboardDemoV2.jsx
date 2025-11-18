@@ -129,63 +129,70 @@ const DashboardDemoV2 = () => {
             ))}
           </div>
         ) : (
-          // Desktop View - Hover behavior
-          <div className="relative">
-            <Swiper
-              modules={[Navigation, FreeMode]}
-              spaceBetween={20}
-              slidesPerView="auto"
-              freeMode={true}
-              onBeforeInit={(swiper) => {
-                swiper.params.navigation.prevEl = prevRef.current;
-                swiper.params.navigation.nextEl = nextRef.current;
-                swiperRef.current = swiper;
-              }}
-              navigation={{
-                prevEl: prevRef.current,
-                nextEl: nextRef.current,
-                disabledClass: "opacity-30 pointer-events-none",
-              }}
-              className="!pb-4"
-            >
-              {slides.map((slide) => (
-                <SwiperSlide
-                  key={slide.id}
-                  style={{
-                    width: expandedCard === slide.id ? "650px" : "300px",
-                    transition: "width 0.5s ease-in-out",
-                  }}
-                >
-                  <ProductCard
-                    slide={slide}
-                    isExpanded={expandedCard === slide.id}
-                    onHover={() => handleCardHover(slide.id)}
-                    isMobile={isMobile}
-                    router={router}
-                  />
-                </SwiperSlide>
-              ))}
-            </Swiper>
+          // Desktop View - Hover behavior with centered cards
+          <div className="relative flex justify-center">
+            <div className="relative max-w-[1400px] w-full">
+              <Swiper
+                modules={[Navigation, FreeMode]}
+                spaceBetween={20}
+                slidesPerView="auto"
+                freeMode={true}
+                centeredSlides={false}
+                onBeforeInit={(swiper) => {
+                  swiper.params.navigation.prevEl = prevRef.current;
+                  swiper.params.navigation.nextEl = nextRef.current;
+                  swiperRef.current = swiper;
+                }}
+                navigation={{
+                  prevEl: prevRef.current,
+                  nextEl: nextRef.current,
+                  disabledClass: "opacity-30 pointer-events-none",
+                }}
+                className="!pb-4 flex justify-center"
+                style={{
+                  display: "flex",
+                  justifyContent: "center",
+                }}
+              >
+                {slides.map((slide) => (
+                  <SwiperSlide
+                    key={slide.id}
+                    style={{
+                      width: expandedCard === slide.id ? "650px" : "300px",
+                      transition: "width 0.5s ease-in-out",
+                    }}
+                  >
+                    <ProductCard
+                      slide={slide}
+                      isExpanded={expandedCard === slide.id}
+                      onHover={() => handleCardHover(slide.id)}
+                      isMobile={isMobile}
+                      router={router}
+                    />
+                  </SwiperSlide>
+                ))}
+              </Swiper>
 
-            {/* Navigation Buttons */}
-            <div
-              ref={prevRef}
-              className="absolute top-1/2 -translate-y-1/2 -left-4 z-20 
-                size-12 flex items-center justify-center 
-                rounded-full bg-black/60 text-white text-2xl 
-                cursor-pointer hover:scale-110 transition"
-            >
-              <FiChevronLeft />
-            </div>
+              {/* Navigation Buttons */}
+              <div
+                ref={prevRef}
+                className="absolute top-1/2 -translate-y-1/2 -left-4 z-20 
+                  size-12 flex items-center justify-center 
+                  rounded-full bg-black/60 text-white text-2xl 
+                  cursor-pointer hover:scale-110 transition"
+              >
+                <FiChevronLeft />
+              </div>
 
-            <div
-              ref={nextRef}
-              className="absolute top-1/2 -translate-y-1/2 -right-4 z-20 
-                size-12 flex items-center justify-center 
-                rounded-full bg-black/60 text-white text-2xl 
-                cursor-pointer hover:scale-110 transition"
-            >
-              <FiChevronRight />
+              <div
+                ref={nextRef}
+                className="absolute top-1/2 -translate-y-1/2 -right-4 z-20 
+                  size-12 flex items-center justify-center 
+                  rounded-full bg-black/60 text-white text-2xl 
+                  cursor-pointer hover:scale-110 transition"
+              >
+                <FiChevronRight />
+              </div>
             </div>
           </div>
         )}
