@@ -100,7 +100,6 @@ const UseCasesPage = () => {
 
   const data = applicationData["distributed-command-control"];
 
-  // Define the 10 use cases to show in order
   const mainUseCases = [
     "Distributed Command and Control",
     "Autonomous Guidance and Navigation of Unmanned Systems",
@@ -114,24 +113,21 @@ const UseCasesPage = () => {
     "Offline Chatbots with Generative AI",
   ];
 
-  // Filter sections based on the order
   const orderedSections = mainUseCases
     .map((title) => data.sections.find((section) => section.imgTitle === title))
     .filter(Boolean);
 
-  // Insert "Other Use Cases" after index 1 (after 2nd item)
   const sectionsBeforeOther = orderedSections.slice(0, 2);
   const sectionsAfterOther = orderedSections.slice(2);
 
-  // Featured use cases for "Other Use Cases" section (choosing 3 relevant ones)
   const featuredUseCases = [
-    orderedSections[3], // Critical Infrastructure Protection
-    orderedSections[4], // Synthetic Simulation & Training
-    orderedSections[5], // Multi-domain Sensor Data
+    orderedSections[3],
+    orderedSections[4],
+    orderedSections[5],
   ].filter(Boolean);
 
   return (
-    <div className="bg-white min-h-screen">
+    <div className="bg-white dark:bg-[#323232] min-h-screen">
       {/* Breadcrumb */}
       <div className="pt-10 mb-6 md:mb-16 container-padding">
         <Breadcrumb breadObj={breadObj} />
@@ -144,8 +140,10 @@ const UseCasesPage = () => {
       <IntroSection />
 
       {/* Use Cases Title */}
-      <div className="container-padding py-12 bg-white">
-        <h1 className="title text-center md:text-left text-black">Use Cases</h1>
+      <div className="container-padding py-12 bg-white dark:bg-[#323232]">
+        <h1 className="title text-center md:text-left text-black dark:text-white">
+          Use Cases
+        </h1>
       </div>
 
       {/* First 2 Use Cases */}
@@ -174,11 +172,9 @@ const UseCasesPage = () => {
   );
 };
 
-// Hero Section Component
 const HeroSection = () => {
   return (
     <div className="relative h-[400px] md:h-[500px] overflow-hidden flex items-center justify-center">
-      {/* Background Image with proper aspect ratio */}
       <Image
         src="/applicationsOPT/solutionHeroSectionimg.png"
         alt="Hero Background"
@@ -187,10 +183,8 @@ const HeroSection = () => {
         priority
       />
 
-      {/* Darker overlay for better text visibility */}
-      <div className="absolute inset-0 bg-black/60"></div>
+      <div className="absolute inset-0 bg-black/60 dark:bg-black/70"></div>
 
-      {/* Content */}
       <div className="relative z-10 text-center text-white px-6">
         <h1 className="text-3xl md:text-5xl font-bold mb-4">
           NO CLOUD DEPENDENCY.
@@ -206,48 +200,43 @@ const HeroSection = () => {
   );
 };
 
-// New Intro Section Component (After Hero)
 const IntroSection = () => {
   const router = useRouter();
 
   return (
-    <div className="bg-white py-16">
+    <div className="bg-white dark:bg-[#323232] py-16">
       <div className="container-padding">
         <div className="flex flex-col md:flex-row gap-12 items-center">
-          {/* Mobile: Image First, Desktop: Content First */}
           <div className="flex-1 order-2 md:order-1">
-            <p className="text-gray-700 text-base md:text-lg mb-6 leading-relaxed text-center md:text-left">
+            <p className="text-gray-700 dark:text-gray-300 text-base md:text-lg mb-6 leading-relaxed text-center md:text-left">
               Our advanced Edge AI and storage platforms are engineered for the
               most demanding conditions disconnected, power-denied, and
               communication restricted.
             </p>
 
-            <p className="text-gray-700 text-base md:text-lg mb-8 leading-relaxed text-center md:text-left">
+            <p className="text-gray-700 dark:text-gray-300 text-base md:text-lg mb-8 leading-relaxed text-center md:text-left">
               From Rugged & compact devices to petabyte-scale systems:
             </p>
 
-            {/* Feature Boxes - Horizontal on both mobile and desktop */}
-            <div className="flex flex-row items-center justify-between gap-2 md:gap-0 mb-8 bg-[#eeeeee] rounded-lg overflow-hidden p-4 md:p-6">
+            <div className="flex flex-row items-center justify-between gap-2 md:gap-0 mb-8 bg-[#eeeeee] dark:bg-[#444444] rounded-lg overflow-hidden p-4 md:p-6">
               <div className="flex-1 text-center md:text-left">
-                <p className="text-gray-800 font-medium text-[10px] md:text-base">
+                <p className="text-gray-800 dark:text-gray-200 font-medium text-[10px] md:text-base">
                   Onboard AI inferencing for instant insights
                 </p>
               </div>
 
-              {/* Separator */}
-              <div className="w-px h-12 md:h-16 bg-gray-400 mx-2 md:mx-4"></div>
+              <div className="w-px h-12 md:h-16 bg-gray-400 dark:bg-gray-600 mx-2 md:mx-4"></div>
 
               <div className="flex-1 text-center md:text-left">
-                <p className="text-gray-800 font-medium text-[10px] md:text-base">
+                <p className="text-gray-800 dark:text-gray-200 font-medium text-[10px] md:text-base">
                   Massive local storage for uninterrupted data capture
                 </p>
               </div>
 
-              {/* Separator */}
-              <div className="w-px h-12 md:h-16 bg-gray-400 mx-2 md:mx-4"></div>
+              <div className="w-px h-12 md:h-16 bg-gray-400 dark:bg-gray-600 mx-2 md:mx-4"></div>
 
               <div className="flex-1 text-center md:text-left">
-                <p className="text-gray-800 font-medium text-[10px] md:text-base">
+                <p className="text-gray-800 dark:text-gray-200 font-medium text-[10px] md:text-base">
                   Seamless data mobility across domains
                 </p>
               </div>
@@ -255,7 +244,7 @@ const IntroSection = () => {
 
             <div className="flex justify-center md:justify-start">
               <button
-                className="px-8 py-3 rounded-full bg-white border-2 border-purple-600 text-purple-600 hover:bg-purple-50 transition-colors font-semibold min-w-[180px]"
+                className="px-8 py-3 rounded-full bg-white dark:bg-[#444444] border-2 border-purple-600 text-purple-600 dark:text-purple-400 hover:bg-purple-50 dark:hover:bg-purple-900/20 transition-colors font-semibold min-w-[180px]"
                 onClick={() => router.push("/products")}
               >
                 Know More
@@ -263,7 +252,6 @@ const IntroSection = () => {
             </div>
           </div>
 
-          {/* Image - First on mobile, Second on desktop */}
           <div className="flex-1 order-1 md:order-2">
             <div className="relative w-full h-[300px] md:h-[400px] rounded-lg overflow-hidden">
               <Image
@@ -280,20 +268,24 @@ const IntroSection = () => {
   );
 };
 
-// Use Case Section Component (Alternating Layout with BG)
 const UseCaseSection = ({ section, index, router }) => {
   const isEven = index % 2 === 0;
-  const hasBackground = index % 2 === 0; // Start with #eeeeee for first (index 0)
+  const hasBackground = index % 2 === 0;
 
   return (
-    <div className={`py-16 ${hasBackground ? "bg-[#eeeeee]" : "bg-white"}`}>
+    <div
+      className={`py-16 ${
+        hasBackground
+          ? "bg-[#eeeeee] dark:bg-[#3a3a3a]"
+          : "bg-white dark:bg-[#323232]"
+      }`}
+    >
       <div className="container-padding">
         <div
           className={`flex flex-col ${
             isEven ? "md:flex-row" : "md:flex-row-reverse"
           } gap-12 items-center`}
         >
-          {/* Image - Always first on mobile */}
           <div className="flex-1">
             <div className="relative w-full h-[250px] md:h-[400px] 3xl:h-[300px]">
               <Image
@@ -305,22 +297,23 @@ const UseCaseSection = ({ section, index, router }) => {
             </div>
           </div>
 
-          {/* Content - Always second on mobile */}
           <div className="flex-1 text-center md:text-left">
-            <h2 className="sub-title font-bold !font-poppins-bold text-black mb-4 md:mb-6">
+            <h2 className="sub-title font-bold !font-poppins-bold text-black dark:text-white mb-4 md:mb-6">
               {section.imgTitle}
             </h2>
-            <h3 className="!font-poppins-bold font-bold text-[18px] md:text-[25px] text-black mb-4 md:mb-6">
+            <h3 className="!font-poppins-bold font-bold text-[18px] md:text-[25px] text-black dark:text-white mb-4 md:mb-6">
               {section.title}
             </h3>
-            <p className="text-gray-600 text-sm md:text-base mb-6 leading-relaxed">
+            <p className="text-gray-600 dark:text-gray-400 text-sm md:text-base mb-6 leading-relaxed">
               {section.text}
             </p>
             <div className="flex justify-center md:justify-start">
               <button
                 className={`px-8 py-3 rounded-full ${
-                  hasBackground ? "bg-[#eeeeee]" : "bg-white"
-                } border-2 border-purple-600 text-purple-600 hover:bg-purple-50 transition-colors font-semibold min-w-[180px]`}
+                  hasBackground
+                    ? "bg-[#eeeeee] dark:bg-[#323232]"
+                    : "bg-white dark:bg-[#323232]"
+                } border-2 border-purple-600 text-purple-600 dark:text-purple-400 hover:bg-purple-50 dark:hover:bg-purple-900/20 transition-colors font-semibold min-w-[180px]`}
                 onClick={() => router.push("/contact")}
               >
                 {section.btn}
@@ -333,23 +326,20 @@ const UseCaseSection = ({ section, index, router }) => {
   );
 };
 
-// Other Use Cases Section Component
 const OtherUseCasesSection = ({ useCases, router }) => {
   return (
-    <div className="bg-gray-100 py-16">
+    <div className="bg-gray-100 dark:bg-[#3a3a3a] py-16">
       <div className="container-padding">
-        <h2 className="sub-title !font-poppins-bold font-bold text-black text-center mb-12">
+        <h2 className="sub-title !font-poppins-bold font-bold text-black dark:text-white text-center mb-12">
           Other Use Cases
         </h2>
 
-        {/* Desktop: Grid */}
         <div className="hidden md:grid grid-cols-3 gap-8">
           {useCases.map((useCase, index) => (
             <OtherUseCaseCard key={index} useCase={useCase} router={router} />
           ))}
         </div>
 
-        {/* Mobile: Swiper */}
         <div className="block md:hidden">
           <Swiper
             modules={[Pagination]}
@@ -375,31 +365,32 @@ const OtherUseCasesSection = ({ useCases, router }) => {
   );
 };
 
-// Other Use Case Card Component
 const OtherUseCaseCard = ({ useCase, router }) => {
   return (
-    <div className="bg-white rounded-lg overflow-hidden shadow-lg flex flex-col">
+    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg dark:shadow-black/50 p-6 flex flex-col">
       <div className="relative h-64">
         <Image
           src={useCase.img}
           alt={useCase.imgTitle}
           fill
-          className="object-cover"
+          className="object-cover rounded-[12px]"
         />
       </div>
 
-      <div className="p-6 flex-1 flex flex-col">
-        <h3 className="!font-poppins-bold font-bold text-[20px] md:text-[22px] text-black mb-3">
+      <div className="py-6 flex-1 flex flex-col">
+        <h3 className="!font-poppins-bold font-bold text-[20px] md:text-[22px] text-black dark:text-white mb-3">
           {useCase.imgTitle}
         </h3>
-        <h4 className="!font-poppins-bold font-bold text-[16px] md:text-[18px] text-black mb-3">
+        <h4 className="!font-poppins-bold font-bold text-[16px] md:text-[18px] text-black dark:text-white mb-3">
           {useCase.title}
         </h4>
-        <p className="text-gray-600 text-sm mb-6 flex-1">{useCase.text}</p>
+        <p className="text-gray-600 dark:text-gray-400 text-sm mb-6 flex-1">
+          {useCase.text}
+        </p>
 
         <div className="flex justify-center">
           <button
-            className="px-8 py-3 rounded-full bg-white border-2 border-purple-600 text-purple-600 hover:bg-purple-50 transition-colors font-semibold min-w-[180px]"
+            className="px-8 py-3 rounded-full bg-white dark:bg-[#555555] border-2 border-purple-600 text-purple-600 dark:text-purple-400 hover:bg-purple-50 dark:hover:bg-purple-900/20 transition-colors font-semibold min-w-[180px]"
             onClick={() => router.push("/contact")}
           >
             {useCase.btn}

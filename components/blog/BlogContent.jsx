@@ -92,7 +92,7 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#252525] transition-all duration-300 h-full px-[8px] md:px-0 ${
+                      className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#323232] transition-all duration-300 h-full px-[8px] md:px-0 ${
                         hoveredArticle === blog.id ? "scale-[1.01]  " : ""
                       }`}
                     >
@@ -189,7 +189,7 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] px-[8px] md:px-0 ${
+                      className={`rounded-lg overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#323232] px-[8px] md:px-0 ${
                         hoveredArticle === `side-${blog.id}`
                           ? "scale-[1.01] "
                           : ""
@@ -270,7 +270,7 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#252525] px-[8px] md:px-0 ${
+                      className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#323232] px-[8px] md:px-0 ${
                         hoveredArticle === `side-${blog.id}`
                           ? " scale-[1.01] "
                           : ""
