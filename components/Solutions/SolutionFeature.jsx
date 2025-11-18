@@ -4,9 +4,9 @@ function SolutionFeature({ title, isActive = false }) {
       className="
         flex items-center max-w-[400px] md:max-w-unset
         rounded-full 
-        py-3 px-4 sm:py-4 sm:px-6 
+        py-3 px-0
         text-white 
-        mb-4 sm:mb-8
+        my-2 sm:my-4
       "
     >
       <div className="flex items-center gap-4">
