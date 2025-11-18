@@ -254,12 +254,14 @@ const IntroSection = () => {
             </div>
 
             <div className="flex justify-center md:justify-start">
-              <button
-                className="px-8 py-3 rounded-full bg-white border-2 border-purple-600 text-purple-600 hover:bg-purple-50 transition-colors font-semibold min-w-[180px]"
-                onClick={() => router.push("/products")}
-              >
-                Know More
-              </button>
+              <div className="gradient-border md:py-2 py-1 md:px-5 px-4 rounded-full flex gap-2 items-center justify-center text-center font-bold min-w-[180px]">
+                <button
+                  className={`text-transparent bg-clip-text bg-gradient-to-r from-[#aa00f8] to-[#2080f9] dark:text-white dark:bg-none text-center`}
+                  onClick={() => router.push("/products")}
+                >
+                  Know More
+                </button>
+              </div>
             </div>
           </div>
 
@@ -317,14 +319,14 @@ const UseCaseSection = ({ section, index, router }) => {
               {section.text}
             </p>
             <div className="flex justify-center md:justify-start">
-              <button
-                className={`px-8 py-3 rounded-full ${
-                  hasBackground ? "bg-[#eeeeee]" : "bg-white"
-                } border-2 border-purple-600 text-purple-600 hover:bg-purple-50 transition-colors font-semibold min-w-[180px]`}
-                onClick={() => router.push("/contact")}
-              >
-                {section.btn}
-              </button>
+              <div className="gradient-border md:py-2 py-1 md:px-5 px-4 rounded-full flex gap-2 items-center font-bold w-fit">
+                <button
+                  className={`text-transparent bg-clip-text bg-gradient-to-r from-[#aa00f8] to-[#2080f9] dark:text-white dark:bg-none`}
+                  onClick={() => router.push("/contact")}
+                >
+                  {section.btn}
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -398,12 +400,14 @@ const OtherUseCaseCard = ({ useCase, router }) => {
         <p className="text-gray-600 text-sm mb-6 flex-1">{useCase.text}</p>
 
         <div className="flex justify-center">
-          <button
-            className="px-8 py-3 rounded-full bg-white border-2 border-purple-600 text-purple-600 hover:bg-purple-50 transition-colors font-semibold min-w-[180px]"
-            onClick={() => router.push("/contact")}
-          >
-            {useCase.btn}
-          </button>
+          <div className="gradient-border md:py-2 py-1 md:px-5 px-4 rounded-full flex gap-2 items-center font-bold w-fit">
+            <button
+              className={`text-transparent bg-clip-text bg-gradient-to-r from-[#aa00f8] to-[#2080f9] dark:text-white dark:bg-none`}
+              onClick={() => router.push("/contact")}
+            >
+              {useCase.btn}
+            </button>
+          </div>
         </div>
       </div>
     </div>
