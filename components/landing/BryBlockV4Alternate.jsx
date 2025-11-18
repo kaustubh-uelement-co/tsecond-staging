@@ -161,7 +161,7 @@ const BryBlockV4Alternate = () => {
                     )}
                   </div>
 
-                  <div className="relative w-full max-w-md h-64 mb-6">
+                  <div className="relative w-full max-w-md h-48 mb-6">
                     {!loadedImages[index] && (
                       <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10">
                         <div className="w-10 h-10 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
@@ -174,7 +174,7 @@ const BryBlockV4Alternate = () => {
                       className={`object-contain transition-opacity duration-300 ${
                         loadedImages[index] ? "opacity-100" : "opacity-0"
                       }`}
-                      sizes="(max-width: 768px) 100vw, 600px"
+                      sizes="(max-width: 600px) 100vw, 480px"
                       priority={index === 0}
                     />
                   </div>
@@ -206,7 +206,7 @@ const BryBlockV4Alternate = () => {
                       Learn More
                     </button>
                     <button
-                      className="px-6 py-3 rounded-full bg-black text-white font-semibold flex items-center justify-center gap-2 hover:bg-gray-800 transition min-w-[170px]"
+                      className="px-6 py-2 rounded-full bg-black text-white font-semibold flex items-center justify-center gap-2 hover:bg-gray-800 transition min-w-[170px]"
                       onClick={() => window.open(tab.datasheet, "_blank")}
                     >
                       <FiDownloadCloud />
