@@ -79,7 +79,7 @@ const ProductsCategoryPageLayoutV4 = ({
         </div> */}
 
         {/* Dropdown (Mobile) */}
-        <div className="block lg:hidden  w-full container-padding">
+        {/* <div className="block lg:hidden  w-full container-padding">
           <div className="my-4">
             <Select
               value={activeTab}
@@ -127,22 +127,17 @@ const ProductsCategoryPageLayoutV4 = ({
               }}
             />
           </div>
-          {/* <ul id="tabs" className="dark:!bg-[#333] pointer-events-none">
-              <li className="current">
-                <a href="">{activeTab.label}</a>
-              </li>
-            </ul> */}
-        </div>
+        </div> */}
 
         {/* Content */}
         <div className="">
           <div className="flex flex-col items-center bg-white dark:bg-[#555]">
             <div className="flex flex-col bg-[#EEE] container-padding section-block-padding">
-              <section className="w-full text-center flex md:flex-row flex-col ">
+              <section className="w-full text-center flex md:flex-row flex-col gap-10 md:gap-2">
                 {/* Image & Description */}
                 <div className="text-left md:w-[60%] w-full">
-                  <div className="hidden lg:flex w-fit items-center justify-between border border-[#00000080] title-content-gap rounded-[4px] p-1 px-3">
-                    <h1 className="text-xl font-bold text-black font-poppins-bold">
+                  <div className="flex w-fit items-center justify-between border border-[#00000080] title-content-gap rounded-[4px] p-1 px-3">
+                    <h1 className="text-[16px] md:text-[22px] font-bold text-black font-poppins-bold">
                       {tabContent[activeTab?.label]?.category}
                     </h1>
 
@@ -162,7 +157,7 @@ const ProductsCategoryPageLayoutV4 = ({
                         <img
                           src={tabContent[activeTab?.label]?.logoimage}
                           alt=""
-                          className="w-auto max-w-[200px] h-[50px]"
+                          className="md:max-w-[200px] md:h-[50px] max-w-[100px] w-auto h-[30px] object-contain"
                         />
 
                         {/* Arrow Icon */}
@@ -223,7 +218,7 @@ const ProductsCategoryPageLayoutV4 = ({
                       ? "md:h-16 h-8 w-auto"
                       : tabContent[activeTab.label]?.id === "t2fx"
                       ? "md:h-[200px] h-[100px] md:w-[600px] w-[300px]"
-                      : "md:h-[250px] 3xl:h-[300px] h-[170px]"
+                      : "md:h-[250px] 3xl:h-[300px] h-[150px]"
                   }
                 `}
                   />
@@ -270,7 +265,7 @@ const ProductsCategoryPageLayoutV4 = ({
 
                     <div
                       className={`overflow-hidden rounded-[10px] transition-all duration-500 ease-in-out bg-white dark:bg-[#323232] ${
-                        openSectionTwo === index ? "max-h-40" : "max-h-0"
+                        openSectionTwo === index ? "max-h-50" : "max-h-0"
                       }`}
                     >
                       <div className="mt-1 text-[var(--black-white)] mb-3 md:mb-6">
@@ -358,7 +353,7 @@ const ProductsCategoryPageLayoutV4 = ({
                     (item, index) => (
                       <div
                         key={index}
-                        className={`flex w-full items-center p-3 md:p-5 ${
+                        className={`flex w-full md:items-center items-start p-3 md:p-5 ${
                           index === 0 ? "border-t md:py-5 py-3" : ""
                         } border-b border-[#00000050]`}
                       >

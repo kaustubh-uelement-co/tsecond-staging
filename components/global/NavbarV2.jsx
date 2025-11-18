@@ -474,7 +474,7 @@ const NavbarV2 = () => {
                   dropdownData.Products.categories ? (
                     <>
                       <div
-                        className="md:pt-8 md:pl-6 text-[22px] hover:underline cursor-pointer flex items-center gap-2"
+                        className="md:pt-8 md:pl-6 text-[22px] hover:underline hover:underline-offset-4 cursor-pointer font-poppins-bold flex items-center gap-2"
                         onClick={() => router.push("/products")}
                       >
                         View All Products <FiArrowRight />
@@ -817,7 +817,7 @@ const NavbarV2 = () => {
                 {item.name === "Products" ? (
                   <>
                     <div
-                      className="pt-4 text-[16px] hover:underline cursor-pointer flex items-center gap-2"
+                      className="pt-4 text-[16px] cursor-pointer font-poppins-bold flex items-center gap-2"
                       onClick={() => router.push("/products")}
                     >
                       View All Products <FiArrowRight />
