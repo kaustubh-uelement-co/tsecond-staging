@@ -258,21 +258,35 @@ const HeroSection = ({ products }) => {
           {products.map((product, index) => (
             <SwiperSlide key={index}>
               <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 py-8">
-                {/* Left - Content */}
-                <div className="flex-1 text-center md:text-left pl-2">
-                  <div className="mb-4 flex flex-row">
+                {/* Right - Image (First on mobile) */}
+                <div className="flex-1 flex justify-center order-1 md:order-2 w-full">
+                  <div className="relative w-full max-w-md h-64 md:h-80">
+                    <Image
+                      src={product.img}
+                      alt={product.displayName}
+                      fill
+                      className="object-contain"
+                      priority={index === 0}
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                    />
+                  </div>
+                </div>
+
+                {/* Left - Content (Second on mobile) */}
+                <div className="flex-1 text-center md:text-left pl-2 order-2 md:order-1">
+                  <div className="mb-4 flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-0">
                     <span className="text-2xl md:text-3xl font-poppins-bold text-[var(--foreground)]">
                       {product.category}
                     </span>
-                    <div className="w-[1px] h-12 bg-gray-500 dark:bg-gray-400 mx-4"></div>
-                    <div className="mb-4 h-10 flex items-center">
+                    <div className="hidden md:block w-[1px] h-12 bg-gray-500 dark:bg-gray-400 mx-4"></div>
+                    <div className="mb-2 md:mb-4 h-10 flex items-center">
                       {product.logoImg ? (
                         <div className="relative h-full w-32">
                           <Image
                             src={product.logoImg}
                             alt={product.displayName}
                             fill
-                            className="object-contain object-left"
+                            className="object-contain object-center md:object-left"
                           />
                         </div>
                       ) : (
@@ -285,7 +299,7 @@ const HeroSection = ({ products }) => {
                   <h2 className="text-2xl md:text-4xl font-bold mb-4 text-[var(--foreground)]">
                     {product.title}
                   </h2>
-                  <p className="text-[var(--muted)] mb-6 max-w-xl">
+                  <p className="text-[var(--muted)] mb-6 max-w-xl mx-auto md:mx-0">
                     {product.description}
                   </p>
                   <button
@@ -294,19 +308,6 @@ const HeroSection = ({ products }) => {
                   >
                     Know more
                   </button>
-                </div>
-
-                {/* Right - Image */}
-                <div className="flex-1 flex justify-center">
-                  <div className="relative w-full max-w-md h-64 md:h-80">
-                    <Image
-                      src={product.img}
-                      alt={product.displayName}
-                      fill
-                      className="object-contain"
-                      priority={index === 0}
-                    />
-                  </div>
                 </div>
               </div>
             </SwiperSlide>
