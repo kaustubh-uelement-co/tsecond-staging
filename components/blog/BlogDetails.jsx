@@ -159,8 +159,8 @@ export default function BlogDetail() {
       </div>
 
       {/* Continue Article Content */}
-      <div className="container-padding mx-auto section-block-padding">
-        <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none">
+      <div className=" mx-auto">
+        <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none container-padding section-block-padding">
           {/* Continuation Paragraphs */}
           {blog.content?.continuation?.map((paragraph, index) => (
             <p
@@ -170,84 +170,37 @@ export default function BlogDetail() {
               {paragraph}
             </p>
           ))}
-
-          {/* Call to Action */}
-          {blog.content?.callToAction && (
-            <div className="text-center pt-6 sm:pt-8 border-t border-[var(--ebeb-gray)]">
-              <p className="text-base sm:text-lg desc dark:text-white leading-relaxed px-2">
-                {blog.content.callToAction.text}{" "}
-                {blog.content.callToAction.links.map((link, index) => (
-                  <span key={index}>
-                    <a
-                      href={link.url}
-                      className="text-purple-600 hover:text-purple-700 font-semibold underline"
-                    >
-                      {link.text}
-                    </a>
-                    {index < blog.content.callToAction.links.length - 1 &&
-                      " or "}
-                  </span>
-                ))}
-              </p>
-            </div>
-          )}
-
-          {/* Author Bio */}
-          {/* <div className="bg-[var(--card)] border border-[var(--ebeb-gray)] rounded-lg p-4 sm:p-6 mb-6 sm:mb-8 transition-colors">
-            <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-              <div className="flex items-center gap-3 sm:gap-4 w-full sm:w-auto">
-                <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden flex-shrink-0">
-                  <img
-                    src={blog.author.avatar}
-                    alt={blog.author.name}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <div className="text-center sm:text-left">
-                  <p className="text-base sm:text-lg font-semibold text-[var(--foreground)]">
-                    {blog.author.name}
-                  </p>
-                  <p className="text-xs sm:text-sm text-[var(--muted)]">
-                    {blog.author.role}
-                  </p>
-                </div>
-              </div>
-              <button className="w-full sm:w-auto px-6 py-2 border-2 border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white rounded-full font-semibold transition-colors text-sm sm:text-base">
-                Follow
-              </button>
-            </div>
-          </div> */}
-
-          {/* Add Comment Section */}
-          {/* <div className="border-t border-[var(--ebeb-gray)] pt-6 sm:pt-8 pb-8 sm:pb-12">
-            <h3 className="text-lg sm:text-xl md:text-2xl font-poppins-bold text-[var(--foreground)] mb-3 sm:mb-4">
-              Add Comment
-            </h3>
-            <div className="relative">
-              <textarea
-                className="w-full min-h-[100px] sm:min-h-[120px] p-3 sm:p-4 border border-[var(--ebeb-gray)] bg-[var(--background)] text-[var(--foreground)] rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 resize-none transition-colors text-sm sm:text-base placeholder:text-[var(--muted)]"
-                placeholder="Write message"
-              />
-              <button className="absolute bottom-3 sm:bottom-4 right-3 sm:right-4 w-9 h-9 sm:w-10 sm:h-10 bg-purple-600 hover:bg-purple-700 text-white rounded-full flex items-center justify-center transition-colors">
-                <svg
-                  width="18"
-                  height="18"
-                  viewBox="0 0 20 20"
-                  fill="none"
-                  className="sm:w-5 sm:h-5"
-                >
-                  <path
-                    d="M18 2L9 11M18 2L12 18L9 11M18 2L2 8L9 11"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-              </button>
-            </div>
-          </div> */}
         </article>
+        <section className="w-full bg-[#EDEDED] rounded-lg container-padding section-block-padding">
+          {/* Heading */}
+          <h2 className="text-xl md:text-3xl font-bold leading-snug font-poppins-bold font-bold mb-8">
+            For more information about BRYCK Platform visit our{" "}
+            <a href="#" className="underline hover:text-blue-600 transition">
+              Website
+            </a>{" "}
+            or{" "}
+            <a href="#" className="underline hover:text-blue-600 transition">
+              Download Whitepaper
+            </a>
+          </h2>
+
+          <div className="flex gap-4 border-l-2 border-black pl-4 flex-col">
+            <div className="desc !font-poppins-bold">Article Written By</div>
+            <div className="flex gap-2 items-center">
+              <Image
+                src="/blogOPT/Avatar-image.svg"
+                alt="Author"
+                width={50}
+                height={50}
+                className="rounded-full object-cover"
+              />
+
+              <div>
+                <p className="text-lg font-semibold">Dr. Bhakti Reddy</p>
+              </div>
+            </div>
+          </div>
+        </section>
       </div>
     </div>
   );
