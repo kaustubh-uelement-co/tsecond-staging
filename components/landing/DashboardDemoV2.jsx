@@ -221,7 +221,7 @@ const ProductCard = ({
       `}
       style={{
         height: isMobile ? (isExpanded ? "auto" : "280px") : "800px",
-        minHeight: isMobile ? "280px" : "800px",
+        minHeight: isMobile ? "360px" : "800px",
         display: "flex",
         flexDirection: "column",
       }}
@@ -315,7 +315,7 @@ const ProductCard = ({
 
         {/* Buttons Section */}
         <div
-          className={`flex flex-row gap-10 pt-4 flex-shrink-0 ${
+          className={`flex flex-col md:flex-row gap-2 md:gap-10 pt-4 flex-shrink-0 ${
             isExpanded ? "" : "mt-auto"
           }`}
         >
@@ -337,7 +337,7 @@ const ProductCard = ({
               </button>
 
               <div className="flex justify-center w-full">
-                <div className="gradient-border md:py-2 py-1 md:px-5 px-4 rounded-full flex gap-2 items-center justify-center text-center font-bold w-full">
+                <div className="gradient-border  py-2 md:py-2 md:px-5 px-4 rounded-full flex gap-2 items-center justify-center text-center font-bold w-full">
                   <button
                     className={`text-transparent bg-clip-text bg-gradient-to-r from-[#aa00f8] to-[#2080f9] dark:text-white dark:bg-none text-center gap-2`}
                     onClick={(e) => {
