@@ -14,7 +14,7 @@ import { useRouter } from "next/navigation";
 
 import Select from "react-select";
 import toast from "react-hot-toast";
-import { buildApiUrl,INTERNAL_SECRET } from "utils/runtimeENV";
+import { buildApiUrl, INTERNAL_SECRET } from "utils/runtimeEnv";
 
 export default function Footer() {
   const router = useRouter();
