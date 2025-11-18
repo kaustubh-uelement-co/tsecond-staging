@@ -21,10 +21,10 @@ const SolutionPage = () => {
       features: [
         "Ultra-fast media ingest",
         "Content delivery acceleration",
-        "AI-based video analytics"
+        "AI-based video analytics",
       ],
       heading: "Move Petabytes. Accelerate Insights",
-      iswhitepaper:true,
+      iswhitepaper: true,
       content: {
         title: "Transforming the Media Landscape",
         description:
@@ -33,6 +33,8 @@ const SolutionPage = () => {
       },
       intro: {
         title: "Next-Generation Media Production Tools",
+        subtitle:
+          "Accelerating creativity with AI-powered workflows and real-time content processing",
         description:
           "Unlock the full potential of your media content with lightning-fast ingestion, real-time AI-powered analytics, and intelligent delivery pipelines. Our platform ensures smooth collaboration across production, post-production, and distribution, enabling studios and broadcasters to reduce latency, optimize content delivery, and deliver immersive, personalized experiences to audiences worldwide. From automated metadata tagging to content-aware optimization, every stage of your media workflow becomes faster, smarter, and more efficient.",
         image: "/landingOPT/vegas-sphere.webp",
@@ -115,8 +117,7 @@ const SolutionPage = () => {
     {
       id: "enterprise",
       title: "Enterprise",
-            subtitle: "Empowering National Security with Intelligent data solutions",
-
+      subtitle: "Empowering National Security with Intelligent data solutions",
       heroImage: "/industriesOPT/enterprise-banner.webp",
       features: [
         "Hybrid cloud data acceleration",
@@ -124,7 +125,7 @@ const SolutionPage = () => {
         "AI/ML workflows at scale",
       ],
       heading: "Empowering Enterprise Workflows",
-      iswhitepaper:false,
+      iswhitepaper: false,
       content: {
         title: "Future-Ready Enterprise Solutions",
         description:
@@ -133,6 +134,8 @@ const SolutionPage = () => {
       },
       intro: {
         title: "Enterprise-Grade Edge AI and Storage",
+        subtitle:
+          "Driving innovation with scalable infrastructure and intelligent data operations",
         description:
           "Streamline data operations and AI workflows across your enterprise. With hybrid cloud support and secure infrastructure, your teams can innovate faster while ensuring compliance and performance at scale. Enhance collaboration, accelerate insights, and drive competitive advantage with intelligent, data-driven solutions.",
         image: "/landingOPT/enterprise.webp",
@@ -191,8 +194,7 @@ const SolutionPage = () => {
     {
       id: "federal-defence",
       title: "Federal & Defense",
-            subtitle: "Empowering National Security with Intelligent data solutions",
-
+      subtitle: "Empowering National Security with Intelligent data solutions",
       heroImage: "/landingOPT/aircraft1.webp",
       features: [
         "Mission-critical data resiliency",
@@ -200,7 +202,7 @@ const SolutionPage = () => {
         "Tactical AI inferencing",
       ],
       heading: "Secure, Reliable, Mission-Critical",
-      iswhitepaper:false,
+      iswhitepaper: false,
       content: {
         title: "Defense-Grade Data Solutions",
         description:
@@ -209,6 +211,8 @@ const SolutionPage = () => {
       },
       intro: {
         title: "Mission-Critical Edge AI for Defense Operations",
+        subtitle:
+          "Ensuring tactical superiority with real-time intelligence in contested environments",
         description:
           "Deliver critical intelligence and operational data securely to the edge. Tsecond's defense-grade platforms ensure reliability, speed, and tactical AI support in the most demanding environments. Safeguard sensitive data, accelerate mission decision-making, and maintain operational superiority under extreme conditions.",
         image: "/landingOPT/fnd2.webp",
@@ -271,8 +275,7 @@ const SolutionPage = () => {
     {
       id: "manufacturing",
       title: "Manufacturing",
-            subtitle: "Empowering National Security with Intelligent data solutions",
-
+      subtitle: "Empowering National Security with Intelligent data solutions",
       heroImage: "/industriesOPT/manufacturing-hero.webp",
       features: [
         "Smart factory IoT integration",
@@ -280,7 +283,7 @@ const SolutionPage = () => {
         "AI defect detection",
       ],
       heading: "Smarter Factories, Faster Decisions",
-      iswhitepaper:false,
+      iswhitepaper: false,
       content: {
         title: "Industrial Transformation with Data",
         description:
@@ -289,6 +292,8 @@ const SolutionPage = () => {
       },
       intro: {
         title: "Smart Manufacturing with Edge AI",
+        subtitle:
+          "Transforming Industry 4.0 with real-time insights and intelligent automation",
         description:
           "Capture, process, and analyze production data in real-time. Our manufacturing solutions provide secure, low-latency insights for factory automation, quality control, and predictive maintenance. Enable real-time defect detection, optimize production throughput, and maintain operational security with robust, high-performance edge computing platforms.",
         image: "/landingOPT/manufacturing.webp",
@@ -371,8 +376,7 @@ const SolutionPage = () => {
     {
       id: "aerospace",
       title: "Aerospace",
-            subtitle: "Empowering National Security with Intelligent data solutions",
-
+      subtitle: "Empowering National Security with Intelligent data solutions",
       heroImage: "/industriesOPT/aerohero.webp",
       features: [
         "In-flight sensor data logging",
@@ -380,7 +384,7 @@ const SolutionPage = () => {
         "Satellite payload data handling",
       ],
       heading: "High-Performance Data & AI at the Edge",
-      iswhitepaper:false,
+      iswhitepaper: false,
       content: {
         title: "Next-Gen Aerospace Data Systems",
         description:
@@ -389,6 +393,8 @@ const SolutionPage = () => {
       },
       intro: {
         title: "Advanced Data Solutions for Aerospace Innovation",
+        subtitle:
+          "Powering autonomous flight and space operations with onboard intelligence",
         description:
           "Capture, process, and analyze flight and satellite data in real-time. Our aerospace solutions provide secure, low-latency insights for UAVs, aircraft, and satellite operations. Enable predictive maintenance, enhance situational awareness, and streamline mission-critical workflows with robust, high-performance edge computing platforms.",
         image: "/industriesOPT/aero2.webp",
@@ -451,8 +457,7 @@ const SolutionPage = () => {
     {
       id: "energy",
       title: "Energy",
-            subtitle: "Empowering National Security with Intelligent data solutions",
-
+      subtitle: "Empowering National Security with Intelligent data solutions",
       heroImage: "/landingOPT/energynew.webp",
       features: [
         "Real-time monitoring of grid infrastructure",
@@ -460,7 +465,7 @@ const SolutionPage = () => {
         "Secure data management for energy operations",
       ],
       heading: "Smarter Energy with EdgeAI",
-      iswhitepaper:false,
+      iswhitepaper: false,
       content: {
         title: "Transforming Energy with Edge Intelligence",
         description:
@@ -469,6 +474,8 @@ const SolutionPage = () => {
       },
       intro: {
         title: "Intelligent Energy Infrastructure",
+        subtitle:
+          "Optimizing grid reliability and renewable integration with predictive analytics",
         description:
           "Monitor and optimize your energy infrastructure in real-time. Our EdgeAI solutions provide predictive insights, secure data handling, and smarter operations for modern energy networks. Reduce operational costs, prevent unplanned outages, and ensure resilient grid performance with advanced analytics and AI-driven decision support.",
         image: "/industriesOPT/energy12.webp",
@@ -607,6 +614,7 @@ const SolutionPage = () => {
 
       <SolutionIntro
         title={solution.intro.title}
+        subtitle={solution.intro.subtitle}
         description={solution.intro.description}
         imageSrc={solution.intro.image}
         features={solution.intro.features}
