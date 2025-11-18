@@ -307,7 +307,7 @@ const UseCaseSection = ({ section, index, router }) => {
 
           {/* Content - Always second on mobile */}
           <div className="flex-1 text-center md:text-left">
-            <h2 className="sub-title !font-poppins-bold font-bold text-black mb-4 md:mb-6">
+            <h2 className="sub-title font-bold !font-poppins-bold text-black mb-4 md:mb-6">
               {section.imgTitle}
             </h2>
             <h3 className="!font-poppins-bold font-bold text-[18px] md:text-[25px] text-black mb-4 md:mb-6">
