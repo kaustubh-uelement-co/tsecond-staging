@@ -36,7 +36,7 @@ function SolutionHeroV2({
           <div
             className="
               px-6 sm:px-10 md:px-12
-              
+              mb-8 md:mb-0
               rounded-lg 
               shadow-lg
               flex flex-col items-center justify-center gap-4
