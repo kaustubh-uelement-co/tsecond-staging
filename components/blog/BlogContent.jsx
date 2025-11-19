@@ -71,7 +71,7 @@ export default function BlogContent({ data }) {
                   <img
                     src={mainhero.image}
                     alt={mainhero.title}
-                    className="w-full md:h-[406px] h-[250px] 3xl:h-[329px] object-cover rounded-[12px]"
+                    className="w-full md:h-[500px] h-[250px] 3xl:h-[420px] object-cover rounded-[12px]"
                   />
                 </div>
               </div>
