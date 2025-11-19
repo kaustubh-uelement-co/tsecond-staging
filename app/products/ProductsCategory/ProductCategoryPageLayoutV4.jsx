@@ -185,9 +185,9 @@ const ProductsCategoryPageLayoutV4 = ({
                       {item.title}
 
                       {openSectionTwo === index ? (
-                        <Minus className="w-5 h-5 text-gray-500 dark:text-white" />
+                        <Minus className="w-5 h-5 text-gray-500 dark:text-white ml-2" />
                       ) : (
-                        <Plus className="w-5 h-5 text-gray-500 dark:text-white" />
+                        <Plus className="w-5 h-5 text-gray-500 dark:text-white ml-2" />
                       )}
                     </button>
 

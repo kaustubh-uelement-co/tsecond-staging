@@ -435,7 +435,7 @@ const StandardCard = ({ product }) => {
                 src={product.logoImg}
                 alt={product.displayName}
                 fill
-                className="object-contain object-left"
+                className="object-contain object-left -ml-1"
               />
             </div>
           ) : (
