@@ -50,8 +50,13 @@ function SolutionContent({
             )}
           </div>
         </div>
-        <div className="relative w-full md:w-1/2 h-[260px] md:h-auto shadow-lg">
-          <Image fill src={imageSrc} alt={title} className="object-cover" />
+        <div className="relative w-full md:w-1/2 h-[260px] md:h-auto shadow-lg ">
+          <Image
+            fill
+            src={imageSrc}
+            alt={title}
+            className="object-cover rounded-[12px]"
+          />
         </div>
       </div>
     </section>
