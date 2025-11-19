@@ -429,7 +429,7 @@ const StandardCard = ({ product }) => {
       <div className="p-6 flex-1 flex flex-col bg-[#f3f3f3] dark:bg-[#252525] justify-between transition-colors">
         <div className="mb-6 h-10 flex items-center flex-shrink-0">
           {product.logoImg ? (
-            <div className="relative h-full w-32">
+            <div className="relative h-full w-42">
               <Image
                 src={product.logoImg}
                 alt={product.displayName}

@@ -143,7 +143,7 @@ const BryBlockV4Alternate = () => {
             {tabs.map((tab, index) => (
               <SwiperSlide key={index}>
                 {/* Mobile View - Centered Layout */}
-                <div className="flex md:hidden flex-col items-center py-8">
+                <div className="flex md:hidden flex-col items-center py-4">
                   <div className="mb-6">
                     {tab.img ? (
                       <Image
@@ -155,13 +155,13 @@ const BryBlockV4Alternate = () => {
                         priority={index === 0}
                       />
                     ) : (
-                      <h2 className="text-2xl font-bold text-[var(--black-white)]">
+                      <h2 className="text-2xl font-bold font-mont-bold text-[var(--black-white)]">
                         {tab.name}
                       </h2>
                     )}
                   </div>
 
-                  <div className="relative w-full max-w-md h-48 mb-6">
+                  <div className="relative w-full max-w-[250px] h-48 mb-6">
                     {!loadedImages[index] && (
                       <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10">
                         <div className="w-10 h-10 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
@@ -226,7 +226,7 @@ const BryBlockV4Alternate = () => {
                           alt={tab.name}
                           width={200}
                           height={60}
-                          className="h-16 w-auto object-contain"
+                          className="h-16 w-auto object-contain -pl-4"
                           priority={index === 0}
                         />
                       ) : (
@@ -258,7 +258,7 @@ const BryBlockV4Alternate = () => {
                     </p>
 
                     {/* Buttons */}
-                    <div className="flex gap-4">
+                    <div className="flex gap-4 md:mb-10">
                       <button
                         className="gradient-bg-btn min-w-[170px]"
                         onClick={() => router.push(tab.activelink)}
@@ -301,8 +301,8 @@ const BryBlockV4Alternate = () => {
           {/* Navigation Arrows - Mobile: at image level, Desktop: at bottom */}
           <div
             ref={prevRef}
-            className="absolute top-[35%] md:top-auto md:bottom-8 -translate-y-1/2 md:translate-y-0 left-2 md:left-8 z-20 
-              w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
+            className="absolute top-[35%] md:top-auto md:bottom-8 -translate-y-1/2 md:translate-y-0 left-2 md:left-0 z-20 
+              w-8 h-8 md:w-12 md:h-12 flex items-center justify-center 
               rounded-full text-white text-xl md:text-2xl 
               cursor-pointer hover:scale-110 transition shadow-lg"
             style={{
@@ -315,8 +315,8 @@ const BryBlockV4Alternate = () => {
 
           <div
             ref={nextRef}
-            className="absolute top-[35%] md:top-auto md:bottom-8 -translate-y-1/2 md:translate-y-0 right-2 md:right-8 z-20 
-              w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
+            className="absolute top-[35%] md:top-auto md:bottom-8 -translate-y-1/2 md:translate-y-0 right-2 md:right-0 z-20 
+              w-8 h-8 md:w-12 md:h-12 flex items-center justify-center 
               rounded-full text-white text-xl md:text-2xl 
               cursor-pointer hover:scale-110 transition shadow-lg"
             style={{
