@@ -1049,10 +1049,6 @@ body {
   background: #ffffff !important;
 }
 
-/* Other Use Case Swiper Styles */
-.other-use-case-swiper {
-  padding-bottom: 50px !important;
-}
 
 .other-use-case-swiper .swiper-pagination {
   bottom: 10px !important;

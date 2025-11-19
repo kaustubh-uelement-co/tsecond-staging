@@ -338,7 +338,7 @@ const UseCaseSection = ({ section, index, router }) => {
 
 const OtherUseCasesSection = ({ useCases, router }) => {
   return (
-    <div className="bg-gray-100 dark:bg-[#3a3a3a] py-16">
+    <div className="bg-gray-100 dark:bg-[#3a3a3a] py-8">
       <div className="container-padding">
         <h2 className="title text-center md:text-left text-black dark:text-white mb-4">
           Other Use Cases
@@ -361,7 +361,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
               bulletActiveClass:
                 "swiper-pagination-bullet-active other-use-case-bullet-active",
             }}
-            className="other-use-case-swiper pb-12"
+            className="other-use-case-swiper"
           >
             {useCases.map((useCase, index) => (
               <SwiperSlide key={index}>
@@ -377,7 +377,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
 
 const OtherUseCaseCard = ({ useCase, router }) => {
   return (
-    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg dark:shadow-black/50 p-6 flex flex-col h-full">
+    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg dark:shadow-black/50 p-2 md:p-6 flex flex-col h-full">
       <div className="relative h-64 w-full flex-shrink-0">
         <Image
           src={useCase.img}
