@@ -51,7 +51,7 @@ export const blogData = {
       "title": "Picture Shop Accelerates Its Dailies Workflow With Tsecond's BRYCK Storage",
       "slug": "picture-shop-accelerates-dailies-workflow-with-bryck",
       "description": "Picture Shop, one of Hollywood's top dailies operations, integrated Tsecond's BRYCK Platform to double ingest speeds and enable concurrent processes like color grading and MD5 calculations, cutting turnaround time from 14 hours to under 8.",
-      "image": "/blogOPT/blog-image.webp",
+      "image": "/blogOPT/postperspective_bryck.png",
       "tags": [
         "Picture Shop",
         "Dailies Workflow",
@@ -96,13 +96,14 @@ export const blogData = {
           ]
         },
         "continuation": [
-          "When Graubard learned about Tsecond's BRYCK storage platform, and its ultra-fast read and write performance, he saw an opportunity to shave hours off the turnaround time for dailies creation and delivery by parallelizing processes that previously had to be performed sequentially. The dailies colorists' Mac, Linux and Windows workstations — running Colorfront's OSD and ExD, as well as Baselight's Daylight — connected to BRYCK over 25 GbE network via StorNext.",
+          "When Graubard learned about Tsecond's BRYCK storage platform, and its ultra-fast read and write performance, he saw an opportunity to shave hours off the turnaround time for dailies creation and delivery by parallelizing processes that previously had to be performed sequentially.",
+          "But it was BRYCK's performance that inspired Picture Shop to integrate the platform as the central storage volume for their dailies workflow, replacing several volumes of fiber-channel SAN storage with a single workspace that all their operators could work from simultaneously. The dailies colorists' Mac, Linux and Windows workstations — running Colorfront's OSD and ExD, as well as Baselight's Daylight — connected to BRYCK over 25 GbE network via StorNext.",
           "Graubard worked with the Tsecond engineering team, which is led by CTO Manalavan Krishnan, to integrate BRYCK within their existing and familiar StorNext environment, rather than utilizing SMB or NFS. \"It worked well for us, and it allowed us to continue to work in the way that our workflows were designed,\" notes Graubard.",
           "Picture Shop counts Hollywood's leading studios, producers and streamers among its customers, who have come to expect high quality dailies delivered on time through workflows that adapt to the unique needs and circumstances of their projects. Every night, Picture Shop's colorists and their support team execute a slew of technical and creative processes to validate the footage they've received, and prepare it for editing and review the next day, including: Ingesting and verifying the video and audio files received from set. Performing technical quality control (QC) of the footage. Processing media by extracting, resizing and framing the image, adding metadata, balancing color, and syncing audio. Rendering and encoding deliverables. Backing-up the original footage to LTO tapes for safekeeping and future finishing.",
           "BRYCK's performance and high throughput also allows the data back-up process to start earlier and to happen concurrently with other throughput-intensive operations such as color correction and rendering. The creation of deliverables can also begin earlier, as concurrent encoding operations do not degrade the playback performance that is crucial for the colorists to do their work. \"Anything that allows colorists to do multiple things at one time, without having to sit around and wait for a task to complete, improves their night,\" notes Graubard. \"They're under pressure. So, when they can complete their night in the time allotted to them, they're happy. They're elated.\"",
           "Moving to BRYCK also yields greater resiliency and stability, which are critical when dealing with precious original camera data. BRYCK's self-healing software provides automatic error detection and recovery, as well as data protection from hardware failure beyond typical RAID 5 and RAID 6 configurations.",
           "At this point, Graubard feels the BRYCK has been thoroughly battle-tested. \"The important thing is that in the four or five months since the initial integration, I haven't had to jump in and fix anything,\" says Graubard, who feels his time and energy are better used resolving project specific challenges or innovating new efficiencies. \"What I'm looking for is not spending engineering time dealing with hardware. One of the great things about the BRYCK is that we're not seeing shifts in performance; whether it's 80% full, 40% full — the speeds that we need are there, and they're continuing to be there.\"",
-          "Graubard and the Picture Shop team are now eager to leverage the BRYCK platform's capacity, performance and resiliency across other post production workflows. \"In everything that we're looking at right now — whether it's computers, infrastructure, storage, network — it's all about efficiency,\" notes Waters. \"How can we make this a more efficient place for both our talent and our clients to work?\" For Picture Shop, BRYCK is the answer. © 2023 postPerspective. All Rights Reserved."
+          "Graubard and the Picture Shop team are now eager to leverage the BRYCK platform's capacity, performance and resiliency across other post production workflows. \"In everything that we're looking at right now — whether it's computers, infrastructure, storage, network — it's all about efficiency,\" notes Waters. \"How can we make this a more efficient place for both our talent and our clients to work?\" For Picture Shop, BRYCK is the answer."
         ],
         "callToAction": {
           "text": "For Picture Shop, BRYCK is the answer to efficiency. Learn how to accelerate your post-production and dailies workflows:",
@@ -127,7 +128,7 @@ export const blogData = {
       "title": "RED and Tsecond: Streamlining Multi-Camera Recording and Data",
       "slug": "red-tsecond-multi-camera-workflow",
       "description": "RED Digital Cinema, a leading manufacturer of professional digital cameras and accessories, and Tsecond Inc., an AEI HorizonX growth stage portfolio storage system company, have developed an integrated workflow that allows producers to leverage the full creative and technical imaging benefits of utilizing RED digital cinema cameras for multi camera production, while eliminating burdensome media and data management.",
-      "image": "/blogOPT/blog-image.webp",
+      "image": "/blogOPT/red+tsecond.jpg",
       "tags": [
         "RED Digital Cinema",
         "BRYCK",
@@ -195,7 +196,7 @@ export const blogData = {
       "title": "Tsecond Launches BRYCK®, a Revolutionary Solution to Capture, Process, Move and Store Up to a Petabyte of Data from Any System, Anywhere",
       "slug": "bryck-launch-petabyte-portable-storage",
       "description": "Tsecond, a developer of technologies that reimagines how enterprises and organizations activate big data, today announced the release of BRYCK, a powerful, one-of-a-kind solution that makes it easy to capture, process, move and store data from anywhere.",
-      "image": "/blogOPT/blog-image.webp",
+      "image": "/blogOPT/bryck-tsecond.jpg",
       "tags": [
         "Product Launch",
         "BRYCK",
@@ -642,29 +643,28 @@ export const blogData = {
       "content": {
         "introduction": [
           "BigBear.ai shares were 17% higher, at $8.46, after the company entered into a strategic partnership with Tsecond to deliver AI-enabled infrastructure for mission-critical operations for the U.S. military.",
-          "The collaboration combines BigBear.ai's ConductorOS orchestration platform with Tsecond's BRYCK platform, enabling U.S. national security organizations to deploy AI more rapidly and reliably.",
-          "The joint technology will provide mission-ready infrastructure that simplifies deployment and management of AI, allowing tactical teams to make faster, more informed decisions without dependence on full connectivity or cloud compute."
+          "The AI technology company said the collaboration combines BigBear.ai's ConductorOS orchestration platform with Tsecond's BRYCK platform, enabling U.S. national security organizations to deploy AI more rapidly and reliably.",
+          "BigBear.ai said the joint technology will provide mission-ready infrastructure that simplifies deployment and management of AI, allowing tactical teams to make faster, more informed decisions without dependence on full connectivity or cloud compute."
         ],
         "keyAdvantages": {
           "title": "Key Benefits of the BigBear.ai and Tsecond Joint Solution:",
           "points": [
-            {
-              "title": "Rapid AI Deployment",
-              "description": "Combines ConductorOS and the BRYCK platform to enable U.S. national security organizations to deploy AI more rapidly and reliably at the tactical edge."
-            },
+            // {
+            //   "title": "Rapid AI Deployment",
+            //   "description": "Combines ConductorOS and the BRYCK platform to enable U.S. national security organizations to deploy AI more rapidly and reliably at the tactical edge."
+            // },
             {
               "title": "Enhanced Situational Awareness",
-              "description": "Provides quicker situational awareness through real-time, multidomain sensor data processing."
+              "description": "The company said key benefits include quicker situational awareness through real-time, multidomain sensor data processing, and "
             },
             {
               "title": "Disconnected Operations",
-              "description": "Enables enhanced threat detection and decision-making in contested or disconnected environments, without reliance on cloud compute."
+              "description": "Enables enhanced threat detection and decision-making in contested or disconnected environments."
             }
           ]
         },
         "continuation": [
-          "The partnership focuses on providing an infrastructure that simplifies the deployment and management of AI applications directly where the data is collected, ensuring operational continuity in challenging conditions.",
-          "The market reacted positively to the news, with BigBear.ai's stock rising significantly in the past 12 months, reflecting strong investor confidence in its strategic direction and military-focused AI initiatives."
+          "The stock is up 413% in the past 12 months.",
         ],
         "callToAction": {
           "text": "Learn more about the combined AI and edge computing capabilities:",
@@ -686,7 +686,7 @@ export const blogData = {
       "title": "Picture Shop Accelerates Its Dailies Workflow With Tsecond's BRYCK Storage",
       "slug": "picture-shop-accelerates-dailies-workflow-with-bryck",
       "description": "Picture Shop, one of Hollywood's top dailies operations, integrated Tsecond's BRYCK Platform to double ingest speeds and enable concurrent processes like color grading and MD5 calculations, cutting turnaround time from 14 hours to under 8.",
-      "image": "/blogOPT/blog-image.webp",
+      "image": "/blogOPT/postperspective_bryck.png",
       "tags": [
         "Picture Shop",
         "Dailies Workflow",
@@ -707,7 +707,8 @@ export const blogData = {
         "introduction": [
           "Today's film and television productions generate massive amounts of data, including video footage, audio recordings, metadata, reference images and 3D scans. Transferring, managing and processing all this media, while keeping pace with the ultra-dynamic creative process, is a daunting technical and operational challenge. And sometimes just thinking about it keeps Dave \"TekDave\" Graubard up at night. That's because, as global senior systems engineer at Picture Shop, Graubard is responsible for keeping one of Hollywood's top dailies operations running smoothly night after night.",
           "\"Five terabytes per show per night is not uncommon anymore,\" Graubard says of the average amount of raw footage captured by the series and films Picture Shop supports. \"Most shows will shoot somewhere between two and three, or even between three and four hours of footage a day. And the volume of data depends upon what camera they're using. So, if it's an ARRI 65 or ARRI 35, it's going to be a bigger load.\"",
-          "Picture Shop's Dave \"TekDave\" Graubard It's clear to Graubard that with cinema cameras continuing to evolve towards greater resolution and color precision, Picture Shop's dailies teams will need to manage greater volumes of footage every year. Faced with this ever-growing influx of data, Graubard is on a perpetual quest to accelerate Picture Shop's dailies processing workflow to make sure that the productions' editors, producers and directors always find the previous day's footage ready for review early the next morning. \"In dailies, we live from night to night,\" he remarks. The pressure to deliver consistently is enormous, as turnaround is of paramount concern. \"One of the major concerns for filmmakers is that their dailies will be delivered on time,\" notes David Waters, managing director of Picture Shop in Hollywood."
+          "Picture Shop's Dave \"TekDave\" Graubard It's clear to Graubard that with cinema cameras continuing to evolve towards greater resolution and color precision, Picture Shop's dailies teams will need to manage greater volumes of footage every year. Faced with this ever-growing influx of data, Graubard is on a perpetual quest to accelerate Picture Shop's dailies processing workflow to make sure that the productions' editors, producers and directors always find the previous day's footage ready for review early the next morning. \"In dailies, we live from night to night,\" he remarks.",
+          "The pressure to deliver consistently is enormous, as turnaround is of paramount concern. \"One of the major concerns for filmmakers is that their dailies will be delivered on time,\" notes David Waters, managing director of Picture Shop in Hollywood."
         ],
         "keyAdvantages": {
           "title": "BRYCK's Core Design and Performance Impact:",
@@ -731,7 +732,7 @@ export const blogData = {
           ]
         },
         "continuation": [
-          "When Graubard learned about Tsecond's BRYCK storage platform, and its ultra-fast read and write performance, he saw an opportunity to shave hours off the turnaround time for dailies creation and delivery by parallelizing processes that previously had to be performed sequentially. The dailies colorists' Mac, Linux and Windows workstations — running Colorfront's OSD and ExD, as well as Baselight's Daylight — connected to BRYCK over 25 GbE network via StorNext.",
+          "When Graubard learned about Tsecond's BRYCK storage platform, and its ultra-fast read and write performance, he saw an opportunity to shave hours off the turnaround time for dailies creation and delivery by parallelizing processes that previously had to be performed sequentially. The dailies colorists' Mac, Linux and Windows workstations — running Colorfront's OSD and ExD, as well as Baselight's Daylight — connected to BRYCK over 25 GbE network via StorNex.",
           "Graubard worked with the Tsecond engineering team, which is led by CTO Manalavan Krishnan, to integrate BRYCK within their existing and familiar StorNext environment, rather than utilizing SMB or NFS. \"It worked well for us, and it allowed us to continue to work in the way that our workflows were designed,\" notes Graubard.",
           "Picture Shop counts Hollywood's leading studios, producers and streamers among its customers, who have come to expect high quality dailies delivered on time through workflows that adapt to the unique needs and circumstances of their projects. Every night, Picture Shop's colorists and their support team execute a slew of technical and creative processes to validate the footage they've received, and prepare it for editing and review the next day, including: Ingesting and verifying the video and audio files received from set. Performing technical quality control (QC) of the footage. Processing media by extracting, resizing and framing the image, adding metadata, balancing color, and syncing audio. Rendering and encoding deliverables. Backing-up the original footage to LTO tapes for safekeeping and future finishing.",
           "BRYCK's performance and high throughput also allows the data back-up process to start earlier and to happen concurrently with other throughput-intensive operations such as color correction and rendering. The creation of deliverables can also begin earlier, as concurrent encoding operations do not degrade the playback performance that is crucial for the colorists to do their work. \"Anything that allows colorists to do multiple things at one time, without having to sit around and wait for a task to complete, improves their night,\" notes Graubard. \"They're under pressure. So, when they can complete their night in the time allotted to them, they're happy. They're elated.\"",
@@ -759,7 +760,7 @@ export const blogData = {
       "title": "Tsecond Names Former U.S. Army CIO to Spearhead Public Sector Growth",
       "slug": "raj-iyer-president-public-sector",
       "description": "Defense tech veteran joins Tsecond leadership as militaries modernize their infrastructure for decision dominance at the tactical edge. Tsecond appoints Raj Iyer, former U.S. Army CIO, as President of Public Sector Markets.",
-      "image": "/blogOPT/blog-image.webp",
+      "image": "/blogOPT/us-and tsecond.png",
       "tags": [
         "Raj Iyer",
         "U.S. Army CIO",
