@@ -322,7 +322,7 @@ const ProductCard = ({
           {isExpanded ? (
             <>
               <button
-                className="w-full py-3 rounded-full font-semibold text-white text-[15px]"
+                className="flex-1 py-2 rounded-full font-semibold text-white text-[15px]"
                 style={{
                   background: "linear-gradient(90deg, #7214FF, #14B7FF)",
                 }}
@@ -336,26 +336,24 @@ const ProductCard = ({
                 {slide.primaryBtn}
               </button>
 
-              <div className="flex justify-center w-full">
-                <button
-                  className="px-6 py-3 md:px-8 md:py-3 rounded-full border-2 border-black  bg-white  text-black  font-normal flex items-center gap-3 hover:bg-gray-50  transition-all"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    router.push("/contact");
-                  }}
+              <button
+                className="flex-1 py-2 md:py-2 rounded-full border-2 border-black bg-white text-black font-normal flex items-center justify-center gap-3 hover:bg-gray-50 transition-all"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  router.push("/contact");
+                }}
+              >
+                <svg
+                  className="w-4 h-4 md:w-5 md:h-5"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
                 >
-                  <svg
-                    className="w-4 h-4 md:w-5 md:h-5"
-                    viewBox="0 0 24 24"
-                    fill="currentColor"
-                  >
-                    <path d="M8 5v14l11-7z" />
-                  </svg>
-                  <span className="text-base md:text-lg">
-                    {slide.secondaryBtn}
-                  </span>
-                </button>
-              </div>
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                <span className="text-base md:text-lg">
+                  {slide.secondaryBtn}
+                </span>
+              </button>
             </>
           ) : (
             <button
