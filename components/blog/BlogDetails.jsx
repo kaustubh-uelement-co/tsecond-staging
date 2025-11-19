@@ -188,15 +188,17 @@ export default function BlogDetail() {
             <div className="desc !font-poppins-bold">Article Written By</div>
             <div className="flex gap-2 items-center">
               <Image
-                src="/blogOPT/Avatar-image.svg"
-                alt="Author"
+                src={blog.author.avatar}
+                alt={blog.author.name}
                 width={50}
                 height={50}
                 className="rounded-full object-cover"
               />
 
               <div>
-                <p className="text-lg font-semibold">Dr. Bhakti Reddy</p>
+                <p className="font-semibold text-[var(--foreground)] text-sm sm:text-base">
+                  {blog.author.name}
+                </p>
               </div>
             </div>
           </div>

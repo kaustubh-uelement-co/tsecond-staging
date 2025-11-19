@@ -1,50 +1,50 @@
 export const blogData = {
   categories: [
-  {
-    id: 1,
-    name: "Aerospace",
-    slug: "aerospace",
-    image: "/blogOPT/aerospace.webp",
-    articleCount: 12
-  },
-  {
-    id: 2,
-    name: "Entertainment",
-    slug: "entertainment",
-    image: "/blogOPT/entertainment.webp",
-    articleCount: 13
-  },
-  {
-    id: 3,
-    name: "Robotics",
-    slug: "robotics",
-    image: "/blogOPT/robotics.webp",
-    articleCount: 11
-  },
-  {
-    id: 4,
-    name: "Manufacturing",
-    slug: "manufacturing",
-    image: "/blogOPT/manufacturing.webp",
-    articleCount: 10
-  },
-  {
-    id: 5,
-    name: "Entertainment",
-    slug: "entertainment",
-    image: "/blogOPT/entertainment.webp",
-    articleCount: 13
-  },
-  {
-    id: 6,
-    name: "Manufacturing",
-    slug: "manufacturing",
-    image: "/blogOPT/manufacturing.webp",
-    articleCount: 10
-  },
-  
-  
-],
+    {
+      id: 1,
+      name: "Aerospace",
+      slug: "aerospace",
+      image: "/blogOPT/aerospace.webp",
+      articleCount: 12
+    },
+    {
+      id: 2,
+      name: "Entertainment",
+      slug: "entertainment",
+      image: "/blogOPT/entertainment.webp",
+      articleCount: 13
+    },
+    {
+      id: 3,
+      name: "Robotics",
+      slug: "robotics",
+      image: "/blogOPT/robotics.webp",
+      articleCount: 11
+    },
+    {
+      id: 4,
+      name: "Manufacturing",
+      slug: "manufacturing",
+      image: "/blogOPT/manufacturing.webp",
+      articleCount: 10
+    },
+    {
+      id: 5,
+      name: "Entertainment",
+      slug: "entertainment",
+      image: "/blogOPT/entertainment.webp",
+      articleCount: 13
+    },
+    {
+      id: 6,
+      name: "Manufacturing",
+      slug: "manufacturing",
+      image: "/blogOPT/manufacturing.webp",
+      articleCount: 10
+    },
+
+
+  ],
   blogmain: [
     {
       "id": 0,
@@ -66,7 +66,7 @@ export const blogData = {
       "author": {
         "name": 'David "TekDave" Graubard',
         "role": "Industry Publication",
-        "avatar": "/blogOPT/Avatar-image.svg"
+        "avatar": "/blogOPT/Dave TekDave Graubard.jpg"
       },
       "content": {
         "introduction": [
@@ -141,7 +141,7 @@ export const blogData = {
       "author": {
         "name": "Tsecond",
         "role": "Company Update",
-        "avatar": "/blogOPT/Avatar-image.svg"
+        "avatar": "/blogOPT/tsecond-logo.jpg"
       },
       "content": {
         "introduction": [
@@ -209,7 +209,7 @@ export const blogData = {
       "author": {
         "name": "Tsecond",
         "role": "News Release",
-        "avatar": "/blogOPT/Avatar-image.svg"
+        "avatar": "/blogOPT/tsecond-logo.jpg"
       },
       "content": {
         "introduction": [
@@ -298,7 +298,7 @@ export const blogData = {
       "author": {
         "name": "Sahil Chawla",
         "role": "Co-Founder & CEO, Tsecond",
-        "avatar": "/blogOPT/Avatar-image.svg"
+        "avatar": "/blogOPT/Sahil Chawla.webp"
       },
       "content": {
         "introduction": [
@@ -372,7 +372,7 @@ export const blogData = {
       "author": {
         "name": "Sahil Chawla",
         "role": "Co-founder & CEO, Tsecond",
-        "avatar": "/blogOPT/Avatar-image.svg"
+        "avatar": "/blogOPT/Sahil Chawla.webp"
       },
       "content": {
         "introduction": [
@@ -441,7 +441,7 @@ export const blogData = {
       "author": {
         "name": "Tsecond Inc",
         "role": "News Release",
-        "avatar": "/blogOPT/Avatar-image.svg"
+        "avatar": "/blogOPT/tsecond-logo.jpg"
       },
       "content": {
         "introduction": [
@@ -484,6 +484,63 @@ export const blogData = {
           ]
         }
       }
+    },
+    {
+      "id": 10,
+      "title": "The 10 Hottest Data Storage Startups Of 2021",
+      "slug": "crn-hottest-storage-startups-2021",
+      "description": "CRN highlights Tsecond as one of the 10 hottest data storage startups of 2021 for the launch of its BRYCK portable and rugged petabyte-scale data migration and storage device.",
+      "image": "/blogOPT/blog-image.webp",
+      "tags": [
+        "CRN",
+        "Startup",
+        "BRYCK",
+        "Data Storage",
+        "2021"
+      ],
+      "readTime": "3 min",
+      "date": "Nov 17, 2021",
+      "likes": 150,
+      "comments": 15,
+      "author": {
+        "name": "Joseph F. Kovar",
+        "role": "Senior Editor, CRN",
+        "avatar": "/blogOPT/Joseph F. Kovar.webp"
+      },
+      "content": {
+        "introduction": [
+          "CRN is highlighting 10 data storage startups that made headlines in the last year with the unveiling of their first storage products aimed at improving data storage, data protection, and/or data migration, whether on-premises, in the cloud, or some hybrid combination."
+        ],
+        "keyAdvantages": {
+          "title": "Tsecond: Featured Startup",
+          "points": [
+            {
+              "title": "CEO and co-founder",
+              "description": "Sahil Chawla"
+            },
+            {
+              "title": "Product Launch",
+              "description": "Storage startup Tsecond develops technology for capturing, processing, moving, and storing up to a petabyte of data. The San Jose, Calif.-based company in October released its first product, called the BRYCK, a portable and rugged device which features high-speed storage and recovery of up to a full petabyte of data."
+            },
+            {
+              "title": "Capacities and Future Versions",
+              "description": "It is available with capacities of 128 TBs, 256 TBs, 512 TBs, and 1 petabyte. Future versions include models with smaller form factors, models with larger capacities, and optimization for specific services including machine learning and analytics."
+            }
+          ]
+        },
+        "continuation": [
+          "JOSEPH F. KOVAR\nJoseph F. Kovar is a senior editor and reporter for the storage and the non-tech-focused channel beats for CRN. He keeps readers abreast of the latest issues related to such areas as data life-cycle, business continuity and disaster recovery, and data centers, along with related services and software, while highlighting some of the key trends that impact the IT channel overall. He can be reached at jkovar@thechannelcompany.com"
+        ],
+        "callToAction": {
+          "text": "Read the full CRN list of the hottest data storage startups:",
+          "links": [
+            {
+              "text": "CRN Hottest Startups",
+              "url": "#"
+            }
+          ]
+        }
+      }
     }
   ],
 
@@ -508,7 +565,7 @@ export const blogData = {
       "author": {
         "name": "Carahsoft Technology Corp.",
         "role": "News Release",
-        "avatar": "/blogOPT/Avatar-image.svg"
+        "avatar": "/blogOPT/tsecond-logo.jpg"
       },
       "content": {
         "introduction": [
@@ -580,7 +637,7 @@ export const blogData = {
       "author": {
         "name": "Chris Wack",
         "role": "Wall Street Journal Reporter",
-        "avatar": "/blogOPT/Avatar-image.svg"
+        "avatar": "/blogOPT/tsecond-logo.jpg"
       },
       "content": {
         "introduction": [
@@ -644,7 +701,7 @@ export const blogData = {
       "author": {
         "name": 'David "TekDave" Graubard',
         "role": "Industry Publication",
-        "avatar": "/blogOPT/Avatar-image.svg"
+        "avatar": "/blogOPT/Dave TekDave Graubard.jpg"
       },
       "content": {
         "introduction": [
@@ -717,7 +774,7 @@ export const blogData = {
       "author": {
         "name": "Tsecond",
         "role": "News Release",
-        "avatar": "/blogOPT/Avatar-image.svg"
+        "avatar": "/blogOPT/tsecond-logo.jpg"
       },
       "content": {
         "introduction": [
