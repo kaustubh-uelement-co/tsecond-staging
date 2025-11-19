@@ -1,4 +1,4 @@
-"use client";
+'use client';
 import Image from "next/image";
 import { useState } from "react";
 import { FaPlay, FaStar, FaAward, FaTrophy } from "react-icons/fa";
@@ -63,25 +63,23 @@ export default function AboutUs() {
         </div>
       </div>
 
-      <section className="relative w-full bg-[var(--background)] py-8 sm:py-12">
-        <div className="container-padding">
-          {" "}
-          {/* or use px-4 sm:px-6 lg:px-8 for custom margins */}
-          <div className="relative w-full h-auto rounded-xl overflow-hidden shadow-lg">
-            <Image
-              src="/aboutimages/optimise/tsec-team-main-web.webp"
-              alt="Tsecond team working on edge AI infrastructure"
-              width={1200}
-              height={600}
-              className="w-full h-auto rounded-xl"
-              style={{ maxHeight: "600px", objectFit: "contain" }}
-              loading="lazy"
-              decoding="async"
-              sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(100vw - 4rem), 1200px"
-              quality={75}
-            />
-          </div>
-        </div>
+      <section
+        className="relative h-[400px] md:h-[600px] 3xl:h-[700px] flex items-center justify-center bg-cover bg-center"
+      // style={{ backgroundImage: `url('/aboutimages/optimise/tsec-team-main-web.webp')` }}
+      >
+        <Image
+          src="/aboutimages/optimise/tsec-team-main-web.webp"
+          alt="Tsecond team working on edge AI infrastructure"
+          fill
+          className="object-cover"
+          loading="lazy"
+          decoding="async"
+          sizes="(max-width:640px) 100vw, (max-width:1024px) 100vw, 1200px"
+          quality={75}
+         
+        />
+        {/* <div className="absolute inset-0 bg-black/20"></div> */}
+        <div className="relative z-10 text-center container-padding"></div>
       </section>
 
       {/* Our Story */}
@@ -94,7 +92,6 @@ export default function AboutUs() {
                 src="/aboutimages/optimise/tsec-team1-web.webp"
                 alt="Team collaboration on edge AI solutions"
                 fill
-                style={{ objectPosition: "center center" }}
                 className="object-cover transition-transform duration-300 hover:scale-105"
                 loading="lazy"
                 decoding="async"
@@ -109,7 +106,6 @@ export default function AboutUs() {
                 src="/aboutimages/optimise/tsec-team-2-web.webp"
                 alt="Innovation meeting discussing defense technology"
                 fill
-                style={{ objectPosition: "center center" }}
                 className="object-cover transition-transform duration-300 hover:scale-105"
                 loading="lazy"
                 decoding="async"
@@ -124,7 +120,6 @@ export default function AboutUs() {
                 src="/aboutimages/optimise/tsecond-award-web.webp"
                 alt="Strategic discussion and team achievements"
                 fill
-                style={{ objectPosition: "center center" }}
                 className="object-cover transition-transform duration-300 hover:scale-105"
                 loading="lazy"
                 decoding="async"
