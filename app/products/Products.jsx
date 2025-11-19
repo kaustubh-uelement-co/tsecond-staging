@@ -12,6 +12,7 @@ import { useRouter } from "next/navigation";
 import Breadcrumb from "@components/global/Breadcrumb";
 
 const allProducts = [
+  // EDGE AI
   {
     name: "ai-drive",
     displayName: "AI Drive",
@@ -88,7 +89,7 @@ const allProducts = [
     description:
       "High-density edge storage system engineered for secure, deployable data centers",
     img: "https://tsecondtest.thedigitaldrift.in/products/bryck-ai-cube.png",
-    logoImg: "/productsOPT/Bryck Cube.webp",
+    logoImg: "/productsOPT/Bryck-Cubelogo.webp",
     link: "/products/edge-storage?tab=bryck-cube",
   },
   {
@@ -123,7 +124,7 @@ const allProducts = [
     description:
       "Enterprise-grade AI rack servers designed for scalable, high-performance inferencing and model training",
     img: "https://tsecondtest.thedigitaldrift.in/landing/ai-rack.png",
-    logoImg: "/productsOPT/Ai rack.webp",
+    logoImg: "/productsOPT/Ai-racklogo.webp",
     link: "/products/data-center?tab=ai-rack",
   },
   {
@@ -434,7 +435,7 @@ const StandardCard = ({ product }) => {
                 src={product.logoImg}
                 alt={product.displayName}
                 fill
-                className="object-contain object-left"
+                className="object-contain object-left -ml-1"
               />
             </div>
           ) : (

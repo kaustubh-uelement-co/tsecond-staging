@@ -8,6 +8,8 @@ import Select from "react-select";
 import { FiDownloadCloud } from "react-icons/fi";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
+import { FaChevronDown } from "react-icons/fa";
+
 import "swiper/css";
 import "swiper/css/pagination";
 
@@ -69,12 +71,12 @@ const ProductsCategoryPageLayoutV4 = ({
               <section className="w-full text-center flex md:flex-row flex-col gap-10 md:gap-2">
                 {/* Image & Description */}
                 <div className="text-left md:w-[60%] w-full">
-                  <div className="flex w-fit items-center justify-between mx-auto md:mx-0 border border-[#00000080] title-content-gap rounded-[4px] p-1 px-3">
+                  <div className="flex w-fit items-center justify-between mx-auto md:mx-0 border border-[#00000080] dark:border-white title-content-gap rounded-[4px] p-1 px-3">
                     <h1 className="text-[16px] md:text-[22px] font-bold text-black dark:text-white font-poppins-bold">
                       {tabContent[activeTab?.label]?.category}
                     </h1>
 
-                    <div className="w-[2px] mx-4 h-12 bg-black opacity-40"></div>
+                    <div className="w-[2px] mx-4 h-12 bg-black dark:bg-white  opacity-40 dark:opacity-90"></div>
 
                     <div className="relative">
                       <div
@@ -94,19 +96,12 @@ const ProductsCategoryPageLayoutV4 = ({
                         />
 
                         {/* Arrow Icon */}
-                        <svg
-                          width="24"
-                          height="24"
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="black"
-                          strokeWidth="3"
-                          className={`transition-transform ${
+                        <FaChevronDown
+                          className={`transition-transform dark:text-white ${
                             openDropdown ? "rotate-180" : "rotate-0"
                           }`}
-                        >
-                          <polyline points="6 9 12 15 18 9" />
-                        </svg>
+                        />
+                        
                       </div>
 
                       {/* DROPDOWN MENU */}
@@ -190,9 +185,9 @@ const ProductsCategoryPageLayoutV4 = ({
                       {item.title}
 
                       {openSectionTwo === index ? (
-                        <Minus className="w-5 h-5 text-gray-500 dark:text-white" />
+                        <Minus className="w-5 h-5 text-gray-500 dark:text-white ml-2" />
                       ) : (
-                        <Plus className="w-5 h-5 text-gray-500 dark:text-white" />
+                        <Plus className="w-5 h-5 text-gray-500 dark:text-white ml-2" />
                       )}
                     </button>
 

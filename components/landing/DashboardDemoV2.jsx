@@ -131,7 +131,7 @@ const DashboardDemoV2 = () => {
         ) : (
           // Desktop View - Hover behavior with centered cards
           <div className="relative flex justify-center">
-            <div className="relative max-w-[1400px] w-full">
+            <div className="relative max-w-[1300px] w-full">
               <Swiper
                 modules={[Navigation, FreeMode]}
                 spaceBetween={20}

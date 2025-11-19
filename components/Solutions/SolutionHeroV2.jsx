@@ -36,12 +36,12 @@ function SolutionHeroV2({
           <div
             className="
               px-6 sm:px-10 md:px-12
-              py-4 sm:py-6
+              mb-8 md:mb-0
               rounded-lg 
               shadow-lg
-              flex flex-col items-center
+              flex flex-col items-center justify-center gap-4
               w-full 
-              max-w-full sm:max-w-md mb-6 md:mb-0
+              max-w-full sm:max-w-md 
               min-h-[250px] sm:h-80 md:h-100
               border-2 border-[#fff]
             "
@@ -49,7 +49,7 @@ function SolutionHeroV2({
             {features.map((feature, index) => (
               <div
                 key={index}
-                className={`w-full mx-2 md:mx-4 my-2 md:my-4 flex justify-start items-center ${
+                className={`w-full mx-2 md:mx-4  flex justify-start items-center ${
                   index !== features.length - 1 ? "border-b border-white" : ""
                 }`}
               >
