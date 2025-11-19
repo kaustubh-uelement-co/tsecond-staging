@@ -293,7 +293,7 @@ const UseCaseSection = ({ section, index, router }) => {
         <div
           className={`flex flex-col ${
             isEven ? "md:flex-row" : "md:flex-row-reverse"
-          } gap-12 items-center`}
+          } gap-4 md:gap-12 items-center`}
         >
           <div className="flex-1 w-full">
             <div className="relative w-full h-[250px] md:h-[400px] 3xl:h-[300px]">
@@ -377,7 +377,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
 
 const OtherUseCaseCard = ({ useCase, router }) => {
   return (
-    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg dark:shadow-black/50 p-2 md:p-6 flex flex-col h-full">
+    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg dark:shadow-black/50 p-2 md:p-6 flex flex-col h-full min-h-[630px]">
       <div className="relative h-64 w-full flex-shrink-0">
         <Image
           src={useCase.img}

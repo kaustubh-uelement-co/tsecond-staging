@@ -195,7 +195,7 @@ const SolutionPage = () => {
       id: "federal-defence",
       title: "Federal & Defense",
       subtitle: "Empowering National Security with Intelligent data solutions",
-      heroImage: "/landingOPT/aircraft1.webp",
+      heroImage: "/landingOPT/aircraft2.svg",
       features: [
         "Mission-critical data resiliency",
         "Secure edge storage",
@@ -215,7 +215,7 @@ const SolutionPage = () => {
           "Ensuring tactical superiority with real-time intelligence in contested environments",
         description:
           "Deliver critical intelligence and operational data securely to the edge. Tsecond's defense-grade platforms ensure reliability, speed, and tactical AI support in the most demanding environments. Safeguard sensitive data, accelerate mission decision-making, and maintain operational superiority under extreme conditions.",
-        image: "/landingOPT/fnd2.webp",
+        image: "/landingOPT/fnd3.svg",
         features: [
           {
             title: "Air-Gapped Security",
