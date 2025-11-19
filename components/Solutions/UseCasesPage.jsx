@@ -140,7 +140,7 @@ const UseCasesPage = () => {
       <IntroSection />
 
       {/* Use Cases Title */}
-      <div className="container-padding py-12 bg-white dark:bg-[#323232]">
+      <div className="container-padding pb-4 bg-white dark:bg-[#323232]">
         <h1 className="title text-center md:text-left text-black dark:text-white">
           Use Cases
         </h1>
@@ -283,7 +283,7 @@ const UseCaseSection = ({ section, index, router }) => {
 
   return (
     <div
-      className={`py-16 ${
+      className={`py-8 ${
         hasBackground
           ? "bg-[#eeeeee] dark:bg-[#3a3a3a]"
           : "bg-white dark:bg-[#323232]"
@@ -340,7 +340,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
   return (
     <div className="bg-gray-100 dark:bg-[#3a3a3a] py-16">
       <div className="container-padding">
-        <h2 className="sub-title !font-poppins-bold font-bold text-black dark:text-white text-center mb-12">
+        <h2 className="title text-center md:text-left text-black dark:text-white mb-4">
           Other Use Cases
         </h2>
 

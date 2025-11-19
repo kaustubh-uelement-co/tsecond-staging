@@ -300,7 +300,7 @@
 }
 
 .gradient-bg-btn:hover {
-  transform: scale(1.05);
+  /* transform: scale(1.05); */
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
 
@@ -786,6 +786,7 @@
   background-origin: border-box;
   background-clip: padding-box, border-box;
   transition: all 0.3s ease;
+  cursor: pointer;
 }
 
 .dark .gradient-border {
