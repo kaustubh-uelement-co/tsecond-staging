@@ -29,6 +29,7 @@ export default function BlogDetail() {
   const slug = params.slug;
 
   const allBlogs = [
+    ...blogData.blogmain,
     ...blogData.articles,
     ...blogData.topBlogs,
     // ...blogData.recommendations,
