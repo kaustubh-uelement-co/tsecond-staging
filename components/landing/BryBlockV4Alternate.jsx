@@ -304,7 +304,7 @@ const BryBlockV4Alternate = () => {
             className="absolute top-[35%] md:top-auto md:bottom-8 -translate-y-1/2 md:translate-y-0 left-2 md:left-0 z-20 
               w-8 h-8 md:w-12 md:h-12 flex items-center justify-center 
               rounded-full text-white text-xl md:text-2xl 
-              cursor-pointer hover:scale-110 transition shadow-lg"
+              cursor-pointer transition shadow-lg"
             style={{
               background:
                 "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -318,7 +318,7 @@ const BryBlockV4Alternate = () => {
             className="absolute top-[35%] md:top-auto md:bottom-8 -translate-y-1/2 md:translate-y-0 right-2 md:right-0 z-20 
               w-8 h-8 md:w-12 md:h-12 flex items-center justify-center 
               rounded-full text-white text-xl md:text-2xl 
-              cursor-pointer hover:scale-110 transition shadow-lg"
+              cursor-pointer transition shadow-lg"
             style={{
               background:
                 "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
