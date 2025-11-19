@@ -72,7 +72,7 @@ export default function BlogDetail() {
             />
           </div>
           <div>
-            <p className="font-semibold text-[var(--foreground)] text-sm sm:text-base">
+            <p className="font-semibold text-[var(--foreground)] text-sm sm:text-base text-center">
               {blog.author.name}
             </p>
             <p className="desc text-[var(--muted)] text-[12px] md:text-[14px] text-center">
@@ -187,14 +187,13 @@ export default function BlogDetail() {
           <div className="flex gap-6 border-l-2 border-black dark:border-white pl-4 flex-col">
             <div className="desc !font-poppins-bold">Article Written By</div>
             <div className="flex gap-2 items-center">
-              <Image
-                src={blog.author.avatar}
-                alt={blog.author.name}
-                width={50}
-                height={50}
-                className="rounded-full object-cover"
-              />
-
+              <div className="w-11 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-full overflow-hidden">
+                <img
+                  src={blog.author.avatar}
+                  alt={blog.author.name}
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <div>
                 <p className="font-semibold text-[var(--foreground)] text-sm sm:text-base">
                   {blog.author.name}
@@ -207,3 +206,4 @@ export default function BlogDetail() {
     </div>
   );
 }
+

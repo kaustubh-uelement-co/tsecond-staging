@@ -141,7 +141,7 @@ export const blogData = {
       "author": {
         "name": "Tsecond",
         "role": "Company Update",
-        "avatar": "/blogOPT/tsecond-logo.jpg"
+        "avatar": "/blogOPT/tsecond_fav.webp"
       },
       "content": {
         "introduction": [
@@ -209,7 +209,7 @@ export const blogData = {
       "author": {
         "name": "Tsecond",
         "role": "News Release",
-        "avatar": "/blogOPT/tsecond-logo.jpg"
+        "avatar": "/blogOPT/tsecond_fav.webp"
       },
       "content": {
         "introduction": [
@@ -441,7 +441,7 @@ export const blogData = {
       "author": {
         "name": "Tsecond Inc",
         "role": "News Release",
-        "avatar": "/blogOPT/tsecond-logo.jpg"
+        "avatar": "/blogOPT/tsecond_fav.webp"
       },
       "content": {
         "introduction": [
@@ -565,7 +565,7 @@ export const blogData = {
       "author": {
         "name": "Carahsoft Technology Corp.",
         "role": "News Release",
-        "avatar": "/blogOPT/tsecond-logo.jpg"
+        "avatar": "/blogOPT/tsecond_fav.webp"
       },
       "content": {
         "introduction": [
@@ -637,7 +637,7 @@ export const blogData = {
       "author": {
         "name": "Chris Wack",
         "role": "Wall Street Journal Reporter",
-        "avatar": "/blogOPT/tsecond-logo.jpg"
+        "avatar": "/blogOPT/tsecond_fav.webp"
       },
       "content": {
         "introduction": [
@@ -774,7 +774,7 @@ export const blogData = {
       "author": {
         "name": "Tsecond",
         "role": "News Release",
-        "avatar": "/blogOPT/tsecond-logo.jpg"
+        "avatar": "/blogOPT/tsecond_fav.webp"
       },
       "content": {
         "introduction": [
