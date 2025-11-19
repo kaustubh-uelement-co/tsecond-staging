@@ -229,7 +229,7 @@ const VideoDemoSectionV2 = () => {
         })}
       </div>
 
-      <div className="absolute right-0 top-4 z-10 w-full px-4 lg:hidden">
+      <div className="absolute right-0 top-8 z-10 w-full px-4 lg:hidden">
         <Select
           isSearchable={false}
           value={{
