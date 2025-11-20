@@ -32,7 +32,7 @@ const CareerDetails = () => {
     phone: "",
     email: "",
     workPermit: "",
-    jobRole: jobData?.title,
+    jobRole: "",
     city: "",
     state: "",
     country: "",
@@ -44,7 +44,12 @@ const CareerDetails = () => {
 
   useEffect(() => {
     if (jobId >= 0 && jobId < jobsData?.length) {
-      setJobData(jobsData[jobId]);
+      const job = jobsData[jobId];
+      setJobData(job);
+      setFormData((prev) => ({
+        ...prev,
+        jobRole: job.title,
+      }));
     } else {
       router.push(`/careers?page=${fromPage + 1}`);
     }

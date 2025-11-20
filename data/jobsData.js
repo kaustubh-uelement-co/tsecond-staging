@@ -6,7 +6,7 @@ export const jobsData = [
     country: "USA",
     experience: "3–6 Years",
     jobType: "Full Time",
-    reporting: "",
+    reporting: "CTO",
 
     summary: `We are seeking a Logistics Operation Specialist based in Texas or Midwest to manage US
 domestic and international logistics operations for Tsecond hardware products. This
