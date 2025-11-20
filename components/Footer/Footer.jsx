@@ -14,24 +14,30 @@ import { useRouter } from "next/navigation";
 
 import Select from "react-select";
 import toast from "react-hot-toast";
-import { buildApiUrl, INTERNAL_SECRET } from "utils/runtimeEnv";
+import {
+  buildApiUrl,
+  INTERNAL_SECRET,
+  RECAPTCHA_SITE_KEY,
+} from "utils/runtimeEnv";
 import PhoneInput from "react-phone-input-2";
+import { useGoogleReCaptcha } from "react-google-recaptcha-v3";
 
 export default function Footer() {
   const router = useRouter();
   const [theme, setTheme] = useState("light");
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const { executeRecaptcha } = useGoogleReCaptcha();
 
   useEffect(() => {
-      const updateTheme = () => {
-        const currentTheme = localStorage.getItem("theme") || "light";
-        setTheme(currentTheme);
-      };
-  
-      updateTheme();
-      window.addEventListener("themeChange", updateTheme);
-      return () => window.removeEventListener("themeChange", updateTheme);
-    }, []);
+    const updateTheme = () => {
+      const currentTheme = localStorage.getItem("theme") || "light";
+      setTheme(currentTheme);
+    };
+
+    updateTheme();
+    window.addEventListener("themeChange", updateTheme);
+    return () => window.removeEventListener("themeChange", updateTheme);
+  }, []);
 
   const [formData, setFormData] = useState({
     name: "",
@@ -141,12 +147,11 @@ export default function Footer() {
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    if( name === "name" || name === "company" || name === "product of"){
+    if (name === "name" || name === "company" || name === "product of") {
       const filtered = value.replace(/[^a-zA-Z\s'-]/g, "");
-      setFormData((prev) => ({ ...prev, [name] : filtered}));
-    }
-    else{
-      setFormData((prev) => ({ ...prev, [name] : value}));
+      setFormData((prev) => ({ ...prev, [name]: filtered }));
+    } else {
+      setFormData((prev) => ({ ...prev, [name]: value }));
     }
     validateForm(name, value);
   };
@@ -170,12 +175,27 @@ export default function Footer() {
 
     if (Object.keys(newErrors).length > 0) {
       toast.error("Please fill all required fields before submitting.");
+      setIsSubmitted(false);
       return;
     }
 
     const loadingToast = toast.loading("Submitting...");
 
     try {
+      // Check if executeRecaptcha is available
+      if (!executeRecaptcha) {
+        console.log("Execute recaptcha not yet available");
+        toast.error("reCAPTCHA not loaded. Please try again.", {
+          id: loadingToast,
+        });
+        setIsSubmitted(false);
+        return;
+      }
+
+      // Use executeRecaptcha from the hook instead of window.grecaptcha
+      const token = await executeRecaptcha("submit");
+
+      // Map frontend keys to backend API keys
       const apiFieldMap = {
         name: "full_name",
         company: "company_name",
@@ -190,6 +210,8 @@ export default function Footer() {
         const apiKey = apiFieldMap[key] || key;
         payload[apiKey] = formData[key];
       });
+
+      payload["g-recaptcha-response"] = token;
 
       const headers = {
         "Content-Type": "application/json",
@@ -210,6 +232,7 @@ export default function Footer() {
         toast.error(errorMessage || "Submission failed. Please try again.", {
           id: loadingToast,
         });
+        setIsSubmitted(false);
         return;
       }
 
@@ -230,6 +253,7 @@ export default function Footer() {
       toast.error("Something went wrong. Please try again later.", {
         id: loadingToast,
       });
+      setIsSubmitted(false);
     }
   };
 
@@ -488,8 +512,9 @@ export default function Footer() {
                     value={formData.name}
                     onChange={handleChange}
                     className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 
-      px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.name ? "focus:ring-red-500" : "focus:ring-pink-500"
-                      }`}
+      px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+        errors.name ? "focus:ring-red-500" : "focus:ring-pink-500"
+      }`}
                     placeholder="Enter Name"
                   />
                   {isSubmitted && errors.phone && (
@@ -507,10 +532,11 @@ export default function Footer() {
                       type="text"
                       value={formData.company}
                       onChange={handleChange}
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.company
-                        ? "focus:ring-red-500"
-                        : "focus:ring-pink-500"
-                        }`}
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+                        errors.company
+                          ? "focus:ring-red-500"
+                          : "focus:ring-pink-500"
+                      }`}
                       placeholder="Company Name"
                     />
                     {isSubmitted && errors.phone && (
@@ -529,10 +555,11 @@ export default function Footer() {
                       type="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.email
-                        ? "focus:ring-red-500"
-                        : "focus:ring-pink-500"
-                        }`}
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+                        errors.email
+                          ? "focus:ring-red-500"
+                          : "focus:ring-pink-500"
+                      }`}
                       placeholder="Enter Email"
                     />
                     {isSubmitted && errors.phone && (
@@ -549,7 +576,7 @@ export default function Footer() {
                     <label className="block text-sm lg:text-base font-medium mb-1">
                       Phone Number
                     </label>
-                     <div className="relative z-30 ">
+                    <div className="relative z-30 ">
                       <PhoneInput
                         country={(
                           localStorage.getItem("selectedCountry") || "IN"
@@ -565,7 +592,7 @@ export default function Footer() {
                             setErrors({ ...errors, phone: error });
                           }
                         }}
-                         inputStyle={{
+                        inputStyle={{
                           width: "100%",
                           backgroundColor: "rgba(255,255,255,0.1)",
                           color: "white",

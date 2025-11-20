@@ -8,11 +8,17 @@ import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import "react-phone-input-2/lib/style.css";
 import { FaLocationDot, FaUser, FaBriefcase } from "react-icons/fa6";
 import { jobsData } from "../../data/jobsData";
-import { buildApiUrl, INTERNAL_SECRET } from "utils/runtimeEnv";
+import {
+  buildApiUrl,
+  INTERNAL_SECRET,
+  RECAPTCHA_SITE_KEY,
+} from "utils/runtimeEnv";
+import { useGoogleReCaptcha } from "react-google-recaptcha-v3";
 
 const CareerDetails = () => {
   const router = useRouter();
   const searchParams = useSearchParams();
+  const { executeRecaptcha } = useGoogleReCaptcha();
 
   const jobId = parseInt(searchParams.get("id"));
   const fromPage = (parseInt(searchParams.get("page")) || 1) - 1;
@@ -62,9 +68,8 @@ const CareerDetails = () => {
       </div>
     );
   }
- 
 
-  console.log("Form Data:", formData);
+  // console.log("Form Data:", formData);
 
   const heardAboutOptions = [
     { value: "LinkedIn", label: "LinkedIn" },
@@ -78,8 +83,6 @@ const CareerDetails = () => {
     { value: "Yes", label: "Yes" },
     { value: "No", label: "No" },
   ];
-
-  console.log(localStorage.getItem("selectedCountry"));
 
   const validateField = (name, value) => {
     let error = "";
@@ -165,10 +168,28 @@ const CareerDetails = () => {
         duration: 4000,
         position: "top-right",
       });
+      setIsSubmitted(false);
       return;
     }
 
+    const loadingToast = toast.loading("Submitting your application...", {
+      position: "top-right",
+    });
+
     try {
+      // Check if executeRecaptcha is available
+      if (!executeRecaptcha) {
+        console.log("Execute recaptcha not yet available");
+        toast.error("reCAPTCHA not loaded. Please try again.", {
+          id: loadingToast,
+        });
+        setIsSubmitted(false);
+        return;
+      }
+
+      // Use executeRecaptcha from the hook instead of window.grecaptcha
+      const token = await executeRecaptcha("submit");
+
       const apiFieldMap = {
         name: "full_name",
         phone: "phone",
@@ -179,23 +200,33 @@ const CareerDetails = () => {
         state: "state",
         country: "country",
         linkedinProfile: "linkedin_profile",
-        heardAbout: "referral_source_id",
+        heardAbout: "heard_about",
         message: "message",
-        cv: "cv",
+        cv: "cv_file",
       };
 
       const submitData = new FormData();
 
+      if (formData.cv) {
+        submitData.append("cv", formData.cv);
+      }
+
       Object.keys(formData).forEach((key) => {
-        const apiKey = apiFieldMap[key] || key;
-        if (formData[key]) {
-          submitData.append(apiKey, formData[key]);
+        if (key !== "cv") {
+          const apiKey = apiFieldMap[key] || key;
+          if (
+            formData[key] !== null &&
+            formData[key] !== undefined &&
+            formData[key] !== ""
+          ) {
+            submitData.append(apiKey, formData[key]);
+          }
         }
       });
 
-      const headers = {
-        "Content-Type": "application/json",
-      };
+      submitData.append("g-recaptcha-response", token);
+
+      const headers = {};
 
       if (INTERNAL_SECRET) {
         headers["X-Internal-Secret"] = INTERNAL_SECRET;
@@ -210,8 +241,11 @@ const CareerDetails = () => {
       if (!response.ok) throw new Error("Server error");
 
       const result = await response.json();
-      console.log("Submission result:", result);
-      toast.success("Application submitted successfully!");
+
+      toast.success("Application submitted successfully!", {
+        id: loadingToast,
+        duration: 4000,
+      });
 
       setFormData({
         name: "",
@@ -227,17 +261,25 @@ const CareerDetails = () => {
         message: "",
         cv: null,
       });
-      setIsSubmitted(false);
       setErrors({});
     } catch (error) {
       console.error("Submission error:", error);
-      toast.error("Error submitting application. Please try again.");
+      toast.error("Error submitting application. Please try again.", {
+        id: loadingToast,
+      });
+    } finally {
+      setIsSubmitted(false);
     }
   };
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    if (name === "name" || name === "city" || name === "state" || name === "country") {
+    if (
+      name === "name" ||
+      name === "city" ||
+      name === "state" ||
+      name === "country"
+    ) {
       const filtered = value.replace(/[^a-zA-Z\s'-]/g, "");
       setFormData({ ...formData, [name]: filtered });
     } else {
@@ -358,8 +400,9 @@ const CareerDetails = () => {
                   return (
                     <li
                       key={index}
-                      className={`text-[15px] md:text-[16px] leading-relaxed opacity-90 ${hasNestedList ? "list-none pl-0" : "flex gap-3"
-                        }`}
+                      className={`text-[15px] md:text-[16px] leading-relaxed opacity-90 ${
+                        hasNestedList ? "list-none pl-0" : "flex gap-3"
+                      }`}
                     >
                       {!hasNestedList && (
                         <span className="text-[var(--foreground)] flex-shrink-0">
@@ -460,8 +503,9 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.name}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.name ? "ring-2 ring-red-500" : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.name ? "ring-2 ring-red-500" : ""
+                      }`}
                       placeholder="Name"
                     />
                     {isSubmitted && errors.name && (
@@ -547,8 +591,9 @@ const CareerDetails = () => {
                       type="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.email ? "ring-2 ring-red-500" : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.email ? "ring-2 ring-red-500" : ""
+                      }`}
                       placeholder="Email"
                     />
                     {isSubmitted && errors.email && (
@@ -580,8 +625,9 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.city}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.city ? "ring-2 ring-red-500" : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.city ? "ring-2 ring-red-500" : ""
+                      }`}
                       placeholder="City"
                     />
                     {isSubmitted && errors.city && (
@@ -598,8 +644,9 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.state}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.state ? "ring-2 ring-red-500" : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.state ? "ring-2 ring-red-500" : ""
+                      }`}
                       placeholder="State"
                     />
                     {isSubmitted && errors.state && (
@@ -618,10 +665,11 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.country}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.country
-                        ? "ring-2 ring-red-500"
-                        : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.country
+                          ? "ring-2 ring-red-500"
+                          : ""
+                      }`}
                       placeholder="Country"
                     />
                     {isSubmitted && errors.country && (
@@ -676,8 +724,8 @@ const CareerDetails = () => {
                         borderColor: state.isFocused
                           ? "#a855f7"
                           : theme === "dark"
-                            ? "#444"
-                            : "#d1d5db",
+                          ? "#444"
+                          : "#d1d5db",
                         boxShadow: state.isFocused ? "0 0 0 2px #a855f7" : "",
                         borderRadius: "0.5rem",
                         minHeight: "2.5rem",
@@ -696,8 +744,8 @@ const CareerDetails = () => {
                             ? "#333"
                             : "#f3f4f6"
                           : theme === "dark"
-                            ? "#232323"
-                            : "#fff",
+                          ? "#232323"
+                          : "#fff",
                         color: theme === "dark" ? "#fff" : "#000",
                         cursor: "pointer",
                       }),
@@ -747,8 +795,8 @@ const CareerDetails = () => {
                         borderColor: state.isFocused
                           ? "#a855f7"
                           : theme === "dark"
-                            ? "#444"
-                            : "#d1d5db",
+                          ? "#444"
+                          : "#d1d5db",
                         boxShadow: state.isFocused ? "0 0 0 2px #a855f7" : "",
                         borderRadius: "0.5rem",
                         minHeight: "2.5rem",
@@ -767,8 +815,8 @@ const CareerDetails = () => {
                             ? "#333"
                             : "#f3f4f6"
                           : theme === "dark"
-                            ? "#232323"
-                            : "#fff",
+                          ? "#232323"
+                          : "#fff",
                         color: theme === "dark" ? "#fff" : "#000",
                         cursor: "pointer",
                       }),

@@ -2,7 +2,6 @@
 # Builds the app in a builder stage and runs it with `next start` in production.
 
 # --- Dependencies stage ---
-## Use Debian Bookworm (newer) to avoid known Bullseye CVEs (db5.3, zlib)
 FROM node:22-bookworm-slim AS deps
 WORKDIR /app
 
@@ -17,6 +16,18 @@ RUN npm ci
 # --- Build stage ---
 FROM node:22-bookworm-slim AS builder
 WORKDIR /app
+
+# Declare build arguments for NEXT_PUBLIC_* variables
+# These MUST be available at build time for Next.js to inline them
+ARG NEXT_PUBLIC_API_BASE_URL
+ARG NEXT_PUBLIC_INTERNAL_SECRET
+ARG NEXT_PUBLIC_RECAPTCHA_SITE_KEY
+
+# Set them as environment variables for the build
+ENV NEXT_PUBLIC_API_BASE_URL=$NEXT_PUBLIC_API_BASE_URL
+ENV NEXT_PUBLIC_INTERNAL_SECRET=$NEXT_PUBLIC_INTERNAL_SECRET
+ENV NEXT_PUBLIC_RECAPTCHA_SITE_KEY=$NEXT_PUBLIC_RECAPTCHA_SITE_KEY
+
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 
@@ -37,8 +48,8 @@ ENV NODE_ENV=production
 
 # Apply OS-level security updates (fix Debian CVEs like db5.3 / zlib)
 RUN apt-get update \
-	&& apt-get upgrade -y --no-install-recommends \
-	&& rm -rf /var/lib/apt/lists/*
+    && apt-get upgrade -y --no-install-recommends \
+    && rm -rf /var/lib/apt/lists/*
 
 # Copy package files and install only production deps
 COPY package*.json ./
