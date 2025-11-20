@@ -74,10 +74,10 @@ export default function BlogDetail() {
           </div>
           <div>
             <p className="font-semibold text-[var(--foreground)] text-sm sm:text-base text-center">
-              {blog.author.name}
+              {blog?.author.name}
             </p>
             <p className="desc text-[var(--muted)] text-[12px] md:text-[14px] text-center">
-              {blog.author.date || "Jan 24, 2025"}
+              {blog?.date}
             </p>
           </div>
         </div>
