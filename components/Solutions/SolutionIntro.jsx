@@ -24,19 +24,19 @@ const SolutionIntro = ({
             <img
               src={imageSrc}
               alt="Solution illustration"
-              className="w-full h-[200px] md:h-[300px] object-cover rounded-lg"
+              className="w-full h-[200px] lg:h-[330px] 3xl:h-[270px] object-cover rounded-[12px]"
             />
           </div>
 
           {/* Content - 50% width */}
           <div className="w-full lg:w-1/2 flex flex-col ">
-            <h1 className="sub-title font-bold !font-poppins-bold text-black mb-6 dark:text-white">
+            <h1 className="sub-title font-bold !font-poppins-bold text-black mb-6 dark:text-white text-center lg:text-left">
               {title}
             </h1>
-            <h1 className="!font-poppins-bold font-bold text-[16px] md:text-[18px] md:w-[80%] w-full text-gray-900 dark:text-white mb-6">
+            <h1 className="!font-poppins-bold font-bold text-[16px] md:text-[18px] md:w-[80%] w-full text-gray-900 dark:text-white mb-6 text-center lg:text-left">
               {subtitle}
             </h1>
-            <p className="desc text-gray-600 leading-relaxed whitespace-pre-line dark:text-[#ccc]">
+            <p className="desc text-gray-600 leading-relaxed whitespace-pre-line dark:text-[#ccc] text-center lg:text-left">
               {description}
             </p>
           </div>

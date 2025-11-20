@@ -40,7 +40,7 @@ const Breadcrumb = ({ breadObj }) => {
             </Link>
           ) : (
             // Non-clickable span
-            <div className="flex items-center gap-1 text-gray-500 text-[14px] capitalize leading-[1.2]">
+            <div className="flex items-center gap-1 dark:text-[#bfbfbf] text-[#1a1a1a] text-[14px] capitalize leading-[1.2]">
               {key == "home" && (
                 <span>{homeIcon}</span>
               )}

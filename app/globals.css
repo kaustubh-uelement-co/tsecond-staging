@@ -1049,7 +1049,6 @@ body {
   background: #ffffff !important;
 }
 
-
 .other-use-case-swiper .swiper-pagination {
   bottom: 10px !important;
 }
@@ -1064,4 +1063,29 @@ body {
 
 .other-use-case-bullet-active {
   background: #000000 !important;
+}
+.react-tel-input .flag-dropdown:hover,
+.react-tel-input .flag-dropdown.open,
+.react-tel-input .country-list .country:hover {
+  background-color: transparent !important;
+}
+
+.react-tel-input .country-list .country {
+  background-color: #111 !important;
+}
+
+.react-tel-input .country-list .country.highlight {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.react-tel-input .flag-dropdown {
+  background-color: transparent !important;
+}
+
+.react-tel-input .selected-flag {
+  background-color: transparent !important;
+}
+
+.react-tel-input .selected-flag:hover {
+  background-color: transparent !important;
 }

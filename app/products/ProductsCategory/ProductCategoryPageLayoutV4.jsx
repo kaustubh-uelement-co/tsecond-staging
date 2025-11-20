@@ -101,7 +101,6 @@ const ProductsCategoryPageLayoutV4 = ({
                             openDropdown ? "rotate-180" : "rotate-0"
                           }`}
                         />
-                        
                       </div>
 
                       {/* DROPDOWN MENU */}
@@ -133,6 +132,17 @@ const ProductsCategoryPageLayoutV4 = ({
                   <p className="font-poppins-bold text-[var(--black-white)] text-center md:text-left md:text-[18px] text-[15px] md:w-[85%] w-full font-bold">
                     {tabContent[activeTab?.label]?.hero?.desc2}
                   </p>
+                  {tabContent[activeTab.label]?.iscube && (
+                    <img
+                      loading="lazy"
+                      src={tabContent[activeTab.label]?.isCubeimage}
+                      alt={activeTab.label}
+                      className={`
+                      drop-shadow-md md:h-20 h-12 my-3 w-auto md:-ml-6 mx-auto md:mx-0
+                      
+                      `}
+                    />
+                  )}
                 </div>
                 <div className="flex items-center justify-end py-3 relative md:w-[40%] w-full">
                   <img
@@ -142,7 +152,7 @@ const ProductsCategoryPageLayoutV4 = ({
                     className={`
                   drop-shadow-md h-auto
                   ${
-                    tabContent[activeTab.label]?.isCube
+                    tabContent[activeTab.label]?.iscube
                       ? "md:h-16 h-8 w-auto"
                       : tabContent[activeTab.label]?.id === "t2fx"
                       ? "md:h-[200px] h-[100px] md:w-[600px] w-[200px]"
@@ -221,7 +231,7 @@ const ProductsCategoryPageLayoutV4 = ({
                     <h1 className="text-lg sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)]">
                       {data.title}
                     </h1>
-                    <p className="mt-1 text-[var(--black-white)]">
+                    <p className="mt-2 text-[var(--black-white)]">
                       {data.desc}
                     </p>
                   </div>
