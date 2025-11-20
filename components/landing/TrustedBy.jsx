@@ -64,7 +64,7 @@ const TrustedBy = () => {
           </h1>
 
           {/* Grid - 9 logos per row */}
-          <div className="hidden md:grid md:grid-cols-9 grid-cols-9 grid-rows-4">
+          <div className="hidden lg:grid md:grid-cols-9 grid-cols-9 grid-rows-4">
             {Object.keys(grid).map((rowKey, rowIndex) =>
               grid[rowKey].map((item, colIndex) => (
                 <div
@@ -98,7 +98,7 @@ const TrustedBy = () => {
             )}
           </div>
 
-          <div className="grid grid-cols-6 grid-rows-6 md:hidden w-full">
+          <div className="grid grid-cols-6 grid-rows-6 lg:hidden w-full">
             {allLogos.map((item, idx) => {
               const colIndex = idx % 6;
               const rowIndex = Math.floor(idx / 6);
