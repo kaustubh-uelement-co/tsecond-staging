@@ -15,10 +15,10 @@ import { jobsData } from "../../data/jobsData";
 export default function Careers() {
   const [searchTerm, setSearchTerm] = useState("");
   const [filters, setFilters] = useState({
-    country: null,
-    state: null,
-    remote: null,
-    more: null,
+    Location: null,
+    Department: null,
+    JobType: null,
+    WorkType: null,
   });
 
   const router = useRouter();
@@ -39,38 +39,31 @@ export default function Careers() {
   }, [location.state?.page]);
   console.log("Current Page:", currentPage);
 
-  const countryOptions = [
+  const LocationOptions = [
     { label: "USA", value: "USA" },
     { label: "India", value: "India" },
+    { label: "UK" , value: "UK"},
   ];
-  const remoteOptions = [
-    { label: "Hybrid", value: "Hybrid" },
-    { label: "Onsite", value: "office" },
-  ];
-  const moreOptions = [
+  const JobTypeOptions = [
     { label: "Full Time", value: "Full Time" },
-    { label: "Intern", value: "Internship" },
+    { label: "Contract", value: "Contract" },
+    { label: "Consulting", value: "Consulting"},
+    { label: "Internship", value: "Internship"},
   ];
-
-  const stateOptions = useMemo(() => {
-    if (filters.country?.value === "India") {
-      return [
-        { label: "Bangalore", value: "Bangalore" },
-        { label: "Hyderabad", value: "Hyderabad" },
-      ];
-    }
-    if (filters.country?.value === "USA") {
-      return [
-        { label: "Texas", value: "Texas" },
-        { label: "Washington", value: "Washington" },
-      ];
-    }
-    return [];
-  }, [filters.country]);
+  const WorkTypeOptions = [
+    { label: "office", value: "office" },
+    { label: "Hybrid", value: "Hybrid" },
+    { label: "Remote", value: "Remote" },
+  ];
+  const DepartmentOptions = [
+    { label: "Sales", value: "Sales" },
+    { label: "Marketing", value: "Marketing" },
+    { label: "Engineering", value: "Engineering" },
+  ]
 
   useEffect(() => {
-    setFilters((prev) => ({ ...prev, state: null }));
-  }, [filters.country]);
+  setFilters((prev) => ({ ...prev, Department: null }));
+  }, [filters.Location]);
 
   const filteredJobs = useMemo(() => {
     return jobsData.filter((job) => {
@@ -78,28 +71,28 @@ export default function Careers() {
         .toLowerCase()
         .includes(searchTerm.toLowerCase());
 
-      const matchesCountry = filters.country
-        ? job.country === filters.country.value
+      const matchesLocation = filters.Location
+        ? job.country === filters.Location.value
         : true;
 
-      const matchesState = filters.state
-        ? job.location.toLowerCase().includes(filters.state.value.toLowerCase())
+      const matchesDepartment = filters.Department
+      ? job.Department === filters.Department.value
+      : true;
+
+      const matchesJobType = filters.JobType
+        ? job.jobType === filters.JobType.value
         : true;
 
-      const matchesRemote = filters.remote
-        ? job.sitting === filters.remote.value
-        : true;
-
-      const matchesMore = filters.more
-        ? job.jobType === filters.more.value
+      const matchesWorkType = filters.WorkType
+        ? job.sitting === filters.WorkType.value
         : true;
 
       return (
         matchesSearch &&
-        matchesCountry &&
-        matchesState &&
-        matchesRemote &&
-        matchesMore
+        matchesLocation &&
+        matchesDepartment &&
+        matchesJobType &&
+        matchesWorkType
       );
     });
   }, [searchTerm, filters, jobsData]);
@@ -231,45 +224,45 @@ export default function Careers() {
           <div className="grid grid-cols-2 gap-3 place-content-center place-items-center md:flex md:justify-center md:items-center">
             <div className="w-40">
               <Select
-                options={countryOptions}
-                placeholder="Country"
-                value={filters.country}
+                options={LocationOptions}
+                placeholder="Location"
+                value={filters.Location}
                 onChange={(selected) =>
-                  setFilters((prev) => ({ ...prev, country: selected }))
+                  setFilters((prev) => ({ ...prev, Location: selected }))
                 }
                 isClearable
               />
             </div>
             <div className="w-40">
               <Select
-                options={stateOptions}
-                placeholder="Region"
-                value={filters.state}
+                options={DepartmentOptions}
+                placeholder="Department"
+                value={filters.Department}
                 onChange={(selected) =>
-                  setFilters((prev) => ({ ...prev, state: selected }))
+                  setFilters((prev) => ({ ...prev, Department: selected }))
                 }
                 isClearable
                 isSearchable={false}
               />
             </div>
             <div className="w-40">
-              <Select
-                options={remoteOptions}
-                placeholder="Remote"
-                value={filters.remote}
+             <Select
+                options={JobTypeOptions}
+                placeholder="Job Type"
+                value={filters.JobType}
                 onChange={(selected) =>
-                  setFilters((prev) => ({ ...prev, remote: selected }))
+                  setFilters((prev) => ({ ...prev, JobType: selected }))
                 }
                 isClearable
               />
             </div>
             <div className="w-40">
-              <Select
-                options={moreOptions}
-                placeholder="More"
-                value={filters.more}
+               <Select
+                options={WorkTypeOptions}
+                placeholder="Work Type"
+                value={filters.WorkType}
                 onChange={(selected) =>
-                  setFilters((prev) => ({ ...prev, more: selected }))
+                  setFilters((prev) => ({ ...prev, WorkType: selected }))
                 }
                 isClearable
               />

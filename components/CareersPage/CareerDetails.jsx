@@ -866,7 +866,7 @@ const CareerDetails = () => {
                   {/* Custom file input and button */}
                   <label
                     htmlFor="cv-upload"
-                    className="bg-[#D9D9D9] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] px-4 py-1.5 border border-[#b7b7b7] text-gray-900 text-base cursor-pointer transition hover:bg-[#cfcfcf]"
+                    className="bg-[#D9D9D9] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] px-4 py-1.5 border border-[#b7b7b7] text-gray-900 text-base cursor-pointer transition hover:bg-[#cfcfcf] rounded-[10px]"
                   >
                     Choose File
                     <input
