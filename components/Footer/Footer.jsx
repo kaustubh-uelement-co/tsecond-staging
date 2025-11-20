@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import {
   FaFacebookF,
@@ -8,17 +8,30 @@ import {
   FaLinkedinIn,
   FaMediumM,
 } from "react-icons/fa";
-
+import "react-phone-input-2/lib/style.css";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 
 import Select from "react-select";
 import toast from "react-hot-toast";
 import { buildApiUrl, INTERNAL_SECRET } from "utils/runtimeEnv";
+import PhoneInput from "react-phone-input-2";
 
 export default function Footer() {
   const router = useRouter();
+  const [theme, setTheme] = useState("light");
   const [isSubmitted, setIsSubmitted] = useState(false);
+
+  useEffect(() => {
+      const updateTheme = () => {
+        const currentTheme = localStorage.getItem("theme") || "light";
+        setTheme(currentTheme);
+      };
+  
+      updateTheme();
+      window.addEventListener("themeChange", updateTheme);
+      return () => window.removeEventListener("themeChange", updateTheme);
+    }, []);
 
   const [formData, setFormData] = useState({
     name: "",
@@ -536,56 +549,53 @@ export default function Footer() {
                     <label className="block text-sm lg:text-base font-medium mb-1">
                       Phone Number
                     </label>
-                    <input
-                      name="phone"
-                      type="tel"
-                      value={formData.phone}
-                      onChange={(e) => {
-                        // Only allow numbers, plus sign, spaces, and common phone number characters
-                        const value = e.target.value.replace(
-                          /[^0-9+\-\s()]/g,
-                          ""
-                        );
-
-                        // Limit to 14 characters
-                        if (value.length <= 14) {
-                          handleChange({
-                            target: {
-                              name: "phone",
-                              value: value,
-                            },
-                          });
-                        }
-                      }}
-                      onKeyDown={(e) => {
-                        // Allow control keys (backspace, delete, arrow keys, tab, etc.)
-                        if (
-                          [
-                            "Backspace",
-                            "Delete",
-                            "ArrowLeft",
-                            "ArrowRight",
-                            "ArrowUp",
-                            "ArrowDown",
-                            "Tab",
-                          ].includes(e.key)
-                        ) {
-                          return;
-                        }
-
-                        // Allow only numbers, plus sign, spaces, hyphens, and parentheses
-                        const allowedChars = /[0-9+\-\s()]/;
-                        if (!allowedChars.test(e.key)) {
-                          e.preventDefault();
-                        }
-                      }}
-                      maxLength="14"
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.phone
-                        ? "focus:ring-red-500"
-                        : "focus:ring-pink-500"
-                        }`}
-                      placeholder="+XXXX XXXX XXXX"
-                    />
+                     <div className="relative z-30 ">
+                      <PhoneInput
+                        country={(
+                          localStorage.getItem("selectedCountry") || "IN"
+                        ).toLowerCase()}
+                        value={formData.phone}
+                        onChange={(phone) => {
+                          const formatted = phone.startsWith("+")
+                            ? phone
+                            : `+${phone}`;
+                          setFormData({ ...formData, phone: formatted });
+                          if (isSubmitted) {
+                            const error = validateField("phone", formatted);
+                            setErrors({ ...errors, phone: error });
+                          }
+                        }}
+                         inputStyle={{
+                          width: "100%",
+                          backgroundColor: "rgba(255,255,255,0.1)",
+                          color: "white",
+                          border: "0px solid rgba(255,255,255,0.15)",
+                          borderRadius: "0.5rem",
+                          paddingLeft: "3.2rem",
+                          height: "2.9rem",
+                          fontSize: "0.95rem",
+                        }}
+                        buttonStyle={{
+                          backgroundColor: "transparent",
+                          border: "none",
+                          position: "absolute",
+                          left: "0.6rem",
+                          top: "50%",
+                          transform: "translateY(-50%)",
+                          padding: "0",
+                        }}
+                        dropdownStyle={{
+                          backgroundColor: "#111",
+                          color: "#fff",
+                          borderRadius: "0.5rem",
+                          border: "1px solid rgba(255,255,255,0.2)",
+                        }}
+                        containerStyle={{
+                          width: "100%",
+                          position: "relative",
+                        }}
+                      />
+                    </div>
                     {isSubmitted && errors.phone && (
                       <p className="text-red-400 text-sm mt-1">
                         {errors.phone}

@@ -61,7 +61,7 @@ export default function Careers() {
     }
     if (filters.country?.value === "USA") {
       return [
-        { label: "San Jose", value: "San Jose" },
+        { label: "Texas", value: "Texas" },
         { label: "Washington", value: "Washington" },
       ];
     }

@@ -31,7 +31,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "Delivering unmatched AI compute and storage at the tactical edge",
-    img: "https://tsecondtest.thedigitaldrift.in/products/bryck-ai-cube.jpeg",
+    img: "https://tsecondtest.thedigitaldrift.in/productsOPT/Bryck Ai Cube.webp",
     logoImg: "/productsOPT/Bryck Ai Cube.webp",
     link: "/products/edge-ai?tab=bryck-ai-cube",
   },
@@ -88,7 +88,7 @@ const allProducts = [
     category: "Edge Storage",
     description:
       "High-density edge storage system engineered for secure, deployable data centers",
-    img: "https://tsecondtest.thedigitaldrift.in/products/bryck-ai-cube.png",
+    img: "https://tsecondtest.thedigitaldrift.in/productsOPT/Bryck-Cubelogo.webp",
     logoImg: "/productsOPT/Bryck-Cubelogo.webp",
     link: "/products/edge-storage?tab=bryck-cube",
   },
@@ -304,7 +304,7 @@ const HeroSection = ({ products }) => {
                     {product.description}
                   </p>
                   <button
-                    className="gradient-bg-btn min-w-[200px]"
+                    className="gradient-bg-btn min-w-[200px] mt-4"
                     onClick={() => router.push(product.link)}
                   >
                     Know more
@@ -401,7 +401,7 @@ const CategorySection = ({ category, products }) => {
             {isDrive ? (
               <DriveCard product={product} />
             ) : (
-              <StandardCard product={product} />
+              <StandardCard product={product} index={index}/>
             )}
           </SwiperSlide>
         ))}
@@ -411,13 +411,15 @@ const CategorySection = ({ category, products }) => {
 };
 
 // Standard Card (Edge AI, Edge Storage, Data Center)
-const StandardCard = ({ product }) => {
+const StandardCard = ({ product, index }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white dark:bg-[#1e1e1e] rounded-lg overflow-hidden shadow-lg h-[500px] flex flex-col transition-colors">
-      <div className="h-48 bg-white dark:bg-[#1e1e1e] flex items-center justify-center p-4 flex-shrink-0">
-        <div className="relative w-full h-full">
+    <div className="bg-white dark:bg-[#3b3b3b] rounded-[12px] overflow-hidden shadow-lg h-[500px] flex flex-col transition-colors">
+      <div className="h-48 bg-white dark:bg-[#3b3b3b] flex items-center justify-center p-4 flex-shrink-0">
+        <div className={`relative w-full ${
+            product.name === "bryck-ai-cube" || product.name === "bryck-cube" ? "h-[60px]" : "h-full"
+          }`}>
           <Image
             src={product.img}
             alt={product.displayName}
@@ -427,10 +429,10 @@ const StandardCard = ({ product }) => {
         </div>
       </div>
 
-      <div className="p-6 flex-1 flex flex-col bg-[#f3f3f3] dark:bg-[#252525] justify-between transition-colors">
-        <div className="mb-6 h-10 flex items-center flex-shrink-0">
+      <div className="p-6 flex-1 flex flex-col bg-[#f3f3f3] dark:bg-[#2a2a2a] justify-between transition-colors">
+        <div className="mb-4 h-10 flex items-center flex-shrink-0">
           {product.logoImg ? (
-            <div className="relative h-full w-42">
+            <div className={`relative ${product.name === "bryck-ai-mini" ? "h-[50px] w-42 " : "h-full w-42 "}`}>
               <Image
                 src={product.logoImg}
                 alt={product.displayName}

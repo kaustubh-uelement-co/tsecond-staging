@@ -209,20 +209,20 @@ const IntroSection = () => {
   return (
     <div className="bg-white dark:bg-[#323232] py-16">
       <div className="container-padding">
-        <div className="flex flex-col md:flex-row gap-12 items-center">
-          <div className="flex-1 order-2 md:order-1">
-            <p className="text-gray-700 dark:text-gray-300 text-base md:text-lg mb-6 leading-relaxed text-center md:text-left">
+        <div className="flex flex-col-reverse lg:flex-row gap-12">
+          <div className="flex-1">
+            <p className="text-gray-700 dark:text-gray-300 text-base md:text-lg mb-6 leading-relaxed text-center lg:text-left">
               Our advanced Edge AI and storage platforms are engineered for the
               most demanding conditions disconnected, power-denied, and
               communication restricted.
             </p>
 
-            <p className="text-gray-700 dark:text-gray-300 text-base md:text-lg mb-8 leading-relaxed text-center md:text-left">
+            <p className="text-gray-700 dark:text-gray-300 text-base md:text-lg mb-8 leading-relaxed text-center lg:text-left">
               From Rugged & compact devices to petabyte-scale systems:
             </p>
 
             <div className="flex flex-row items-center justify-between gap-2 md:gap-0 mb-8 bg-[#eeeeee] dark:bg-[#444444] rounded-lg overflow-hidden p-4 md:p-6">
-              <div className="flex-1 text-center md:text-left">
+              <div className="flex-1 text-center lg:text-left">
                 <p className="text-gray-800 dark:text-gray-200 font-medium text-[10px] md:text-base">
                   Onboard AI inferencing for instant insights
                 </p>
@@ -230,7 +230,7 @@ const IntroSection = () => {
 
               <div className="w-px h-12 md:h-16 bg-gray-400 dark:bg-gray-600 mx-2 md:mx-4"></div>
 
-              <div className="flex-1 text-center md:text-left">
+              <div className="flex-1 text-center lg:text-left">
                 <p className="text-gray-800 dark:text-gray-200 font-medium text-[10px] md:text-base">
                   Massive local storage for uninterrupted data capture
                 </p>
@@ -238,14 +238,14 @@ const IntroSection = () => {
 
               <div className="w-px h-12 md:h-16 bg-gray-400 dark:bg-gray-600 mx-2 md:mx-4"></div>
 
-              <div className="flex-1 text-center md:text-left">
+              <div className="flex-1 text-center lg:text-left">
                 <p className="text-gray-800 dark:text-gray-200 font-medium text-[10px] md:text-base">
                   Seamless data mobility across domains
                 </p>
               </div>
             </div>
 
-            <div className="flex justify-center md:justify-start">
+            <div className="flex justify-center lg:justify-start">
               <div className="gradient-border md:py-2 py-1 md:px-5 px-4 rounded-full flex gap-2 items-center justify-center text-center font-bold min-w-[180px]">
                 <button
                   className={`text-transparent bg-clip-text bg-gradient-to-r from-[#aa00f8] to-[#2080f9] dark:text-white dark:bg-none text-center`}
@@ -257,8 +257,8 @@ const IntroSection = () => {
             </div>
           </div>
 
-          <div className="flex-1 order-1 md:order-2 w-full">
-            <div className="relative w-full h-[300px] md:h-[400px] rounded-lg overflow-hidden bg-gray-200 dark:bg-gray-700">
+          <div className="flex-1 w-full">
+            <div className="relative w-full h-[300px] md:h-[400px] 3xl:h-[340px] rounded-lg overflow-hidden bg-gray-200 dark:bg-gray-700">
               <Image
                 src="/applicationsOPT/solutionIntroSectionimg.png"
                 alt="Edge AI Platform"
