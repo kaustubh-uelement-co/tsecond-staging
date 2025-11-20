@@ -41,7 +41,7 @@ const BryBlockV2 = () => {
   const tabs = [
     {
       src: "/publicOPT/BRYCK1.webp",
-      datasheet: "/datasheet/BRYCK Platform_Datasheet.pdf",
+      datasheet: "/Tsecond_BRYCK_datasheet.pdf",
       modelSrc: "/BRYCK_Model-1.glb",
       img: "/productsOPT/BRYCK-Logo.webp",
       name: "BRYCK",
@@ -58,7 +58,7 @@ const BryBlockV2 = () => {
     },
     {
       src: "/publicOPT/BRYCK1.webp",
-      datasheet: "/datasheet/BRYCK-AI2.pdf",
+      datasheet: "/Tsecond_BRYCK-AI_datasheet.pdf",
       modelSrc: "/BRYCK_Model-1.glb",
       img: "/productsOPT/BRYCKAI_Logo.webp",
       name: "BRYCK AI",
@@ -77,7 +77,7 @@ const BryBlockV2 = () => {
     },
     {
       src: "/publicOPT/block-image.webp",
-      datasheet: "/datasheet/BRYCK-block2.pdf",
+      datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
       modelSrc: "/bryck_block-v1.0.glb",
       img: "/productsOPT/BRYCKBlock_Logo.webp",
       activelink: "/products/edge-storage?tab=bryck-block",
@@ -94,7 +94,7 @@ const BryBlockV2 = () => {
     },
     {
       src: "/publicOPT/ai-drive-front.webp",
-      datasheet: "/datasheet/AI_Drive2.pdf",
+      datasheet: "/Tsecond_AI_Drive_datasheet.pdf",
       modelSrc: "/Block-AI-Drive.glb",
       img: "/productsOPT/ai-drive-logo.webp",
       name: "AI Drive (U.2)",
@@ -112,7 +112,7 @@ const BryBlockV2 = () => {
     },
     {
       src: "/publicOPT/BRYCK-Mini1.webp",
-      datasheet: "/datasheet/BRYCK_Mini2.pdf",
+      datasheet: "/Tsecond_BRYCK-Mini2_datasheet.pdf",
       modelSrc: "/Bryck-Block.glb",
       img: "/productsOPT/BRYCKMini_Logo.webp",
       name: "BRYCK Mini",
@@ -130,7 +130,7 @@ const BryBlockV2 = () => {
     },
     {
       src: "/publicOPT/BRYCK-Mini1.webp",
-      datasheet: "/datasheet/BRYCK AI_Mini2.pdf",
+      datasheet: "/Tsecond_BRYCK-AI-Mini_datasheet.pdf",
       modelSrc: "/Bryck-Block.glb",
       img: "/productsOPT/BRYCKAIMini_Logo.webp",
       name: "BRYCK AI Mini",
@@ -149,7 +149,7 @@ const BryBlockV2 = () => {
     },
     {
       src: "/productsOPT/Bryck Ai Cube.webp",
-      datasheet: "/datasheet/Tsecond_BRYCK AI CUBE_Datasheet.pdf",
+      datasheet: "/Tsecond_BRYCK-AI-CUBE_datasheet.pdf",
       modelSrc: "/Bryck-Block.glb",
       img: "",
       name: "BRYCK AI Cube",
@@ -338,15 +338,14 @@ const BryBlockV2 = () => {
                         Learn More
                       </button>
                       <div className="gradient-btn-wrapper min-w-[170px] md:min-w-0">
-                        <button
+                        <a
                           className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
-                          onClick={() =>
-                            window.open(`${activeTab?.datasheet}`, "_blank")
-                          }
+                          href={activeTab?.datasheet}
+                          download
                         >
                           <FiDownloadCloud />
                           Datasheet
-                        </button>
+                        </a>
                       </div>
                     </div>
                   </div>

@@ -318,18 +318,14 @@ const ProductsCategoryPageLayout = ({
 
             {tabContent[activeTab.label]?.datasheet && (
               <div className="gradient-btn-wrapper min-w-[170px] mb-12 md:min-w-0">
-                <button
+                <a
                   className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
-                  onClick={() =>
-                    window.open(
-                      `${tabContent[activeTab.label]?.datasheet}`,
-                      "_blank"
-                    )
-                  }
+                  href={tabContent[activeTab.label]?.datasheet}
+                  download
                 >
                   <FiDownloadCloud />
                   Datasheet
-                </button>
+                </a>
               </div>
             )}
           </div>

@@ -18,7 +18,7 @@ const Legal = () => {
             title: "Privacy Policy",
             desc: "Learn how we collect, use, and protect your personal information.",
             type: "pdf",
-            path: "/datasheet/Tsecond-Privacy-Policy.pdf",
+            path: "/Tsecond-Privacy-Policy.pdf",
         },
         {
             icon: <FiFileText className="text-blue-500 text-2xl" />,

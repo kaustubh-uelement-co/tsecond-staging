@@ -31,7 +31,7 @@ const ProductsEdgeStorage = () => {
       image: "/publicOPT/block-image.webp",
       logoimage: "/productsOPT/BRYCKBlock_Logo.webp",
       isCube: false,
-      datasheet: "/datasheet/BRYCK-block2.pdf",
+     datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
       description:
         "BRYCK Block U.2 is a modular, high-capacity, and fault-tolerant NVMe SSD storage solution specifically designed for AI-driven workloads at the edge. It features a compact U.2 form factor that allows easy integration with existing edge deployments and seamless scalability to meet growing data and processing requirements. Equipped with eight independently managed modular NVMe controllers, BRYCK Block U.2 delivers flexible, high-performance storage optimized for demanding real-time AI applications.",
       accordionData: [
@@ -182,7 +182,7 @@ const ProductsEdgeStorage = () => {
       image: "/productsOPT/BRYCK-Mini.webp",
       logoimage: "/productsOPT/BRYCKMini_Logo.webp",
       isCube: false,
-      datasheet: "/datasheet/BRYCK_Mini2.pdf",
+      datasheet: "/Tsecond_BRYCK-Mini2_datasheet.pdf",
       description:
         "The BRYCK Mini is a groundbreaking edge AI platform that seamlessly integrates cutting-edge AI computation with high-speed NVMe storage in a rugged, portable package well-suited for diverse and challenging environments. Offering up to 832 TOPS of inferencing performance alongside 128 TB of storage throughput at 20 GB/s, it enables real-time AI processing with ultra-low latency of less than 4.7 milliseconds. The platform includes powerful ARM cores and dedicated AI accelerators, supporting popular AI frameworks for flexible deployment.",
       accordionData: [
@@ -340,7 +340,7 @@ const ProductsEdgeStorage = () => {
       logoimage: "/productsOPT/Bryck-Cubelogo.webp",
       iscube: true,
       isCubeimage: "/landingOPT/cube-logos.webp",
-      datasheet: "/datasheet/Tsecond_BRYCK CUBE_Datasheet.pdf",
+       datasheet: "/Tsecond_BRYCK-CUBE_datasheet.pdf",
       description:
         "The Bryck Cube is a high-performance edge AI storage and compute device integrating advanced NVMe SSD storage with AI processing capabilities. It offers ultra-fast data throughput of up to 20 GB/s, supporting up to 512 TB of high-speed NVMe SSD storage. Designed for rugged edge environments, it combines high capacity, low latency, and high-speed AI inferencing within a compact, portable design. The Bryck Cube’s advanced data de-duplication technology can multiply effective storage capacity by up to 8 times while ensuring high performance and reliability.",
       accordionData: [
@@ -490,7 +490,7 @@ const ProductsEdgeStorage = () => {
       image: "/publicOPT/BRYCK_isolated.webp",
       logoimage: "/productsOPT/BRYCK-Logo.webp",
       isCube: false,
-      datasheet: "/datasheet/BRYCK Platform_Datasheet.pdf",
+     datasheet: "/Tsecond_BRYCK_datasheet.pdf",
       description:
         "BRYCK is a high-performance edge AI platform developed by Tsecond. It combines powerful AI compute capabilities with ultra-fast NVMe SSD storage in a compact, rugged design optimized for real-time AI processing and data management at the edge. The platform enables low-latency, high-throughput inferencing and storage solutions tailored for mission-critical applications in industries such as smart cities, healthcare, defense, aerospace, and industrial automation.",
       accordionData: [

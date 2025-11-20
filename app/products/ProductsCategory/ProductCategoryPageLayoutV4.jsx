@@ -29,9 +29,8 @@ const ProductsCategoryPageLayoutV4 = ({
     label: (
       <div className="flex items-center gap-3">
         <span
-          className={`text-base font-semibold ${
-            t.label === activeTab.label ? "text-black" : "text-gray-700"
-          }`}
+          className={`text-base font-semibold ${t.label === activeTab.label ? "text-black" : "text-gray-700"
+            }`}
         >
           {t.label}
         </span>
@@ -97,9 +96,8 @@ const ProductsCategoryPageLayoutV4 = ({
 
                         {/* Arrow Icon */}
                         <FaChevronDown
-                          className={`transition-transform dark:text-white ${
-                            openDropdown ? "rotate-180" : "rotate-0"
-                          }`}
+                          className={`transition-transform dark:text-white ${openDropdown ? "rotate-180" : "rotate-0"
+                            }`}
                         />
                       </div>
 
@@ -151,13 +149,12 @@ const ProductsCategoryPageLayoutV4 = ({
                     alt={activeTab.label}
                     className={`
                   drop-shadow-md h-auto
-                  ${
-                    tabContent[activeTab.label]?.iscube
-                      ? "md:h-16 h-8 w-auto"
-                      : tabContent[activeTab.label]?.id === "t2fx"
-                      ? "md:h-[200px] h-[100px] md:w-[600px] w-[200px]"
-                      : "md:h-[250px] 3xl:h-[350px] h-[125px]"
-                  }
+                  ${tabContent[activeTab.label]?.iscube
+                        ? "md:h-16 h-8 w-auto"
+                        : tabContent[activeTab.label]?.id === "t2fx"
+                          ? "md:h-[200px] h-[100px] md:w-[600px] w-[200px]"
+                          : "md:h-[250px] 3xl:h-[350px] h-[125px]"
+                      }
                 `}
                   />
 
@@ -202,9 +199,8 @@ const ProductsCategoryPageLayoutV4 = ({
                     </button>
 
                     <div
-                      className={`overflow-hidden rounded-[10px] transition-all duration-500 ease-in-out bg-white dark:bg-[#323232] ${
-                        openSectionTwo === index ? "max-h-50" : "max-h-0"
-                      }`}
+                      className={`overflow-hidden rounded-[10px] transition-all duration-500 ease-in-out bg-white dark:bg-[#323232] ${openSectionTwo === index ? "max-h-50" : "max-h-0"
+                        }`}
                     >
                       <div className="mt-1 text-[var(--black-white)] mb-3 md:mb-6">
                         {item.desc}
@@ -372,12 +368,11 @@ const ProductsCategoryPageLayoutV4 = ({
 
             {tabContent[activeTab.label]?.accordionData && (
               <section
-                className={`w-full container-padding min-h-[450px] ${
-                  tabContent[activeTab.label]?.deploymentReadyPlatforms
+                className={`w-full container-padding min-h-[450px] ${tabContent[activeTab.label]?.deploymentReadyPlatforms
                     ?.length > 0
                     ? "section-block-padding"
                     : "pb-10 md:pb-16 3xl:pb-20"
-                }`}
+                  }`}
               >
                 <h4
                   className="text-lg sm:text-3xl font-bold font-poppins-bold text-[var(--black-white)]"
@@ -435,18 +430,14 @@ const ProductsCategoryPageLayoutV4 = ({
 
             {tabContent[activeTab.label]?.datasheet && (
               <div className="gradient-btn-wrapper min-w-[170px] mb-12 md:min-w-0">
-                <button
+                <a
                   className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
-                  onClick={() =>
-                    window.open(
-                      `${tabContent[activeTab.label]?.datasheet}`,
-                      "_blank"
-                    )
-                  }
+                  href={tabContent[activeTab.label]?.datasheet}
+                  download
                 >
                   <FiDownloadCloud />
                   Datasheet
-                </button>
+                </a>
               </div>
             )}
           </div>

@@ -21,7 +21,7 @@ const BryBlockV4Alternate = () => {
   const tabs = [
     {
       src: "/publicOPT/BRYCK1.webp",
-      datasheet: "/datasheet/BRYCK Platform_Datasheet.pdf",
+      datasheet: "/Tsecond_BRYCK_datasheet.pdf",
       img: "/productsOPT/BRYCK-Logo.webp",
       name: "BRYCK",
       activelink: "/products/edge-storage?tab=bryck",
@@ -31,7 +31,7 @@ const BryBlockV4Alternate = () => {
     },
     {
       src: "/publicOPT/BRYCK1.webp",
-      datasheet: "/datasheet/BRYCK-AI2.pdf",
+      datasheet: "/Tsecond_BRYCK-AI_datasheet.pdf",
       img: "/productsOPT/BRYCKAI_Logo.webp",
       name: "BRYCK AI",
       activelink: "/products/edge-ai?tab=bryck-ai",
@@ -42,7 +42,7 @@ const BryBlockV4Alternate = () => {
     },
     {
       src: "/publicOPT/block-image.webp",
-      datasheet: "/datasheet/BRYCK-block2.pdf",
+      datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
       img: "/productsOPT/BRYCKBlock_Logo.webp",
       activelink: "/products/edge-storage?tab=bryck-block",
       name: "BRYCK Block (U.2)",
@@ -51,7 +51,7 @@ const BryBlockV4Alternate = () => {
     },
     {
       src: "/publicOPT/ai-drive-front.webp",
-      datasheet: "/datasheet/AI_Drive2.pdf",
+      datasheet: "/Tsecond_AI_Drive_datasheet.pdf",
       img: "/productsOPT/ai-drive-logo.webp",
       name: "AI Drive (U.2)",
       activelink: "/products/edge-ai?tab=ai-drive",
@@ -61,7 +61,7 @@ const BryBlockV4Alternate = () => {
     },
     {
       src: "/publicOPT/BRYCK-Mini1.webp",
-      datasheet: "/datasheet/BRYCK_Mini2.pdf",
+      datasheet: "/Tsecond_BRYCK-Mini2_datasheet.pdf",
       img: "/productsOPT/BRYCKMini_Logo.webp",
       name: "BRYCK Mini",
       activelink: "/products/edge-storage?tab=bryck-mini",
@@ -71,7 +71,7 @@ const BryBlockV4Alternate = () => {
     },
     {
       src: "/publicOPT/BRYCK-Mini1.webp",
-      datasheet: "/datasheet/BRYCK AI_Mini2.pdf",
+      datasheet: "/Tsecond_BRYCK-AI-Mini_datasheet.pdf",
       img: "/productsOPT/BRYCKAIMini_Logo.webp",
       name: "BRYCK AI Mini",
       activelink: "/products/edge-ai?tab=bryck-ai-mini",
@@ -82,7 +82,7 @@ const BryBlockV4Alternate = () => {
     },
     {
       src: "/productsOPT/Bryck Ai Cube.webp",
-      datasheet: "/datasheet/Tsecond_BRYCK AI CUBE_Datasheet.pdf",
+      datasheet: "/Tsecond_BRYCK-AI-CUBE_datasheet.pdf",
       img: "",
       name: "BRYCK AI Cube",
       activelink: "/products/edge-storage?tab=bryck-cube",
@@ -171,9 +171,8 @@ const BryBlockV4Alternate = () => {
                       src={tab.src}
                       alt={tab.name}
                       fill
-                      className={`object-contain transition-opacity duration-300 ${
-                        loadedImages[index] ? "opacity-100" : "opacity-0"
-                      }`}
+                      className={`object-contain transition-opacity duration-300 ${loadedImages[index] ? "opacity-100" : "opacity-0"
+                        }`}
                       sizes="(max-width: 600px) 100vw, 480px"
                       priority={index === 0}
                     />
@@ -205,13 +204,14 @@ const BryBlockV4Alternate = () => {
                     >
                       Learn More
                     </button>
-                    <button
-                      className="px-6 py-2 rounded-full bg-black text-white font-semibold flex items-center justify-center gap-2 hover:bg-gray-800 transition min-w-[170px]"
-                      onClick={() => window.open(tab.datasheet, "_blank")}
+                    <a
+                      className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
+                      href={tab.datasheet}
+                      download
                     >
                       <FiDownloadCloud />
                       Datasheet
-                    </button>
+                    </a>
                   </div>
                 </div>
 
@@ -265,13 +265,14 @@ const BryBlockV4Alternate = () => {
                       >
                         Learn More
                       </button>
-                      <button
-                        className="px-6 py-3 rounded-full bg-black text-white font-semibold flex items-center justify-center gap-2 hover:bg-gray-800 transition min-w-[170px]"
-                        onClick={() => window.open(tab.datasheet, "_blank")}
+                      <a
+                        className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
+                        href={tab.datasheet}
+                        download
                       >
                         <FiDownloadCloud />
                         Datasheet
-                      </button>
+                      </a>
                     </div>
                   </div>
 
@@ -286,9 +287,8 @@ const BryBlockV4Alternate = () => {
                       src={tab.src}
                       alt={tab.name}
                       fill
-                      className={`object-contain transition-opacity duration-300 ${
-                        loadedImages[index] ? "opacity-100" : "opacity-0"
-                      }`}
+                      className={`object-contain transition-opacity duration-300 ${loadedImages[index] ? "opacity-100" : "opacity-0"
+                        }`}
                       sizes="(max-width: 768px) 0px, 50vw"
                       priority={index === 0}
                     />

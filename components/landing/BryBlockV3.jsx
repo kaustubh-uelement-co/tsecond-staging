@@ -20,7 +20,7 @@ const tabs = [
   {
     id: 1,
     src: "/publicOPT/BRYCK1.webp",
-    datasheet: "/datasheet/BRYCK Platform_Datasheet.pdf",
+    datasheet: "/Tsecond_BRYCK_datasheet.pdf",
     modelSrc: "/BRYCK_Model-1.glb",
     img: "/productsOPT/BRYCK-Logo.webp",
     name: "BRYCK",
@@ -32,7 +32,7 @@ const tabs = [
   {
     id: 2,
     src: "/publicOPT/BRYCK1.webp",
-    datasheet: "/datasheet/BRYCK-AI2.pdf",
+    datasheet: "/Tsecond_BRYCK-AI_datasheet.pdf",
     modelSrc: "/BRYCK_Model-1.glb",
     img: "/productsOPT/BRYCKAI_Logo.webp",
     name: "BRYCK AI",
@@ -46,7 +46,7 @@ const tabs = [
   {
     id: 3,
     src: "/publicOPT/block-image.webp",
-    datasheet: "/datasheet/BRYCK-block2.pdf",
+    datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
     modelSrc: "/bryck_block-v1.0.glb",
     img: "/productsOPT/BRYCKBlock_Logo.webp",
     name: "BRYCK Block (U.2)",
@@ -57,7 +57,7 @@ const tabs = [
   {
     id: 4,
     src: "/publicOPT/ai-drive-front.webp",
-    datasheet: "/datasheet/AI_Drive2.pdf",
+   datasheet: "/Tsecond_AI_Drive_datasheet.pdf",
     modelSrc: "/Block-AI-Drive.glb",
     img: "/productsOPT/ai-drive-logo.webp",
     name: "AI Drive (U.2)",
@@ -68,7 +68,7 @@ const tabs = [
   {
     id: 5,
     src: "/publicOPT/BRYCK-Mini1.webp",
-    datasheet: "/datasheet/BRYCK_Mini2.pdf",
+    datasheet: "/Tsecond_BRYCK-Mini2_datasheet.pdf",
     modelSrc: "/Bryck-Block.glb",
     img: "/productsOPT/BRYCKMini_Logo.webp",
     name: "BRYCK Mini",
@@ -80,7 +80,7 @@ const tabs = [
   {
     id: 6,
     src: "/publicOPT/BRYCK-Mini1.webp",
-    datasheet: "/datasheet/BRYCK AI_Mini2.pdf",
+    datasheet: "/Tsecond_BRYCK-AI-Mini_datasheet.pdf",
     modelSrc: "/Bryck-Block.glb",
     img: "/productsOPT/BRYCKAIMini_Logo.webp",
     name: "BRYCK AI Mini",
@@ -92,7 +92,7 @@ const tabs = [
   {
     id: 7,
     src: "/productsOPT/Bryck Ai Cube.webp",
-    datasheet: "/datasheet/Tsecond_BRYCK AI CUBE_Datasheet.pdf",
+    datasheet: "/Tsecond_BRYCK-AI-CUBE_datasheet.pdf",
     modelSrc: "/Bryck-Block.glb",
     img: "",
     name: "BRYCK AI Cube",
@@ -244,6 +244,7 @@ export default function BryBlockV3() {
             </a>
             <a
               href={activeTab.datasheet}
+              download
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 max-w-[200px] md:w-auto bg-gray-900 text-white px-5 py-2 rounded-full font-poppins text-[15px] md:text-[17px] font-medium"

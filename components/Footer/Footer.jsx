@@ -361,7 +361,7 @@ export default function Footer() {
                     className="hover:text-white cursor-pointer"
                     onClick={() =>
                       window.open(
-                        "/datasheet/Tsecond-Privacy-Policy.pdf",
+                        "/Tsecond-Privacy-Policy.pdf",
                         "_blank"
                       )
                     }

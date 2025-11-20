@@ -32,8 +32,8 @@ const ProductsEdgeAi = () => {
       logoimage: "/productsOPT/ai-drive-logo.webp",
       isAi: true,
       isCube:false,
-      datasheet: "/datasheet/AI_Drive2.pdf",
-      datasheet: "/datasheet/BRYCK Block Data Sheet.pdf",
+      datasheet: "/Tsecond_AI_Drive_datasheet.pdf",
+      datasheet: "/Tsecond_BRYCK-Block_datasheet.pdf",
       description: `AI Drive combines 160 TOPS of AI inferencing with 64TB of fault-tolerant NVMe storage, enabling high-throughput data capture, processing, and analysis directly at the edge. Whether deployed in disconnected environments or integrated into enterprise workflows, it delivers unmatched performance without relying on cloud infrastructure.`,
       accordionData: [
         {
@@ -190,7 +190,7 @@ const ProductsEdgeAi = () => {
       logoimage: "/productsOPT/BRYCKAIMini_Logo.webp",
       isAi: true,
       isCube:false,
-      datasheet: "/datasheet/BRYCK AI_Mini2.pdf",
+      datasheet: "/Tsecond_BRYCK-AI-Mini_datasheet.pdf",
       description:
         "BRYCK AI Mini is a compact, rugged edge-device that combines high-performance AI inferencing and high-speed data storage in one unit. It’s designed for environments where data is generated under tough conditions (disadvantaged edge, mobile, field deployments) and real-time processing is required “on the go.",
       accordionData: [
@@ -352,7 +352,7 @@ const ProductsEdgeAi = () => {
       logoimage: "/productsOPT/BRYCK-AI-Gpu-logo.webp",
       isAi: true,
       isCube:false,
-      datasheet: "/datasheet/BRYCK Mini.GPU Data Sheet.pdf",
+       datasheet: "/Tsecond_BRYCK-Mini.GPU_datasheet.pdf",
       description:
         "The Bryck AI Mini does not use a traditional GPU like Nvidia GPUs. Instead, it integrates specialized AI processors within the same device along with the storage, enabling high-performance AI inferencing directly at the edge. These AI processors are highly power-efficient compared to conventional GPUs and are designed to work seamlessly with the data stored on the device, connected via a PCIe Gen 4 infrastructure.",
       accordionData: [
@@ -501,7 +501,7 @@ const ProductsEdgeAi = () => {
       logoimage: "/productsOPT/BRYCKAI_Logo.webp",
       isAi: true,
       isCube:false,
-      datasheet: "/datasheet/BRYCK-AI2.pdf",
+      datasheet: "/Tsecond_BRYCK-AI_datasheet.pdf",
       description:
         "BRYCK AI is an advanced edge computing platform developed by Tsecond designed to empower enterprises with large-scale data processing and AI inferencing capabilities directly at the edge. Traditionally, edge data is sent to the cloud for processing, which becomes impractical due to network limitations and enormous data volumes. The BRYCK AI platform addresses this by integrating both storage and AI processing into a single unit, enabling real-time decision-making without cloud dependencies.",
       accordionData: [
@@ -656,7 +656,7 @@ const ProductsEdgeAi = () => {
       isAi: true,
       iscube:true,
       isCubeimage:"/landingOPT/cube-logos.webp",
-      datasheet: "/datasheet/Tsecond_BRYCK AI CUBE_Datasheet.pdf",
+      datasheet: "/Tsecond_BRYCK-AI-CUBE_datasheet.pdf",
       description:
         "The Bryck AI Cube is an advanced edge AI computing and storage platform from Tsecond, designed to deliver high AI performance and large storage capacity in a rugged, portable form factor. It combines cutting-edge AI accelerators with massive NVMe SSD storage, enabling real-time inferencing and data management directly at the edge without latency or bandwidth issues associated with cloud dependencies.",
       accordionData: [
