@@ -18,7 +18,7 @@ export const metadata = {
     siteName: "TSecond",
     images: [
       {
-        url: "https://tsecondtest.thedigitaldrift.in/applications/Autonomousguidanceandnavi.png",
+        url: "https://tsecondtest.thedigitaldrift.in/applicationsOPT/Autonomousguidanceandnavi.webp",
         width: 1200,
         height: 630,
         alt: "TSecond Defense and AI Applications",
@@ -32,7 +32,7 @@ export const metadata = {
     title: "Defense & Intelligence Applications | TSecond Use Cases",
     description:
       "Explore how TSecond's AI-driven platforms power distributed command, autonomous navigation, and mission-critical intelligence at the edge.",
-    images: ["https://tsecondtest.thedigitaldrift.in/applications/Autonomousguidanceandnavi.png"],
+    images: ["https://tsecondtest.thedigitaldrift.in/applicationsOPT/Autonomousguidanceandnavi.webp"],
   },
 };
 

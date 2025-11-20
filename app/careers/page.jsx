@@ -19,7 +19,7 @@ export const metadata = {
     siteName: "TSecond",
     images: [
       {
-        url: "https://tsecondtest.thedigitaldrift.in/contact/tsecond-office-1.jpg",
+        url: "https://tsecondtest.thedigitaldrift.in/contactOPT/tsecond-office-1.webp",
         width: 1200,
         height: 630,
         alt: "Careers at TSecond",
@@ -33,7 +33,7 @@ export const metadata = {
     title: "Careers | TSecond",
     description:
       "Join TSecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
-    images: ["https://tsecondtest.thedigitaldrift.in/contact/tsecond-office-1.jpg"],
+    images: ["https://tsecondtest.thedigitaldrift.in/contactOPT/tsecond-office-1.webp"],
   },
 };
 

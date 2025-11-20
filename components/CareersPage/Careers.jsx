@@ -173,7 +173,7 @@ export default function Careers() {
           {/* Image Section */}
           <div className="flex-1">
             <img
-              src="/contact/tsecond-office-1.jpg"
+              src="/contactOPT/tsecond-office-1.webp"
               alt="About"
               className="rounded-md w-full h-full object-cover min-h-[200px] 3xl:h-[250px] xl:h-[340px] 2xl:h-[280px] lg:h-[380px]"
             />

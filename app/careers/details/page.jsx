@@ -29,7 +29,7 @@ function buildJsonLd(job, url) {
       "@type": "Organization",
       name: "TSecond",
       sameAs: siteUrl,
-      logo: `${siteUrl}/contact/tsecond-office-1.jpg`,
+      logo: `${siteUrl}/contactOPT/tsecond-office-1.webp`,
     },
     jobLocation: {
       "@type": "Place",
@@ -61,7 +61,7 @@ export async function generateMetadata({ searchParams }) {
   const url = `${siteUrl}/careers/details?id=${id}`;
   const title = `${job.title} | Careers at TSecond`;
   const description = job.description || job.summary || job.title;
-  const ogImage = `${siteUrl}/contact/tsecond-office-1.jpg`;
+  const ogImage = `${siteUrl}/contactOPT/tsecond-office-1.webp`;
 
   return {
     title,

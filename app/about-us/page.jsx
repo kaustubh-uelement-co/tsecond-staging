@@ -18,7 +18,7 @@ export const metadata = {
     siteName: "TSecond",
     images: [
       {
-        url: "https://tsecondtest.thedigitaldrift.in/aboutimages/tsec-team-main.jpg",
+        url: "https://tsecondtest.thedigitaldrift.in/aboutimages/optimise/tsec-team-main left.webp",
         width: 1200,
         height: 630,
         alt: "About TSecond",
@@ -31,7 +31,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "About Us | TSecond",
     description: "Learn more about TSecond, our mission, and our team.",
-    images: ["https://tsecondtest.thedigitaldrift.in/aboutimages/tsec-team-main.jpg"],
+    images: ["https://tsecondtest.thedigitaldrift.in/aboutimages/optimise/tsec-team-main left.webp"],
   },
 };
 

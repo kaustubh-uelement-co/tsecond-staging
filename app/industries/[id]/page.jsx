@@ -42,7 +42,7 @@ const industriesData = {
     description:
       "Edge AI and industrial data infrastructure enabling smart factories, predictive analytics, and secure automation.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/images/manufacturing-hero.png",
+      "https://tsecondtest.thedigitaldrift.in/images/manufacturing-hero.webp",
     url: "https://tsecondtest.thedigitaldrift.in/industries/manufacturing",
   },
   "energy": {

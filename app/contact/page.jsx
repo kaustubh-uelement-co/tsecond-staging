@@ -19,7 +19,7 @@ export const metadata = {
     siteName: "TSecond",
     images: [
       {
-        url: "https://tsecondtest.thedigitaldrift.in/contact/tsecond-office-1.jpg",
+        url: "https://tsecondtest.thedigitaldrift.in/contactOPT/tsecond-office-1.webp",
         width: 1200,
         height: 630,
         alt: "TSecond Office",
@@ -33,7 +33,7 @@ export const metadata = {
     title: "Contact TSecond | Get in Touch with Our Team",
     description:
       "Reach out to TSecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
-    images: ["https://tsecondtest.thedigitaldrift.in/contact/tsecond-office-1.jpg"],
+    images: ["https://tsecondtest.thedigitaldrift.in/contactOPT/tsecond-office-1.webp"],
   },
 };
 
