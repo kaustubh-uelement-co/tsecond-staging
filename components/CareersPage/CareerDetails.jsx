@@ -13,12 +13,12 @@ import {
   INTERNAL_SECRET,
   RECAPTCHA_SITE_KEY,
 } from "utils/runtimeEnv";
-import { useGoogleReCaptcha } from "react-google-recaptcha-v3";
+import useSafeGoogleReCaptcha from "utils/useSafeGoogleReCaptcha";
 
 const CareerDetails = () => {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const { executeRecaptcha } = useGoogleReCaptcha();
+  const { executeRecaptcha } = useSafeGoogleReCaptcha();
 
   const jobId = parseInt(searchParams.get("id"));
   const fromPage = (parseInt(searchParams.get("page")) || 1) - 1;

@@ -20,13 +20,13 @@ import {
   RECAPTCHA_SITE_KEY,
 } from "utils/runtimeEnv";
 import PhoneInput from "react-phone-input-2";
-import { useGoogleReCaptcha } from "react-google-recaptcha-v3";
+import useSafeGoogleReCaptcha from "utils/useSafeGoogleReCaptcha";
 
 export default function Footer() {
   const router = useRouter();
   const [theme, setTheme] = useState("light");
   const [isSubmitted, setIsSubmitted] = useState(false);
-  const { executeRecaptcha } = useGoogleReCaptcha();
+  const { executeRecaptcha } = useSafeGoogleReCaptcha();
 
   useEffect(() => {
     const updateTheme = () => {
