@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { GoogleReCaptchaProvider } from "react-google-recaptcha-v3";
 import { RECAPTCHA_SITE_KEY } from "utils/runtimeEnv";
 
@@ -9,26 +10,38 @@ const sanitizeKey = (value) => {
   return trimmed && trimmed !== "undefined" ? trimmed : "";
 };
 
-const resolveReCaptchaKey = () => {
-  if (typeof window !== "undefined") {
-    const runtimeKey =
-      window.__ENV__?.NEXT_PUBLIC_RECAPTCHA_SITE_KEY ||
-      window.NEXT_PUBLIC_RECAPTCHA_SITE_KEY;
-    const sanitizedRuntimeKey = sanitizeKey(runtimeKey);
-    if (sanitizedRuntimeKey) return sanitizedRuntimeKey;
-  }
+const resolveRuntimeKey = () => {
+  if (typeof window === "undefined") return "";
+  const runtimeKey =
+    window.__ENV__?.NEXT_PUBLIC_RECAPTCHA_SITE_KEY ||
+    window.NEXT_PUBLIC_RECAPTCHA_SITE_KEY;
+  return sanitizeKey(runtimeKey);
+};
 
-  const buildTimeKey = sanitizeKey(RECAPTCHA_SITE_KEY);
-  if (buildTimeKey) return buildTimeKey;
-
-  return sanitizeKey(process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY);
+const resolveBuildTimeKey = () => {
+  return (
+    sanitizeKey(RECAPTCHA_SITE_KEY) ||
+    sanitizeKey(process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY)
+  );
 };
 
 export default function RecaptchaProvider({ children }) {
-  const reCaptchaKey = resolveReCaptchaKey();
+  const [reCaptchaKey, setReCaptchaKey] = useState(resolveBuildTimeKey());
+
+  useEffect(() => {
+    if (reCaptchaKey) return;
+
+    const runtimeKey = resolveRuntimeKey();
+    if (runtimeKey) {
+      setReCaptchaKey(runtimeKey);
+    } else {
+      console.warn(
+        "reCAPTCHA site key is missing. The contact forms will stay disabled until NEXT_PUBLIC_RECAPTCHA_SITE_KEY is provided.",
+      );
+    }
+  }, [reCaptchaKey]);
 
   if (!reCaptchaKey) {
-    console.error("reCAPTCHA site key is missing or invalid!");
     return <>{children}</>;
   }
 

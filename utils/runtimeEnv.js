@@ -21,8 +21,13 @@ const readValue = (key, fallback = "") => {
 const trimTrailingSlash = (value) =>
   typeof value === "string" ? value.replace(/\/+$/, "") : value;
 
+const defaultApiBase =
+  (typeof process !== "undefined" && process.env?.NODE_ENV === "production"
+    ? ""
+    : "http://localhost:5000") || "";
+
 export const API_BASE_URL = trimTrailingSlash(
-  readValue("NEXT_PUBLIC_API_BASE_URL", "http://localhost:5000"),
+  readValue("NEXT_PUBLIC_API_BASE_URL", defaultApiBase),
 );
 
 export const INTERNAL_SECRET = readValue("NEXT_PUBLIC_INTERNAL_SECRET", "");
