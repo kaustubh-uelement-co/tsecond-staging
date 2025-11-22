@@ -44,7 +44,8 @@ RUN npm run build || (echo "Build failed. See logs above for errors." && exit 1)
 # --- Production (runner) stage ---
 FROM node:22-bookworm-slim AS runner
 WORKDIR /app
-ENV NODE_ENV=production
+ENV NODE_ENV=production \
+    NEXT_PUBLIC_RECAPTCHA_SITE_KEY=$NEXT_PUBLIC_RECAPTCHA_SITE_KEY
 
 # Apply OS-level security updates (fix Debian CVEs like db5.3 / zlib)
 RUN apt-get update \
