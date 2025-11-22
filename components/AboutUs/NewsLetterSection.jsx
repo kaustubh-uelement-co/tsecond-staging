@@ -6,6 +6,7 @@ import {
   FaLinkedinIn,
 } from "react-icons/fa";
 import Image from "next/image";
+import { buildApiUrl } from "utils/runtimeEnv";
 
 export default function NewsletterSection() {
   const [formData, setFormData] = useState({
@@ -20,7 +21,7 @@ export default function NewsletterSection() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const res = await fetch("http://localhost:5000/api/contact", {
+      const res = await fetch(buildApiUrl("/api/contact"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formData),

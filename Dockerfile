@@ -31,8 +31,10 @@ FROM node:22-bookworm-slim AS runner
 WORKDIR /app
 ENV NODE_ENV=production
 
-# Security updates
-RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
+# Security updates and envsubst for runtime env injection
+RUN apt-get update && apt-get upgrade -y && \
+    apt-get install -y --no-install-recommends gettext-base && \
+    rm -rf /var/lib/apt/lists/*
 
 # Install production dependencies
 COPY package*.json ./
@@ -42,6 +44,8 @@ RUN npm ci --omit=dev --no-audit --no-fund
 COPY --from=builder /app/.next ./.next
 COPY --from=builder /app/public ./public
 COPY --from=builder /app/next.config.mjs ./next.config.mjs
+COPY docker-entrypoint.sh /docker-entrypoint.sh
+RUN chmod +x /docker-entrypoint.sh
 
 # Create non-root user for security
 RUN addgroup --system --gid 1001 nodejs && \
@@ -55,4 +59,5 @@ ENV PORT=8080
 EXPOSE 8080
 
 # Start Next.js production server
+ENTRYPOINT ["/docker-entrypoint.sh"]
 CMD ["npm", "start"]
