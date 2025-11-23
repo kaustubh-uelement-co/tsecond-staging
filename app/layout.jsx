@@ -10,6 +10,18 @@ import { ThemeProvider } from "@components/context/ThemeContext";
 import Script from "next/script";
 import RecaptchaProvider from "./RecaptchaProvider";
 
+const DEFAULT_SITE_URL = "https://tsecondtest.thedigitaldrift.in";
+
+const siteBaseUrl = (
+  process.env.NEXT_PUBLIC_API_BASE_URL || DEFAULT_SITE_URL
+).replace(/\/+$/, "");
+
+const withOrigin = (path = "") => {
+  if (!path) return siteBaseUrl;
+  const normalizedPath = path.startsWith("/") ? path : `/${path}`;
+  return `${siteBaseUrl}${normalizedPath}`;
+};
+
 export const metadata = {
   title:
     "Tsecond | World's First AI and Storage Infrastructure in a Compact Form Factor",
@@ -25,11 +37,11 @@ export const metadata = {
       "Tsecond | World's First AI and Storage Infrastructure in a Compact Form Factor",
     description:
       "Discover Tsecond — the world's first AI and storage infrastructure built for performance, portability, and intelligence at the edge.",
-    url: "https://tsecondtest.thedigitaldrift.in/",
+    url: withOrigin("/"),
     siteName: "Tsecond",
     images: [
       {
-        url: "https://tsecondtest.thedigitaldrift.in//tsecond-logo.png",
+        url: withOrigin("/tsecond-logo.png"),
         width: 1200,
         height: 630,
         alt: "Tsecond — Compact AI and Storage Infrastructure",
@@ -44,7 +56,7 @@ export const metadata = {
       "Tsecond | World's First AI and Storage Infrastructure in a Compact Form Factor",
     description:
       "Experience Tsecond — the world's first AI and storage infrastructure delivering intelligence, storage, and compute in one compact device.",
-    images: ["https://tsecondtest.thedigitaldrift.in//tsecond-logo.png"],
+    images: [withOrigin("/tsecond-logo.png")],
     creator: "@tsecondinc",
     site: "@tsecondinc",
   },
@@ -62,6 +74,18 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
+  const runtimeEnv = {
+    NEXT_PUBLIC_API_BASE_URL: process.env.NEXT_PUBLIC_API_BASE_URL || "",
+    NEXT_PUBLIC_INTERNAL_SECRET:
+      process.env.NEXT_PUBLIC_INTERNAL_SECRET ||
+      process.env.INTERNAL_SECRET ||
+      "",
+    NEXT_PUBLIC_RECAPTCHA_SITE_KEY:
+      process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || "",
+  };
+
+  const runtimeEnvScript = `window.__ENV__ = Object.assign({}, window.__ENV__, ${JSON.stringify(runtimeEnv)});`;
+
   return (
     <html lang="en">
       <head>
@@ -74,8 +98,8 @@ export default function RootLayout({ children }) {
               "@type": "Organization",
               name: "Tsecond Inc.",
               legalName: "Tsecond Inc.",
-              url: "https://tsecondtest.thedigitaldrift.in/",
-              logo: "https://tsecondtest.thedigitaldrift.in//tsecond-logo-lable.png",
+              url: withOrigin("/"),
+              logo: withOrigin("/tsecond-logo-lable.png"),
               foundingDate: "2020",
               description:
                 "Tsecond designs advanced AI and data infrastructure systems that deliver real-time intelligence and analytics at the edge.",
@@ -149,11 +173,10 @@ export default function RootLayout({ children }) {
               "@context": "https://schema.org",
               "@type": "WebSite",
               name: "Tsecond",
-              url: "https://tsecondtest.thedigitaldrift.in/",
+              url: withOrigin("/"),
               potentialAction: {
                 "@type": "SearchAction",
-                target:
-                  "https://tsecondtest.thedigitaldrift.in//search?q={search_term_string}",
+                target: withOrigin("/search?q={search_term_string}"),
                 "query-input": "required name=search_term_string",
               },
             }),
@@ -170,31 +193,31 @@ export default function RootLayout({ children }) {
                   "@type": "SiteNavigationElement",
                   position: 1,
                   name: "Products",
-                  url: "https://tsecondtest.thedigitaldrift.in//products/edge-ai?tab=ai-drive",
+                  url: withOrigin("/products/edge-ai?tab=ai-drive"),
                 },
                 {
                   "@type": "SiteNavigationElement",
                   position: 2,
                   name: "Solutions",
-                  url: "https://tsecondtest.thedigitaldrift.in//solutions/partners",
+                  url: withOrigin("/solutions/partners"),
                 },
                 {
                   "@type": "SiteNavigationElement",
                   position: 3,
                   name: "Industries",
-                  url: "https://tsecondtest.thedigitaldrift.in//industries/federal-defence",
+                  url: withOrigin("/industries/federal-defence"),
                 },
                 {
                   "@type": "SiteNavigationElement",
                   position: 4,
                   name: "About Us",
-                  url: "https://tsecondtest.thedigitaldrift.in//about-us",
+                  url: withOrigin("/about-us"),
                 },
                 {
                   "@type": "SiteNavigationElement",
                   position: 5,
                   name: "Contact",
-                  url: "https://https://tsecondtest.thedigitaldrift.in//contact",
+                  url: withOrigin("/contact"),
                 },
               ],
             }),
@@ -231,6 +254,11 @@ export default function RootLayout({ children }) {
             </ClientLayoutWrapper>
           </RecaptchaProvider>
         </ThemeProvider>
+        <Script
+          id="runtime-env"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{ __html: runtimeEnvScript }}
+        />
         <Script src="/env-config.js" strategy="beforeInteractive" />
       </body>
     </html>
