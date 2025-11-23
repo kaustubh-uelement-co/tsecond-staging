@@ -10,7 +10,7 @@ import { FaLocationDot, FaUser, FaBriefcase } from "react-icons/fa6";
 import { jobsData } from "../../data/jobsData";
 import {
   buildApiUrl,
-  INTERNAL_SECRET,
+  getInternalSecret,
   RECAPTCHA_SITE_KEY,
 } from "utils/runtimeEnv";
 import useSafeGoogleReCaptcha from "utils/useSafeGoogleReCaptcha";
@@ -233,8 +233,9 @@ const CareerDetails = () => {
 
       const headers = {};
 
-      if (INTERNAL_SECRET) {
-        headers["X-Internal-Secret"] = INTERNAL_SECRET;
+      const internalSecret = getInternalSecret();
+      if (internalSecret) {
+        headers["X-Internal-Secret"] = internalSecret;
       }
 
       const response = await fetch(buildApiUrl("/api/job-applications"), {

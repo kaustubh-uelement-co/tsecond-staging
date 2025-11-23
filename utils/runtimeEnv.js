@@ -33,7 +33,13 @@ export const getApiBaseUrl = () => resolveApiBaseUrl();
 
 export const API_BASE_URL = getApiBaseUrl();
 
-export const INTERNAL_SECRET = readValue("NEXT_PUBLIC_INTERNAL_SECRET", "");
+export const getInternalSecret = () =>
+  readValue(
+    "NEXT_PUBLIC_INTERNAL_SECRET",
+    readValue("INTERNAL_SECRET", ""),
+  );
+
+export const INTERNAL_SECRET = getInternalSecret();
 
 export const RECAPTCHA_SITE_KEY = readValue(
   "NEXT_PUBLIC_RECAPTCHA_SITE_KEY",
