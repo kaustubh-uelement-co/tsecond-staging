@@ -117,16 +117,9 @@ const DashboardDemoV3 = () => {
             <SwiperSlide key={slide.id}>
               <div className=" mx-auto">
                 {/* Card container */}
-                <div
-                  className="
-    relative overflow-hidden 
-    rounded-[8px] border-[0.5px] border-white/60 
-    shadow-[0_20px_60px_rgba(0,0,0,0.7)]
-    backdrop-blur-[40px]
-  "
-                >
+                <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 backdrop-blur-[40px]">
                   {/* Optional inner gradient sheen */}
-                  <div className="absolute inset-0 pointer-events-none bg-gradient-to-br from-white/10 via-transparent to-white/5" />
+                  <div className="absolute inset-0 pointer-events-none " />
 
                   <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-10 px-6 md:px-10 py-8 md:py-10">
                     {/* Left: Text content */}
@@ -172,13 +165,7 @@ const DashboardDemoV3 = () => {
                       {/* Buttons */}
                       <div className="flex flex-col sm:flex-row gap-4 pt-2 md:pt-4">
                         <button
-                          className="
-      flex-1 py-3 md:py-3.5 
-      rounded-[6px] text-sm md:text-base 
-      font-semibold text-white 
-      shadow-lg hover:shadow-xl 
-      transition-transform hover:scale-[1.02]
-    "
+                          className="flex-1 py-3 md:py-3.5 rounded-[6px] text-sm md:text-base font-semibold text-white shadow-lg hover:shadow-xl transition-transform hover:scale-[1.02]"
                           style={{
                             background:
                               "linear-gradient(90deg, #7214FF, #14B7FF)",
@@ -189,14 +176,7 @@ const DashboardDemoV3 = () => {
                         </button>
 
                         <button
-                          className="
-      flex-1 py-3 md:py-3.5 
-      rounded-[6px] border border-white/70 
-      bg-transparent text-white 
-      text-sm md:text-base font-medium 
-      flex items-center justify-center gap-2 
-      hover:bg-white/10 transition-all
-    "
+                          className="flex-1 py-3 md:py-3.5 rounded-[6px] border border-white/70 bg-transparent text-white text-sm md:text-base font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all"
                           onClick={handleScheduleDemo}
                         >
                           <svg
@@ -216,16 +196,7 @@ const DashboardDemoV3 = () => {
                     {/* Right: Dashboard image */}
                     <div className="flex-1 flex items-center justify-center">
                       <div className="w-full max-w-[520px]">
-                        <div
-                          className="
-        relative overflow-hidden 
-        rounded-[8px] border-[0.5px] border-white/60 
-        bg-[rgba(212,212,212,0.08)] 
-        backdrop-blur-[40px]
-        shadow-[0_14px_35px_rgba(0,0,0,0.8)]
-        p-2
-      "
-                        >
+                        <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2">
                           <Image
                             src={slide.image}
                             alt={slide.subtitle}
