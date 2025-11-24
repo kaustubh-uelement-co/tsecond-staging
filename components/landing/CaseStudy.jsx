@@ -211,11 +211,11 @@ const CaseStudy = () => {
                 spaceBetween: 15,
               },
               768: {
-                slidesPerView: 2,
+                slidesPerView: 2.3,
                 spaceBetween: 15,
               },
               1024: {
-                slidesPerView: 3,
+                slidesPerView: 3.2,
                 spaceBetween: 20,
               },
             }}
