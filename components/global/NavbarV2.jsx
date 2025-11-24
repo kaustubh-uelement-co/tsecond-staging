@@ -435,15 +435,15 @@ left-1/2 -translate-x-1/2 z-50`}
                   {item.name === "Products" &&
                   dropdownData.Products.categories ? (
                     <>
+                      <div className="grid grid-cols-4 w-full min-w-[1200px] ">
+                        {/* Column 1 */}
+                        <div className="flex flex-col text-nowrap p-6">
                       <div
-                        className="md:pt-8 md:pl-6 text-[22px] hover:underline hover:underline-offset-4 cursor-pointer font-poppins-bold flex items-center gap-2"
+                        className="text-[22px] pb-4 hover:underline hover:underline-offset-4 cursor-pointer font-poppins-bold flex items-center gap-2"
                         onClick={() => router.push("/products")}
                       >
                         View All Products <FiArrowRight />
                       </div>
-                      <div className="grid grid-cols-4 w-full min-w-[1200px] ">
-                        {/* Column 1 */}
-                        <div className="flex flex-col  text-nowrap p-6">
                           <Link
                             href="/products/edge-ai"
                             className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
@@ -471,7 +471,7 @@ left-1/2 -translate-x-1/2 z-50`}
                         </div>
 
                         {/* Column 2 */}
-                        <div className="flex flex-col relative  text-nowrap p-6">
+                        <div className="flex flex-col relative text-nowrap p-6 pt-18">
                           <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                           <Link
                             href="/products/edge-storage"
@@ -525,7 +525,7 @@ left-1/2 -translate-x-1/2 z-50`}
                         </div>
 
                         {/* Column 3 */}
-                        <div className="flex flex-col relative    text-nowrap p-6">
+                        <div className="flex flex-col relative  text-nowrap p-6 pt-18">
                           <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                           <Link
                             href="/products/data-center?tab=ai-rack"
