@@ -107,11 +107,7 @@ const BryBlockV5 = () => {
   return (
     <div className="bg-[var(--eee-gray)] text-[var(--foreground)] section-block-padding overflow-hidden">
       <div className="container-padding">
-        <h1 className="title text-left title-content-gap text-[var(--black-white)] mb-8">
-          Pioneering Edge AI + Storage
-        </h1>
-
-        <div className="relative">
+        <div className="relative ">
           <Swiper
             modules={[Navigation, Pagination]}
             spaceBetween={30}
@@ -215,11 +211,11 @@ const BryBlockV5 = () => {
                     </p>
 
                     {/* Highlights */}
-                    <ul className="space-y-3">
+                    <ul className="flex flex-col justify-center items-center space-y-3">
                       {tab.highlights?.map((highlight, idx) => (
                         <li
                           key={idx}
-                          className="pb-3 border-b border-dotted border-gray-300 text-center text-sm text-gray-800"
+                          className="pb-3 border-b border-dotted border-gray-300 text-center text-sm text-gray-800 w-8/12"
                         >
                           {highlight}
                         </li>
@@ -248,7 +244,7 @@ const BryBlockV5 = () => {
 
                 {/* Desktop layout */}
                 <div className="hidden md:flex py-6">
-                  <div className="bg-white rounded-[8px] shadow-md p-8 flex items-center gap-10 w-full">
+                  <div className="bg-white rounded-[8px] shadow-md p-8 flex items-center gap-10 w-full min-h-[50vh]">
                     {/* Left: image box */}
                     <div className="w-1/2 h-full ">
                       <div className="relative w-full h-full bg-[#f5f5f5] rounded-[8px] flex items-center justify-center">
@@ -325,7 +321,11 @@ const BryBlockV5 = () => {
                         )}
                       </div>
 
-                      <p className="text-lg text-[var(--black-white)] mb-6 leading-relaxed">
+                      <h1 className="title text-left title-content-gap text-[var(--black-white)] mb-8">
+                        Pioneering Edge AI + Storage
+                      </h1>
+
+                      <p className="text-lg text-[#232323] mb-6 leading-relaxed">
                         {tab.content}
                       </p>
 
