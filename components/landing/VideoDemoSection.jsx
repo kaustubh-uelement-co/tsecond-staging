@@ -198,26 +198,7 @@ const VideoDemoSection = () => {
           ))}
         </Swiper>
       )}
-
-      {/* Desktop Buttons */}
-      <div className="absolute left-2 top-4 z-10 3xl:top-10 3xl:left-10 gap-2 flex-wrap hidden md:flex">
-        {videos.map((video, index) => (
-          <div
-            key={video.id}
-            onClick={() =>
-              swiperRef.current && swiperRef.current.slideToLoop(index)
-            }
-            className={`p-2 px-3 py-1 text-12 card-glass bg-white/30 !rounded-md !border-1 !border-[#b8b8b8] flex gap-1 items-center cursor-pointer shadow-sm transition-all duration-300 ${activeIndex === index
-              ? "!bg-gradient-to-r from-purple-500 to-indigo-600 text-white"
-              : "text-white"
-              }`}
-          >
-            {video.title} 
-            {/* <FiPlayCircle /> */}
-          </div>
-        ))}
-      </div>
-
+      
       {/* Mobile Dropdown */}
       <div className="absolute right-0 top-4 z-10 w-full px-4 md:hidden">
         <Select

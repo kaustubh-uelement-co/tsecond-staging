@@ -1,5 +1,4 @@
-
-"use client" 
+"use client";
 import { useRouter } from "next/navigation";
 
 const OurMission = () => {
@@ -8,7 +7,7 @@ const OurMission = () => {
     <section className="w-full bg-[var(--background)] text-black pt-10 md:pt-16 3xl:pt-20 container-padding">
       <div className=" mx-auto text-center">
         <h1
-          className="text-[26px] font-mont-bold leading-[1.15] md:text-[38px] text-center break-words mb-6 md:w-[80%] w-full mx-auto"
+          className="text-[22px] font-poppins font-bold leading-[1.3] md:text-[30px] text-center break-words mb-6 md:w-[80%] w-full mx-auto"
           style={{
             background:
               "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -17,9 +16,9 @@ const OurMission = () => {
             backgroundClip: "text",
           }}
         >
-          Delivering real-time, secure intelligence at the tactical edge through{" "}
+          Delivering real-time, secure intelligence at the tactical <br className="hidden md:block"/> edge through{" "}
           <span
-            className="font-bold text-black"
+            className="font-poppins-bold text-black"
             style={{
               WebkitTextFillColor: "black",
               background: "none",
@@ -27,15 +26,19 @@ const OurMission = () => {
           >
             hyperconverged
           </span>{" "}
-          Edge AI, Storage & Compute solutions
+          Edge AI, Storage & <br className="hidden md:block"/> Compute solutions
         </h1>
+        <div className="w-fit mx-auto">
 
-        <h2 className="md:text-[20px] text-[17px] font-poppins-bold font-bold mb-6 text-center text-black dark:text-white w-full">
-          Engineered for mission-critical operations in disconnected, power-and
-          communication-denied environments
+        <div className="w-full flex justify-center my-6 md:my-10">
+          <div className="w-full border-t border-dotted border-[#808080]"></div>
+        </div>{" "}
+        <h2 className="md:text-[20px] text-[17px] font-poppins-bold font-bold mb-4 text-center text-black dark:text-white w-full">
+          Engineered for mission-critical operations in disconnected, power and
+          communication denied environments
         </h2>
-
-        <p className="md:text-[19px] text-[16px] text-black mb-8 mx-auto font-medium dark:text-white">
+        </div>
+        <p className="md:text-[18px] text-[15px] text-[#232223] font-roboto bg-[#F4F4F4] w-fit p-3 rounded-[4px] mx-auto dark:text-white">
           Low-SWaP | Petabyte-scale | Air Gapped Compute & Inferencing
         </p>
         <div className="mt-8">

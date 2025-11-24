@@ -180,7 +180,7 @@
 /* Utilities */
 @layer utilities {
   .container-padding {
-    @apply px-4 md:px-14 2xl:px-16 3xl:px-20;
+    @apply px-4 md:px-10 2xl:px-12 3xl:px-16;
   }
 
   .section-gap {
@@ -305,7 +305,7 @@
 }
 
 .title {
-  @apply text-[30px] leading-[1.15] md:text-[38px] font-mont-bold;
+  @apply text-[26px] leading-[1.15] md:text-[34px] font-mont-bold text-[#232323];
 }
 
 .sub-title {

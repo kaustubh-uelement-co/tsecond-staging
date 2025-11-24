@@ -186,13 +186,13 @@ const CaseStudy = () => {
       {/* Header */}
       <div className="container-padding mb-6">
         <h1
-          className="title text-3xl md:text-4xl lg:text-5xl "
-          style={{
-            background: "linear-gradient(90deg, #7214FF, #14B7FF)",
-            WebkitBackgroundClip: "text",
-            WebkitTextFillColor: "transparent",
-            backgroundClip: "text",
-          }}
+          className="title"
+          // style={{
+          //   background: "linear-gradient(90deg, #7214FF, #14B7FF)",
+          //   WebkitBackgroundClip: "text",
+          //   WebkitTextFillColor: "transparent",
+          //   backgroundClip: "text",
+          // }}
         >
           Case Studies
         </h1>

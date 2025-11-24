@@ -32,13 +32,13 @@ const steps = [
 
 export default function PioneerAI() {
   return (
-    <div className=" w-full flex flex-col items-center justify-center bg-[var(--background)] pb-10 md:pb-16 3xl:pb-20 pt-6 md:pt-12 3xl:pt-16 px-4">
+    <div className=" w-full flex flex-col items-center justify-center bg-[var(--background)] pb-10 md:pb-16 3xl:pb-20 pt-10 md:pt-16 3xl:pt-24 px-4">
       <div className="title-content-gap">
-        <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[38px] !text-[28px] text-[var(--foreground)]">
+        <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[30px] !text-[22px] text-[var(--foreground)]">
           Enabling AI-driven
         </h2>
         <h2
-          className="text-center title !font-mont-bold font-bold  md:!text-[38px] !text-[26px]"
+          className="text-center title !font-poppins font-bold  md:!text-[30px] !text-[22px] pb-2"
           style={{
             background: "linear-gradient(90deg, #7214FF, #14B7FF)",
             WebkitBackgroundClip: "text",
