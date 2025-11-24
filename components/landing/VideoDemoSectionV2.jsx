@@ -202,7 +202,7 @@ const VideoDemoSectionV2 = () => {
                   priority
                 />
 
-                <div className="absolute inset-0 bg-black/50"></div>
+                <div className="absolute inset-0 bg-black/70"></div>
 
                 <div className="absolute md:bottom-[60px] 3xl:bottom-[80px] 3xl:right-[80px] md:right-[60px] bottom-4 right-2 z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-[#434956] md:p-6 p-4 border-[0.5px] border-white rounded-[12px] backdrop-blur-lg text-left">
                   <div className="title md:!text-[22px] !text-[16px] !text-white font-poppins-bold md:mb-6 mb-2">

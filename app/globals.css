@@ -1013,13 +1013,16 @@ body {
   opacity: 1 !important;
   margin: 0 5px !important;
   border-radius: 1px !important;
-  
 }
 
 .hero-bullet-active {
   border-radius: 2px !important;
   width: 57px !important;
-  background: linear-gradient(90deg, #7214ff, #14b7ff) !important;
+  background: linear-gradient(
+    92.9deg,
+    #aa00f8 -5.94%,
+    #2080f9 102.61%
+  ) !important;
 }
 
 .dashboard-pagi .swiper-pagination {
