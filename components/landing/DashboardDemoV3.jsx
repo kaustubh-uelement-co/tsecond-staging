@@ -84,7 +84,7 @@ const DashboardDemoV3 = () => {
 
   return (
     <section
-      className="w-full relative py-10 md:py-16 3xl:py-20"
+      className="w-full relative py-10 "
       style={{
         backgroundColor: "#050816",
         backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
@@ -100,7 +100,7 @@ const DashboardDemoV3 = () => {
         <Swiper
           modules={[Pagination, Autoplay]}
           slidesPerView={1}
-          spaceBetween={40}
+          spaceBetween={10}
           autoplay={{
             delay: 5000,
             disableOnInteraction: false,
@@ -123,7 +123,7 @@ const DashboardDemoV3 = () => {
 
                   <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-10 px-6 md:px-10 py-8 md:py-10">
                     {/* Left: Text content */}
-                    <div className="flex-1 flex flex-col gap-6 md:gap-8 ">
+                    <div className="flex-1 flex flex-col justify-evenly gap-6 md:gap-8">
                       {/* Logo */}
                       <div className="w-full flex md:block justify-center md:justify-start">
                         <div className="relative h-10 md:h-12 w-40 md:w-52">
@@ -138,8 +138,25 @@ const DashboardDemoV3 = () => {
                         </div>
                       </div>
 
+                      {/* Right: Dashboard image mobile*/}
+                      <div className="flex-1 flex md:hidden items-center justify-center w-full md:h-[55vh]">
+                        <div className="w-full ">
+                          <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 w-full ">
+                            <Image
+                              src={slide.image}
+                              alt={slide.subtitle}
+                              width={900}
+                              height={540}
+                              className="w-full h-auto object-cover rounded-[6px]"
+                              loading="lazy"
+                              quality={95}
+                            />
+                          </div>
+                        </div>
+                      </div>
+
                       {/* Heading & description */}
-                      <div className="space-y-3 md:space-y-4">
+                      <div className="space-y-3 md:space-y-4 text-center md:text-start">
                         <h2 className="text-white font-poppins-bold text-xl md:text-3xl 3xl:text-4xl">
                           {slide.subtitle}
                         </h2>
@@ -149,14 +166,14 @@ const DashboardDemoV3 = () => {
                       </div>
 
                       {/* Highlights row */}
-                      <div className="flex flex-col sm:flex-row items-center justify-start sm:justify-between gap-4 sm:gap-0 text-xs md:text-sm text-gray-100  py-4">
+                      <div className="flex flex-row items-center justify-between gap-4 sm:gap-0 text-xs md:text-sm text-gray-100 h-[80px] py-4">
                         {slide.highlights.map((h, idx) => (
                           <React.Fragment key={idx}>
-                            <span className="px-2 text-center sm:text-left">
+                            <span className="px-2 text-center w-full md:w-auto ">
                               {h}
                             </span>
                             {idx < slide.highlights.length - 1 && (
-                              <div className="hidden sm:block w-px h-6 bg-white/30" />
+                              <div className="block w-px h-6 bg-white/90" />
                             )}
                           </React.Fragment>
                         ))}
@@ -189,8 +206,8 @@ const DashboardDemoV3 = () => {
                       </div>
                     </div>
 
-                    {/* Right: Dashboard image */}
-                    <div className="flex-1 flex items-center justify-center">
+                    {/* Right: Dashboard image desktop*/}
+                    <div className="flex-1 hidden md:flex items-center justify-center w-full md:h-[55vh] ">
                       <div className="w-full ">
                         <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 w-full ">
                           <Image
