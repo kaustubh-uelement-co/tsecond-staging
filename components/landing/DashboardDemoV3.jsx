@@ -117,13 +117,13 @@ const DashboardDemoV3 = () => {
             <SwiperSlide key={slide.id}>
               <div className=" mx-auto">
                 {/* Card container */}
-                <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg">
+                <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
                   {/* Optional inner gradient sheen */}
                   <div className="absolute inset-0 pointer-events-none " />
 
                   <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-10 px-6 md:px-10 py-8 md:py-10">
                     {/* Left: Text content */}
-                    <div className="flex-1 flex flex-col gap-6 md:gap-8">
+                    <div className="flex-1 flex flex-col gap-6 md:gap-8 ">
                       {/* Logo */}
                       <div className="w-full flex md:block justify-center md:justify-start">
                         <div className="relative h-10 md:h-12 w-40 md:w-52">
@@ -191,8 +191,8 @@ const DashboardDemoV3 = () => {
 
                     {/* Right: Dashboard image */}
                     <div className="flex-1 flex items-center justify-center">
-                      <div className="w-full max-w-[520px]">
-                        <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2">
+                      <div className="w-full ">
+                        <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 w-full ">
                           <Image
                             src={slide.image}
                             alt={slide.subtitle}
