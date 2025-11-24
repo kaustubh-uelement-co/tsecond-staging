@@ -8,7 +8,7 @@ import PioneerAI from "@components/landing/PioneerAI";
 import Testimonials from "@components/landing/Testimonials";
 import TrustedBy from "@components/landing/TrustedBy";
 import VideoDemoSection from "@components/landing/VideoDemoSectionV2";
-import BryBlockV4 from "@components/landing/BryBlockV4Alternate";
+import BryBlockV4 from "@components/landing/BryBlockV5";
 
 export default function HomePage() {
   return (

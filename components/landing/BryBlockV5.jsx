@@ -1,0 +1,371 @@
+"use client";
+
+import React, { useEffect, useRef, useState } from "react";
+import Image from "next/image";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation, Pagination } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
+import { FiChevronLeft, FiChevronRight, FiDownloadCloud } from "react-icons/fi";
+import { useRouter } from "next/navigation";
+
+const BryBlockV5 = () => {
+  const [activeIndex, setActiveIndex] = useState(0);
+  const swiperRef = useRef(null);
+  const router = useRouter();
+  const prevRef = useRef(null);
+  const nextRef = useRef(null);
+  const [loadedImages, setLoadedImages] = useState({});
+
+  const tabs = [
+    {
+      src: "/publicOPT/BRYCK1.webp",
+      datasheet: "/Tsecond_BRYCK_datasheet.pdf",
+      img: "/productsOPT/BRYCK-Logo.webp",
+      name: "BRYCK",
+      activelink: "/products/edge-storage?tab=bryck",
+      content:
+        "Revolutionary AI and Storage Performance, Scalability, Efficiency & Security for Every Edge",
+      highlights: ["Up to 1664 TOPS", "Up to 512TB Storage", "Up to 20 GB/s"],
+    },
+    {
+      src: "/publicOPT/BRYCK1.webp",
+      datasheet: "/Tsecond_BRYCK-AI_datasheet.pdf",
+      img: "/productsOPT/BRYCKAI_Logo.webp",
+      name: "BRYCK AI",
+      activelink: "/products/edge-ai?tab=bryck-ai",
+      AI: true,
+      content:
+        "Revolutionary AI and Storage Performance, Scalability, Efficiency & Security for Every Edge",
+      highlights: ["Up to 1664 TOPS", "Up to 512TB Storage", "Up to 20 GB/s"],
+    },
+    {
+      src: "/publicOPT/block-image.webp",
+      datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
+      img: "/productsOPT/BRYCKBlock_Logo.webp",
+      activelink: "/products/edge-storage?tab=bryck-block",
+      name: "BRYCK Block (U.2)",
+      content: "World's First 128 TB Fault Tolerance U.2 SSD",
+      highlights: ["Up to 128TB", "3.5GB/s", "3PB in 2U"],
+    },
+    {
+      src: "/publicOPT/ai-drive-front.webp",
+      datasheet: "/Tsecond_AI_Drive_datasheet.pdf",
+      img: "/productsOPT/ai-drive-logo.webp",
+      name: "AI Drive (U.2)",
+      activelink: "/products/edge-ai?tab=ai-drive",
+      AI: true,
+      content: "World's First AI + Storage U.2 SSD",
+      highlights: ["Up to 64TB", "Up to 160 TOPS", "Operates at just 25W"],
+    },
+    {
+      src: "/publicOPT/BRYCK-Mini1.webp",
+      datasheet: "/Tsecond_BRYCK-Mini2_datasheet.pdf",
+      img: "/productsOPT/BRYCKMini_Logo.webp",
+      name: "BRYCK Mini",
+      activelink: "/products/edge-storage?tab=bryck-mini",
+      content:
+        "Hyperconverged Compute, Storage performance, Scalability, Efficiency & Security for Every Edge",
+      highlights: ["Up to 512TB", "5GB/s", "AES 256-bit data encryption"],
+    },
+    {
+      src: "/publicOPT/BRYCK-Mini1.webp",
+      datasheet: "/Tsecond_BRYCK-AI-Mini_datasheet.pdf",
+      img: "/productsOPT/BRYCKAIMini_Logo.webp",
+      name: "BRYCK AI Mini",
+      activelink: "/products/edge-ai?tab=bryck-ai-mini",
+      AI: true,
+      content:
+        "High-performance AI inferencing and high-speed data storage in one unit for disadvantage edge, mobile, field deployments",
+      highlights: ["Up to 256TB", "Up to 832 TOPS", "260W"],
+    },
+    {
+      src: "/productsOPT/Bryck Ai Cube.webp",
+      datasheet: "/Tsecond_BRYCK-AI-CUBE_datasheet.pdf",
+      img: "",
+      name: "BRYCK AI Cube",
+      activelink: "/products/edge-storage?tab=bryck-cube",
+      AI: true,
+      content:
+        "SOSA-aligned, CMOSS-compliant Edge Al platform delivering scalable, secure compute and storage for rugged airborne and ground mobile inferencing ",
+      highlights: ["Up to 256TB", "Up to 416 TOPS", "15 lbs"],
+    },
+  ];
+
+  // Preload all images
+  useEffect(() => {
+    tabs.forEach((tab, index) => {
+      const img = new window.Image();
+      img.onload = () => {
+        setLoadedImages((prev) => ({ ...prev, [index]: true }));
+      };
+      img.src = tab.src;
+    });
+  }, []);
+
+  return (
+    <div className="bg-[var(--eee-gray)] text-[var(--foreground)] section-block-padding overflow-hidden">
+      <div className="container-padding">
+        <h1 className="title text-left title-content-gap text-[var(--black-white)] mb-8">
+          Pioneering Edge AI + Storage
+        </h1>
+
+        <div className="relative">
+          <Swiper
+            modules={[Navigation, Pagination]}
+            spaceBetween={30}
+            slidesPerView={1}
+            loop={true}
+            speed={600}
+            onSlideChange={(swiper) => setActiveIndex(swiper.realIndex)}
+            onSwiper={(swiper) => {
+              swiperRef.current = swiper;
+            }}
+            navigation={false}
+            pagination={{
+              clickable: true,
+              bulletClass: "swiper-pagination-bullet hero-bullet",
+              bulletActiveClass:
+                "swiper-pagination-bullet-active hero-bullet-active",
+            }}
+            className="hero-swiper"
+          >
+            {tabs.map((tab, index) => (
+              <SwiperSlide key={index}>
+                {/* Mobile layout */}
+                <div className="flex md:hidden flex-col gap-6 py-4">
+                  <div className="bg-white rounded-[8px] shadow-md p-4 flex flex-col gap-6">
+                    {/* Image box (grey) */}
+                    <div className="relative w-full h-[260px] bg-[#f5f5f5] rounded-[8px] flex items-center justify-center">
+                      {!loadedImages[index] && (
+                        <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10 rounded-[8px]">
+                          <div className="w-10 h-10 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
+                        </div>
+                      )}
+
+                      {/* inner wrapper to make actual image smaller */}
+                      <div className="relative w-[75%] h-[75%]">
+                        <Image
+                          src={tab.src}
+                          alt={tab.name}
+                          fill
+                          className={`object-contain transition-opacity duration-300 ${
+                            loadedImages[index] ? "opacity-100" : "opacity-0"
+                          }`}
+                          sizes="(max-width: 600px) 100vw, 480px"
+                          priority={index === 0}
+                        />
+                      </div>
+
+                      {/* 360 icon */}
+                      <button className="absolute left-3 bottom-3 w-[40px] h-[40px] flex items-center justify-center">
+                        <div className="relative w-[40px] h-[40px]">
+                          <Image
+                            src="/publicOPT/360Bryckbutton.svg"
+                            alt="360 view"
+                            fill
+                            className="w-full h-full"
+                            style={{ objectFit: "contain" }}
+                            sizes="40px"
+                            loading="lazy"
+                            quality={75}
+                          />
+                        </div>
+                      </button>
+
+                      {/* nav arrows - mobile */}
+                      <button
+                        ref={prevRef}
+                        className="absolute left-2 top-1/2 -translate-y-1/2 flex md:hidden w-7 h-7 rounded-full bg-[#ACACAC] text-white text-lg shadow-md items-center justify-center hover:bg-[#ACACAC]/80 transition z-10"
+                        onClick={() => swiperRef.current?.slidePrev()}
+                      >
+                        <FiChevronLeft />
+                      </button>
+                      <button
+                        ref={nextRef}
+                        className="absolute right-2 top-1/2 -translate-y-1/2 flex md:hidden w-7 h-7 rounded-full bg-[#ACACAC] text-white text-lg shadow-md items-center justify-center hover:bg-[#ACACAC]/80 transition z-10"
+                        onClick={() => swiperRef.current?.slideNext()}
+                      >
+                        <FiChevronRight />
+                      </button>
+                    </div>
+
+                    {/* Logo */}
+                    <div className="flex justify-center">
+                      {tab.img ? (
+                        <Image
+                          src={tab.img}
+                          alt={tab.name}
+                          width={180}
+                          height={50}
+                          className="h-12 w-auto object-contain"
+                          priority={index === 0}
+                        />
+                      ) : (
+                        <h2 className="text-2xl font-bold font-mont-bold text-[var(--black-white)]">
+                          {tab.name}
+                        </h2>
+                      )}
+                    </div>
+
+                    {/* Content */}
+                    <p className="text-center text-sm text-[var(--black-white)] leading-relaxed">
+                      {tab.content}
+                    </p>
+
+                    {/* Highlights */}
+                    <ul className="space-y-3">
+                      {tab.highlights?.map((highlight, idx) => (
+                        <li
+                          key={idx}
+                          className="pb-3 border-b border-dotted border-gray-300 text-center text-sm text-gray-800"
+                        >
+                          {highlight}
+                        </li>
+                      ))}
+                    </ul>
+
+                    {/* Buttons */}
+                    <div className="flex flex-col sm:flex-row gap-4 pt-2">
+                      <button
+                        className="flex-1 py-2 rounded-[6px] bg-gradient-to-r from-[#aa00f8] to-[#2080f9] text-white text-sm font-semibold"
+                        onClick={() => router.push(tab.activelink)}
+                      >
+                        Learn More
+                      </button>
+                      <a
+                        className="flex-1 py-2 rounded-[6px]  text-white text-sm font-medium flex items-center justify-center gap-2 bg-[#323232] hover:bg-[#323232]/90 transition"
+                        href={tab.datasheet}
+                        download
+                      >
+                        <FiDownloadCloud className="text-gray-700" />
+                        Datasheet
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Desktop layout */}
+                <div className="hidden md:flex py-6">
+                  <div className="bg-white rounded-[8px] shadow-md p-8 flex items-center gap-10 w-full">
+                    {/* Left: image box */}
+                    <div className="w-1/2 h-full">
+                      <div className="relative w-full h-[360px] bg-[#f5f5f5] rounded-[8px] flex items-center justify-center">
+                        {!loadedImages[index] && (
+                          <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10 rounded-[8px]">
+                            <div className="w-10 h-10 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
+                          </div>
+                        )}
+
+                        {/* inner wrapper to make image smaller */}
+                        <div className="relative w-[70%] h-[70%]">
+                          <Image
+                            src={tab.src}
+                            alt={tab.name}
+                            fill
+                            className={`object-contain transition-opacity duration-300 ${
+                              loadedImages[index] ? "opacity-100" : "opacity-0"
+                            }`}
+                            sizes="(max-width: 1200px) 50vw, 600px"
+                            priority={index === 0}
+                          />
+                        </div>
+
+                        {/* 360 icon */}
+                        <button className="absolute left-5 bottom-5 w-[44px] h-[44px] flex items-center justify-center">
+                          <div className="relative w-[40px] h-[40px]">
+                            <Image
+                              src="/publicOPT/360Bryckbutton.svg"
+                              alt="360 view"
+                              fill
+                              className="w-full h-full"
+                              style={{ objectFit: "contain" }}
+                              sizes="40px"
+                              loading="lazy"
+                              quality={75}
+                            />
+                          </div>
+                        </button>
+
+                        {/* nav arrows - desktop */}
+                        <button
+                          ref={prevRef}
+                          className="hidden md:flex absolute left-4 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-[#ACACAC] text-white text-2xl shadow-md items-center justify-center hover:bg-[#ACACAC]/80 transition z-10"
+                          onClick={() => swiperRef.current?.slidePrev()}
+                        >
+                          <FiChevronLeft />
+                        </button>
+                        <button
+                          ref={nextRef}
+                          className="hidden md:flex absolute right-4 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-[#ACACAC] text-white text-2xl shadow-md items-center justify-center hover:bg-[#ACACAC]/80 transition z-10"
+                          onClick={() => swiperRef.current?.slideNext()}
+                        >
+                          <FiChevronRight />
+                        </button>
+                      </div>
+                    </div>
+
+                    {/* Right: text + highlights */}
+                    <div className="w-1/2 h-full flex flex-col">
+                      <div className="mb-6">
+                        {tab.img ? (
+                          <Image
+                            src={tab.img}
+                            alt={tab.name}
+                            width={220}
+                            height={60}
+                            className="h-16 w-auto object-contain"
+                            priority={index === 0}
+                          />
+                        ) : (
+                          <h2 className="text-3xl font-bold text-[var(--black-white)]">
+                            {tab.name}
+                          </h2>
+                        )}
+                      </div>
+
+                      <p className="text-lg text-[var(--black-white)] mb-6 leading-relaxed">
+                        {tab.content}
+                      </p>
+
+                      <ul className="space-y-4 mb-8">
+                        {tab.highlights?.map((highlight, idx) => (
+                          <li
+                            key={idx}
+                            className="pb-3 border-b border-dotted border-gray-300 text-[15px] text-gray-800 flex items-center justify-between"
+                          >
+                            <span>{highlight}</span>
+                          </li>
+                        ))}
+                      </ul>
+
+                      <div className="flex gap-4">
+                        <button
+                          className="px-8 py-2 rounded-[6px] bg-gradient-to-r from-[#aa00f8] to-[#2080f9] text-white text-sm font-semibold min-w-[160px]"
+                          onClick={() => router.push(tab.activelink)}
+                        >
+                          Learn More
+                        </button>
+                        <a
+                          className="px-8 py-2 rounded-[6px]  text-white text-sm font-medium flex items-center justify-center gap-2 bg-[#323232] hover:bg-[#323232]/90 transition min-w-[160px]"
+                          href={tab.datasheet}
+                          download
+                        >
+                          <FiDownloadCloud />
+                          Datasheet
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default BryBlockV5;
