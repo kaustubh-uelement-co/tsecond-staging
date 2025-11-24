@@ -250,8 +250,8 @@ const BryBlockV5 = () => {
                 <div className="hidden md:flex py-6">
                   <div className="bg-white rounded-[8px] shadow-md p-8 flex items-center gap-10 w-full">
                     {/* Left: image box */}
-                    <div className="w-1/2 h-full">
-                      <div className="relative w-full h-[360px] bg-[#f5f5f5] rounded-[8px] flex items-center justify-center">
+                    <div className="w-1/2 h-full ">
+                      <div className="relative w-full h-full bg-[#f5f5f5] rounded-[8px] flex items-center justify-center">
                         {!loadedImages[index] && (
                           <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10 rounded-[8px]">
                             <div className="w-10 h-10 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
@@ -307,7 +307,7 @@ const BryBlockV5 = () => {
                     </div>
 
                     {/* Right: text + highlights */}
-                    <div className="w-1/2 h-full flex flex-col">
+                    <div className="w-1/2 h-full flex flex-col ">
                       <div className="mb-6">
                         {tab.img ? (
                           <Image
