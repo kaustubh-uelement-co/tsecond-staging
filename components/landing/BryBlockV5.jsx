@@ -132,6 +132,25 @@ const BryBlockV5 = () => {
                 {/* Mobile layout */}
                 <div className="flex md:hidden flex-col gap-6 py-4">
                   <div className="bg-[#f6f6f6] rounded-[8px] p-4 flex flex-col gap-6">
+                    
+                    {/* Logo */}
+                    <div className="flex justify-center">
+                      {tab.img ? (
+                        <Image
+                          src={tab.img}
+                          alt={tab.name}
+                          width={180}
+                          height={50}
+                          className="h-12 w-auto object-contain"
+                          priority={index === 0}
+                        />
+                      ) : (
+                        <h2 className="text-2xl font-bold font-mont-bold text-[var(--black-white)]">
+                          {tab.name}
+                        </h2>
+                      )}
+                    </div>
+
                     {/* Image box (grey) */}
                     <div className="relative w-full h-[260px] bg-[#e9e9e9] rounded-[8px] flex items-center justify-center">
                       {!loadedImages[index] && (
@@ -187,24 +206,6 @@ const BryBlockV5 = () => {
                       </button>
                     </div>
 
-                    {/* Logo */}
-                    <div className="flex justify-center">
-                      {tab.img ? (
-                        <Image
-                          src={tab.img}
-                          alt={tab.name}
-                          width={180}
-                          height={50}
-                          className="h-12 w-auto object-contain"
-                          priority={index === 0}
-                        />
-                      ) : (
-                        <h2 className="text-2xl font-bold font-mont-bold text-[var(--black-white)]">
-                          {tab.name}
-                        </h2>
-                      )}
-                    </div>
-
                     {/* Content */}
                     <p className="text-center text-sm text-[var(--black-white)] leading-relaxed">
                       {tab.content}
@@ -215,7 +216,7 @@ const BryBlockV5 = () => {
                       {tab.highlights?.map((highlight, idx) => (
                         <li
                           key={idx}
-                          className="pb-3 border-b border-dotted border-gray-300 text-center text-sm text-gray-800 w-8/12"
+                          className="pb-3 border-b-[3px] border-dotted border-[#808080]/60 text-center text-sm text-gray-800 w-8/12"
                         >
                           {highlight}
                         </li>
@@ -333,7 +334,7 @@ const BryBlockV5 = () => {
                         {tab.highlights?.map((highlight, idx) => (
                           <li
                             key={idx}
-                            className="pb-3 border-b border-dotted border-gray-300 text-[15px] text-gray-800 flex items-center justify-between"
+                            className="pb-3 border-b-[3px] border-dotted border-[#808080]/60 text-[15px] text-gray-800 flex items-center justify-between"
                           >
                             <span>{highlight}</span>
                           </li>

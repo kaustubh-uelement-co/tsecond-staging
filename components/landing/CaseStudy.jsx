@@ -302,7 +302,7 @@ const CaseStudyCard = ({ study }) => {
       {/* Category Header */}
       <div className="px-4 md:px-6 pt-4 md:pt-5 pb-5 flex-shrink-0">
         <h3
-          className="text-lg md:text-xl lg:text-2xl font-poppins-bold text-black dark:text-white"
+          className="text-lg md:text-xl lg:text-2xl font-poppins-bold text-black/60 dark:text-white"
           style={{ fontWeight: 900 }}
         >
           {study.category}
@@ -310,7 +310,7 @@ const CaseStudyCard = ({ study }) => {
       </div>
 
       {/* Main Image */}
-      <div className="px-4 md:px-6 pb-3 flex-shrink-0">
+      <div className="px-4 md:px-6 pb-5 flex-shrink-0">
         <div className="relative w-full rounded-[8px] overflow-hidden case-study-image">
           <Image
             src={study.image}
@@ -326,7 +326,7 @@ const CaseStudyCard = ({ study }) => {
       {/* Content */}
       <div className="px-4 md:px-6 flex-1 flex flex-col min-h-0">
         {/* Title */}
-        <h4 className="text-base md:text-lg lg:text-xl font-semibold text-black dark:text-white mb-2 flex-shrink-0">
+        <h4 className="text-base md:text-lg lg:text-xl font-poppins-bold font-bold text-black dark:text-white mb-2 flex-shrink-0">
           {study.title}
         </h4>
 

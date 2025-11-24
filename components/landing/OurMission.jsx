@@ -16,7 +16,8 @@ const OurMission = () => {
             backgroundClip: "text",
           }}
         >
-          Delivering real-time, secure intelligence at the tactical <br className="hidden md:block"/> edge through{" "}
+          Delivering real-time, secure intelligence at the tactical{" "}
+          <br className="hidden md:block" /> edge through{" "}
           <span
             className="font-poppins-bold text-black"
             style={{
@@ -26,17 +27,17 @@ const OurMission = () => {
           >
             hyperconverged
           </span>{" "}
-          Edge AI, Storage & <br className="hidden md:block"/> Compute solutions
+          Edge AI, Storage & <br className="hidden md:block" /> Compute
+          solutions
         </h1>
         <div className="w-fit mx-auto">
-
-        <div className="w-full flex justify-center my-6 md:my-10">
-          <div className="w-full border-t border-dotted border-[#808080]"></div>
-        </div>{" "}
-        <h2 className="md:text-[20px] text-[16px] font-poppins-bold font-medium mb-4 text-center text-black dark:text-white w-full">
-          Engineered for mission-critical operations in disconnected, power and
-          communication denied environments
-        </h2>
+          <div className="w-full flex justify-center my-6 md:my-10">
+            <div className="w-full border-t-[3px] border-dotted border-[#808080]/60" />
+          </div>
+          <h2 className="md:text-[20px] text-[16px] font-poppins-bold font-medium mb-4 text-center text-black dark:text-white w-full">
+            Engineered for mission-critical operations in disconnected, power
+            and communication denied environments
+          </h2>
         </div>
         <p className="md:text-[17px] text-[14px] text-[#232223] font-roboto bg-[#F4F4F4] dark:bg-[#555] w-fit p-3 rounded-[4px] mx-auto dark:text-white">
           Low-SWaP | Petabyte-scale | Air Gapped Compute & Inferencing
