@@ -205,12 +205,12 @@ const VideoDemoSectionV2 = () => {
                 <div className="absolute inset-0 bg-black/70"></div>
 
                 <div className="absolute md:bottom-[60px] 3xl:bottom-[80px] 3xl:right-[80px] md:right-[60px] bottom-4 right-2 z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-[#434956] md:p-6 p-4 border-[0.5px] border-white rounded-[12px] backdrop-blur-lg text-left">
-                  <div className="title md:!text-[22px] !text-[16px] !text-white font-poppins-bold md:mb-6 mb-2">
+                  <div className="title md:!text-[22px] !text-[16px] !text-white font-poppins-bold mb-6">
                     {video.text}
                   </div>
 
                   {video.bulletPoints.length > 0 && (
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                       {video.bulletPoints.map((p, i) => (
                         <div
                           key={i}

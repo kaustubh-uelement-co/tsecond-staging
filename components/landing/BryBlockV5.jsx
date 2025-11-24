@@ -105,8 +105,8 @@ const BryBlockV5 = () => {
   }, []);
 
   return (
-    <div className="bg-[var(--eee-gray)] text-[var(--foreground)] section-block-padding overflow-hidden">
-      <div className="container-padding">
+    <div className="bg-[#f6f6f6] text-[var(--foreground)] section-block-padding overflow-hidden">
+      <div className="">
         <div className="relative ">
           <Swiper
             modules={[Navigation, Pagination]}
@@ -131,9 +131,9 @@ const BryBlockV5 = () => {
               <SwiperSlide key={index}>
                 {/* Mobile layout */}
                 <div className="flex md:hidden flex-col gap-6 py-4">
-                  <div className="bg-white rounded-[8px] shadow-md p-4 flex flex-col gap-6">
+                  <div className="bg-[#f6f6f6] rounded-[8px] p-4 flex flex-col gap-6">
                     {/* Image box (grey) */}
-                    <div className="relative w-full h-[260px] bg-[#f5f5f5] rounded-[8px] flex items-center justify-center">
+                    <div className="relative w-full h-[260px] bg-[#e9e9e9] rounded-[8px] flex items-center justify-center">
                       {!loadedImages[index] && (
                         <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10 rounded-[8px]">
                           <div className="w-10 h-10 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
@@ -223,7 +223,7 @@ const BryBlockV5 = () => {
                     </ul>
 
                     {/* Buttons */}
-                    <div className="flex flex-col sm:flex-row gap-4 pt-2">
+                    <div className="flex flex-row sm:flex-row gap-4 pt-2">
                       <button
                         className="flex-1 py-2 rounded-[6px] bg-gradient-to-r from-[#aa00f8] to-[#2080f9] text-white text-sm font-semibold"
                         onClick={() => router.push(tab.activelink)}
@@ -235,7 +235,7 @@ const BryBlockV5 = () => {
                         href={tab.datasheet}
                         download
                       >
-                        <FiDownloadCloud className="text-gray-700" />
+                        <FiDownloadCloud className="text-white" />
                         Datasheet
                       </a>
                     </div>

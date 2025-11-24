@@ -180,7 +180,7 @@ const DashboardDemoV3 = () => {
                       </div>
 
                       {/* Buttons */}
-                      <div className="flex flex-col sm:flex-row gap-4 pt-2 md:pt-4">
+                      <div className="flex flex-row sm:flex-row gap-4 pt-2 md:pt-4">
                         <button
                           className="gradient-bg-btn flex-1"
                           onClick={() => handleKnowMore(slide)}
