@@ -87,7 +87,7 @@ const DashboardDemoV3 = () => {
       className="w-full relative py-10 md:py-16 3xl:py-20"
       style={{
         backgroundColor: "#050816",
-        backgroundImage: "url('/landingOPT/dashboardDemobg.png')",
+        backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat",
@@ -117,7 +117,7 @@ const DashboardDemoV3 = () => {
             <SwiperSlide key={slide.id}>
               <div className=" mx-auto">
                 {/* Card container */}
-                <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 backdrop-blur-[40px]">
+                <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg">
                   {/* Optional inner gradient sheen */}
                   <div className="absolute inset-0 pointer-events-none " />
 
@@ -165,11 +165,7 @@ const DashboardDemoV3 = () => {
                       {/* Buttons */}
                       <div className="flex flex-col sm:flex-row gap-4 pt-2 md:pt-4">
                         <button
-                          className="flex-1 py-3 md:py-3.5 rounded-[6px] text-sm md:text-base font-semibold text-white shadow-lg hover:shadow-xl transition-transform hover:scale-[1.02]"
-                          style={{
-                            background:
-                              "linear-gradient(90deg, #7214FF, #14B7FF)",
-                          }}
+                          className="gradient-bg-btn flex-1"
                           onClick={() => handleKnowMore(slide)}
                         >
                           {slide.primaryBtn}

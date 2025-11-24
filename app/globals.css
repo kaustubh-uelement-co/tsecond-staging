@@ -305,7 +305,7 @@
 }
 
 .title {
-  @apply text-[30px] leading-[1.15] md:text-[38px] font-mont-bold;
+  @apply text-[30px] leading-[1.15] md:text-[38px] font-mont-bold text-[#232323];
 }
 
 .sub-title {
