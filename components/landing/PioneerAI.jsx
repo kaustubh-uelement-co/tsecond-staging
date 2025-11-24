@@ -49,20 +49,22 @@ export default function PioneerAI() {
           Decision-making at the Edge
         </h2>
       </div>
-      <div className="flex flex-col md:flex-row items-center justify-center gap-x-0 md:gap-y-8 w-full">
+
+
+      <div className="hidden md:flex flex-row items-center justify-center gap-x-0 md:gap-y-8 w-full">
         {steps.map((step, idx) => (
           <div
             key={step.title}
             className="flex flex-col flex-1  relative z-10 items-center justify-center md:px-2 w-full md:w-auto text-[var(--black-white)]"
           >
-            <div
+            {/* <div
               className={`${idx !== 0 &&
                 "w-[3px] h-[100px] [border-left:2px_dotted_#a3a3a3] block md:hidden"
                 }`}
-            />
+            /> */}
             <div
               className="rounded-full relative z-10 w-30 h-30 flex items-center justify-center mb-3"
-              style={{}}
+
             >
               <img
                 loading="lazy"
@@ -78,7 +80,7 @@ export default function PioneerAI() {
             {idx < steps.length - 1 && (
               <>
                 <div
-                  className="hidden md:block w-[21vw] absolute top-15 left-1/2 -z-10"
+                  className="w-[21vw] absolute top-15 left-1/2 -z-10"
                   style={{
                     height: "0px",
                     borderTop: "2px dotted #a3a3a3",
@@ -86,7 +88,7 @@ export default function PioneerAI() {
                   }}
                 />
                 {/* <div
-                  className="block md:hidden h-50 absolute bottom-0 left-1/2 -z-10"
+                  className="h-50 absolute bottom-0 left-1/2 -z-10"
                   style={{
                     width: "0px",
                     borderLeft: "2px dashed #a3a3a3",
@@ -98,6 +100,147 @@ export default function PioneerAI() {
           </div>
         ))}
       </div>
+
+      {/* mobile view */}
+
+      {/* mobile view */}
+      <div className="flex md:hidden flex-col items-center w-full gap-8 mt-8">
+        
+        <div className="flex items-center justify-between gap-2 w-full px-4 relative">
+         
+          <div className="flex flex-col items-center flex-1 max-w-[140px]">
+            <div className="rounded-full w-20 h-20 flex items-center justify-center mb-2">
+              <img
+                loading="lazy"
+                src={steps[0].icon}
+                alt={steps[0].title}
+                className="w-full h-full object-contain"
+              />
+            </div>
+            <h3 className="font-bold font-poppins-bold text-[15px] mb-1 text-center">
+              {steps[0].title}
+            </h3>
+            <p className="text-[13px] font-medium text-center">
+              {steps[0].description}
+            </p>
+          </div>
+
+          
+          <div className="absolute left-1/2 top-8 -translate-x-1/2 pointer-events-none z-20">
+            <img
+              src="/images/pioneer/left-right.png"
+              alt="arrow-left-right"
+              className="w-[125px] pb-[40px] h-16 object-contain opacity-80"
+            />
+          </div>
+
+          {/* Inference */}
+          <div className="flex flex-col items-center flex-1 max-w-[140px]">
+            <div className="rounded-full w-20 h-20 flex items-center justify-center mb-2">
+              <img
+                loading="lazy"
+                src={steps[1].icon}
+                alt={steps[1].title}
+                className="w-full h-full object-contain"
+              />
+            </div>
+            <h3 className="font-bold font-poppins-bold text-[15px] mb-1 text-center">
+              {steps[1].title}
+            </h3>
+            <p className="text-[13px] font-medium text-center">
+              {steps[1].description}
+            </p>
+          </div>
+        </div>
+
+        
+        <div className="flex justify-center -my-4">
+          <img
+            src="/images/pioneer/top-bottom.png"
+            alt="arrow-top-bottom"
+            className="w-16 h-[100px] ml-[230px] object-contain opacity-80"
+          />
+        </div>
+
+        {/* Row 2: Process → Move */}
+        <div className="flex items-center justify-between gap-2 w-full px-4 relative">
+          {/* Process */}
+          <div className="flex flex-col items-center flex-1 max-w-[140px]">
+            <div className="rounded-full w-20 h-20 flex items-center justify-center mb-2">
+              <img
+                loading="lazy"
+                src={steps[2].icon}
+                alt={steps[2].title}
+                className="w-full h-full object-contain"
+              />
+            </div>
+            <h3 className="font-bold font-poppins-bold text-[15px] mb-1 text-center">
+              {steps[2].title}
+            </h3>
+            <p className="text-[13px] font-medium text-center">
+              {steps[2].description}
+            </p>
+          </div>
+
+          <div className="absolute left-1/2 top-8 -translate-x-1/2 pointer-events-none z-20">
+            <img
+              src="/images/pioneer/right-left.png"
+              alt="arrow-right-left"
+              className="w-[125px] pb-[40px] h-16 object-contain opacity-80"
+            />
+          </div>
+
+          {/* Move */}
+          <div className="flex flex-col items-center flex-1 max-w-[140px] -mt-[20px]">
+            <div className="rounded-full w-20 h-20 flex items-center justify-center mb-2">
+              <img
+                loading="lazy"
+                src={steps[3].icon}
+                alt={steps[3].title}
+                className="w-full h-full object-contain"
+              />
+            </div>
+            <h3 className="font-bold font-poppins-bold text-[15px] mb-1 text-center">
+              {steps[3].title}
+            </h3>
+            <p className="text-[13px] font-medium text-center">
+              {steps[3].description}
+            </p>
+          </div>
+        </div>
+
+       <div>
+
+       <div className="flex absolute flex -ml-[50px] pointer-events-none z-20">
+          <img
+            src="/images/pioneer/top-bottom-right.png"
+            alt="arrow-top-bottom"
+            className="w-16 h-[125px] object-contain opacity-80"
+          />
+        </div>
+
+        {/* Row 3: Upload (centered) */}
+        <div className="flex justify-center w-full mt-20">
+          <div className="flex flex-col items-center max-w-[140px]">
+            <div className="rounded-full w-20 h-20 flex items-center justify-center mb-2">
+              <img
+                loading="lazy"
+                src={steps[4].icon}
+                alt={steps[4].title}
+                className="w-full h-full object-contain"
+              />
+            </div>
+            <h3 className="font-bold font-poppins-bold text-[15px] mb-1 text-center">
+              {steps[4].title}
+            </h3>
+            <p className="text-[13px] font-medium text-center">
+              {steps[4].description}
+            </p>
+          </div>
+        </div>
+         </div>
+      </div>
+
     </div>
   );
 }
