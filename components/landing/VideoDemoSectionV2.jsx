@@ -14,10 +14,10 @@ const videos = [
     title: "NGC2 CC",
     text: `NGC2 Command Center - AI & Data Platform for Tactical Edges`,
     bulletPoints: [
-      "• Deployable at any edge",
-      "• Capture large data",
-      "• Realtime AI inferencing",
-      "• Rugged & MIL STD 810 | MIL STD 416",
+      "Deployable at any edge",
+      "Capture large data",
+      "Realtime AI inferencing",
+      "Rugged & MIL STD 810 | MIL STD 416",
     ],
   },
   {
@@ -26,9 +26,9 @@ const videos = [
     title: "UGV S&R",
     text: `Surveillance and Reconnaissance using UGVs.`,
     bulletPoints: [
-      "• Real-time processing",
-      "• Data collection and real-time AI inferencing",
-      "• Surveillance and reconnaissance at remote sites",
+      "Real-time processing",
+      "Data collection and real-time AI inferencing",
+      "Surveillance and reconnaissance at remote sites",
     ],
   },
   {
@@ -37,9 +37,9 @@ const videos = [
     title: "AI Cybersecurity",
     text: ` Tactical Edge AI Cybersecurity`,
     bulletPoints: [
-      "• Elastic software running locally and natively on the BRYCK Mini",
-      "• Walk through Cybersecurity management interfaces",
-      "• Demonstrate cyber security event detection by emulating security threats",
+      "Elastic software running locally and natively on the BRYCK Mini",
+      "Walk through Cybersecurity management interfaces",
+      "Demonstrate cyber security event detection by emulating security threats",
     ],
   },
   {
@@ -48,10 +48,10 @@ const videos = [
     title: "Offline LLM",
     text: `Offline Chatbot using Smart Manuals`,
     bulletPoints: [
-      "• LLM-based generative AI",
-      "• AI agent for repair and replace parts assistance",
-      "• Intuitive natural language interface like chatgpt",
-      "• User specified data pipelines",
+      "LLM-based generative AI",
+      "AI agent for repair and replace parts assistance",
+      "Intuitive natural language interface like chatgpt",
+      "User specified data pipelines",
     ],
   },
   {
@@ -60,9 +60,9 @@ const videos = [
     title: "Maritime",
     text: `Sovereign Maritime Intelligence Infrastructure`,
     bulletPoints: [
-      "• Sovereign hardware manufacturing & software stack",
-      "• Air gapped architecture with data encryption at every stage",
-      "• Continued data ingestion even in networkdenied environment",
+      "Sovereign hardware manufacturing & software stack",
+      "Air gapped architecture with data encryption at every stage",
+      "Continued data ingestion even in networkdenied environment",
     ],
   },
   {
@@ -71,13 +71,13 @@ const videos = [
     title: "Digital Backbone",
     text: `State of the Art National Security Digital Back Bone`,
     bulletPoints: [
-      "• State of the art nation security digital back bone",
-      "• Advanced multi domain data fusion",
-      "• Unified actionable operational picture",
-      "• Enhanced situational awareness & decision-making agility",
+      "State of the art nation security digital back bone",
+      "Advanced multi domain data fusion",
+      "Unified actionable operational picture",
+      "Enhanced situational awareness & decision-making agility",
     ],
   },
-];
+]
 
 const VideoDemoSectionV2 = () => {
   const prevRef = useRef(null);
@@ -209,17 +209,18 @@ const VideoDemoSectionV2 = () => {
                     {video.text}
                   </div>
 
-                  {video.bulletPoints.length > 0 && (
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                      {video.bulletPoints.map((p, i) => (
-                        <div
-                          key={i}
-                          className="relative md:!text-[14px] !text-[13px] font-poppins font-light text-white"
-                        >
-                          {p}
-                        </div>
-                      ))}
-                    </div>
+                   {video.bulletPoints.length > 0 && (
+                    <ul className="list-disc pl-5" >
+                      <div className="grid grid-cols-1 md:grid-cols-2 md:gap-4 gap-3">
+                        {video.bulletPoints.map((p, i) => (
+                          <li key={i}
+                            className="relative md:!text-[14px] !text-[13px] font-poppins font-light text-white leading-[1.4]"
+                          >
+                            {p}
+                          </li>
+                        ))}
+                         </div>
+                    </ul>
                   )}
                 </div>
               </div>
