@@ -361,10 +361,7 @@ export default function Footer() {
                   <li
                     className="hover:text-white cursor-pointer"
                     onClick={() =>
-                      window.open(
-                        "/Tsecond-Privacy-Policy.pdf",
-                        "_blank"
-                      )
+                      window.open("/Tsecond-Privacy-Policy.pdf", "_blank")
                     }
                   >
                     Privacy Policy
@@ -387,7 +384,10 @@ export default function Footer() {
                 </h3>
                 <ul className="text-gray-400 space-y-2 text-[13px] sm:text-[14px] 3xl:text-[16px]">
                   <li className="hover:text-white cursor-pointer">
-                    <Link href={"/solutions/partners"}>Tsecond-NVIDIA</Link>
+                    <Link href={"/solutions/partners"}>NVIDIA</Link>
+                  </li>
+                  <li className="hover:text-white cursor-pointer">
+                    <Link href={"/partners/devcom"}>DEVCOM C5ISR</Link>
                   </li>
 
                   {/* <li className="hover:text-white cursor-pointer">
