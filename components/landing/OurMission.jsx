@@ -38,7 +38,7 @@ const OurMission = () => {
           communication denied environments
         </h2>
         </div>
-        <p className="md:text-[18px] text-[15px] text-[#232223] font-roboto bg-[#F4F4F4] w-fit p-3 rounded-[4px] mx-auto dark:text-white">
+        <p className="md:text-[18px] text-[15px] text-[#232223] font-roboto bg-[#F4F4F4] dark:bg-[#555] w-fit p-3 rounded-[4px] mx-auto dark:text-white">
           Low-SWaP | Petabyte-scale | Air Gapped Compute & Inferencing
         </p>
         <div className="mt-8">

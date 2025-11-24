@@ -114,6 +114,13 @@
     font-display: swap;
   }
 
+   @font-face {
+    font-family: "MontserratSemiBold";
+    src: url("/fonts/Montserrat-SemiBold.woff2");
+    font-weight: 600;
+    font-display: swap;
+  }
+
   @font-face {
     font-family: "Roboto";
     src: url("/fonts/Roboto-Regular.woff2");
@@ -174,6 +181,7 @@
   --font-poppins-bold: "PoppinsBold", sans-serif;
   --font-mont: "Montserrat", sans-serif;
   --font-mont-bold: "MontserratBold", sans-serif;
+  --font-mont-semibold: "MontserratSemiBold", sans-serif;
   --font-roboto: "Roboto", sans-serif;
 }
 
@@ -305,15 +313,15 @@
 }
 
 .title {
-  @apply text-[26px] leading-[1.15] md:text-[34px] font-mont-bold text-[#232323];
+  @apply text-[26px] leading-[1.15] md:text-[34px] font-mont-semibold text-[#232323] dark:text-[#fff];
 }
 
 .sub-title {
-  @apply text-[24px] md:text-[30px] font-bold font-poppins;
+  @apply text-[22px] md:text-[28px] font-bold font-poppins text-[#232323] dark:text-[#fff];
 }
 
 .desc {
-  @apply text-[14px] md:text-[16px] 3xl:text-[18px] font-roboto;
+  @apply text-[14px] md:text-[16px] 3xl:text-[18px] font-roboto text-[#232323] dark:text-[#ccc];
 }
 
 #footer {
