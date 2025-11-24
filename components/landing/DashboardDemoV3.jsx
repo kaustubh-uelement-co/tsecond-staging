@@ -111,7 +111,7 @@ const DashboardDemoV3 = () => {
             bulletActiveClass:
               "swiper-pagination-bullet-active hero-bullet-active",
           }}
-          className="hero-swiper"
+          className="hero-swiper dashboard-pagi"
         >
           {slides.map((slide) => (
             <SwiperSlide key={slide.id}>

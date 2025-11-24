@@ -999,15 +999,27 @@ body {
 }
 
 .hero-bullet {
-  width: 10px;
-  height: 10px;
-  background: #d1d5db !important;
+  width: 15px;
+  height: 15px;
+  background: #D9D9D9 !important;
   opacity: 1 !important;
   margin: 0 5px !important;
+   border-radius: 2px !important;
 }
 
 .hero-bullet-active {
-  background: #000000 !important;
+  border-radius: 2px !important;
+  width: 57px !important;
+  background: linear-gradient(90deg, #7214FF, #14B7FF) !important;
+}
+
+.dashboard-pagi .swiper-pagination {
+  bottom: -30px !important;
+  z-index: 999 !important;
+}
+.dashboard-pagi {
+  position: relative;      
+  overflow: visible !important; 
 }
 
 /* Hero Swiper - Dark Mode */
