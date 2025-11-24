@@ -1,0 +1,252 @@
+"use client";
+
+import React from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Pagination, Autoplay } from "swiper/modules";
+import Image from "next/image";
+import { useRouter } from "next/navigation";
+
+import "swiper/css";
+import "swiper/css/pagination";
+
+const slides = [
+  {
+    id: 1,
+    title: "/productsOPT/DataDart.webp",
+    subtitle: "Data Migration Made Effortless",
+    shortDescription:
+      "Move petabytes of data securely without network limitations using rugged hardware and end-to-end encryption.",
+    description:
+      "Tsecond DataDart is a unified, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption, and seamless integration for rapid, reliable, and physically secure transfers across enterprise, government, and defense operations.",
+    image: "/dashboarddemoOPT/datadart.webp",
+    primaryBtn: "Know More",
+    redirectlink: "https://datadart.services/",
+    secondaryBtn: "Schedule a demo",
+    highlights: [
+      "Migrate Multiple PB's of data simultaneously",
+      "Cloud Agnostic",
+      "Move 1PB daily",
+    ],
+  },
+  {
+    id: 2,
+    title: "/productsOPT/BRONTO_STORlogo.webp",
+    subtitle: "Scale Out Software-Defined Storage",
+    shortDescription:
+      "Exabyte-scale software-defined storage with self-healing protection, multi-protocol access, and cloud-native architecture for AI/ML workloads.",
+    description:
+      "BRONTO STOR is a scale-out software-defined storage platform designed for exabyte-level capacity and high-performance access at enterprise scale. It features unified storage architecture, self-healing data protection, multi-protocol access, and strong data security, making it ideal for modern AI/ML workloads, HPC, data analytics, and containerized deployments. Its cloud-native design, Kubernetes support, multi-site WAN replication, and simplified management enable robust and flexible solutions for demanding applications across various industries.",
+    image: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
+    primaryBtn: "Know More",
+    redirectlink: "/products/data-center?tab=bronto-stor",
+    secondaryBtn: "Schedule a demo",
+    highlights: [
+      "Up to 3 PB NVMe storage per server",
+      "Up to 8000 server nodes",
+      "Up to 30 GB/s",
+    ],
+  },
+  {
+    id: 3,
+    title: "/productsOPT/bryck-oslogo3.webp",
+    subtitle: "Activating Data That Runs World",
+    shortDescription:
+      "Advanced edge computing OS that brings AI processing and storage to the edge, enabling real-time decisions without cloud dependency.",
+    description:
+      "BRYCK OS is an advanced edge computing platform from Tsecond, designed to bring large-scale data processing and AI inferencing directly to the edge. It integrates storage and AI processing into a single unit, enabling real-time decision-making without reliance on cloud infrastructure, thereby overcoming network limitations and the challenges of enormous data volumes. Empowering enterprises by transforming edge data into immediate, actionable intelligence, ensuring low latency, data privacy, and autonomy.",
+    image: "/dashboarddemoOPT/bryck-os.webp",
+    primaryBtn: "Know More",
+    redirectlink: "/products/data-center?tab=bronto-stor",
+    secondaryBtn: "Schedule a demo",
+    highlights: [
+      "Eliminating cloud dependency",
+      "Low latency",
+      "Data security",
+    ],
+  },
+];
+
+const DashboardDemoV3 = () => {
+  const router = useRouter();
+
+  const handleKnowMore = (slide) => {
+    if (!slide.redirectlink) return;
+    if (slide.redirectlink.startsWith("http")) {
+      window.open(slide.redirectlink, "_blank");
+    } else {
+      router.push(slide.redirectlink);
+    }
+  };
+
+  const handleScheduleDemo = () => {
+    router.push("/contact");
+  };
+
+  return (
+    <section
+      className="w-full relative py-10 md:py-16 3xl:py-20"
+      style={{
+        backgroundColor: "#050816",
+        backgroundImage: "url('/landingOPT/dashboardDemobg.png')",
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundRepeat: "no-repeat",
+      }}
+    >
+      {/* Dark overlay */}
+      <div className="absolute inset-0 bg-black/50" />
+
+      <div className="relative container-padding">
+        <Swiper
+          modules={[Pagination, Autoplay]}
+          slidesPerView={1}
+          spaceBetween={40}
+          autoplay={{
+            delay: 5000,
+            disableOnInteraction: false,
+          }}
+          pagination={{
+            clickable: true,
+            bulletClass: "swiper-pagination-bullet hero-bullet",
+            bulletActiveClass:
+              "swiper-pagination-bullet-active hero-bullet-active",
+          }}
+          className="hero-swiper"
+        >
+          {slides.map((slide) => (
+            <SwiperSlide key={slide.id}>
+              <div className=" mx-auto">
+                {/* Card container */}
+                <div
+                  className="
+    relative overflow-hidden 
+    rounded-[8px] border-[0.5px] border-white/60 
+    shadow-[0_20px_60px_rgba(0,0,0,0.7)]
+    backdrop-blur-[40px]
+  "
+                >
+                  {/* Optional inner gradient sheen */}
+                  <div className="absolute inset-0 pointer-events-none bg-gradient-to-br from-white/10 via-transparent to-white/5" />
+
+                  <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-10 px-6 md:px-10 py-8 md:py-10">
+                    {/* Left: Text content */}
+                    <div className="flex-1 flex flex-col gap-6 md:gap-8">
+                      {/* Logo */}
+                      <div className="w-full flex md:block justify-center md:justify-start">
+                        <div className="relative h-10 md:h-12 w-40 md:w-52">
+                          <Image
+                            src={slide.title}
+                            alt={slide.subtitle}
+                            fill
+                            className="object-contain"
+                            loading="lazy"
+                            quality={85}
+                          />
+                        </div>
+                      </div>
+
+                      {/* Heading & description */}
+                      <div className="space-y-3 md:space-y-4">
+                        <h2 className="text-white font-poppins-bold text-xl md:text-3xl 3xl:text-4xl">
+                          {slide.subtitle}
+                        </h2>
+                        <p className="text-sm md:text-base 3xl:text-lg text-gray-200 leading-relaxed max-w-xl">
+                          {slide.shortDescription}
+                        </p>
+                      </div>
+
+                      {/* Highlights row */}
+                      <div className="flex flex-col sm:flex-row items-center justify-start sm:justify-between gap-4 sm:gap-0 text-xs md:text-sm text-gray-100  py-4">
+                        {slide.highlights.map((h, idx) => (
+                          <React.Fragment key={idx}>
+                            <span className="px-2 text-center sm:text-left">
+                              {h}
+                            </span>
+                            {idx < slide.highlights.length - 1 && (
+                              <div className="hidden sm:block w-px h-6 bg-white/30" />
+                            )}
+                          </React.Fragment>
+                        ))}
+                      </div>
+
+                      {/* Buttons */}
+                      <div className="flex flex-col sm:flex-row gap-4 pt-2 md:pt-4">
+                        <button
+                          className="
+      flex-1 py-3 md:py-3.5 
+      rounded-[6px] text-sm md:text-base 
+      font-semibold text-white 
+      shadow-lg hover:shadow-xl 
+      transition-transform hover:scale-[1.02]
+    "
+                          style={{
+                            background:
+                              "linear-gradient(90deg, #7214FF, #14B7FF)",
+                          }}
+                          onClick={() => handleKnowMore(slide)}
+                        >
+                          {slide.primaryBtn}
+                        </button>
+
+                        <button
+                          className="
+      flex-1 py-3 md:py-3.5 
+      rounded-[6px] border border-white/70 
+      bg-transparent text-white 
+      text-sm md:text-base font-medium 
+      flex items-center justify-center gap-2 
+      hover:bg-white/10 transition-all
+    "
+                          onClick={handleScheduleDemo}
+                        >
+                          <svg
+                            className="w-4 h-4 md:w-5 md:h-5"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="2"
+                          >
+                            <path d="M8 5v14l11-7z" />
+                          </svg>
+                          <span>{slide.secondaryBtn}</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    {/* Right: Dashboard image */}
+                    <div className="flex-1 flex items-center justify-center">
+                      <div className="w-full max-w-[520px]">
+                        <div
+                          className="
+        relative overflow-hidden 
+        rounded-[8px] border-[0.5px] border-white/60 
+        bg-[rgba(212,212,212,0.08)] 
+        backdrop-blur-[40px]
+        shadow-[0_14px_35px_rgba(0,0,0,0.8)]
+        p-2
+      "
+                        >
+                          <Image
+                            src={slide.image}
+                            alt={slide.subtitle}
+                            width={900}
+                            height={540}
+                            className="w-full h-auto object-cover rounded-[6px]"
+                            loading="lazy"
+                            quality={95}
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
+    </section>
+  );
+};
+
+export default DashboardDemoV3;

@@ -1,7 +1,7 @@
 "use client";
 import dynamic from "next/dynamic";
 import CaseStudy from "@components/landing/CaseStudy";
-import DashboardDemo from "@components/landing/DashboardDemoV2";
+import DashboardDemo from "@components/landing/DashboardDemoV3";
 import Hero from "@components/landing/Hero";
 import OurMission from "@components/landing/OurMission";
 import PioneerAI from "@components/landing/PioneerAI";
