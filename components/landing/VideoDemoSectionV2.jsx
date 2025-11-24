@@ -126,6 +126,47 @@ const VideoDemoSectionV2 = () => {
 
   return (
     <div className="w-full relative bg-black">
+      <div className="p-6 z-10 hidden lg:flex mx-6 justify-between bg-[#080B11]">
+        {videos.map((video, index) => {
+          const isActive = activeIndex === index;
+
+          return (
+            <div
+              key={video.id}
+              className="flex flex-col cursor-pointer select-none"
+              onClick={() =>
+                swiperRef.current && swiperRef.current.slideToLoop(index)
+              }
+            >
+              <span
+                className={`text-[16px] 3xl:text-[20px] font-semibold font-poppins-bold ${
+                  isActive ? "text-white" : "text-white/70"
+                }`}
+              >
+                {video.title}
+              </span>
+
+              <div className="relative 3xl:w-[170px] w-[120px] h-[7px] mt-2">
+                {" "}
+                {!isActive && (
+                  <div className="absolute left-0 top-0 w-full h-full bg-[#E4E4E433]"></div>
+                )}
+                {isActive && (
+                  <div className="absolute left-0 top-0 w-full h-full bg-[#707070]">
+                    <div
+                      className="h-full bg-gradient-to-r from-[#AA00F8] to-[#2080F9]"
+                      style={{
+                        width: `${progress}%`,
+                        transition: "width 50ms linear",
+                      }}
+                    ></div>
+                  </div>
+                )}
+              </div>
+            </div>
+          );
+        })}
+      </div>
       {swiperReady && (
         <Swiper
           modules={[Navigation]}
@@ -163,17 +204,17 @@ const VideoDemoSectionV2 = () => {
 
                 <div className="absolute inset-0 bg-black/50"></div>
 
-                <div className="absolute md:bottom-[60px] 3xl:bottom-[80px] 3xl:right-[80px] md:right-[60px] bottom-4 right-2 z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-[#D4D4D41A] md:p-6 p-4 border border-white rounded-[12px] backdrop-blur-lg text-left">
-                  <div className="title md:!text-[22px] !text-[16px] !text-white font-poppins-bold md:mb-4">
+                <div className="absolute md:bottom-[60px] 3xl:bottom-[80px] 3xl:right-[80px] md:right-[60px] bottom-4 right-2 z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-[#434956] md:p-6 p-4 border-[0.5px] border-white rounded-[12px] backdrop-blur-lg text-left">
+                  <div className="title md:!text-[22px] !text-[16px] !text-white font-poppins-bold md:mb-6 mb-2">
                     {video.text}
                   </div>
 
                   {video.bulletPoints.length > 0 && (
-                    <div className="mt-3 space-y-3">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       {video.bulletPoints.map((p, i) => (
                         <div
                           key={i}
-                          className="md:!text-[16px] !text-[14px] font-roboto text-white"
+                          className="relative md:!text-[14px] !text-[13px] font-poppins font-light text-white"
                         >
                           {p}
                         </div>
@@ -186,48 +227,6 @@ const VideoDemoSectionV2 = () => {
           ))}
         </Swiper>
       )}
-
-      <div className="absolute left-10 top-6 z-10 hidden lg:flex gap-10">
-        {videos.map((video, index) => {
-          const isActive = activeIndex === index;
-
-          return (
-            <div
-              key={video.id}
-              className="flex flex-col cursor-pointer select-none"
-              onClick={() =>
-                swiperRef.current && swiperRef.current.slideToLoop(index)
-              }
-            >
-              <span
-                className={`text-[16px] 3xl:text-[20px] font-semibold font-poppins-bold ${
-                  isActive ? "text-white" : "text-white/70"
-                }`}
-              >
-                {video.title}
-              </span>
-
-              <div className="relative 3xl:w-[170px] w-[120px] h-[5px] mt-2">
-                {" "}
-                {!isActive && (
-                  <div className="absolute left-0 top-0 w-full h-full bg-[#E4E4E433]"></div>
-                )}
-                {isActive && (
-                  <div className="absolute left-0 top-0 w-full h-full bg-[#707070]">
-                    <div
-                      className="h-full bg-gradient-to-r from-[#AA00F8] to-[#2080F9]"
-                      style={{
-                        width: `${progress}%`,
-                        transition: "width 50ms linear",
-                      }}
-                    ></div>
-                  </div>
-                )}
-              </div>
-            </div>
-          );
-        })}
-      </div>
 
       <div className="absolute right-0 top-8 z-10 w-full px-4 lg:hidden">
         <Select

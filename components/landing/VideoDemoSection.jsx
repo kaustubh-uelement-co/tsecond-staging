@@ -151,20 +151,8 @@ const VideoDemoSection = () => {
           onSlideChange={handleSlideChange}
         >
           {videos.map((video, index) => (
-            <SwiperSlide key={video.id}>
-              <div className="flex flex-col items-center h-full w-full relative">
-                <Image
-                  src={video?.src}
-                  alt={video?.title}
-                  width={1920}
-                  height={1080}
-                  className="w-full h-[calc(100vh-var(--navbar-height))] object-cover"
-                  priority
-                />
-
-                <div className="absolute inset-0 bg-black/50"></div>
-
-                <div className="absolute md:bottom-[60px] 3xl:bottom-[80px] 3xl:right-[80px] md:right-[60px] bottom-4 right-2 z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-white/20 md:p-6 p-4 rounded-[10px] backdrop-blur-md text-left">
+            <>
+            <div className="z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-white/20 md:p-6 p-4 rounded-[10px] backdrop-blur-md text-left">
                   <div className="title !font-mont md:!text-[20px] !text-[16px] !text-white">
                     {video?.text}
                   </div>
@@ -193,8 +181,23 @@ const VideoDemoSection = () => {
                     ))}
                   </ul> */}
                 </div>
+            <SwiperSlide key={video.id}>
+              <div className="flex flex-col items-center h-full w-full relative">
+                <Image
+                  src={video?.src}
+                  alt={video?.title}
+                  width={1920}
+                  height={1080}
+                  className="w-full h-[calc(100vh-var(--navbar-height))] object-cover"
+                  priority
+                />
+
+                <div className="absolute inset-0 bg-black/50"></div>
+
+                
               </div>
             </SwiperSlide>
+            </>
           ))}
         </Swiper>
       )}
