@@ -21,7 +21,7 @@ const testimonials = [
     name: "Hayden Shea",
     designation: "Sr. Manager (Supply Chain) - Boeing",
     image: "/publicOPT/director.webp",
-    text: "Data is obviously critical to how companies operate today and we can differentiate several products by accelerating our access to data from edge environments",
+    text: "Data is obviously critical to how companies operate today and we can differentiate several products by accelerating our access to data from edge environments.",
     logo: "/logosOPT/boeing.webp",
     darklogo: "/logosOPT/dark/bbb.webp",
   },
@@ -30,7 +30,7 @@ const testimonials = [
     name: "Michael Lohnert",
     designation: "Partner - AEI HorizonX",
     image: "/publicOPT/director.webp",
-    text: "The velocity at which BRYCK gets all data into the hands of customers will change industries. I'm excited that AEI HorizonX is going to be along for the ride",
+    text: "The velocity at which BRYCK gets all data into the hands of customers will change industries. I'm excited that AEI HorizonX is going to be along for the ride.",
     logo: "/logosOPT/horizon.webp",
     darklogo: "/logosOPT/dark/horizon.webp",
   },
@@ -39,7 +39,7 @@ const testimonials = [
     name: "David Waters",
     designation: "Managing Director - Picture Shop",
     image: "/publicOPT/director.webp",
-    text: "BRYCK Platform enables parallel dailies management workflow (QC, Sound, Color Correction) along with ingestion; reducing processing time by 50%",
+    text: "BRYCK Platform enables parallel dailies management workflow (QC, Sound, Color Correction) along with ingestion; reducing processing time by 50%.",
     logo: "/logosOPT/picture.webp",
     darklogo: "/logosOPT/dark/picthure.webp",
   },
@@ -48,7 +48,7 @@ const testimonials = [
     name: "Peters",
     designation: "Global VP (Financial Solutions) - TD Synnex",
     image: "/publicOPT/director.webp",
-    text: "TD Synnex Capital is thrilled to support the launch of BRYCK in our channel by offering extended payment solutions that match how customers want to purchase",
+    text: "TD Synnex Capital is thrilled to support the launch of BRYCK in our channel by offering extended payment solutions that match how customers want to purchase.",
     logo: "/logosOPT/tds.webp",
     darklogo: "/logosOPT/dark/Td.webp",
   },
@@ -57,7 +57,7 @@ const testimonials = [
     name: "Mathieu Leclercq",
     designation: "Be4Post, Workflow Specialist",
     image: "/publicOPT/director.webp",
-    text: "RED Connect, the BRYCK storage and RED Control App allowed instant access to R3D files, speeding up rendering and post production tasks in Chile",
+    text: "RED Connect, the BRYCK storage and RED Control App allowed instant access to R3D files, speeding up rendering and post production tasks in Chile.",
     logo: "/logosOPT/be4post.webp",
     darklogo: "/logosOPT/dark/be4post.webp",
   },
@@ -122,7 +122,7 @@ export default function Testimonials() {
        "
                 >
                   {/* Top */}
-                  <div className="flex items-start justify-between flex-shrink-0  pb-4 relative">
+                  <div className="flex items-start justify-between flex-shrink-0  pb-6 relative ">
                     <div className="flex items-center gap-3">
                       <div>
                         <h3 className="font-extrabold text-[24px]">{t.name}</h3>
