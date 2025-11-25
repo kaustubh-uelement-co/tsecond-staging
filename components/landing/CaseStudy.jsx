@@ -218,8 +218,8 @@ const CaseStudy = () => {
                 slidesPerView: 2.7,
                 spaceBetween: 20,
               },
-              1440: {
-                slidesPerView: 3.4,
+              1920: {
+                slidesPerView: 3.3,
                 spaceBetween: 20,
               },
             }}
