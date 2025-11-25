@@ -113,11 +113,11 @@ const DashboardDemoV3 = () => {
             bulletActiveClass:
               "swiper-pagination-bullet-active hero-bullet-active",
           }}
-          className="hero-swiper dashboard-pagi"
+          className="hero-swiper"
         >
           {slides.map((slide) => (
             <SwiperSlide key={slide.id}>
-              <div className=" mx-auto">
+              <div className="pb-6 mx-auto">
                 {/* Card container */}
                 <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
                   {/* Optional inner gradient sheen */}

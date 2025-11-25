@@ -1025,15 +1025,6 @@ body {
   ) !important;
 }
 
-.dashboard-pagi .swiper-pagination {
-  bottom: -30px !important;
-  z-index: 999 !important;
-}
-.dashboard-pagi {
-  position: relative;
-  overflow: visible !important;
-}
-
 /* Hero Swiper - Dark Mode */
 .dark .hero-bullet {
   background: #555555 !important;
