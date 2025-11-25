@@ -237,7 +237,7 @@ const HeroSection = ({ products }) => {
 
   return (
     <div
-      className="w-full relative py-0 transition-colors"
+      className="w-full relative mb-12 transition-colors"
       style={{
         backgroundColor: "#050816",
         backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
