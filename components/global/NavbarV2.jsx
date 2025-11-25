@@ -748,6 +748,7 @@ left-1/2 -translate-x-1/2 z-50`}
           </button>
           <div className="flex flex-col gap-4">
             {navItems.map((item) => (
+            
               <div key={item.name} className="flex flex-col">
                 {/* Main Item with +/- icon - Clickable entire row */}
                 <div
@@ -910,7 +911,9 @@ left-1/2 -translate-x-1/2 z-50`}
                   )}
                 </div>
               </div>
+             
             ))}
+            <NavbarImageDropdown {...defaultImageData}/>
           </div>
         </div>
       </div>
