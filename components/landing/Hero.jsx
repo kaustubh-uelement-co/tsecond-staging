@@ -180,7 +180,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-black/50"></div>
 
       <div className="w-full flex flex-col-reverse lg:flex-row gap-3 items-center">
-        <div className="z-10 mx-auto lg:mx-[unset] md:w-full w-full container-padding flex flex-col items-start justify-start lg:h-screen lg:justify-center text-white absolute bottom-20 lg:static left-0">
+        <div className="z-10 mx-auto lg:mx-[unset] md:w-full w-full container-padding flex flex-col items-start justify-start lg:h-screen lg:justify-center text-white absolute bottom-18 lg:static left-0">
           <h1
             className="md:text-[40px] gradient-text text-[25px] w-full md:w-auto font-mont-bold font-bold"
             style={{
@@ -216,7 +216,7 @@ export default function Hero() {
             ))}
           </div>
 
-          <div className="flex flex-wrap gap-4 justify-center md:justify-start w-full md:mt-10 mt-0">
+          <div className="flex flex-wrap gap-4 justify-center md:justify-start items-center w-full md:mt-10 mt-4">
             <button
               className="gradient-bg-btn min-w-[170px]"
               onClick={() => router.push("/products/edge-ai?tab=ai-drive")}

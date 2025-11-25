@@ -215,9 +215,10 @@ const CaseStudy = () => {
                 spaceBetween: 15,
               },
               1024: {
-                slidesPerView: 3.2,
+                slidesPerView: 2.7,
                 spaceBetween: 20,
               },
+             
             }}
             onBeforeInit={(swiper) => {
               swiper.params.navigation.prevEl = prevRef.current;
@@ -294,11 +295,11 @@ const CaseStudy = () => {
 // Case Study Card Component with Viewport-Based Height
 const CaseStudyCard = ({ study }) => {
   return (
-    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg flex flex-col case-study-card">
+    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg flex flex-col case-study-card ">
       {/* Category Header */}
       <div className="px-4 md:px-6 pt-4 md:pt-5 pb-5 flex-shrink-0">
         <h3
-          className="text-lg md:text-xl lg:text-2xl font-poppins-bold text-black dark:text-white"
+          className="text-lg md:text-xl lg:text-2xl font-poppins-semibold text-black/60 dark:text-white"
           style={{ fontWeight: 900 }}
         >
           {study.category}
@@ -306,8 +307,8 @@ const CaseStudyCard = ({ study }) => {
       </div>
 
       {/* Main Image */}
-      <div className="px-4 md:px-6 pb-3 flex-shrink-0">
-        <div className="relative w-full rounded-[10px] overflow-hidden case-study-image">
+      <div className="px-4 md:px-6 pb-5 flex-shrink-0">
+        <div className="relative w-full rounded-[8px] overflow-hidden case-study-image">
           <Image
             src={study.image}
             alt={study.title}
@@ -322,12 +323,12 @@ const CaseStudyCard = ({ study }) => {
       {/* Content */}
       <div className="px-4 md:px-6 flex-1 flex flex-col min-h-0">
         {/* Title */}
-        <h4 className="text-base md:text-lg lg:text-xl font-semibold text-black dark:text-white mb-2 flex-shrink-0">
+        <h4 className="text-base md:text-lg lg:text-xl font-poppins-semibold text-[#232323] dark:text-white mb-2 flex-shrink-0">
           {study.title}
         </h4>
 
         {/* Description */}
-        <p className="text-xs md:text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-3 line-clamp-3 flex-shrink-0">
+        <p className="text-xs md:text-[12px] text-gray-600 dark:text-gray-400 leading-relaxed mb-3 flex-shrink-0">
           {study.desc}
         </p>
 
@@ -338,7 +339,7 @@ const CaseStudyCard = ({ study }) => {
         <div className="grid grid-cols-4 gap-2 md:gap-3 pb-4 md:pb-5 flex-shrink-0">
           {study.labels.map((label, idx) => (
             <div key={idx} className="flex flex-col items-center text-center">
-              <div className="relative w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden mb-1.5 ">
+              <div className="relative w-12 h-12 md:w-12 md:h-12 rounded-full overflow-hidden mb-1.5 ">
                 <Image
                   src={study.images[idx]}
                   alt={label}

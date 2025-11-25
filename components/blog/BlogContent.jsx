@@ -45,7 +45,7 @@ export default function BlogContent({ data }) {
                     {mainhero.title}
                   </h1>
 
-                  <p className="md:text-[22px] text-[16px] font-poppins-bold lg:text-left text-center line-clamp-3">
+                  <p className="md:text-[22px] text-[16px] font-poppins-semibold lg:text-left text-center line-clamp-3">
                     {mainhero.description}
                   </p>
 

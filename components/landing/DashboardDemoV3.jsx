@@ -101,6 +101,8 @@ const DashboardDemoV3 = () => {
           modules={[Pagination, Autoplay]}
           slidesPerView={1}
           spaceBetween={10}
+          loop
+          speed={1400}
           autoplay={{
             delay: 5000,
             disableOnInteraction: false,
@@ -111,17 +113,17 @@ const DashboardDemoV3 = () => {
             bulletActiveClass:
               "swiper-pagination-bullet-active hero-bullet-active",
           }}
-          className="hero-swiper dashboard-pagi"
+          className="hero-swiper"
         >
           {slides.map((slide) => (
             <SwiperSlide key={slide.id}>
-              <div className=" mx-auto">
+              <div className="pb-6 mx-auto">
                 {/* Card container */}
                 <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
                   {/* Optional inner gradient sheen */}
                   <div className="absolute inset-0 pointer-events-none " />
 
-                  <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-10 px-6 md:px-10 py-8 md:py-10">
+                  <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-24 px-6 md:px-10 py-8 md:py-10">
                     {/* Left: Text content */}
                     <div className="flex-1 flex flex-col justify-evenly gap-6 md:gap-8">
                       {/* Logo */}
@@ -157,7 +159,7 @@ const DashboardDemoV3 = () => {
 
                       {/* Heading & description */}
                       <div className="space-y-3 md:space-y-4 text-center md:text-start">
-                        <h2 className="text-white font-poppins-bold text-xl md:text-3xl 3xl:text-4xl">
+                        <h2 className="text-white font-poppins-semibold text-xl md:text-3xl 3xl:text-4xl">
                           {slide.subtitle}
                         </h2>
                         <p className="text-sm md:text-base 3xl:text-lg text-gray-200 leading-relaxed max-w-xl">
@@ -166,30 +168,30 @@ const DashboardDemoV3 = () => {
                       </div>
 
                       {/* Highlights row */}
-                      <div className="flex flex-row items-center justify-between gap-4 sm:gap-0 text-xs md:text-sm text-gray-100 h-[80px] py-4">
+                      <div className="flex flex-row items-center gap-4 sm:gap-6 text-xs md:text-sm text-gray-100 h-[80px] py-4">
                         {slide.highlights.map((h, idx) => (
                           <React.Fragment key={idx}>
-                            <span className="px-2 text-center w-full md:w-auto ">
+                            <span className="px-2 text-center w-full md:w-auto">
                               {h}
                             </span>
                             {idx < slide.highlights.length - 1 && (
-                              <div className="block w-px h-6 bg-white/90" />
+                              <div className="block w-px h-6 bg-white/90 " />
                             )}
                           </React.Fragment>
                         ))}
                       </div>
 
                       {/* Buttons */}
-                      <div className="flex flex-col sm:flex-row gap-4 pt-2 md:pt-4">
+                      <div className="flex flex-col md:flex-row items-center gap-4 pt-2 md:pt-4">
                         <button
-                          className="gradient-bg-btn flex-1"
+                          className="gradient-bg-btn w-[270px]"
                           onClick={() => handleKnowMore(slide)}
                         >
                           {slide.primaryBtn}
                         </button>
 
                         <button
-                          className="flex-1 py-3 md:py-3.5 rounded-[6px] border border-white/70 bg-transparent text-white text-sm md:text-base font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all"
+                          className="w-[270px] py-3 md:py-3.5 rounded-[6px] border border-white/70 bg-transparent text-white text-sm md:text-base font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all"
                           onClick={handleScheduleDemo}
                         >
                           <svg

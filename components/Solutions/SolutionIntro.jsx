@@ -30,10 +30,10 @@ const SolutionIntro = ({
 
           {/* Content - 50% width */}
           <div className="w-full lg:w-1/2 flex flex-col ">
-            <h1 className="sub-title font-bold !font-poppins-bold text-black mb-6 dark:text-white text-center lg:text-left">
+            <h1 className="sub-title font-bold !font-poppins-semibold text-black mb-6 dark:text-white text-center lg:text-left">
               {title}
             </h1>
-            <h1 className="!font-poppins-bold font-bold text-[16px] md:text-[18px] md:w-[80%] w-full text-gray-900 dark:text-white mb-6 text-center lg:text-left">
+            <h1 className="!font-poppins-semibold text-[16px] md:text-[18px] md:w-[80%] w-full text-gray-900 dark:text-white mb-6 text-center lg:text-left">
               {subtitle}
             </h1>
             <p className="desc text-gray-600 leading-relaxed whitespace-pre-line dark:text-[#ccc] text-center lg:text-left">
@@ -52,7 +52,7 @@ const SolutionIntro = ({
                   onClick={() => toggle(index)}
                   className="w-full flex justify-between items-center py-6 text-left transition-colors duration-200"
                 >
-                  <h3 className="text-xl lg:text-2xl font-bold font-poppins-bold text-gray-900 dark:text-white">
+                  <h3 className="text-xl lg:text-2xl font-bold font-poppins-semibold text-gray-900 dark:text-white">
                     {feature.title}
                   </h3>
                   <div className="flex-shrink-0 ml-4">

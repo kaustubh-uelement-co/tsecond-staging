@@ -24,7 +24,7 @@ const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
                        dark:from-[#1a1a1a] dark:to-[#2b2b2b]
                        hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
               >
-                <h3 className="font-bold font-poppins-bold md:text-[22px] text-[14px] mb-3 text-gray-900 dark:text-gray-100">
+                <h3 className="font-bold font-poppins-semibold md:text-[22px] text-[14px] mb-3 text-gray-900 dark:text-gray-100">
                   {item.title}
                 </h3>
                 <p className="md:text-[16px] text-[13px] mb-3 leading-relaxed text-gray-700 dark:text-gray-300">
@@ -63,7 +63,7 @@ const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
                        dark:from-[#1a1a1a] dark:to-[#2b2b2b]
                        hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full"
                 >
-                  <h3 className="font-bold font-poppins-bold text-[22px] mb-3 text-gray-900 dark:text-gray-100">
+                  <h3 className="font-bold font-poppins-semibold text-[22px] mb-3 text-gray-900 dark:text-gray-100">
                     {item.title}
                   </h3>
                   <p className="text-[16px] mb-3 leading-relaxed text-gray-700 dark:text-gray-300">
@@ -93,7 +93,7 @@ const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
                        dark:from-[#1a1a1a] dark:to-[#2b2b2b]
                        hover:shadow-lg hover:-translate-y-1 transition-all duration-300 w-full"
               >
-                <h3 className="font-bold font-poppins-bold text-[14px] mb-3 text-gray-900 dark:text-gray-100">
+                <h3 className="font-bold font-poppins-semibold text-[14px] mb-3 text-gray-900 dark:text-gray-100">
                   {item.title}
                 </h3>
                 <p className="text-[13px] mb-3 leading-relaxed text-gray-700 dark:text-gray-300">
@@ -132,7 +132,7 @@ const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
                        dark:from-[#1a1a1a] dark:to-[#2b2b2b]
                        hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full"
                 >
-                  <h3 className="font-bold font-poppins-bold text-[14px] mb-3 text-gray-900 dark:text-gray-100">
+                  <h3 className="font-bold font-poppins-semibold text-[14px] mb-3 text-gray-900 dark:text-gray-100">
                     {item.title}
                   </h3>
                   <p className="text-[13px] mb-3 leading-relaxed text-gray-700 dark:text-gray-300">

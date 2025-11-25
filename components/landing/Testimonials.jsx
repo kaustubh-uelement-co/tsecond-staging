@@ -1,21 +1,17 @@
-"use client "
+"use client ";
 
-// import { useEffect, useRef } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import Image from "next/image";
-// import { Navigation } from "swiper/modules";
 import "swiper/css";
-// import "swiper/css/navigation";
 import { Autoplay, Pagination } from "swiper/modules";
 import "swiper/css/pagination";
-// import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 
 const testimonials = [
   {
     id: 1,
     name: "Jeff Goodman",
     designation: "VP (Product Management) - RED Digital Cinema",
-    image:"/publicOPT/director.webp",
+    image: "/publicOPT/director.webp",
     text: "BRYCK's integration with RED Connect streamlines workflows and enables high-resolution, high-framerate multicamera, line-to-tape volumetric projects.",
     logo: "/logosOPT/red.webp",
     darklogo: "/logosOPT/dark/red.webp",
@@ -24,8 +20,8 @@ const testimonials = [
     id: 2,
     name: "Hayden Shea",
     designation: "Sr. Manager (Supply Chain) - Boeing",
-    image:"/publicOPT/director.webp",
-    text: "Data is obviously critical to how companies operate today and we can differentiate several products by accelerating our access to data from edge environments",
+    image: "/publicOPT/director.webp",
+    text: "Data is obviously critical to how companies operate today and we can differentiate several products by accelerating our access to data from edge environments.",
     logo: "/logosOPT/boeing.webp",
     darklogo: "/logosOPT/dark/bbb.webp",
   },
@@ -33,8 +29,8 @@ const testimonials = [
     id: 3,
     name: "Michael Lohnert",
     designation: "Partner - AEI HorizonX",
-    image:"/publicOPT/director.webp",
-    text: "The velocity at which BRYCK gets all data into the hands of customers will change industries. I'm excited that AEI HorizonX is going to be along for the ride",
+    image: "/publicOPT/director.webp",
+    text: "The velocity at which BRYCK gets all data into the hands of customers will change industries. I'm excited that AEI HorizonX is going to be along for the ride.",
     logo: "/logosOPT/horizon.webp",
     darklogo: "/logosOPT/dark/horizon.webp",
   },
@@ -42,8 +38,8 @@ const testimonials = [
     id: 4,
     name: "David Waters",
     designation: "Managing Director - Picture Shop",
-    image:"/publicOPT/director.webp",
-    text: "BRYCK Platform enables parallel dailies management workflow (QC, Sound, Color Correction) along with ingestion; reducing processing time by 50%",
+    image: "/publicOPT/director.webp",
+    text: "BRYCK Platform enables parallel dailies management workflow (QC, Sound, Color Correction) along with ingestion; reducing processing time by 50%.",
     logo: "/logosOPT/picture.webp",
     darklogo: "/logosOPT/dark/picthure.webp",
   },
@@ -51,8 +47,8 @@ const testimonials = [
     id: 5,
     name: "Peters",
     designation: "Global VP (Financial Solutions) - TD Synnex",
-    image:"/publicOPT/director.webp",
-    text: "TD Synnex Capital is thrilled to support the launch of BRYCK in our channel by offering extended payment solutions that match how customers want to purchase",
+    image: "/publicOPT/director.webp",
+    text: "TD Synnex Capital is thrilled to support the launch of BRYCK in our channel by offering extended payment solutions that match how customers want to purchase.",
     logo: "/logosOPT/tds.webp",
     darklogo: "/logosOPT/dark/Td.webp",
   },
@@ -60,8 +56,8 @@ const testimonials = [
     id: 6,
     name: "Mathieu Leclercq",
     designation: "Be4Post, Workflow Specialist",
-    image:"/publicOPT/director.webp",
-    text: "RED Connect, the BRYCK storage and RED Control App allowed instant access to R3D files, speeding up rendering and post production tasks in Chile",
+    image: "/publicOPT/director.webp",
+    text: "RED Connect, the BRYCK storage and RED Control App allowed instant access to R3D files, speeding up rendering and post production tasks in Chile.",
     logo: "/logosOPT/be4post.webp",
     darklogo: "/logosOPT/dark/be4post.webp",
   },
@@ -104,8 +100,9 @@ export default function Testimonials() {
             }}
             pagination={{
               clickable: true,
-              dynamicBullets: true,
-              el: '.custom-pagination', // Custom pagination element
+              bulletClass: "swiper-pagination-bullet hero-bullet",
+              bulletActiveClass:
+                "swiper-pagination-bullet-active hero-bullet-active",
             }}
             touchEventsTarget="container"
             simulateTouch={true}
@@ -115,43 +112,53 @@ export default function Testimonials() {
               768: { slidesPerView: 2 },
               1024: { slidesPerView: 3 },
             }}
-            className="overflow-hidden"
+            className="overflow-hidden hero-swiper"
           >
             {testimonials.map((t) => (
-              <SwiperSlide key={t.id} className="!h-auto">
+              <SwiperSlide key={t.id} className="!h-auto pb-10">
                 <div
                   className="bg-[var(--white-black)] rounded-[10px] p-6 flex flex-col gap-4 
-       w-full h-full md:min-h-[300px] transition-all transform 
-       hover:scale-101 hover:shadow-xl"
+       w-full h-full md:min-h-[300px] transition-all transform shadow-md
+       "
                 >
                   {/* Top */}
-                  <div className="flex items-start justify-between flex-shrink-0">
+                  <div className="flex items-start justify-between flex-shrink-0  pb-6 relative ">
                     <div className="flex items-center gap-3">
                       <div>
                         <h3 className="font-extrabold text-[24px]">{t.name}</h3>
                         <p
-                          className="!text-[16px] desc"
-                          style={{ color: "var(--muted)" }}
+                          className="!text-[15px] desc !font-poppins"
+                          // style={{ color: "var(--muted)" }}
                         >
                           {t.designation}
                         </p>
                       </div>
                     </div>
-                  </div>
 
-                  <hr
+                    <div
+                      className="absolute bottom-0 left-0 right-0 h-[3px]"
+                      style={{
+                        background:
+                          "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
+                      }}
+                    />
+                  </div>
+                  {/* <hr
                     style={{ borderColor: "var(--muted)", opacity: 0.2 }}
                     className="flex-shrink-0"
-                  />
+                  /> */}
 
                   {/* Text content with flex-grow to fill available space */}
                   <div className="flex-1 flex flex-col justify-between min-h-0">
-                    <p className="desc !text-[15px] md:!text-[16px] leading-relaxed">
+                    <p
+                      className="desc !text-[13px] md:!text-[14px] leading-relaxed !font-poppins"
+                      style={{ color: "var(--muted)" }}
+                    >
                       {t.text}
                     </p>
 
                     {/* Logo container - always at bottom */}
-                      <div className="w-full flex justify-end mt-6 flex-shrink-0">
+                    <div className="w-full flex justify-end mt-6 flex-shrink-0">
                       <Image
                         loading="lazy"
                         src={t.logo}
@@ -159,7 +166,7 @@ export default function Testimonials() {
                         width={200}
                         height={60}
                         className="dark:hidden md:w-[50%] 3xl:w-[45%] w-[60%] object-contain max-h-[60px]"
-                        style={{ height: "auto"  }}
+                        style={{ height: "auto" }}
                       />
                       <Image
                         loading="lazy"
@@ -168,9 +175,8 @@ export default function Testimonials() {
                         width={200}
                         height={60}
                         className="hidden dark:block md:w-[50%] 3xl:w-[45%] w-[60%] object-contain max-h-[60px]"
-                        style={{ height: "auto"  }}
+                        style={{ height: "auto" }}
                       />
-
                     </div>
                   </div>
                 </div>
@@ -203,27 +209,27 @@ export default function Testimonials() {
       </section>
       {/* Added: Custom CSS for pagination dots styling */}
       <style jsx>{`
-  :global(.custom-pagination) {
-    display: flex !important;
-    justify-content: center !important;
-    align-items: center !important;
-    gap: 8px !important;
-    margin-top: 2rem !important;
-  }
-  
-  :global(.custom-pagination .swiper-pagination-bullet) {
-    background-color: var(--muted) !important;
-    opacity: 0.4 !important;
-    width: 12px !important;
-    height: 12px !important;
-    margin: 0 4px !important;
-  }
-  
-  :global(.custom-pagination .swiper-pagination-bullet-active) {
-    background-color: var(--foreground) !important;
-    opacity: 1 !important;
-  }
-`}</style>
+        :global(.custom-pagination) {
+          display: flex !important;
+          justify-content: center !important;
+          align-items: center !important;
+          gap: 8px !important;
+          margin-top: 2rem !important;
+        }
+
+        :global(.custom-pagination .swiper-pagination-bullet) {
+          background-color: var(--muted) !important;
+          opacity: 0.4 !important;
+          width: 12px !important;
+          height: 12px !important;
+          margin: 0 4px !important;
+        }
+
+        :global(.custom-pagination .swiper-pagination-bullet-active) {
+          background-color: var(--foreground) !important;
+          opacity: 1 !important;
+        }
+      `}</style>
     </>
   );
 }

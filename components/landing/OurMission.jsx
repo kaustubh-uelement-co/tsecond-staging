@@ -4,10 +4,10 @@ import { useRouter } from "next/navigation";
 const OurMission = () => {
   const router = useRouter();
   return (
-    <section className="w-full bg-[var(--background)] text-black pt-10 md:pt-16 3xl:pt-20 container-padding">
+    <section className="w-full bg-[var(--background)] text-black pt-10 md:pt-16 3xl:pt-20 container-padding mb-6 md:mb-0">
       <div className=" mx-auto text-center">
         <h1
-          className="text-[22px] font-poppins font-bold leading-[1.3] md:text-[30px] text-center break-words mb-6 md:w-[80%] w-full mx-auto"
+          className="text-[18px] font-poppins leading-[1.7] md:text-[30px] text-center break-words mb-6 md:w-[80%] w-[90%] mx-auto"
           style={{
             background:
               "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -16,9 +16,10 @@ const OurMission = () => {
             backgroundClip: "text",
           }}
         >
-          Delivering real-time, secure intelligence at the tactical <br className="hidden md:block"/> edge through{" "}
+          Delivering real-time, secure intelligence at the tactical{" "}
+          <br className="hidden md:block" /> edge through{" "}
           <span
-            className="font-poppins-bold text-black"
+            className="font-poppins-semibold"
             style={{
               WebkitTextFillColor: "black",
               background: "none",
@@ -26,19 +27,19 @@ const OurMission = () => {
           >
             hyperconverged
           </span>{" "}
-          Edge AI, Storage & <br className="hidden md:block"/> Compute solutions
+          Edge AI, Storage & <br className="hidden md:block" /> Compute
+          solutions
         </h1>
         <div className="w-fit mx-auto">
-
-        <div className="w-full flex justify-center my-6 md:my-10">
-          <div className="w-full border-t border-dotted border-[#808080]"></div>
-        </div>{" "}
-        <h2 className="md:text-[20px] text-[17px] font-poppins-bold font-bold mb-4 text-center text-black dark:text-white w-full">
-          Engineered for mission-critical operations in disconnected, power and
-          communication denied environments
-        </h2>
+          <div className="w-full flex justify-center my-6 md:my-10">
+            <div className="w-full border-t-[3px] border-dotted border-[#808080]/20" />
+          </div>
+          <h2 className="md:text-[20px] text-[16px] font-poppins mb-4 text-center text-[#232323] dark:text-white w-full">
+            Engineered for mission-critical operations in disconnected, power
+            and communication denied environments
+          </h2>
         </div>
-        <p className="md:text-[18px] text-[15px] text-[#232223] font-roboto bg-[#F4F4F4] dark:bg-[#555] w-fit p-3 rounded-[4px] mx-auto dark:text-white">
+        <p className="md:text-[16px] text-[12px] text-[#232223] bg-[#F4F4F4] dark:bg-[#555] w-fit p-3 rounded-[4px] mx-auto dark:text-white">
           Low-SWaP | Petabyte-scale | Air Gapped Compute & Inferencing
         </p>
         <div className="mt-8">

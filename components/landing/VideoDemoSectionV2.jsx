@@ -77,7 +77,7 @@ const videos = [
       "Enhanced situational awareness & decision-making agility",
     ],
   },
-];
+]
 
 const VideoDemoSectionV2 = () => {
   const prevRef = useRef(null);
@@ -125,7 +125,7 @@ const VideoDemoSectionV2 = () => {
   };
 
   return (
-    <div className="w-full relative bg-black">
+    <div className="w-full relative bg-black ">
       <div className="p-6 z-10 hidden lg:flex mx-6 justify-between bg-[#080B11]">
         {videos.map((video, index) => {
           const isActive = activeIndex === index;
@@ -139,8 +139,9 @@ const VideoDemoSectionV2 = () => {
               }
             >
               <span
-                className={`text-[16px] 3xl:text-[20px] font-semibold font-poppins-bold ${isActive ? "text-white" : "text-white/70"
-                  }`}
+                className={`text-[16px] 3xl:text-[20px] font-semibold font-poppins-semibold ${
+                  isActive ? "text-white" : "text-white/70"
+                }`}
               >
                 {video.title}
               </span>
@@ -201,26 +202,25 @@ const VideoDemoSectionV2 = () => {
                   priority
                 />
 
-                <div className="absolute inset-0 bg-black/50"></div>
+                <div className="absolute inset-0 bg-black/70"></div>
 
                 <div className="absolute md:bottom-[60px] 3xl:bottom-[80px] 3xl:right-[80px] md:right-[60px] bottom-4 right-2 z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-[#434956] md:p-6 p-4 border-[0.5px] border-white rounded-[12px] backdrop-blur-lg text-left">
-                  <div className="title md:!text-[22px] !text-[16px] !text-white font-poppins-bold mb-6 ">
+                  <div className="title md:!text-[22px] !text-[16px] !text-white font-poppins-semibold mb-6">
                     {video.text}
                   </div>
-                  {video.bulletPoints.length > 0 && (
 
+                   {video.bulletPoints.length > 0 && (
                     <ul className="list-disc pl-5" >
-                      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                      <div className="grid grid-cols-1 md:grid-cols-2 md:gap-4 gap-3">
                         {video.bulletPoints.map((p, i) => (
                           <li key={i}
-                            className="relative md:!text-[14px] !text-[13px] font-poppins font-light text-white leading-[1.4]"
+                            className="relative md:!text-[14px] !text-[13px] font-poppins font-light text-white leading-[1.4] md:mr-6"
                           >
                             {p}
                           </li>
                         ))}
-                      </div>
+                         </div>
                     </ul>
-
                   )}
                 </div>
               </div>

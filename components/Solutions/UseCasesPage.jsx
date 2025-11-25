@@ -310,10 +310,10 @@ const UseCaseSection = ({ section, index, router }) => {
           </div>
 
           <div className="flex-1 text-center md:text-left">
-            <h2 className="sub-title font-bold !font-poppins-bold text-black dark:text-white mb-4 md:mb-6">
+            <h2 className="sub-title font-bold !font-poppins-semibold text-black dark:text-white mb-4 md:mb-6">
               {section.imgTitle}
             </h2>
-            <h3 className="!font-poppins-bold font-bold text-[18px] md:text-[25px] text-black dark:text-white mb-4 md:mb-6">
+            <h3 className="!font-poppins-semibold text-[18px] md:text-[25px] text-black dark:text-white mb-4 md:mb-6">
               {section.title}
             </h3>
             <p className="text-gray-600 dark:text-gray-400 text-sm md:text-base mb-6 leading-relaxed">
@@ -390,10 +390,10 @@ const OtherUseCaseCard = ({ useCase, router }) => {
       </div>
 
       <div className="py-6 flex-1 flex flex-col">
-        <h3 className="!font-poppins-bold font-bold text-[20px] md:text-[22px] text-black dark:text-white mb-3">
+        <h3 className="!font-poppins-semibold text-[20px] md:text-[22px] text-black dark:text-white mb-3">
           {useCase.imgTitle}
         </h3>
-        <h4 className="!font-poppins-bold font-bold text-[16px] md:text-[18px] text-black dark:text-white mb-3">
+        <h4 className="!font-poppins-semibold text-[16px] md:text-[18px] text-black dark:text-white mb-3">
           {useCase.title}
         </h4>
         <p className="text-gray-600 dark:text-gray-400 text-sm mb-6 flex-1">

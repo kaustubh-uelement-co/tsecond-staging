@@ -439,7 +439,7 @@ left-1/2 -translate-x-1/2 z-50`}
                         {/* Column 1 */}
                         <div className="flex flex-col text-nowrap p-6">
                       <div
-                        className="text-[22px] pb-4 hover:underline hover:underline-offset-4 cursor-pointer font-poppins-bold flex items-center gap-2"
+                        className="text-[22px] pb-4 hover:underline hover:underline-offset-4 cursor-pointer font-poppins flex items-center gap-2"
                         onClick={() => router.push("/products")}
                       >
                         View All Products <FiArrowRight />
@@ -792,7 +792,7 @@ left-1/2 -translate-x-1/2 z-50`}
                   {item.name === "Products" ? (
                     <>
                       <div
-                        className="pt-4 text-[16px] cursor-pointer font-poppins-bold flex items-center gap-2 pl-4"
+                        className="pt-4 text-[16px] cursor-pointer font-poppins-semibold flex items-center gap-2 pl-4"
                         onClick={() => {
                           router.push("/products");
                           setMobileMenu(false);

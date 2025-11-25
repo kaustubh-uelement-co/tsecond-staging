@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef, useState, Suspense } from "react";
 import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination } from "swiper/modules";
@@ -8,10 +8,15 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import { FiChevronLeft, FiChevronRight, FiDownloadCloud } from "react-icons/fi";
+import { X } from "lucide-react";
 import { useRouter } from "next/navigation";
+import { Canvas } from "@react-three/fiber";
+import { Html, OrbitControls, useGLTF } from "@react-three/drei";
 
 const BryBlockV5 = () => {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [showPopup, setShowPopup] = useState(false);
+  const [popupModelUrl, setPopupModelUrl] = useState("");
   const swiperRef = useRef(null);
   const router = useRouter();
   const prevRef = useRef(null);
@@ -21,6 +26,7 @@ const BryBlockV5 = () => {
   const tabs = [
     {
       src: "/publicOPT/BRYCK1.webp",
+      modelSrc: "/BRYCK_Model-1.glb",
       datasheet: "/Tsecond_BRYCK_datasheet.pdf",
       img: "/productsOPT/BRYCK-Logo.webp",
       name: "BRYCK",
@@ -31,6 +37,7 @@ const BryBlockV5 = () => {
     },
     {
       src: "/publicOPT/BRYCK1.webp",
+      modelSrc: "/BRYCK_Model-1.glb",
       datasheet: "/Tsecond_BRYCK-AI_datasheet.pdf",
       img: "/productsOPT/BRYCKAI_Logo.webp",
       name: "BRYCK AI",
@@ -42,6 +49,7 @@ const BryBlockV5 = () => {
     },
     {
       src: "/publicOPT/block-image.webp",
+      modelSrc: "/bryck_block-v1.0.glb",
       datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
       img: "/productsOPT/BRYCKBlock_Logo.webp",
       activelink: "/products/edge-storage?tab=bryck-block",
@@ -51,6 +59,7 @@ const BryBlockV5 = () => {
     },
     {
       src: "/publicOPT/ai-drive-front.webp",
+      modelSrc: "/Block-AI-Drive.glb",
       datasheet: "/Tsecond_AI_Drive_datasheet.pdf",
       img: "/productsOPT/ai-drive-logo.webp",
       name: "AI Drive (U.2)",
@@ -61,6 +70,7 @@ const BryBlockV5 = () => {
     },
     {
       src: "/publicOPT/BRYCK-Mini1.webp",
+      modelSrc: "/Bryck-Block.glb",
       datasheet: "/Tsecond_BRYCK-Mini2_datasheet.pdf",
       img: "/productsOPT/BRYCKMini_Logo.webp",
       name: "BRYCK Mini",
@@ -71,6 +81,7 @@ const BryBlockV5 = () => {
     },
     {
       src: "/publicOPT/BRYCK-Mini1.webp",
+      modelSrc: "/Bryck-Block.glb",
       datasheet: "/Tsecond_BRYCK-AI-Mini_datasheet.pdf",
       img: "/productsOPT/BRYCKAIMini_Logo.webp",
       name: "BRYCK AI Mini",
@@ -82,6 +93,7 @@ const BryBlockV5 = () => {
     },
     {
       src: "/productsOPT/Bryck Ai Cube.webp",
+      modelSrc: "/Block-APU.glb",
       datasheet: "/Tsecond_BRYCK-AI-CUBE_datasheet.pdf",
       img: "",
       name: "BRYCK AI Cube",
@@ -92,6 +104,12 @@ const BryBlockV5 = () => {
       highlights: ["Up to 256TB", "Up to 416 TOPS", "15 lbs"],
     },
   ];
+
+  // 3D Model Component
+  function Model({ url }) {
+    const gltf = useGLTF(url);
+    return <primitive object={gltf.scene} scale={2.5} />;
+  }
 
   // Preload all images
   useEffect(() => {
@@ -104,9 +122,28 @@ const BryBlockV5 = () => {
     });
   }, []);
 
+  // Preload 3D models for better performance
+  useEffect(() => {
+    tabs.forEach((tab) => {
+      if (tab.modelSrc) {
+        useGLTF.preload(tab.modelSrc);
+      }
+    });
+  }, []);
+
+  const handleViewIn360 = (modelUrl) => {
+    setPopupModelUrl(modelUrl);
+    setShowPopup(true);
+  };
+
+  const closePopup = () => {
+    setShowPopup(false);
+    setPopupModelUrl("");
+  };
+
   return (
-    <div className="bg-[var(--eee-gray)] text-[var(--foreground)] section-block-padding overflow-hidden">
-      <div className="container-padding">
+    <div className="bg-[#f6f6f6] text-[var(--foreground)] section-block-padding overflow-hidden ">
+      <div className="">
         <div className="relative ">
           <Swiper
             modules={[Navigation, Pagination]}
@@ -130,10 +167,28 @@ const BryBlockV5 = () => {
             {tabs.map((tab, index) => (
               <SwiperSlide key={index}>
                 {/* Mobile layout */}
-                <div className="flex md:hidden flex-col gap-6 py-4">
-                  <div className="bg-white rounded-[8px] shadow-md p-4 flex flex-col gap-6">
+                <div className="flex md:hidden flex-col gap-6 pb-4 px-4">
+                  <div className="bg-[#f6f6f6] rounded-[8px] pb-4 flex flex-col gap-6">
+                    {/* Logo */}
+                    <div className="flex justify-center">
+                      {tab.img ? (
+                        <Image
+                          src={tab.img}
+                          alt={tab.name}
+                          width={180}
+                          height={50}
+                          className="h-12 w-auto object-contain"
+                          priority={index === 0}
+                        />
+                      ) : (
+                        <h2 className="text-2xl font-bold font-mont-bold text-[var(--black-white)]">
+                          {tab.name}
+                        </h2>
+                      )}
+                    </div>
+
                     {/* Image box (grey) */}
-                    <div className="relative w-full h-[260px] bg-[#f5f5f5] rounded-[8px] flex items-center justify-center">
+                    <div className="relative w-full h-[260px] bg-[#e9e9e9] rounded-[8px] flex items-center justify-center">
                       {!loadedImages[index] && (
                         <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10 rounded-[8px]">
                           <div className="w-10 h-10 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
@@ -154,8 +209,11 @@ const BryBlockV5 = () => {
                         />
                       </div>
 
-                      {/* 360 icon */}
-                      <button className="absolute left-3 bottom-3 w-[40px] h-[40px] flex items-center justify-center">
+                      {/* 360 icon - now clickable */}
+                      <button
+                        onClick={() => handleViewIn360(tab.modelSrc)}
+                        className="absolute left-3 bottom-3 w-[40px] h-[40px] flex items-center justify-center hover:scale-110 transition-transform duration-200 cursor-pointer"
+                      >
                         <div className="relative w-[40px] h-[40px]">
                           <Image
                             src="/publicOPT/360Bryckbutton.svg"
@@ -187,24 +245,6 @@ const BryBlockV5 = () => {
                       </button>
                     </div>
 
-                    {/* Logo */}
-                    <div className="flex justify-center">
-                      {tab.img ? (
-                        <Image
-                          src={tab.img}
-                          alt={tab.name}
-                          width={180}
-                          height={50}
-                          className="h-12 w-auto object-contain"
-                          priority={index === 0}
-                        />
-                      ) : (
-                        <h2 className="text-2xl font-bold font-mont-bold text-[var(--black-white)]">
-                          {tab.name}
-                        </h2>
-                      )}
-                    </div>
-
                     {/* Content */}
                     <p className="text-center text-sm text-[var(--black-white)] leading-relaxed">
                       {tab.content}
@@ -215,7 +255,7 @@ const BryBlockV5 = () => {
                       {tab.highlights?.map((highlight, idx) => (
                         <li
                           key={idx}
-                          className="pb-3 border-b border-dotted border-gray-300 text-center text-sm text-gray-800 w-8/12"
+                          className="pb-3 border-b-[3px] border-dotted border-[#808080]/20 text-center text-sm text-gray-800 w-8/12"
                         >
                           {highlight}
                         </li>
@@ -223,7 +263,7 @@ const BryBlockV5 = () => {
                     </ul>
 
                     {/* Buttons */}
-                    <div className="flex flex-col sm:flex-row gap-4 pt-2">
+                    <div className="flex flex-row sm:flex-row gap-4 pt-2">
                       <button
                         className="flex-1 py-2 rounded-[6px] bg-gradient-to-r from-[#aa00f8] to-[#2080f9] text-white text-sm font-semibold"
                         onClick={() => router.push(tab.activelink)}
@@ -235,7 +275,7 @@ const BryBlockV5 = () => {
                         href={tab.datasheet}
                         download
                       >
-                        <FiDownloadCloud className="text-gray-700" />
+                        <FiDownloadCloud className="text-white" />
                         Datasheet
                       </a>
                     </div>
@@ -246,7 +286,7 @@ const BryBlockV5 = () => {
                 <div className="hidden md:flex py-6">
                   <div className="bg-white rounded-[8px] shadow-md p-8 flex items-center gap-10 w-full min-h-[50vh]">
                     {/* Left: image box */}
-                    <div className="w-1/2 h-full ">
+                    <div className="w-[55%] h-full ">
                       <div className="relative w-full h-full bg-[#f5f5f5] rounded-[8px] flex items-center justify-center">
                         {!loadedImages[index] && (
                           <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10 rounded-[8px]">
@@ -268,8 +308,11 @@ const BryBlockV5 = () => {
                           />
                         </div>
 
-                        {/* 360 icon */}
-                        <button className="absolute left-5 bottom-5 w-[44px] h-[44px] flex items-center justify-center">
+                        {/* 360 icon - now clickable */}
+                        <button
+                          onClick={() => handleViewIn360(tab.modelSrc)}
+                          className="absolute left-5 bottom-5 w-[44px] h-[44px] flex items-center justify-center hover:scale-110 transition-transform duration-200 cursor-pointer"
+                        >
                           <div className="relative w-[40px] h-[40px]">
                             <Image
                               src="/publicOPT/360Bryckbutton.svg"
@@ -303,8 +346,8 @@ const BryBlockV5 = () => {
                     </div>
 
                     {/* Right: text + highlights */}
-                    <div className="w-1/2 h-full flex flex-col ">
-                      <div className="mb-6">
+                    <div className="w-[45%] h-full flex flex-col ">
+                      <div className="mb-4 -ml-3">
                         {tab.img ? (
                           <Image
                             src={tab.img}
@@ -321,19 +364,19 @@ const BryBlockV5 = () => {
                         )}
                       </div>
 
-                      <h1 className="title text-left title-content-gap text-[var(--black-white)] mb-8">
+                      <h1 className="title text-left text-[var(--black-white)] mb-4">
                         Pioneering Edge AI + Storage
                       </h1>
 
-                      <p className="text-lg text-[#232323] mb-6 leading-relaxed">
+                      <p className="text-lg text-[#232323] mb-4 leading-relaxed">
                         {tab.content}
                       </p>
 
-                      <ul className="space-y-4 mb-8">
+                      <ul className="space-y-4 mb-12">
                         {tab.highlights?.map((highlight, idx) => (
                           <li
                             key={idx}
-                            className="pb-3 border-b border-dotted border-gray-300 text-[15px] text-gray-800 flex items-center justify-between"
+                            className="pb-3 border-b-[3px] border-dotted border-[#808080]/20 text-[15px] text-gray-800 flex items-center justify-between"
                           >
                             <span>{highlight}</span>
                           </li>
@@ -364,6 +407,67 @@ const BryBlockV5 = () => {
           </Swiper>
         </div>
       </div>
+
+      {/* 360 View Popup Modal */}
+      {showPopup && (
+        <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50 p-2 sm:p-4">
+          {/* Outer container */}
+          <div className="bg-[#EEE]/50 backdrop-blur-md md:mt-10 w-full max-w-4xl h-full max-h-[75vh] p-4 rounded-[8px]">
+            {/* Inner gray box */}
+            <div className="relative bg-[#EEE] flex flex-col w-full h-full overflow-hidden rounded-[8px]">
+              {/* Close Button */}
+              <button
+                onClick={closePopup}
+                className="absolute top-4 right-4 z-10 bg-white rounded-full p-2 shadow-lg hover:shadow-xl transition-all duration-200 hover:scale-110"
+              >
+                <X size={20} className="text-gray-600 sm:w-6 sm:h-6" />
+              </button>
+
+              {/* 3D Model Canvas */}
+              <div className="flex-1">
+                <Canvas
+                  className="w-full h-full"
+                  camera={{ position: [3, 3, 3], fov: 7 }}
+                  gl={{ antialias: true, alpha: true }}
+                >
+                  <ambientLight intensity={0.6} />
+                  <directionalLight position={[5, 5, 5]} intensity={1} />
+                  <directionalLight position={[-5, -5, -5]} intensity={0.5} />
+                  <spotLight
+                    position={[10, 10, 10]}
+                    angle={0.15}
+                    penumbra={1}
+                    intensity={0.5}
+                  />
+
+                  <Suspense
+                    fallback={
+                      <Html center>
+                        <div className="flex items-center justify-center">
+                          <div className="w-12 h-12 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
+                        </div>
+                      </Html>
+                    }
+                  >
+                    {popupModelUrl && <Model url={popupModelUrl} />}
+                  </Suspense>
+
+                  <OrbitControls
+                    enablePan={true}
+                    enableRotate={true}
+                    enableZoom={true}
+                    autoRotate={false}
+                    maxDistance={10}
+                    minDistance={1}
+                    dampingFactor={0.05}
+                    rotateSpeed={0.5}
+                  />
+                </Canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

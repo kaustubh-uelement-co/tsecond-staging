@@ -51,7 +51,7 @@ const allLogos = Object.values(grid).flat();
 
 const baseCell =
   "flex items-center justify-center bg-[var(--card-bg)] md:min-h-[90px] min-h-[45px] min-w-[45px]";
-const borderColor = "!border-[#CECECE] dark:border-gray-700";
+const borderColor = " border-dotted border-[#808080]/20 ";
 
 const TrustedBy = () => {
   return (
@@ -69,8 +69,8 @@ const TrustedBy = () => {
               grid[rowKey].map((item, colIndex) => (
                 <div
                   key={`${rowKey}-${colIndex}`}
-                  className={`${baseCell} border-b ${borderColor} ${colIndex !== 8 ? "border-r" : ""
-                    } ${rowIndex === 3 ? "border-b-0" : ""}`}
+                  className={`${baseCell} border-b-[3px] ${borderColor} ${colIndex !== 8 ? "border-r-[3px]" : ""
+                    } ${rowIndex === 3 ? "!border-b-0" : ""}`}
                 >
                   <Image
                     loading="lazy"
@@ -97,6 +97,7 @@ const TrustedBy = () => {
               ))
             )}
           </div>
+
 
           <div className="grid grid-cols-6 grid-rows-6 lg:hidden w-full">
             {allLogos.map((item, idx) => {

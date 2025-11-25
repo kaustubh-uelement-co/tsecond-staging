@@ -71,7 +71,7 @@ const ProductsCategoryPageLayoutV4 = ({
                 {/* Image & Description */}
                 <div className="text-left md:w-[60%] w-full">
                   <div className="flex w-fit items-center justify-between mx-auto md:mx-0 border border-[#00000080] dark:border-white title-content-gap rounded-[4px] p-1 px-3">
-                    <h1 className="text-[16px] md:text-[22px] font-bold text-black dark:text-white font-poppins-bold">
+                    <h1 className="text-[16px] md:text-[22px] font-bold text-black dark:text-white font-poppins-semibold">
                       {tabContent[activeTab?.label]?.category}
                     </h1>
 
@@ -127,7 +127,7 @@ const ProductsCategoryPageLayoutV4 = ({
                   <p className="mt-5 title-content-gap text-[var(--black-white)] text-center md:text-left md:w-[85%] text-xl md:text-2xl w-full font-poppins font-bold">
                     {tabContent[activeTab?.label]?.hero?.desc}
                   </p>
-                  <p className="font-poppins-bold text-[var(--black-white)] text-center md:text-left md:text-[18px] text-[15px] md:w-[85%] w-full font-bold">
+                  <p className="font-poppins text-[var(--black-white)] text-center md:text-left md:text-[18px] text-[15px] md:w-[85%] w-full font-bold">
                     {tabContent[activeTab?.label]?.hero?.desc2}
                   </p>
                   {tabContent[activeTab.label]?.iscube && (
@@ -187,7 +187,7 @@ const ProductsCategoryPageLayoutV4 = ({
                           openSectionTwo === index ? null : index
                         )
                       }
-                      className="text-[18px] text-left sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)] flex justify-between items-center w-full bg-white dark:bg-[#323232] py-3 rounded-[10px]"
+                      className="text-[18px] text-left sm:text-2xl font-poppins-semibold text-[var(--black-white)] flex justify-between items-center w-full bg-white dark:bg-[#323232] py-3 rounded-[10px]"
                     >
                       {item.title}
 
@@ -212,7 +212,7 @@ const ProductsCategoryPageLayoutV4 = ({
 
               <section className="w-full flex flex-col gap-6 pt-10 md:pt-16 3xl:pt-20">
                 <h6
-                  className="text-lg sm:text-3xl font-bold font-poppins-bold text-[var(--black-white)]"
+                  className="text-lg sm:text-3xl font-bold font-poppins-semibold text-[var(--black-white)]"
                   style={{
                     background: "linear-gradient(90deg, #7214FF, #14B7FF)",
                     WebkitBackgroundClip: "text",
@@ -224,7 +224,7 @@ const ProductsCategoryPageLayoutV4 = ({
                 </h6>
                 {tabContent[activeTab.label]?.keycapabilities?.map((data) => (
                   <div key={data.title}>
-                    <h1 className="text-lg sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)]">
+                    <h1 className="text-lg sm:text-2xl font-poppins-semibold text-[var(--black-white)]">
                       {data.title}
                     </h1>
                     <p className="mt-2 text-[var(--black-white)]">
@@ -239,7 +239,7 @@ const ProductsCategoryPageLayoutV4 = ({
             {deploymentPlatforms.length > 0 && (
               <section className="w-full p-6 md:px-20 flex flex-col gap-6 bg-[#EEE] dark:bg-[#555] container-padding section-block-padding">
                 <h6
-                  className="text-lg sm:text-3xl font-bold font-poppins-bold text-[var(--black-white)]"
+                  className="text-lg sm:text-3xl font-bold font-poppins-semibold text-[var(--black-white)]"
                   style={{
                     background: "linear-gradient(90deg, #7214FF, #14B7FF)",
                     WebkitBackgroundClip: "text",
@@ -260,7 +260,7 @@ const ProductsCategoryPageLayoutV4 = ({
                           className="bg-white dark:bg-[#323232] p-4 rounded-[12px] flex flex-col items-center h-full"
                         >
                           {/* Title - Fixed at top with min-height */}
-                          <h1 className="text-lg sm:text-2xl font-poppins-bold text-center font-bold text-[var(--black-white)] min-h-[80px] flex items-center justify-center">
+                          <h1 className="text-lg sm:text-2xl font-poppins-semibold text-center font-bold text-[var(--black-white)] min-h-[80px] flex items-center justify-center">
                             {data.title}
                           </h1>
 
@@ -292,7 +292,7 @@ const ProductsCategoryPageLayoutV4 = ({
                         <SwiperSlide key={idx}>
                           <div className="bg-white dark:bg-[#323232] p-4 rounded-[12px] flex flex-col items-center h-full">
                             {/* Title - Fixed at top with min-height */}
-                            <h1 className="text-lg sm:text-2xl font-poppins-bold text-center font-bold text-[var(--black-white)] min-h-[80px] flex items-center justify-center">
+                            <h1 className="text-lg sm:text-2xl font-poppins-semibold text-center font-bold text-[var(--black-white)] min-h-[80px] flex items-center justify-center">
                               {data.title}
                             </h1>
 
@@ -317,7 +317,7 @@ const ProductsCategoryPageLayoutV4 = ({
                           className="bg-white dark:bg-[#323232] pb-8 rounded-[12px] flex flex-col items-center justify-center w-full min-h-[200px] mx-8"
                         >
                           {/* Title - Fixed at top with min-height */}
-                          <h1 className="text-lg sm:text-2xl font-poppins-bold text-center font-bold text-[var(--black-white)] min-h-[60px] flex items-center justify-center">
+                          <h1 className="text-lg sm:text-2xl font-poppins-semibold text-center text-[var(--black-white)] min-h-[60px] flex items-center justify-center">
                             {data.title}
                           </h1>
 
@@ -349,7 +349,7 @@ const ProductsCategoryPageLayoutV4 = ({
                         <SwiperSlide key={idx}>
                           <div className="bg-white dark:bg-[#323232] pb-8 rounded-[12px] flex flex-col items-center justify-center min-h-[200px] mx-8">
                             {/* Title - Fixed at top with min-height */}
-                            <h1 className="text-lg sm:text-2xl font-poppins-bold text-center font-bold text-[var(--black-white)] min-h-[60px]  flex items-center justify-center">
+                            <h1 className="text-lg sm:text-2xl font-poppins-semibold text-center font-bold text-[var(--black-white)] min-h-[60px]  flex items-center justify-center">
                               {data.title}
                             </h1>
 
@@ -375,7 +375,7 @@ const ProductsCategoryPageLayoutV4 = ({
                   }`}
               >
                 <h4
-                  className="text-lg sm:text-3xl font-bold font-poppins-bold text-[var(--black-white)]"
+                  className="text-lg sm:text-3xl font-bold font-poppins-semibold text-[var(--black-white)]"
                   style={{
                     background: "linear-gradient(90deg, #7214FF, #14B7FF)",
                     WebkitBackgroundClip: "text",
@@ -399,9 +399,9 @@ const ProductsCategoryPageLayoutV4 = ({
                         {/* TITLE */}
                         <div
                           className="
-              font-poppins-bold 
+              font-poppins-semibold 
               text-[15px] sm:text-[18px] md:text-[20px]
-              text-black dark:text-white
+              text-[#232323] dark:text-white
               pr-4
               border-r border-[#00000030] dark:border-[#6b6b6b]
               flex items-center

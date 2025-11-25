@@ -89,7 +89,7 @@ export default function BlogDetail() {
           </h1>
 
           {/* Subtitle */}
-          <p className="text-sm sm:text-base md:text-lg lg:text-[20px] text-center mb-4 sm:mb-6 w-full sm:w-[85%] md:w-[70%] lg:w-[60%] font-poppins-bold dark:text-white leading-relaxed">
+          <p className="text-sm sm:text-base md:text-lg lg:text-[20px] text-center mb-4 sm:mb-6 w-full sm:w-[85%] md:w-[70%] lg:w-[60%] font-poppins-semibold dark:text-white leading-relaxed">
             {blog.description}
           </p>
         </div>
@@ -141,7 +141,7 @@ export default function BlogDetail() {
 
       {/* Key Advantages - Full Width Background */}
       <div className="bg-[var(--eee-gray)] dark:bg-[#252525] section-block-padding transition-colors container-padding mx-auto">
-        <h2 className="sub-title font-poppins-bold font-bold text-[var(--foreground)] mb-4 sm:mb-6 leading-tight">
+        <h2 className="sub-title font-poppins-semibold text-[var(--foreground)] mb-4 sm:mb-6 leading-tight">
           {blog?.content?.keyAdvantages?.title}
         </h2>
 
@@ -174,7 +174,7 @@ export default function BlogDetail() {
         </article>
         <section className="w-full bg-[#EDEDED] dark:bg-[#323232] rounded-lg container-padding section-block-padding">
           {/* Heading */}
-          <h2 className="text-xl md:text-3xl font-bold leading-snug font-poppins-bold font-bold mb-8">
+          <h2 className="text-xl md:text-3xl font-bold leading-snug font-poppins-semibold mb-8">
             For more information about BRYCK Platform visit our{" "}
             <a href="#" className="underline hover:text-blue-600 transition">
               Website
@@ -186,7 +186,7 @@ export default function BlogDetail() {
           </h2>
 
           <div className="flex gap-6 border-l-2 border-black dark:border-white pl-4 flex-col">
-            <div className="desc !font-poppins-bold">Article Written By</div>
+            <div className="desc">Article Written By</div>
             <div className="flex gap-2 items-center">
               <div className="w-11 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-full overflow-hidden">
                 <img

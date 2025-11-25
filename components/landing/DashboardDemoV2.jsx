@@ -273,7 +273,7 @@ const ProductCard = ({
 
         {/* Title */}
         <h3
-          className={`font-bold !font-poppins-bold text-black text-[16px] text-left flex-shrink-0 ${
+          className={`font-bold !font-poppins-semibold text-black text-[16px] text-left flex-shrink-0 ${
             isMobile ? " mb-3" : ""
           } ${isExpanded ? "my-3" : "my-8"}`}
         >

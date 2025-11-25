@@ -276,7 +276,7 @@ const HeroSection = ({ products }) => {
                 {/* Left - Content (Second on mobile) */}
                 <div className="flex-1 text-center md:text-left pl-2 order-2 md:order-1">
                   <div className="mb-4 flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-0">
-                    <span className="text-2xl md:text-3xl font-poppins-bold text-[var(--foreground)]">
+                    <span className="text-2xl md:text-3xl font-poppins-semibold text-[var(--foreground)]">
                       {product.category}
                     </span>
                     <div className="hidden md:block w-[1px] h-12 bg-gray-500 dark:bg-gray-400 mx-4"></div>
@@ -332,7 +332,7 @@ const CategorySection = ({ category, products }) => {
   return (
     <div className="container-padding mb-16">
       <div className="flex items-center justify-between mb-6">
-        <h2 className="sub-title !font-poppins-bold font-bold text-[var(--foreground)]">
+        <h2 className="sub-title !font-poppins-semibold text-[var(--foreground)]">
           {category}
         </h2>
 
