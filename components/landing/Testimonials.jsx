@@ -122,7 +122,7 @@ export default function Testimonials() {
        "
                 >
                   {/* Top */}
-                  <div className="flex items-start justify-between flex-shrink-0 border-b-[3px] border-dotted border-[#808080]/20 pb-4">
+                  <div className="flex items-start justify-between flex-shrink-0  pb-4 relative">
                     <div className="flex items-center gap-3">
                       <div>
                         <h3 className="font-extrabold text-[24px]">{t.name}</h3>
@@ -134,6 +134,14 @@ export default function Testimonials() {
                         </p>
                       </div>
                     </div>
+
+                    <div
+                      className="absolute bottom-0 left-0 right-0 h-[3px]"
+                      style={{
+                        background:
+                          "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
+                      }}
+                    />
                   </div>
                   {/* <hr
                     style={{ borderColor: "var(--muted)", opacity: 0.2 }}
