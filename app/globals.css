@@ -13,8 +13,8 @@
   --gray-white: #555555;
   --white-black: #ffffff;
   --black-white: #232323;
-  --eee-gray: #eee;
-  --eee-black: #eee;
+  --eee-gray: #f4f4f4;
+  --eee-black: #f4f4f4;
   --product-tab: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
   --darkGray-white: #1e2939;
   --gradient-line: linear-gradient(
@@ -875,13 +875,14 @@ input:-webkit-autofill:focus {
 
 /* Card height - Taller and more balanced */
 .case-study-card {
-  height: 550px; /* Good respectable size */
+  height: 600px; /* Good respectable size */
 }
 
 /* Image height - proportional to card */
 .case-study-image {
   height: 220px; /* Taller image for better visual impact */
 }
+
 
 /* Line clamp utilities */
 .line-clamp-3 {
@@ -906,7 +907,7 @@ body {
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .case-study-card {
-    height: 500px; /* Slightly shorter on mobile but still good */
+    height: 550px; /* Slightly shorter on mobile but still good */
   }
 
   .case-study-image {
