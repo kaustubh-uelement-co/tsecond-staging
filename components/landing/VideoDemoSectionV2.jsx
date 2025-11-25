@@ -125,7 +125,7 @@ const VideoDemoSectionV2 = () => {
   };
 
   return (
-    <div className="w-full relative bg-black">
+    <div className="w-full relative bg-black ">
       <div className="p-6 z-10 hidden lg:flex mx-6 justify-between bg-[#080B11]">
         {videos.map((video, index) => {
           const isActive = activeIndex === index;

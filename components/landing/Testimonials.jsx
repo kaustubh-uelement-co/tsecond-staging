@@ -115,11 +115,11 @@ export default function Testimonials() {
             className="overflow-hidden hero-swiper"
           >
             {testimonials.map((t) => (
-              <SwiperSlide key={t.id} className="!h-auto pb-6">
+              <SwiperSlide key={t.id} className="!h-auto pb-10">
                 <div
                   className="bg-[var(--white-black)] rounded-[10px] p-6 flex flex-col gap-4 
-       w-full h-full md:min-h-[300px] transition-all transform 
-       hover:scale-101 hover:shadow-xl"
+       w-full h-full md:min-h-[300px] transition-all transform shadow-md
+       "
                 >
                   {/* Top */}
                   <div className="flex items-start justify-between flex-shrink-0 border-b-[3px] border-dotted border-[#808080]/20 pb-4">
