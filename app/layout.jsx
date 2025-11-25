@@ -9,6 +9,7 @@ import ClientLayoutWrapper from "@components/global/ClientLayoutWrapper";
 import { ThemeProvider } from "@components/context/ThemeContext";
 import Script from "next/script";
 import RecaptchaProvider from "./RecaptchaProvider";
+import CookieBanner from "@components/global/CookieBanner";
 
 const DEFAULT_SITE_URL = "https://tsecondtest.thedigitaldrift.in";
 
@@ -240,6 +241,7 @@ export default function RootLayout({ children }) {
               <Suspense fallback={null}>
                 <Footer />
               </Suspense>
+              {/* <CookieBanner /> */}
               <Toaster
                 position="top-right"
                 toastOptions={{
