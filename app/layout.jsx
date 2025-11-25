@@ -241,7 +241,7 @@ export default function RootLayout({ children }) {
               <Suspense fallback={null}>
                 <Footer />
               </Suspense>
-              {/* <CookieBanner /> */}
+              <CookieBanner />
               <Toaster
                 position="top-right"
                 toastOptions={{
