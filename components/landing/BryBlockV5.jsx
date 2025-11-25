@@ -12,6 +12,7 @@ import { X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { Canvas } from "@react-three/fiber";
 import { Html, OrbitControls, useGLTF } from "@react-three/drei";
+import Loading from "@components/global/Loading";
 
 const BryBlockV5 = () => {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -123,13 +124,13 @@ const BryBlockV5 = () => {
   }, []);
 
   // Preload 3D models for better performance
-  useEffect(() => {
-    tabs.forEach((tab) => {
-      if (tab.modelSrc) {
-        useGLTF.preload(tab.modelSrc);
-      }
-    });
-  }, []);
+  // useEffect(() => {
+  //   tabs.forEach((tab) => {
+  //     if (tab.modelSrc) {
+  //       useGLTF.preload(tab.modelSrc);
+  //     }
+  //   });
+  // }, []);
 
   const handleViewIn360 = (modelUrl) => {
     setPopupModelUrl(modelUrl);
@@ -424,27 +425,23 @@ const BryBlockV5 = () => {
               </button>
 
               {/* 3D Model Canvas */}
-              <div className="flex-1">
+               <div className="flex-1">
                 <Canvas
                   className="w-full h-full"
-                  camera={{ position: [3, 3, 3], fov: 7 }}
-                  gl={{ antialias: true, alpha: true }}
+                  camera={{
+                    position: [3, 3, 3],
+                    fov: window.innerWidth <= 768 ? 12 : 7,
+                  }}
                 >
                   <ambientLight intensity={0.6} />
                   <directionalLight position={[5, 5, 5]} intensity={1} />
                   <directionalLight position={[-5, -5, -5]} intensity={0.5} />
-                  <spotLight
-                    position={[10, 10, 10]}
-                    angle={0.15}
-                    penumbra={1}
-                    intensity={0.5}
-                  />
 
                   <Suspense
                     fallback={
                       <Html center>
-                        <div className="flex items-center justify-center">
-                          <div className="w-12 h-12 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
+                        <div className="!w-[100vw] !h-[100vh]">
+                          <Loading />
                         </div>
                       </Html>
                     }
@@ -455,12 +452,9 @@ const BryBlockV5 = () => {
                   <OrbitControls
                     enablePan={true}
                     enableRotate={true}
-                    enableZoom={true}
                     autoRotate={false}
                     maxDistance={10}
                     minDistance={1}
-                    dampingFactor={0.05}
-                    rotateSpeed={0.5}
                   />
                 </Canvas>
               </div>
