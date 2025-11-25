@@ -29,7 +29,7 @@ const BryBlockV5 = () => {
       src: "/publicOPT/BRYCK1.webp",
       modelSrc: "/BRYCK_Model-1.glb",
       datasheet: "/Tsecond_BRYCK_datasheet.pdf",
-      img: "/productsOPT/BRYCK-Logo.webp",
+      img: "/productsNewOPT/BRYCK-Logo.webp",
       name: "BRYCK",
       activelink: "/products/edge-storage?tab=bryck",
       content:
@@ -40,7 +40,7 @@ const BryBlockV5 = () => {
       src: "/publicOPT/BRYCK1.webp",
       modelSrc: "/BRYCK_Model-1.glb",
       datasheet: "/Tsecond_BRYCK-AI_datasheet.pdf",
-      img: "/productsOPT/BRYCKAI_Logo.webp",
+      img: "/productsNewOPT/BRYCKAI_Logo.webp",
       name: "BRYCK AI",
       activelink: "/products/edge-ai?tab=bryck-ai",
       AI: true,
@@ -52,7 +52,7 @@ const BryBlockV5 = () => {
       src: "/publicOPT/block-image.webp",
       modelSrc: "/bryck_block-v1.0.glb",
       datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
-      img: "/productsOPT/BRYCKBlock_Logo.webp",
+      img: "/productsNewOPT/BRYCKBlock_Logo.webp",
       activelink: "/products/edge-storage?tab=bryck-block",
       name: "BRYCK Block (U.2)",
       content: "World's First 128 TB Fault Tolerance U.2 SSD",
@@ -62,7 +62,7 @@ const BryBlockV5 = () => {
       src: "/publicOPT/ai-drive-front.webp",
       modelSrc: "/Block-AI-Drive.glb",
       datasheet: "/Tsecond_AI_Drive_datasheet.pdf",
-      img: "/productsOPT/ai-drive-logo.webp",
+      img: "/productsNewOPT/ai-drive-logo.webp",
       name: "AI Drive (U.2)",
       activelink: "/products/edge-ai?tab=ai-drive",
       AI: true,
@@ -73,7 +73,7 @@ const BryBlockV5 = () => {
       src: "/publicOPT/BRYCK-Mini1.webp",
       modelSrc: "/Bryck-Block.glb",
       datasheet: "/Tsecond_BRYCK-Mini2_datasheet.pdf",
-      img: "/productsOPT/BRYCKMini_Logo.webp",
+      img: "/productsNewOPT/BRYCKMini_Logo.webp",
       name: "BRYCK Mini",
       activelink: "/products/edge-storage?tab=bryck-mini",
       content:
@@ -84,7 +84,7 @@ const BryBlockV5 = () => {
       src: "/publicOPT/BRYCK-Mini1.webp",
       modelSrc: "/Bryck-Block.glb",
       datasheet: "/Tsecond_BRYCK-AI-Mini_datasheet.pdf",
-      img: "/productsOPT/BRYCKAIMini_Logo.webp",
+      img: "/productsNewOPT/BRYCKAIMini_Logo.webp",
       name: "BRYCK AI Mini",
       activelink: "/products/edge-ai?tab=bryck-ai-mini",
       AI: true,
@@ -93,10 +93,10 @@ const BryBlockV5 = () => {
       highlights: ["Up to 256TB", "Up to 832 TOPS", "260W"],
     },
     {
-      src: "/productsOPT/Bryck Ai Cube.webp",
+      src: "/productsNewOPT/Bryck-Ai-Cube.webp",
       modelSrc: "/Block-APU.glb",
       datasheet: "/Tsecond_BRYCK-AI-CUBE_datasheet.pdf",
-      img: "",
+      img: "/productsNewOPT/Bryck-Ai-Cube.webp",
       name: "BRYCK AI Cube",
       activelink: "/products/edge-storage?tab=bryck-cube",
       AI: true,
@@ -348,14 +348,14 @@ const BryBlockV5 = () => {
 
                     {/* Right: text + highlights */}
                     <div className="w-[45%] h-full flex flex-col ">
-                      <div className="mb-4 -ml-3">
+                      <div className="mb-4">
                         {tab.img ? (
                           <Image
                             src={tab.img}
                             alt={tab.name}
                             width={220}
-                            height={60}
-                            className="h-16 w-auto object-contain"
+                            height={40}
+                            className="h-12 w-auto object-contain"
                             priority={index === 0}
                           />
                         ) : (

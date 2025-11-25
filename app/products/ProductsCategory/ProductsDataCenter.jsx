@@ -30,7 +30,7 @@ const ProductsDataCenter = () => {
       category: "Data Center",
       to: "/products/data-center?tab=ai-rack",
       image: "/landingOPT/ai-rack.webp",
-      logoimage: "/productsOPT/Ai-racklogo.webp",
+      logoimage: "/productsNewOPT/Ai-racklogo.webp",
       description:
         "The BRYCK AI Rack, also known as the BRYCK Tray, is a robust 4U rack-mountable solution designed to seamlessly integrate the powerful BRYCK AI platform with storage servers for demanding edge AI workloads. This system acts as an adaptor between the BRYCK AI compute units and the storage backend, connected via two high-speed PCIe Gen 4.0 x16 cables, enabling rapid data exchange with minimal latency.",
 
@@ -148,7 +148,7 @@ const ProductsDataCenter = () => {
       category: "Data Center",
       to: "/products/data-center?tab=bronto-stor",
       image: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
-      logoimage: "/productsOPT/BRONTO_STORlogo.webp",
+      logoimage: "/productsNewOPT/BRONTO_STORlogo.webp",
       datasheet: "/Tsecond_BRONTO-STOR_datasheet.pdf",
       description:
         "BRYCK Bronto Stor is a rugged, compact, and high-performance AI inferencing platform integrated with high-speed data storage designed for edge environments such as drones, robotics, autonomous vehicles, and video cameras. It provides a small form factor solution delivering unmatched edge AI compute with integrated NVMe storage, enabling real-time inference at the edge where data is generated, reducing dependency on cloud connectivity and data centers.",
@@ -313,7 +313,7 @@ const ProductsDataCenter = () => {
       id: "t2fx",
       to: "/products/data-center?tab=t2-fx",
       image: "/landingOPT/bronto-stor11.webp",
-      logoimage: "/productsOPT/T2-FX.webp",
+      logoimage: "/productsNewOPT/T2-FX.webp",
       datasheet: "/Tsecond_T2-FX_datasheet.pdf",
       description:
         "T2-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments. It delivers exceptional performance, reliability, and security for demanding workflows across Media, Aerospace, and Defense sectors.",
@@ -460,7 +460,7 @@ const ProductsDataCenter = () => {
       id: "t2fx",
       to: "/products/data-center?tab=t2-hx",
       image: "/productsOPT/t2hx.webp",
-      logoimage: "/productsOPT/T2-HX.webp",
+      logoimage: "/productsNewOPT/T2-HX.webp",
       datasheet: "/Tsecond_T2-HX_datasheet.pdf",
       description:
         "T2-HX is a 2U rack-mountable, spinning media-based storage system engineered for cost-efficient performance. With up to 250TB raw capacity and advanced self-healing capabilities, it ensures reliable, secure, and high-throughput data storage for Media, Defense, and Enterprise applications.",

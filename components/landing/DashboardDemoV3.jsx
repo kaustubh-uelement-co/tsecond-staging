@@ -12,7 +12,7 @@ import "swiper/css/pagination";
 const slides = [
   {
     id: 1,
-    title: "/productsOPT/DataDart.webp",
+    title: "/productsNewOPT/DataDart.webp",
     subtitle: "Data Migration Made Effortless",
     shortDescription:
       "Move petabytes of data securely without network limitations using rugged hardware and end-to-end encryption.",
@@ -30,7 +30,7 @@ const slides = [
   },
   {
     id: 2,
-    title: "/productsOPT/BRONTO_STORlogo.webp",
+    title: "/productsNewOPT/BRONTO_STORlogo.webp",
     subtitle: "Scale Out Software-Defined Storage",
     shortDescription:
       "Exabyte-scale software-defined storage with self-healing protection, multi-protocol access, and cloud-native architecture for AI/ML workloads.",
@@ -48,7 +48,7 @@ const slides = [
   },
   {
     id: 3,
-    title: "/productsOPT/bryck-oslogo3.webp",
+    title: "/productsNewOPT/bryck-oslogo.webp",
     subtitle: "Activating Data That Runs World",
     shortDescription:
       "Advanced edge computing OS that brings AI processing and storage to the edge, enabling real-time decisions without cloud dependency.",

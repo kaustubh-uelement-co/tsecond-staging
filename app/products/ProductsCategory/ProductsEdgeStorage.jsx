@@ -29,7 +29,7 @@ const ProductsEdgeStorage = () => {
       category: "Edge Storage",
       to: "/products/edge-storage?tab=bryck-block",
       image: "/publicOPT/block-image.webp",
-      logoimage: "/productsOPT/BRYCKBlock_Logo.webp",
+      logoimage: "/productsNewOPT/BRYCKBlock_Logo.webp",
       isCube: false,
      datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
       description:
@@ -180,7 +180,7 @@ const ProductsEdgeStorage = () => {
       category: "Edge Storage",
       to: "/products/edge-storage?tab=bryck-mini",
       image: "/productsOPT/BRYCK-Mini.webp",
-      logoimage: "/productsOPT/BRYCKMini_Logo.webp",
+      logoimage: "/productsNewOPT/BRYCKMini_Logo.webp",
       isCube: false,
       datasheet: "/Tsecond_BRYCK-Mini2_datasheet.pdf",
       description:
@@ -335,9 +335,9 @@ const ProductsEdgeStorage = () => {
     "BRYCK CUBE": {
       category: "Edge Storage",
       to: "/products/edge-storage?tab=bryck-cube",
-      image: "/productsOPT/Bryck-Cubelogo.webp",
+      image: "/productsNewOPT/Bryck-Cubelogo.webp",
       // logoimage: "/landingOPT/cube-logos.webp",
-      logoimage: "/productsOPT/Bryck-Cubelogo.webp",
+      logoimage: "/productsNewOPT/Bryck-Cubelogo.webp",
       iscube: true,
       isCubeimage: "/landingOPT/cube-logos.webp",
        datasheet: "/Tsecond_BRYCK-CUBE_datasheet.pdf",
@@ -488,7 +488,7 @@ const ProductsEdgeStorage = () => {
       category: "Edge Storage",
       to: "/products/edge-storage?tab=bryck",
       image: "/publicOPT/BRYCK_isolated.webp",
-      logoimage: "/productsOPT/BRYCK-Logo.webp",
+      logoimage: "/productsNewOPT/BRYCK-Logo.webp",
       isCube: false,
      datasheet: "/Tsecond_BRYCK_datasheet.pdf",
       description:

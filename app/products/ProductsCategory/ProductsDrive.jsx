@@ -27,7 +27,7 @@ const ProductsDrive = () => {
        category: "Drive",
       to: "/products/drive?tab=drive-bryck-block",
       image: "/publicOPT/block-image.webp",
-      logoimage: "/productsOPT/BRYCKBlock_Logo.webp",
+      logoimage: "/productsNewOPT/BRYCKBlock_Logo.webp",
       datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
       description:
         "BRYCK Block U.2 is a modular, high-capacity, and fault-tolerant NVMe SSD storage solution specifically designed for AI-driven workloads at the edge. It features a compact U.2 form factor that allows easy integration with existing edge deployments and seamless scalability to meet growing data and processing requirements. Equipped with eight independently managed modular NVMe controllers, BRYCK Block U.2 delivers flexible, high-performance storage optimized for demanding real-time AI applications.",
@@ -177,7 +177,7 @@ const ProductsDrive = () => {
        category: "Drive",
       to: "/products/drive?tab=drive-bryck-ai-block",
       image: "/publicOPT/ai-drive-front.webp",
-      logoimage: "/productsOPT/ai-drive-logo.webp",
+      logoimage: "/productsNewOPT/ai-drive-logo.webp",
       isAi: true,
       datasheet: "/Tsecond_AI_Drive_datasheet.pdf",
       description: `Tsecond's AI Drive is a comprehensive solution designed to address the challenges of data capture, processing, and movement in edge environments. While the term "AI Drive" isn't explicitly mentioned on Tsecond's website, their suite of products collectively embodies the concept of integrating AI capabilities directly at the edge.`,
