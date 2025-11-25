@@ -216,7 +216,7 @@ const Products = () => {
       <HeroSection products={heroProducts} />
 
       {/* Category Sections */}
-      <section className="py-8 bg-[#ffffff] dark:bg-[var(--background)]">
+      <section className="py-4 bg-[#ffffff] dark:bg-[var(--background)]">
         {categories.map((category) => (
           <CategorySection
             key={category}
@@ -401,12 +401,12 @@ const CategorySection = ({ category, products }) => {
           nextEl: nextRef.current,
         }}
         pagination={{
-          clickable: true,
-          bulletClass: "swiper-pagination-bullet category-bullet",
-          bulletActiveClass:
-            "swiper-pagination-bullet-active category-bullet-active",
-        }}
-        className="category-swiper"
+            clickable: true,
+            bulletClass: "swiper-pagination-bullet hero-bullet",
+            bulletActiveClass:
+              "swiper-pagination-bullet-active hero-bullet-active",
+          }}
+        className="hero-swiper "
       >
         {products.map((product, index) => (
           <SwiperSlide key={index}>
@@ -427,8 +427,8 @@ const StandardCard = ({ product, index }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white dark:bg-[#3b3b3b] rounded-[6px] overflow-hidden shadow-lg h-[500px] flex flex-col transition-colors">
-      <div className="p-4 bg-[#f4f4f4]">
+    <div className="bg-white dark:bg-[#3b3b3b] rounded-[6px] overflow-hidden shadow-lg h-[500px] flex flex-col transition-colors mb-8">
+      <div className="p-4 bg-[#f4f4f4] dark:bg-[#2a2a2a]">
         <div className="h-48 bg-white dark:bg-[#3b3b3b] flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
           <div
             className={`relative w-full ${
@@ -494,7 +494,7 @@ const DriveCard = ({ product }) => {
 
   return (
     <div className="bg-white dark:bg-[#1e1e1e] rounded-lg overflow-hidden shadow-lg h-[600px] flex flex-col transition-colors">
-      <div className="p-4 bg-[#f4f4f4]">
+      <div className="p-4 bg-[#f4f4f4] dark:bg-[#252525]">
         <div className="h-72 bg-white dark:bg-[#1e1e1e] flex items-center justify-center p-6 flex-shrink-0 rounded-[4px]">
           <div className="relative w-full h-full">
             <Image
