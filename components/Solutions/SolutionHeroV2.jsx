@@ -27,8 +27,8 @@ function SolutionHeroV2({
       <div className="relative z-10 container mx-auto px-6 h-full flex flex-col md:flex-row items-center">
         {/* Left side - Title */}
         <div className="flex flex-col justify-center py-8 md:w-1/2 w-full text-center md:text-left">
-          <h1 className="title mb-4 capitalizen">{title}</h1>
-          <div className="sub-title text-white">{subtitle}</div>
+          <h1 className="title mb-4 capitalize !text-white">{title}</h1>
+          <div className="sub-title !text-white">{subtitle}</div>
         </div>
 
         {/* Right side - Features Box */}

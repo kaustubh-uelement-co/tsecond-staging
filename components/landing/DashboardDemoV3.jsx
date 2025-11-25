@@ -101,6 +101,8 @@ const DashboardDemoV3 = () => {
           modules={[Pagination, Autoplay]}
           slidesPerView={1}
           spaceBetween={10}
+          loop
+          speed={1400}
           autoplay={{
             delay: 5000,
             disableOnInteraction: false,
@@ -157,7 +159,7 @@ const DashboardDemoV3 = () => {
 
                       {/* Heading & description */}
                       <div className="space-y-3 md:space-y-4 text-center md:text-start">
-                        <h2 className="text-white font-poppins-bold text-xl md:text-3xl 3xl:text-4xl">
+                        <h2 className="text-white font-poppins-semibold text-xl md:text-3xl 3xl:text-4xl">
                           {slide.subtitle}
                         </h2>
                         <p className="text-sm md:text-base 3xl:text-lg text-gray-200 leading-relaxed max-w-xl">

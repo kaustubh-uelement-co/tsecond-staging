@@ -165,7 +165,7 @@ const DashboardDemo = () => {
                   {/* Title and Subtitle */}
                   <div>
                     {slide.bottomTitle && (
-                      <h3 className="text-white uppercase font-poppins-bold font-bold text-[18px] md:text-[24px] mb-3 leading-tight">
+                      <h3 className="text-white uppercase font-poppins-semibold text-[18px] md:text-[24px] mb-3 leading-tight">
                         {slide.bottomTitle}
                       </h3>
                     )}

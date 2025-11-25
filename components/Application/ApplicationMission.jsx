@@ -29,12 +29,12 @@ const ApplicationMission = () => {
         {/* Right side */}
         <div className="flex-1 text-base sm:text-[18px] font-poppins font-bold dark:text-white leading-relaxed flex flex-col justify-between">
           <div className="space-y-6">
-            <p className="font-poppins-bold">
+            <p className="font-poppins-semibold">
               Our advanced Edge AI and storage platforms are engineered for the
               most demanding conditions disconnected, power-denied, and
               communication restricted.
             </p>
-            <p className="mt-2 font-poppins-bold">
+            <p className="mt-2 font-poppins-semibold">
               From Rugged & compact devices to petabyte-scale systems:
             </p>
             <div className="mt-2">

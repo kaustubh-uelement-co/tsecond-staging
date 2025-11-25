@@ -25,7 +25,7 @@ const steps = [
   {
     title: "Upload",
     description:
-      "To the infrastructure of your choice — cloud or on-premise",
+      "To the infrastructure of your choice, cloud or on-premise",
     icon: "/images/pioneer/tsecond-circle-icon-4.png",
   },
 ];
@@ -73,7 +73,7 @@ export default function PioneerAI() {
                 className="w-25 h-25 object-contain"
               />
             </div>
-            <h3 className="font-bold font-poppins-bold text-[15px] md:text-[17px] 3xl:text-[19px] mb-1">{step.title}</h3>
+            <h3 className="font-bold font-poppins-semibold text-[15px] md:text-[17px] 3xl:text-[19px] mb-1">{step.title}</h3>
             <p className="text-[13px] md:text-[15px] 3xl:text-[17px] font-poppins text-center max-w-[170px] md:h-[120px]">
               {step.description}
             </p>
@@ -117,7 +117,7 @@ export default function PioneerAI() {
                 className="w-full h-full object-contain"
               />
             </div>
-            <h3 className="font-bold font-poppins-bold text-[16px] mb-1 text-center">
+            <h3 className="font-bold font-poppins-semibold text-[16px] mb-1 text-center">
               {steps[0].title}
             </h3>
             <p className="text-[13px] font-poppins text-center">
@@ -144,7 +144,7 @@ export default function PioneerAI() {
                 className="w-full h-full object-contain"
               />
             </div>
-            <h3 className="font-bold font-poppins-bold text-[16px] mb-1 text-center">
+            <h3 className="font-bold font-poppins-semibold text-[16px] mb-1 text-center">
               {steps[1].title}
             </h3>
             <p className="text-[13px] font-poppins text-center">
@@ -174,7 +174,7 @@ export default function PioneerAI() {
                 className="w-full h-full object-contain"
               />
             </div>
-            <h3 className="font-bold font-poppins-bold text-[16px] mb-1 text-center">
+            <h3 className="font-bold font-poppins-semibold text-[16px] mb-1 text-center">
               {steps[2].title}
             </h3>
             <p className="text-[13px] font-poppins text-center">
@@ -200,7 +200,7 @@ export default function PioneerAI() {
                 className="w-full h-full object-contain"
               />
             </div>
-            <h3 className="font-bold font-poppins-bold text-[16px] mb-1 text-center">
+            <h3 className="font-bold font-poppins-semibold text-[16px] mb-1 text-center">
               {steps[3].title}
             </h3>
             <p className="text-[13px] font-poppins text-center">
@@ -230,7 +230,7 @@ export default function PioneerAI() {
                 className="w-full h-full object-contain"
               />
             </div>
-            <h3 className="font-bold font-poppins-bold text-[16px] mb-1 text-center">
+            <h3 className="font-bold font-poppins-semibold text-[16px] mb-1 text-center">
               {steps[4].title}
             </h3>
             <p className="text-[13px] font-poppins text-center">

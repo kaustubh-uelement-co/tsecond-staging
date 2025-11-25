@@ -217,7 +217,7 @@ const ProductsCategoryPageLayout = ({
             <section className="w-full p-6 md:px-20 max-w-[1200px] flex flex-col gap-6">
               {tabContent[activeTab.label]?.sectionTwo?.map((data) => (
                 <div key={data.title}>
-                  <h1 className="text-lg sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)]">
+                  <h1 className="text-lg sm:text-2xl font-poppins-semibold text-[var(--black-white)]">
                     {data.title}
                   </h1>
                   <p className="mt-1 text-[var(--black-white)]">{data.desc}</p>
@@ -238,7 +238,7 @@ const ProductsCategoryPageLayout = ({
               </h6>
               {tabContent[activeTab.label]?.keycapabilities?.map((data) => (
                 <div key={data.title}>
-                  <h1 className="text-lg sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)]">
+                  <h1 className="text-lg sm:text-2xl font-poppins-semibold text-[var(--black-white)]">
                     {data.title}
                   </h1>
                   <p className="mt-1 text-[var(--black-white)]">{data.desc}</p>
@@ -262,7 +262,7 @@ const ProductsCategoryPageLayout = ({
                   {tabContent[activeTab.label]?.deploymentReadyPlatforms.map(
                     (data) => (
                       <div key={data.title}>
-                        <h1 className="text-lg sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)]">
+                        <h1 className="text-lg sm:text-2xl font-poppins-semibold text-[var(--black-white)]">
                           {data.title}
                         </h1>
                         <p className="mt-1">{data.desc}</p>

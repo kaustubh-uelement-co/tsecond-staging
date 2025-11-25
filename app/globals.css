@@ -4,7 +4,7 @@
 /* CSS Variables */
 :root {
   --background: #ffffff;
-  --foreground: #000000;
+  --foreground: #232323;
   --muted: #555555;
   --card: #f0f0f0;
   --navbar-height: 80px;
@@ -12,7 +12,7 @@
   --white-gray: #ffffff;
   --gray-white: #555555;
   --white-black: #ffffff;
-  --black-white: #000000;
+  --black-white: #232323;
   --eee-gray: #eee;
   --eee-black: #eee;
   --product-tab: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
@@ -87,15 +87,22 @@
 
 @layer base {
   @font-face {
-    font-family: "Poppins";
-    src: url("/fonts/Poppins-ExtraLight.woff2");
-    font-weight: 300;
+    font-family: "PoppinsBold";
+    src: url("/fonts/Poppins-Bold.ttf");
+    font-weight: 600;
     font-display: swap;
   }
 
   @font-face {
-    font-family: "PoppinsBold";
+    font-family: "Poppins";
     src: url("/fonts/Poppins-Regular.woff2");
+    font-weight: 400;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "PoppinsSemiBold";
+    src: url("/fonts/Poppins-SemiBold.ttf");
     font-weight: 500;
     font-display: swap;
   }
@@ -121,15 +128,8 @@
     font-display: swap;
   }
 
-  @font-face {
-    font-family: "Roboto";
-    src: url("/fonts/Roboto-Regular.woff2");
-    font-weight: 300;
-    font-display: swap;
-  }
-
   body {
-    font-family: "Roboto", sans-serif;
+    font-family: "Poppins", sans-serif;
     background-color: var(--background);
     overflow-x: hidden;
   }
@@ -179,10 +179,10 @@
 
   --font-poppins: "Poppins", sans-serif;
   --font-poppins-bold: "PoppinsBold", sans-serif;
+  --font-poppins-semibold: "PoppinsSemiBold", sans-serif;
   --font-mont: "Montserrat", sans-serif;
   --font-mont-bold: "MontserratBold", sans-serif;
   --font-mont-semibold: "MontserratSemiBold", sans-serif;
-  --font-roboto: "Roboto", sans-serif;
 }
 
 /* Utilities */
@@ -313,7 +313,7 @@
 }
 
 .title {
-  @apply text-[26px] leading-[1.15] md:text-[34px] font-mont-semibold text-[#232323] dark:text-[#fff];
+  @apply text-[26px] leading-[1.15] md:text-[34px] font-mont-bold text-[#232323] dark:text-[#fff];
 }
 
 .sub-title {
@@ -321,7 +321,7 @@
 }
 
 .desc {
-  @apply text-[14px] md:text-[16px] 3xl:text-[18px] font-roboto text-[#232323] dark:text-[#ccc];
+  @apply text-[14px] md:text-[16px] 3xl:text-[18px] font-poppins-semibold text-[#232323] dark:text-[#ccc];
 }
 
 #footer {

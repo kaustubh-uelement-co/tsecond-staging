@@ -1,14 +1,10 @@
 "use client "
 
-// import { useEffect, useRef } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import Image from "next/image";
-// import { Navigation } from "swiper/modules";
 import "swiper/css";
-// import "swiper/css/navigation";
 import { Autoplay, Pagination } from "swiper/modules";
 import "swiper/css/pagination";
-// import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 
 const testimonials = [
   {
@@ -102,10 +98,11 @@ export default function Testimonials() {
               disableOnInteraction: true,
               pauseOnMouseEnter: true,
             }}
-            pagination={{
+           pagination={{
               clickable: true,
-              dynamicBullets: true,
-              el: '.custom-pagination', // Custom pagination element
+              bulletClass: "swiper-pagination-bullet hero-bullet",
+              bulletActiveClass:
+                "swiper-pagination-bullet-active hero-bullet-active",
             }}
             touchEventsTarget="container"
             simulateTouch={true}
@@ -115,10 +112,10 @@ export default function Testimonials() {
               768: { slidesPerView: 2 },
               1024: { slidesPerView: 3 },
             }}
-            className="overflow-hidden"
+            className="overflow-hidden hero-swiper"
           >
             {testimonials.map((t) => (
-              <SwiperSlide key={t.id} className="!h-auto">
+              <SwiperSlide key={t.id} className="!h-auto pb-6">
                 <div
                   className="bg-[var(--white-black)] rounded-[10px] p-6 flex flex-col gap-4 
        w-full h-full md:min-h-[300px] transition-all transform 
@@ -138,7 +135,6 @@ export default function Testimonials() {
                       </div>
                     </div>
                   </div>
-
                   <hr
                     style={{ borderColor: "var(--muted)", opacity: 0.2 }}
                     className="flex-shrink-0"

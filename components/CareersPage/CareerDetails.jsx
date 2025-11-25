@@ -317,13 +317,13 @@ const CareerDetails = () => {
       >
         <div className="absolute inset-0 bg-black/80"></div>
         <div className="relative text-center px-6">
-          <h1 className="text-[26px] md:text-[38px] font-poppins-bold mb-1 font-bold">
+          <h1 className="text-[26px] md:text-[38px] font-poppins-semibold mb-1 font-bold">
             Your Next Career
           </h1>
-          <h2 className="ttext-[26px] md:text-[38px] font-poppins-bold mb-2 font-bold">
+          <h2 className="ttext-[26px] md:text-[38px] font-poppins-semibold mb-2 font-bold">
             Where AI Meets Real-World Impact
           </h2>
-          <p className="md:w-[70%] w-full mx-auto text-gray-200 text-sm md:text-[20px] font-poppins-bold">
+          <p className="md:w-[70%] w-full mx-auto text-gray-200 text-sm md:text-[20px] font-poppins-semibold">
             At Tsecond, you'll work at the intersection of cutting-edge
             technology & global mission-critical challenges.
           </p>
@@ -332,7 +332,7 @@ const CareerDetails = () => {
       <div className="container-padding section-block-padding bg-[#EEE] dark:bg-[var(--background)]">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
           <div className="order-2 lg:order-1 bg-white dark:bg-[#555] rounded-[10px] p-8">
-            <h1 className="text-[20px] md:text-[24px] lg:text-[28px] font-mont-bold mb-6 border-b pb-2 border-[#8a8a8a] dark:border-[#fff] inline-block">
+            <h1 className="text-[20px] md:text-[24px] lg:text-[28px] font-poppins-semibold mb-6 border-b pb-2 border-[#8a8a8a] dark:border-[#fff] inline-block">
               {jobData.title}
             </h1>
 
@@ -385,7 +385,7 @@ const CareerDetails = () => {
             </div>
 
             <div className="mb-8">
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
+              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-semibold mb-2">
                 Role Overview
               </h2>
               <p
@@ -395,7 +395,7 @@ const CareerDetails = () => {
             </div>
 
             <div className="mb-8">
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
+              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-semibold mb-2">
                 Key Responsibilities
               </h2>
 
@@ -424,7 +424,7 @@ const CareerDetails = () => {
 
             {/* Required Skills */}
             <div className="mb-8">
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
+              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-semibold mb-2">
                 Required Qualifications
               </h2>
               <ul className="space-y-3">
@@ -447,7 +447,7 @@ const CareerDetails = () => {
 
             {jobData?.preferredSkills && (
               <div className="mb-8">
-                <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
+                <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-semibold mb-2">
                   Preferred Qualifications
                 </h2>
                 <ul className="space-y-3">
@@ -470,7 +470,7 @@ const CareerDetails = () => {
             )}
 
             <div>
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
+              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-semibold mb-2">
                 Why Join Tsecond?
               </h2>
               <ul className="space-y-3">
@@ -495,7 +495,7 @@ const CareerDetails = () => {
           {/* Right Section - Application Form */}
           <div className="order-2">
             <div className="bg-white dark:bg-[#555] backdrop-blur-[6px] border border-white/20 shadow-xl rounded-[10px] p-8 lg:sticky lg:top-24">
-              <h3 className="text-[22px] md:text-[28px] font-bold text-left mb-6 font-poppins-bold">
+              <h3 className="text-[22px] md:text-[28px] font-bold text-left mb-6 font-poppins-semibold">
                 Apply for this Opportunity
               </h3>
 
