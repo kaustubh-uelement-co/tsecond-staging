@@ -87,21 +87,11 @@ export default function PioneerAI() {
                     zIndex: 0,
                   }}
                 />
-                {/* <div
-                  className="h-50 absolute bottom-0 left-1/2 -z-10"
-                  style={{
-                    width: "0px",
-                    borderLeft: "2px dashed #a3a3a3",
-                    transform: "translateX(-50%)",
-                  }}
-                /> */}
               </>
             )}
           </div>
         ))}
       </div>
-
-      {/* mobile view */}
 
       {/* mobile view */}
       <div className="flex md:hidden flex-col items-center w-full gap-8 mt-8">
@@ -152,11 +142,11 @@ export default function PioneerAI() {
 
 
         {/* Row 2: Process → Move */}
-        <div className="flex items-center justify-between gap-2 w-full px-4 relative">
+        <div className="flex justify-between gap-2 w-full px-4 relative">
           {/* Process */}
           <div className="flex flex-col items-center flex-1 max-w-[140px] relative">
              <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold  text-[#eeeeee] pointer-events-none -mt-[3rem] -ml-[2.5rem]">
-              4
+              3
             </div>
            
             <div className="rounded-full w-20 h-20 flex items-center justify-center mb-2 relative z-10">
@@ -176,9 +166,9 @@ export default function PioneerAI() {
           </div>
 
           {/* Move */}
-          <div className="flex flex-col items-center flex-1 max-w-[140px] -mt-[20px]">
-            <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] pointer-events-none -mt-[2.5rem] xs:-mt-[3rem] sm:-mt-[3rem] ml-[3.3rem] xs:ml-[2.5rem] sm:ml-[3rem]">
-              3
+          <div className="flex flex-col items-center flex-1 max-w-[140px] relative">
+            <div className="absolute top-0 right-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] pointer-events-none  -mt-[2.5rem] -mr-[0.5rem]">
+              4
             </div>
             <div className="rounded-full w-20 h-20 flex items-center justify-center mb-2 relative z-10">
               <img
