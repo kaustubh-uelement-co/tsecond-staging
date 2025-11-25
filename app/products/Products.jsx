@@ -216,7 +216,7 @@ const Products = () => {
       <HeroSection products={heroProducts} />
 
       {/* Category Sections */}
-      <section className="py-8 bg-[#EEEEEE] dark:bg-[var(--background)]">
+      <section className="py-4 bg-[#ffffff] dark:bg-[var(--background)]">
         {categories.map((category) => (
           <CategorySection
             key={category}
@@ -236,8 +236,18 @@ const HeroSection = ({ products }) => {
   const swiperRef = useRef(null);
 
   return (
-    <div className="w-full bg-white dark:bg-[#1e1e1e] py-0 transition-colors">
-      <div className="container-padding">
+    <div
+      className="w-full relative py-0 transition-colors"
+      style={{
+        backgroundColor: "#050816",
+        backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundRepeat: "no-repeat",
+      }}
+    >
+      <div className="absolute inset-0 bg-black/50" />
+      <div className="px-6 pt-2">
         <Swiper
           modules={[Pagination, Autoplay]}
           spaceBetween={30}
@@ -258,25 +268,27 @@ const HeroSection = ({ products }) => {
         >
           {products.map((product, index) => (
             <SwiperSlide key={index}>
-              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 py-8">
+              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 px-4 py-8 mb-6 rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
                 {/* Right - Image (First on mobile) */}
-                <div className="flex-1 flex justify-center order-1 md:order-2 w-full">
-                  <div className="relative w-full max-w-md h-64 md:h-80">
-                    <Image
-                      src={product.img}
-                      alt={product.displayName}
-                      fill
-                      className="object-contain"
-                      priority={index === 0}
-                      sizes="(max-width: 768px) 100vw, 50vw"
-                    />
+                <div className="flex-1 flex justify-end order-1 md:order-2 w-full ">
+                  <div className="relative w-full max-w-md h-[280px] md:h-[300px] rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center">
+                    <div className="relative w-full h-full">
+                      <Image
+                        src={product.img}
+                        alt={product.displayName}
+                        fill
+                        className="object-contain"
+                        priority={index === 0}
+                        sizes="(max-width: 768px) 90vw, 45vw"
+                      />
+                    </div>
                   </div>
                 </div>
 
                 {/* Left - Content (Second on mobile) */}
                 <div className="flex-1 text-center md:text-left pl-2 order-2 md:order-1">
                   <div className="mb-4 flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-0">
-                    <span className="text-2xl md:text-3xl font-poppins-semibold text-[var(--foreground)]">
+                    <span className="text-2xl md:text-3xl font-poppins-semibold text-white">
                       {product.category}
                     </span>
                     <div className="hidden md:block w-[1px] h-12 bg-gray-500 dark:bg-gray-400 mx-4"></div>
@@ -297,10 +309,10 @@ const HeroSection = ({ products }) => {
                       )}
                     </div>
                   </div>
-                  <h2 className="text-2xl md:text-4xl font-bold mb-4 text-[var(--foreground)]">
+                  <h2 className="text-2xl md:text-4xl font-bold mb-4 text-white">
                     {product.title}
                   </h2>
-                  <p className="text-[var(--muted)] mb-6 max-w-xl mx-auto md:mx-0">
+                  <p className="text-white mb-6 max-w-xl mx-auto md:mx-0">
                     {product.description}
                   </p>
                   <button
@@ -389,19 +401,19 @@ const CategorySection = ({ category, products }) => {
           nextEl: nextRef.current,
         }}
         pagination={{
-          clickable: true,
-          bulletClass: "swiper-pagination-bullet category-bullet",
-          bulletActiveClass:
-            "swiper-pagination-bullet-active category-bullet-active",
-        }}
-        className="category-swiper"
+            clickable: true,
+            bulletClass: "swiper-pagination-bullet hero-bullet",
+            bulletActiveClass:
+              "swiper-pagination-bullet-active hero-bullet-active",
+          }}
+        className="hero-swiper "
       >
         {products.map((product, index) => (
           <SwiperSlide key={index}>
             {isDrive ? (
               <DriveCard product={product} />
             ) : (
-              <StandardCard product={product} index={index}/>
+              <StandardCard product={product} index={index} />
             )}
           </SwiperSlide>
         ))}
@@ -415,24 +427,36 @@ const StandardCard = ({ product, index }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white dark:bg-[#3b3b3b] rounded-[12px] overflow-hidden shadow-lg h-[500px] flex flex-col transition-colors">
-      <div className="h-48 bg-white dark:bg-[#3b3b3b] flex items-center justify-center p-4 flex-shrink-0">
-        <div className={`relative w-full ${
-            product.name === "bryck-ai-cube" || product.name === "bryck-cube" ? "h-[60px]" : "h-full"
-          }`}>
-          <Image
-            src={product.img}
-            alt={product.displayName}
-            fill
-            className="object-contain"
-          />
+    <div className="bg-white dark:bg-[#3b3b3b] rounded-[6px] overflow-hidden shadow-lg h-[500px] flex flex-col transition-colors mb-8">
+      <div className="p-4 bg-[#f4f4f4] dark:bg-[#2a2a2a]">
+        <div className="h-48 bg-white dark:bg-[#3b3b3b] flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
+          <div
+            className={`relative w-full ${
+              product.name === "bryck-ai-cube" || product.name === "bryck-cube"
+                ? "h-[60px]"
+                : "h-full"
+            }`}
+          >
+            <Image
+              src={product.img}
+              alt={product.displayName}
+              fill
+              className="object-contain"
+            />
+          </div>
         </div>
       </div>
 
-      <div className="p-6 flex-1 flex flex-col bg-[#f3f3f3] dark:bg-[#2a2a2a] justify-between transition-colors">
+      <div className="p-6 flex-1 flex flex-col bg-[#f4f4f4] dark:bg-[#2a2a2a] justify-between transition-colors">
         <div className="mb-4 h-10 flex items-center flex-shrink-0">
           {product.logoImg ? (
-            <div className={`relative ${product.name === "bryck-ai-mini" ? "h-[50px] w-42 " : "h-full w-42 "}`}>
+            <div
+              className={`relative ${
+                product.name === "bryck-ai-mini"
+                  ? "h-[50px] w-42 "
+                  : "h-full w-42 "
+              }`}
+            >
               <Image
                 src={product.logoImg}
                 alt={product.displayName}
@@ -453,7 +477,7 @@ const StandardCard = ({ product, index }) => {
 
         <div className="flex justify-center">
           <button
-            className="px-8 py-2 border-2 border-black dark:border-white text-black dark:text-white rounded-full hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition min-w-[200px]"
+            className="px-8 py-2 border-1 border-[#232223] dark:border-white text-[#232223] dark:text-white rounded-[6px] hover:bg-[#232223] hover:text-white dark:hover:bg-white dark:hover:text-[#232223] transition min-w-[200px]"
             onClick={() => router.push(product.link)}
           >
             Know more
@@ -470,18 +494,20 @@ const DriveCard = ({ product }) => {
 
   return (
     <div className="bg-white dark:bg-[#1e1e1e] rounded-lg overflow-hidden shadow-lg h-[600px] flex flex-col transition-colors">
-      <div className="h-72 bg-white dark:bg-[#1e1e1e] flex items-center justify-center p-6 flex-shrink-0">
-        <div className="relative w-full h-full">
-          <Image
-            src={product.img}
-            alt={product.displayName}
-            fill
-            className="object-contain"
-          />
+      <div className="p-4 bg-[#f4f4f4] dark:bg-[#252525]">
+        <div className="h-72 bg-white dark:bg-[#1e1e1e] flex items-center justify-center p-6 flex-shrink-0 rounded-[4px]">
+          <div className="relative w-full h-full">
+            <Image
+              src={product.img}
+              alt={product.displayName}
+              fill
+              className="object-contain"
+            />
+          </div>
         </div>
       </div>
 
-      <div className="p-6 flex-1 flex flex-col bg-[#f3f3f3] dark:bg-[#252525] justify-between transition-colors">
+      <div className="p-6 flex-1 flex flex-col bg-[#f4f4f4] dark:bg-[#252525] justify-between transition-colors">
         <div className="mb-6 h-10 flex items-center flex-shrink-0">
           {product.logoImg ? (
             <div className="relative h-full w-32">
@@ -505,7 +531,7 @@ const DriveCard = ({ product }) => {
 
         <div className="flex justify-center">
           <button
-            className="px-8 py-2 border-2 border-black dark:border-white text-black dark:text-white rounded-full hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition min-w-[200px]"
+            className="px-8 py-2 border-1 border-[#232223] dark:border-white text-[#232223] dark:text-white rounded-[6px] hover:bg-[#232223] hover:text-white dark:hover:bg-white dark:hover:text-[#232223] transition min-w-[200px]"
             onClick={() => router.push(product.link)}
           >
             Know more
