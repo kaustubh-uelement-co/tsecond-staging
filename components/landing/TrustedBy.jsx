@@ -1,4 +1,4 @@
-"use client "
+"use client ";
 import Image from "next/image";
 const grid = {
   row1: [
@@ -29,7 +29,10 @@ const grid = {
     { light: "/logosOPT/stream.webp", dark: "/logosOPT/dark/stremland.webp" },
     { light: "/logosOPT/sphere.webp", dark: "/logosOPT/dark/Sphere.webp" },
     { light: "/logosOPT/sigma.webp", dark: "/logosOPT/dark/sigma.webp" },
-    { light: "/logosOPT/mobilize.webp", dark: "/logosOPT/dark/image (27).webp" },
+    {
+      light: "/logosOPT/mobilize.webp",
+      dark: "/logosOPT/dark/image (27).webp",
+    },
     { light: "/logosOPT/hailo.webp", dark: "/logosOPT/dark/ai.webp" },
     { light: "/logosOPT/esl.webp", dark: "/logosOPT/dark/esl.webp" },
     { light: "/logosOPT/arri.webp", dark: "/logosOPT/dark/arri.webp" },
@@ -63,14 +66,15 @@ const TrustedBy = () => {
             Partnerships & Associations
           </h1>
 
-          {/* Grid - 9 logos per row */}
+          {/* Desktop view */}
           <div className="hidden lg:grid md:grid-cols-9 grid-cols-9 grid-rows-4">
             {Object.keys(grid).map((rowKey, rowIndex) =>
               grid[rowKey].map((item, colIndex) => (
                 <div
                   key={`${rowKey}-${colIndex}`}
-                  className={`${baseCell} border-b-[3px] ${borderColor} ${colIndex !== 8 ? "border-r-[3px]" : ""
-                    } ${rowIndex === 3 ? "!border-b-0" : ""}`}
+                  className={`${baseCell} border-b-[3px] ${borderColor} ${
+                    colIndex !== 8 ? "border-r-[3px]" : ""
+                  } ${rowIndex === 3 ? "!border-b-0" : ""}`}
                 >
                   <Image
                     loading="lazy"
@@ -90,7 +94,7 @@ const TrustedBy = () => {
                     width={100}
                     height={60}
                     className="object-contain md:max-w-[100px] md:max-h-[60px] max-h-[30px] max-w-[30px] hidden dark:block"
-                    style={{ height: "auto", width: "auto" }}   // <-- ADDED
+                    style={{ height: "auto", width: "auto" }} // <-- ADDED
                     sizes="(min-width: 768px) 100px, 30px"
                   />
                 </div>
@@ -98,7 +102,7 @@ const TrustedBy = () => {
             )}
           </div>
 
-
+          {/* Mobile view */}
           <div className="grid grid-cols-6 grid-rows-6 lg:hidden w-full">
             {allLogos.map((item, idx) => {
               const colIndex = idx % 6;
@@ -107,9 +111,9 @@ const TrustedBy = () => {
               return (
                 <div
                   key={idx}
-                  className={`flex items-center justify-center border-gray-300
-                ${colIndex !== 5 ? "border-r" : ""} 
-                ${rowIndex !== 5 ? "border-b" : ""}`}
+                  className={`flex items-center justify-center  border-dotted border-[#808080]/20
+                ${colIndex !== 5 ? "border-r-[2px]" : ""} 
+                ${rowIndex !== 5 ? "border-b-[2px]" : ""}`}
                 >
                   <Image
                     loading="lazy"
@@ -118,7 +122,7 @@ const TrustedBy = () => {
                     width={45}
                     height={45}
                     className="object-contain max-w-[45px] max-h-[45px] block dark:hidden"
-                    style={{ height: "auto", width: "auto" }}   // <-- ADDED
+                    style={{ height: "auto", width: "auto" }} // <-- ADDED
                     sizes="45px"
                   />
                   <Image
@@ -128,7 +132,7 @@ const TrustedBy = () => {
                     width={45}
                     height={45}
                     className="object-contain max-w-[45px] max-h-[45px] hidden dark:block"
-                    style={{ height: "auto", width: "auto" }}   // <-- ADDED
+                    style={{ height: "auto", width: "auto" }} // <-- ADDED
                     sizes="45px"
                   />
                 </div>
