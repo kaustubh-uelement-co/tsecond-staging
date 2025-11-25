@@ -168,30 +168,30 @@ const DashboardDemoV3 = () => {
                       </div>
 
                       {/* Highlights row */}
-                      <div className="flex flex-row items-center justify-between gap-4 sm:gap-0 text-xs md:text-sm text-gray-100 h-[80px] py-4">
+                      <div className="flex flex-row items-center gap-4 sm:gap-6 text-xs md:text-sm text-gray-100 h-[80px] py-4">
                         {slide.highlights.map((h, idx) => (
                           <React.Fragment key={idx}>
-                            <span className="px-2 text-center w-full md:w-auto ">
+                            <span className="px-2 text-center w-full md:w-auto">
                               {h}
                             </span>
                             {idx < slide.highlights.length - 1 && (
-                              <div className="block w-px h-6 bg-white/90" />
+                              <div className="block w-px h-6 bg-white/90 " />
                             )}
                           </React.Fragment>
                         ))}
                       </div>
 
                       {/* Buttons */}
-                      <div className="flex flex-row sm:flex-row gap-4 pt-2 md:pt-4">
+                      <div className="flex flex-row gap-4 pt-2 md:pt-4">
                         <button
-                          className="gradient-bg-btn flex-1"
+                          className="gradient-bg-btn w-[270px]"
                           onClick={() => handleKnowMore(slide)}
                         >
                           {slide.primaryBtn}
                         </button>
 
                         <button
-                          className="flex-1 py-3 md:py-3.5 rounded-[6px] border border-white/70 bg-transparent text-white text-sm md:text-base font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all"
+                          className="w-[270px] py-3 md:py-3.5 rounded-[6px] border border-white/70 bg-transparent text-white text-sm md:text-base font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all"
                           onClick={handleScheduleDemo}
                         >
                           <svg

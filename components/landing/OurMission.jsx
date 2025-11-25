@@ -32,7 +32,7 @@ const OurMission = () => {
         </h1>
         <div className="w-fit mx-auto">
           <div className="w-full flex justify-center my-6 md:my-10">
-            <div className="w-full border-t-[3px] border-dotted border-[#808080]/60" />
+            <div className="w-full border-t-[3px] border-dotted border-[#808080]/20" />
           </div>
           <h2 className="md:text-[20px] text-[16px] font-poppins-semibold mb-4 text-center text-[#232323] dark:text-white w-full">
             Engineered for mission-critical operations in disconnected, power

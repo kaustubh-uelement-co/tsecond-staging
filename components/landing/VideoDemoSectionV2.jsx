@@ -214,7 +214,7 @@ const VideoDemoSectionV2 = () => {
                       <div className="grid grid-cols-1 md:grid-cols-2 md:gap-4 gap-3">
                         {video.bulletPoints.map((p, i) => (
                           <li key={i}
-                            className="relative md:!text-[14px] !text-[13px] font-poppins font-light text-white leading-[1.4]"
+                            className="relative md:!text-[14px] !text-[13px] font-poppins font-light text-white leading-[1.4] md:mr-6"
                           >
                             {p}
                           </li>

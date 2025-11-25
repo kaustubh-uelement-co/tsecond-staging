@@ -218,10 +218,7 @@ const CaseStudy = () => {
                 slidesPerView: 2.7,
                 spaceBetween: 20,
               },
-              1920: {
-                slidesPerView: 3.3,
-                spaceBetween: 20,
-              },
+             
             }}
             onBeforeInit={(swiper) => {
               swiper.params.navigation.prevEl = prevRef.current;
@@ -298,7 +295,7 @@ const CaseStudy = () => {
 // Case Study Card Component with Viewport-Based Height
 const CaseStudyCard = ({ study }) => {
   return (
-    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg flex flex-col case-study-card ">
+    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg flex flex-col case-study-card">
       {/* Category Header */}
       <div className="px-4 md:px-6 pt-4 md:pt-5 pb-5 flex-shrink-0">
         <h3
@@ -331,7 +328,7 @@ const CaseStudyCard = ({ study }) => {
         </h4>
 
         {/* Description */}
-        <p className="text-xs md:text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-3 flex-shrink-0">
+        <p className="text-xs md:text-[12px] text-gray-600 dark:text-gray-400 leading-relaxed mb-3 flex-shrink-0">
           {study.desc}
         </p>
 

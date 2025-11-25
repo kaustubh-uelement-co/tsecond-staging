@@ -255,7 +255,7 @@ const BryBlockV5 = () => {
                       {tab.highlights?.map((highlight, idx) => (
                         <li
                           key={idx}
-                          className="pb-3 border-b-[3px] border-dotted border-[#808080]/60 text-center text-sm text-gray-800 w-8/12"
+                          className="pb-3 border-b-[3px] border-dotted border-[#808080]/20 text-center text-sm text-gray-800 w-8/12"
                         >
                           {highlight}
                         </li>
@@ -286,7 +286,7 @@ const BryBlockV5 = () => {
                 <div className="hidden md:flex py-6">
                   <div className="bg-white rounded-[8px] shadow-md p-8 flex items-center gap-10 w-full min-h-[50vh]">
                     {/* Left: image box */}
-                    <div className="w-1/2 h-full ">
+                    <div className="w-[55%] h-full ">
                       <div className="relative w-full h-full bg-[#f5f5f5] rounded-[8px] flex items-center justify-center">
                         {!loadedImages[index] && (
                           <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10 rounded-[8px]">
@@ -346,8 +346,8 @@ const BryBlockV5 = () => {
                     </div>
 
                     {/* Right: text + highlights */}
-                    <div className="w-1/2 h-full flex flex-col ">
-                      <div className="mb-6">
+                    <div className="w-[45%] h-full flex flex-col ">
+                      <div className="mb-4 -ml-3">
                         {tab.img ? (
                           <Image
                             src={tab.img}
@@ -364,19 +364,19 @@ const BryBlockV5 = () => {
                         )}
                       </div>
 
-                      <h1 className="title text-left title-content-gap text-[var(--black-white)] mb-8">
+                      <h1 className="title text-left text-[var(--black-white)] mb-4">
                         Pioneering Edge AI + Storage
                       </h1>
 
-                      <p className="text-lg text-[#232323] mb-6 leading-relaxed">
+                      <p className="text-lg text-[#232323] mb-4 leading-relaxed">
                         {tab.content}
                       </p>
 
-                      <ul className="space-y-4 mb-8">
+                      <ul className="space-y-4 mb-12">
                         {tab.highlights?.map((highlight, idx) => (
                           <li
                             key={idx}
-                            className="pb-3 border-b-[3px] border-dotted border-[#808080]/60 text-[15px] text-gray-800 flex items-center justify-between"
+                            className="pb-3 border-b-[3px] border-dotted border-[#808080]/20 text-[15px] text-gray-800 flex items-center justify-between"
                           >
                             <span>{highlight}</span>
                           </li>
@@ -412,7 +412,7 @@ const BryBlockV5 = () => {
       {showPopup && (
         <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50 p-2 sm:p-4">
           {/* Outer container */}
-          <div className="bg-black/10 backdrop-blur-md md:mt-10 w-full max-w-4xl h-full max-h-[75vh] p-4">
+          <div className="bg-[#EEE]/50 backdrop-blur-md md:mt-10 w-full max-w-4xl h-full max-h-[75vh] p-4 rounded-[8px]">
             {/* Inner gray box */}
             <div className="relative bg-[#EEE] flex flex-col w-full h-full overflow-hidden rounded-[8px]">
               {/* Close Button */}
@@ -433,7 +433,12 @@ const BryBlockV5 = () => {
                   <ambientLight intensity={0.6} />
                   <directionalLight position={[5, 5, 5]} intensity={1} />
                   <directionalLight position={[-5, -5, -5]} intensity={0.5} />
-                  <spotLight position={[10, 10, 10]} angle={0.15} penumbra={1} intensity={0.5} />
+                  <spotLight
+                    position={[10, 10, 10]}
+                    angle={0.15}
+                    penumbra={1}
+                    intensity={0.5}
+                  />
 
                   <Suspense
                     fallback={

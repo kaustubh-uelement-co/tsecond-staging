@@ -74,7 +74,7 @@ export default function PioneerAI() {
               />
             </div>
             <h3 className="font-bold font-poppins-semibold text-[15px] md:text-[17px] 3xl:text-[19px] mb-1">{step.title}</h3>
-            <p className="text-[13px] md:text-[15px] 3xl:text-[17px] font-poppins text-center max-w-[170px] md:h-[120px]">
+            <p className="text-[11px] md:text-[13px] 3xl:text-[15px] font-poppins text-center max-w-[170px] md:h-[120px]">
               {step.description}
             </p>
             {idx < steps.length - 1 && (
