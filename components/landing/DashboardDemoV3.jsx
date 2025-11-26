@@ -133,7 +133,7 @@ const DashboardDemoV3 = () => {
                             src={slide.title}
                             alt={slide.subtitle}
                             fill
-                            className="object-contain"
+                            className="object-contain md:object-left"
                             loading="lazy"
                             quality={85}
                           />
