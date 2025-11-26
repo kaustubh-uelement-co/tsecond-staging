@@ -148,7 +148,7 @@ const CertificatesAndAwards = () => {
           <h2 className="title">Accolades & Media Coverage</h2>
         </div>
 
-        <p className="desc text-[var(--muted)] mb-12 max-w-3xl">
+        <p className="desc text-[var(--muted)] mb-12">
           Tsecond is proud to be recognized with industry-leading certifications
           and prestigious awards, reflecting our unwavering commitment to
           technological excellence, innovation, and impact at the edge.
@@ -179,13 +179,13 @@ const CertificatesAndAwards = () => {
               768: { slidesPerView: 2 },
               1024: { slidesPerView: 3 },
             }}
-            className="!pb-10 overflow-hidden"
+            className="overflow-hidden"
           >
             {certificates.map((cert) => (
               <SwiperSlide key={cert.id}>
                 <div
                   className="bg-[var(--white-gray)] content-threesixt w-full h-[250px] 2xl:h-[300px] md:min-h-[300px] transition-all transform 
-       hover:scale-101 hover:shadow-xl !rounded-[10px] p-4 group cursor-pointer flex items-center justify-center text-center"
+      !rounded-[10px] p-4 group  flex items-center justify-center text-center"
                 >
                   <div className="flex flex-col items-center justify-start h-full">
                     <div className="md:h-[120px] h-[100px] flex items-center justify-center">
@@ -196,7 +196,7 @@ const CertificatesAndAwards = () => {
                         className="md:max-h-[120px] max-h-[100px] w-auto object-contain"
                       />
                     </div>
-                    <p className="md:text-[20px] text-[16px] font-bold text-[var(--muted)] mt-4 leading-snug">
+                    <p className="md:text-[16px] text-[15px] font-bold text-[var(--muted)] mt-4 leading-snug">
                       {cert.desc}
                     </p>
                   </div>
