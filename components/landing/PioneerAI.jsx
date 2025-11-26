@@ -51,12 +51,15 @@ export default function PioneerAI() {
       </div>
 
 
-      <div className="hidden md:flex flex-row items-center justify-center gap-x-0 md:gap-y-8 w-full">
+      <div className="hidden md:flex flex-row items-center justify-center gap-x-0 md:gap-y-8 w-full md:mt-10">
         {steps.map((step, idx) => (
           <div
             key={step.title}
             className="flex flex-col flex-1  relative z-10 items-center justify-center md:px-2 w-full md:w-auto text-[var(--black-white)]"
           >
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] pointer-events-none -mt-[5rem] -ml-[2.5rem]">
+              {idx + 1}
+            </div>
             {/* <div
               className={`${idx !== 0 &&
                 "w-[3px] h-[100px] [border-left:2px_dotted_#a3a3a3] block md:hidden"
