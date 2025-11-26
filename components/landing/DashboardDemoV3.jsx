@@ -36,7 +36,7 @@ const slides = [
       "Exabyte-scale software-defined storage with self-healing protection, multi-protocol access, and cloud-native architecture for AI/ML workloads.",
     description:
       "BRONTO STOR is a scale-out software-defined storage platform designed for exabyte-level capacity and high-performance access at enterprise scale. It features unified storage architecture, self-healing data protection, multi-protocol access, and strong data security, making it ideal for modern AI/ML workloads, HPC, data analytics, and containerized deployments. Its cloud-native design, Kubernetes support, multi-site WAN replication, and simplified management enable robust and flexible solutions for demanding applications across various industries.",
-    image: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
+    image: "/dashboarddemoOPT/bronto-stor.webp",
     primaryBtn: "Know More",
     redirectlink: "/products/data-center?tab=bronto-stor",
     secondaryBtn: "Schedule a demo",

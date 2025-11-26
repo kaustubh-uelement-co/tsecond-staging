@@ -192,7 +192,7 @@ export default function Hero() {
             AI. Data. Unbounded
           </h1>
 
-          <h1 className="md:text-[40px] text-[17px] font-mont-bold font-bold leading-relaxed tracking-wide mb-2 md:mb-4">
+          <h1 className="md:text-[40px] text-[17px] font-mont-bold font-bold leading-relaxed tracking-wide mb-2 md:mb-4 -mt-[8px] md:-mt-[12px]">
             <span className="whitespace-pre-line">
               {displayedText}
               {showCursor && (
