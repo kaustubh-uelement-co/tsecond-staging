@@ -34,11 +34,11 @@ export default function PioneerAI() {
   return (
     <div className=" w-full flex flex-col items-center justify-center bg-[var(--background)] pb-18 md:pb-18 3xl:pb-24 pt-4 md:pt-10 3xl:pt-16 px-4">
       <div className="title-content-gap">
-        <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[30px] !text-[22px] text-[var(--foreground)]">
+        <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[30px] !text-[18px] text-[var(--foreground)]">
           Enabling AI-driven
         </h2>
         <h2
-          className="text-center title !font-poppins font-bold  md:!text-[30px] !text-[22px] pb-2"
+          className="text-center title !font-poppins font-bold  md:!text-[30px] !text-[18px] pb-2"
           style={{
             background: "linear-gradient(90deg, #7214FF, #14B7FF)",
             WebkitBackgroundClip: "text",

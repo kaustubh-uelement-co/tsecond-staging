@@ -22,7 +22,7 @@ const OurMission = () => {
     <section className="w-full bg-[var(--background)] text-black pt-10 md:pt-16 3xl:pt-20 container-padding mb-6 md:mb-0">
       <div className=" mx-auto text-center">
         <h1
-          className="text-[18px] font-poppins leading-[1.7] md:text-[30px] text-center break-words mb-6 md:w-[80%] w-[90%] mx-auto"
+          className="text-[16px] font-poppins leading-[1.7] md:text-[30px] text-center break-words mb-6 md:w-[80%] w-[90%] mx-auto"
           style={{
             background:
               "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -49,7 +49,7 @@ const OurMission = () => {
           <div className="w-full flex justify-center my-6 md:my-10">
             <div className="w-full border-t-[3px] border-dotted border-[#808080]/20" />
           </div>
-          <h2 className="md:text-[20px] text-[16px] font-poppins mb-4 text-center text-[#232323] dark:text-white w-full">
+          <h2 className="md:text-[20px] text-[14px] font-poppins mb-4 text-center text-[#232323] dark:text-white w-full">
             Engineered for mission-critical operations in disconnected, power
             and communication denied environments
           </h2>
