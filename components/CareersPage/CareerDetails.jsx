@@ -100,8 +100,12 @@ const CareerDetails = () => {
         break;
       case "email":
         if (!value.trim()) error = "Email is required";
-        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value))
-          error = "Invalid email format";
+        else if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}(\.[a-zA-Z]{2,})?$/.test(value))
+          error = "Please enter a valid email address";
+        break;
+      case "linkedinProfile":
+        if (value && !/^https?:\/\/(www\.)?linkedin\.com\/in\/[a-zA-Z0-9-]+$/.test(value))
+          error = "Please enter your LinkedIn Profile URL";
         break;
       case "phone":
         if (!value) error = "Phone number is required";
@@ -117,12 +121,12 @@ const CareerDetails = () => {
         if (!value.trim()) error = "Country is required";
         break;
       case "workPermit":
-        if (!value.trim()) error = "WorkPermit is required";
+        if (!value.trim()) error = "Work permit status is required";
         break;
       case "cv":
         if (!value) error = "CV is required";
-        else if (value.size > 5 * 1024 * 1024)
-          error = "File size must be less than 5MB";
+        else if (value.size > 10 * 1024 * 1024)
+          error = "File size must be less than 10MB";
         else if (
           ![
             "application/pdf",
@@ -169,10 +173,28 @@ const CareerDetails = () => {
     setErrors(newErrors);
 
     if (hasError) {
-      toast.error("Please fill all the required fields correctly.", {
-        duration: 4000,
-        position: "top-right",
-      });
+      // Check for specific field errors to show more specific messages
+      if (errors.email) {
+        toast.error("Please enter a valid email address", {
+          duration: 4000,
+          position: "top-right",
+        });
+      } else if (errors.linkedinProfile) {
+        toast.error("Please enter a valid LinkedIn Profile URL", {
+          duration: 4000,
+          position: "top-right",
+        });
+      } else if (errors.cv) {
+        toast.error(errors.cv, {
+          duration: 4000,
+          position: "top-right",
+        });
+      } else {
+        toast.error("Please fill all the required fields correctly.", {
+          duration: 4000,
+          position: "top-right",
+        });
+      }
       setIsSubmitted(false);
       return;
     }
@@ -299,11 +321,24 @@ const CareerDetails = () => {
 
   const handleFileChange = (e) => {
     const file = e.target.files[0];
+    
+    // Immediately validate file size
+    if (file && file.size > 10 * 1024 * 1024) {
+      toast.error("File size must be less than 10MB. Please choose a smaller file.", {
+        duration: 5000,
+        position: "top-right"
+      });
+      e.target.value = ''; // Clear the file input
+      setFormData({ ...formData, cv: null });
+      setErrors({ ...errors, cv: "File size must be less than 10MB" });
+      return;
+    }
+    
     setFormData({ ...formData, cv: file });
-
-    if (isSubmitted) {
-      const error = validateField("cv", file);
-      setErrors({ ...errors, cv: error });
+    
+    // Clear any existing file errors when a new file is selected
+    if (errors.cv) {
+      setErrors({ ...errors, cv: "" });
     }
   };
 
@@ -601,6 +636,16 @@ const CareerDetails = () => {
                         isSubmitted && errors.email ? "ring-2 ring-red-500" : ""
                       }`}
                       placeholder="Email"
+                      onBlur={(e) => {
+                        const error = validateField("email", e.target.value);
+                        if (error) {
+                          setErrors({ ...errors, email: error });
+                        } else if (errors.email) {
+                          // Clear error if fixed
+                          const { email, ...rest } = errors;
+                          setErrors(rest);
+                        }
+                      }}
                     />
                     {isSubmitted && errors.email && (
                       <p className="text-red-400 text-base mt-1">
@@ -687,15 +732,25 @@ const CareerDetails = () => {
 
                   <div>
                     <label className="block career-lable mb-1.5">
-                      LinkedIn Profile
+                      LinkedIn Profile URL
                     </label>
                     <input
                       name="linkedinProfile"
-                      type="text"
+                      type="url"
                       value={formData.linkedinProfile}
                       onChange={handleChange}
                       className="form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223]"
-                      placeholder="LinkedIn Profile"
+                      placeholder="https://linkedin.com/in/username"
+                      onBlur={(e) => {
+                        const error = validateField("linkedinProfile", e.target.value);
+                        if (error) {
+                          setErrors({ ...errors, linkedinProfile: error });
+                        } else if (errors.linkedinProfile) {
+                          // Clear error if fixed
+                          const { linkedinProfile, ...rest } = errors;
+                          setErrors(rest);
+                        }
+                      }}
                     />
                   </div>
                 </div>
