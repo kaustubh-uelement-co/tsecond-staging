@@ -179,12 +179,12 @@ const CertificatesAndAwards = () => {
               768: { slidesPerView: 2 },
               1024: { slidesPerView: 3 },
             }}
-            className="pb-12 overflow-hidden"
+            className="!pb-10 overflow-hidden"
           >
             {certificates.map((cert) => (
               <SwiperSlide key={cert.id}>
                 <div
-                  className="bg-[var(--white-gray)] content-threesixt w-full h-full md:min-h-[300px] transition-all transform 
+                  className="bg-[var(--white-gray)] content-threesixt w-full h-[250px] 2xl:h-[300px] md:min-h-[300px] transition-all transform 
        hover:scale-101 hover:shadow-xl !rounded-[10px] p-4 group cursor-pointer flex items-center justify-center text-center"
                 >
                   <div className="flex flex-col items-center justify-start h-full">
