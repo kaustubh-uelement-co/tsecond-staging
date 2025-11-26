@@ -143,7 +143,7 @@ const BryBlockV5 = () => {
   };
 
   return (
-    <div className="bg-[#f6f6f6] text-[var(--foreground)] section-block-padding overflow-hidden ">
+    <div className="bg-[#ffffff] dark:bg-[#323232] text-[var(--foreground)] section-block-padding overflow-hidden ">
       <div className="">
         <div className="relative ">
           <Swiper
@@ -168,8 +168,8 @@ const BryBlockV5 = () => {
             {tabs.map((tab, index) => (
               <SwiperSlide key={index}>
                 {/* Mobile layout */}
-                <div className="flex md:hidden flex-col gap-6 pb-4 px-4">
-                  <div className="bg-[#f6f6f6] rounded-[8px] pb-4 flex flex-col gap-6">
+                <div className="flex md:hidden flex-col gap-6 pb-4 ">
+                  <div className="bg-[#f6f6f6] dark:bg-[#1e1e1e] rounded-[8px] pb-4 pt-4 px-6 flex flex-col gap-5">
                     {/* Logo */}
                     <div className="flex justify-center">
                       {tab.img ? (
@@ -189,7 +189,7 @@ const BryBlockV5 = () => {
                     </div>
 
                     {/* Image box (grey) */}
-                    <div className="relative w-full h-[260px] bg-[#e9e9e9] rounded-[8px] flex items-center justify-center">
+                    <div className="relative w-full h-[260px] bg-[#e9e9e9] dark:bg-[#252525] rounded-[8px] flex items-center justify-center">
                       {!loadedImages[index] && (
                         <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10 rounded-[8px]">
                           <div className="w-10 h-10 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
@@ -246,8 +246,12 @@ const BryBlockV5 = () => {
                       </button>
                     </div>
 
+                    <h1 className="title text-left text-[var(--black-white)] mb-0">
+                      Pioneering Edge AI + Storage
+                    </h1>
+
                     {/* Content */}
-                    <p className="text-center text-sm text-[var(--black-white)] leading-relaxed">
+                    <p className="text-center text-sm text-[var(--black-white)] dark:text-white leading-relaxed">
                       {tab.content}
                     </p>
 
@@ -256,7 +260,7 @@ const BryBlockV5 = () => {
                       {tab.highlights?.map((highlight, idx) => (
                         <li
                           key={idx}
-                          className="pb-3 border-b-[3px] border-dotted border-[#808080]/20 text-center text-sm text-gray-800 w-8/12"
+                          className="pb-3 border-b-[3px] border-dotted border-[#808080]/20 text-center text-sm text-gray-800 dark:text-white w-8/12"
                         >
                           {highlight}
                         </li>
@@ -285,10 +289,10 @@ const BryBlockV5 = () => {
 
                 {/* Desktop layout */}
                 <div className="hidden md:flex py-6">
-                  <div className="bg-white rounded-[8px] shadow-md p-8 flex items-center gap-10 w-full min-h-[50vh]">
+                  <div className="bg-[#f6f6f6] dark:bg-[#1e1e1e] rounded-[8px] shadow-md p-8 flex items-center gap-10 w-full min-h-[50vh]">
                     {/* Left: image box */}
                     <div className="w-[55%] h-full ">
-                      <div className="relative w-full h-full bg-[#f5f5f5] rounded-[8px] flex items-center justify-center">
+                      <div className="relative w-full h-full bg-[#e9e9e9] dark:bg-[#252525] rounded-[8px] flex items-center justify-center">
                         {!loadedImages[index] && (
                           <div className="absolute inset-0 flex items-center justify-center bg-white/60 z-10 rounded-[8px]">
                             <div className="w-10 h-10 border-4 border-gray-300 border-t-blue-600 rounded-full animate-spin"></div>
@@ -365,11 +369,11 @@ const BryBlockV5 = () => {
                         )}
                       </div>
 
-                      <h1 className="title text-left text-[var(--black-white)] mb-4">
+                      <h1 className="title text-left text-[var(--black-white)] mb-2">
                         Pioneering Edge AI + Storage
                       </h1>
 
-                      <p className="text-lg text-[#232323] mb-4 leading-relaxed">
+                      <p className="text-lg text-[#232323] dark:text-white mb-4 leading-relaxed">
                         {tab.content}
                       </p>
 
@@ -377,7 +381,7 @@ const BryBlockV5 = () => {
                         {tab.highlights?.map((highlight, idx) => (
                           <li
                             key={idx}
-                            className="pb-3 border-b-[3px] border-dotted border-[#808080]/20 text-[15px] text-gray-800 flex items-center justify-between"
+                            className="pb-3 border-b-[3px] border-dotted border-[#808080]/20 text-[15px] text-gray-800 dark:text-white flex items-center justify-between"
                           >
                             <span>{highlight}</span>
                           </li>
@@ -425,7 +429,7 @@ const BryBlockV5 = () => {
               </button>
 
               {/* 3D Model Canvas */}
-               <div className="flex-1">
+              <div className="flex-1">
                 <Canvas
                   className="w-full h-full"
                   camera={{
