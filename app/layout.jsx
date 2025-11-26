@@ -1,7 +1,5 @@
 import "./globals.css";
 import { Suspense } from "react";
-
-import NavbarV2 from "@components/global/NavbarV2";
 import Footer from "@components/Footer/Footer";
 import ScrollToTop from "@components/global/ScrollToTop";
 import { Toaster } from "react-hot-toast";
@@ -10,6 +8,7 @@ import { ThemeProvider } from "@components/context/ThemeContext";
 import Script from "next/script";
 import RecaptchaProvider from "./RecaptchaProvider";
 import CookieBanner from "@components/global/CookieBanner";
+import NavbarV3 from "@components/global/NavbarV3";
 
 const DEFAULT_SITE_URL = "https://tsecondtest.thedigitaldrift.in";
 
@@ -230,7 +229,7 @@ export default function RootLayout({ children }) {
           <RecaptchaProvider>
             <ClientLayoutWrapper>
               <Suspense fallback={<div style={{ height: "64px" }}></div>}>
-                <NavbarV2 />
+                <NavbarV3 />
               </Suspense>
               <Suspense fallback={null}>
                 <ScrollToTop />

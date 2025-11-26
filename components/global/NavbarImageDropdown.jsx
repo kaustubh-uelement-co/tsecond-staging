@@ -2,9 +2,9 @@
 import Link from "next/link";
 import Image from "next/image";
 
-const NavbarImageDropdown = ({ imageSrc, title, description, link }) => {
+const NavbarImageDropdown = ({ imageSrc, title, description, link, marginClass= "" }) => {
   return (
-    <div className="flex flex-col bg-white/40 border-l border-white/50 px-6 py-6 rounded-r-md">
+    <div className={`flex flex-col bg-white/40 border-l border-white/50 px-6 py-6 rounded-r-md ${marginClass}`}>
       <div className="flex-1 py-3">
         {link ? (
           <Link href={link}>

@@ -86,7 +86,7 @@ export default function PioneerAI() {
                   className="w-[21vw] absolute top-15 left-1/2 -z-10"
                   style={{
                     height: "0px",
-                    borderTop: "2px dotted #a3a3a3",
+                    borderTop: "3px dotted #80808020",
                     zIndex: 0,
                   }}
                 />
