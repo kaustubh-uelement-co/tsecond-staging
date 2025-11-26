@@ -274,7 +274,7 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
         >
           {products.map((product, index) => (
             <SwiperSlide key={index}>
-              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 px-4 py-8 mb-6 rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
+              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 p-10 mb-6 rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
                 {/* Right - Image (First on mobile) */}
                 <div className="flex-1 flex justify-end order-1 md:order-2 w-full ">
                   <div className="relative w-full max-w-md h-[280px] md:h-[300px] rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center">
@@ -415,7 +415,7 @@ const CategorySection = ({ category, products }) => {
         className="hero-swiper "
       >
         {products.map((product, index) => (
-          <SwiperSlide key={index}>
+          <SwiperSlide key={index} >
             {isDrive ? (
               <DriveCard product={product} />
             ) : (
@@ -433,8 +433,8 @@ const StandardCard = ({ product, index }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white dark:bg-[#3b3b3b] rounded-[6px] overflow-hidden shadow-lg h-[500px] flex flex-col transition-colors mb-8">
-      <div className="p-4 bg-[#f4f4f4] dark:bg-[#2a2a2a]">
+    <div className="bg-white dark:bg-[#3b3b3b] rounded-[6px] overflow-hidden shadow-[4px_5px_8px_rgba(0,0,0,0.15)] h-[500px] flex flex-col transition-colors mb-8">
+      <div className="p-4 bg-[#EFEFEF] dark:bg-[#2a2a2a]">
         <div className="h-48 bg-white dark:bg-[#3b3b3b] flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
           <div
             className={`relative w-full ${
@@ -453,7 +453,7 @@ const StandardCard = ({ product, index }) => {
         </div>
       </div>
 
-      <div className="p-6 flex-1 flex flex-col bg-[#f4f4f4] dark:bg-[#2a2a2a] justify-between transition-colors">
+      <div className="p-6 flex-1 flex flex-col bg-[#EFEFEF] dark:bg-[#2a2a2a] justify-between transition-colors">
         <div className="mb-4 h-10 flex items-center flex-shrink-0">
           {product.logoImg ? (
             <div
@@ -499,8 +499,8 @@ const DriveCard = ({ product }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white dark:bg-[#1e1e1e] rounded-lg overflow-hidden shadow-lg h-[600px] flex flex-col transition-colors">
-      <div className="p-4 bg-[#f4f4f4] dark:bg-[#252525]">
+    <div className="bg-white dark:bg-[#1e1e1e] rounded-lg overflow-hidden shadow-[4px_5px_8px_rgba(0,0,0,0.15)] h-[600px] flex flex-col transition-colors">
+      <div className="p-4 bg-[#EFEFEF] dark:bg-[#252525]">
         <div className="h-72 bg-white dark:bg-[#1e1e1e] flex items-center justify-center p-6 flex-shrink-0 rounded-[4px]">
           <div className="relative w-full h-full">
             <Image
@@ -513,7 +513,7 @@ const DriveCard = ({ product }) => {
         </div>
       </div>
 
-      <div className="p-6 flex-1 flex flex-col bg-[#f4f4f4] dark:bg-[#252525] justify-between transition-colors">
+      <div className="p-6 flex-1 flex flex-col bg-[#EFEFEF] dark:bg-[#252525] justify-between transition-colors">
         <div className="mb-6 h-10 flex items-center flex-shrink-0">
           {product.logoImg ? (
             <div className="relative h-full w-32">
