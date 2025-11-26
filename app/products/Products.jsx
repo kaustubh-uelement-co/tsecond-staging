@@ -20,7 +20,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "AI Drive's U.2 form factor brings AI and storage together for seamless edge operations",
-    img: "https://tsecondtest.thedigitaldrift.in/ai-drive-front.png",
+    img: "/ai-drive-front.png",
     logoImg: "/productsNewOPT/ai-drive-logo.webp",
     link: "/products/edge-ai?tab=ai-drive",
   },
@@ -31,7 +31,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "Delivering unmatched AI compute and storage at the tactical edge",
-    img: "/productsNewOPT/Bryck-Ai-Cube.webp",
+    img: "/Products/Bryck Ai Cube.png",
     logoImg: "/productsNewOPT/Bryck-Ai-Cube.webp",
     link: "/products/edge-ai?tab=bryck-ai-cube",
   },
@@ -42,7 +42,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "Real-time AI inferencing and massive local storage - engineered for edge environments",
-    img: "https://tsecondtest.thedigitaldrift.in/BRYCK-Mini.png",
+    img: "/BRYCK-Mini.png",
     logoImg: "/productsNewOPT/BRYCKAIMini_Logo.webp",
     link: "/products/edge-ai?tab=bryck-ai-mini",
   },
@@ -53,7 +53,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "High-performance GPU server optimized for real-time AI inferencing at the tactical edge",
-    img: "https://tsecondtest.thedigitaldrift.in/products/BRYCK-AI-Mini-GPU.png",
+    img: "/Products/BRYCK-AI-Mini-GPU.png",
     logoImg: "/productsNewOPT/BRYCK-AI-Gpu-logo.webp",
     link: "/products/edge-ai?tab=bryck-ai-mini-gpu",
   },
@@ -64,7 +64,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "High-speed, rugged storage solution built for AI pipelines and edge data capture",
-    img: "https://tsecondtest.thedigitaldrift.in/BRYCK_isolated.png",
+    img: "/BRYCK_isolated.png",
     logoImg: "/productsNewOPT/BRYCKAI_Logo.webp",
     link: "/products/edge-ai?tab=bryck-ai",
   },
@@ -77,7 +77,7 @@ const allProducts = [
     category: "Edge Storage",
     description:
       "In the demanding world of mission-critical operations, where data integrity define success",
-    img: "https://tsecondtest.thedigitaldrift.in/block-image.png",
+    img: "/block-image.png",
     logoImg: "/productsNewOPT/BRYCKBlock_Logo.webp",
     link: "/products/edge-storage?tab=bryck-block",
   },
@@ -88,7 +88,7 @@ const allProducts = [
     category: "Edge Storage",
     description:
       "High-density edge storage system engineered for secure, deployable data centers",
-    img: "/productsNewOPT/Bryck-Cubelogo.webp",
+    img: "/ProductsNewOPT/Bryck-Cubelogo.webp",
     logoImg: "/productsNewOPT/Bryck-Cubelogo.webp",
     link: "/products/edge-storage?tab=bryck-cube",
   },
@@ -99,7 +99,7 @@ const allProducts = [
     category: "Edge Storage",
     description:
       "BRYCK Mini: rugged, portable storage up to 512TB with low power use and seamless data transfer",
-    img: "https://tsecondtest.thedigitaldrift.in/BRYCK-Mini.png",
+    img: "/BRYCK-Mini.png",
     logoImg: "/productsNewOPT/BRYCKMini_Logo.webp",
     link: "/products/edge-storage?tab=bryck-mini",
   },
@@ -110,7 +110,7 @@ const allProducts = [
     category: "Edge Storage",
     description:
       "Scalable petabyte-class edge storage for air-gapped and DDIL environments",
-    img: "https://tsecondtest.thedigitaldrift.in/BRYCK_isolated.png",
+    img: "/BRYCK_isolated.png",
     logoImg: "/productsNewOPT/BRYCK-Logo.webp",
     link: "/products/edge-storage?tab=bryck",
   },
@@ -123,7 +123,7 @@ const allProducts = [
     category: "Data Center",
     description:
       "Enterprise-grade AI rack servers designed for scalable, high-performance inferencing and model training",
-    img: "https://tsecondtest.thedigitaldrift.in/landing/ai-rack.png",
+    img: "/landing/ai-rack.png",
     logoImg: "/productsNewOPT/Ai-racklogo.webp",
     link: "/products/data-center?tab=ai-rack",
   },
@@ -135,7 +135,7 @@ const allProducts = [
     category: "Data Center",
     description:
       "Massive-capacity storage system engineered for enterprise data centers and petabyte-scale workloads",
-    img: "https://tsecondtest.thedigitaldrift.in/dashboarddemo/bronto-stor (2)v2.jpg",
+    img: "/dashboarddemo/bronto-stor (2)v2.jpg",
     logoImg: "/productsNewOPT/BRONTO_STORlogo.webp",
     link: "/products/data-center?tab=bronto-stor",
   },
@@ -146,7 +146,7 @@ const allProducts = [
     category: "Data Center",
     description:
       "High-density compute node optimized for performance, energy efficiency, and enterprise-grade reliability",
-    img: "https://tsecondtest.thedigitaldrift.in/landing/bronto-stor11.png",
+    img: "/landing/bronto-stor11.png",
     logoImg: "/productsNewOPT/T2-FX.webp",
     link: "/products/data-center?tab=t2-fx",
   },
@@ -157,7 +157,7 @@ const allProducts = [
     category: "Data Center",
     description:
       "Powerful hybrid compute node for data center AI and HPC workloads, supporting GPU acceleration and scalability",
-    img: "https://tsecondtest.thedigitaldrift.in/products/t2hx.png",
+    img: "/products/t2hx.png",
     logoImg: "/productsNewOPT/T2-HX.webp",
     link: "/products/data-center?tab=t2-hx",
   },
@@ -170,7 +170,7 @@ const allProducts = [
     category: "Drive",
     description:
       "AI-accelerated U.2 drive built for high-speed data movement and edge inferencing in rugged environments",
-    img: "https://tsecondtest.thedigitaldrift.in/ai-drive-front.png",
+    img: "/ai-drive-front.png",
     logoImg: "/productsNewOPT/ai-drive-logo.webp",
     link: "/products/drive?tab=drive-bryck-ai-block",
   },
@@ -181,7 +181,7 @@ const allProducts = [
     category: "Drive",
     description:
       "Rugged U.2 portable storage drive designed for secure data transport in mission-critical operations",
-    img: "https://tsecondtest.thedigitaldrift.in/products/subpage/block-image.png",
+    img: "/products/subpage/block-image.png",
     logoImg: "/productsNewOPT/BRYCKBlock_Logo.webp",
     link: "/products/drive?tab=bryck-block",
   },
