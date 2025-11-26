@@ -168,13 +168,13 @@ export default function Careers() {
             <img
               src="/contact/tsecond-office-1.jpg"
               alt="About"
-              className="rounded-md w-full h-full object-cover min-h-[200px] 3xl:h-[250px] xl:h-[340px] 2xl:h-[280px] lg:h-[380px]"
+              className="rounded-md w-full h-full object-cover min-h-[200px] 3xl:h-[240px] xl:h-[330px] 2xl:h-[270px] lg:h-[370px]"
             />
           </div>
 
           {/* Text Section */}
           <div className="flex-1 flex flex-col justify-center bg-transparent p-2 pl-0 md:p-0">
-            <h4 className="text-[24px] md:text-[30px] font-bold !font-poppins-semibold mb-4 lg:mb-10 md:-mt-2 text-justify md:!text-left">
+            <h4 className="text-[18px] md:text-[24px] font-poppins-semibold mb-4 lg:mb-10 md:-mt-2 text-justify md:!text-left">
               Empowering organizations to act faster, think smarter, and operate
               anywhere
             </h4>

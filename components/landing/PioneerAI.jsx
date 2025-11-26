@@ -57,7 +57,7 @@ export default function PioneerAI() {
             key={step.title}
             className="flex flex-col flex-1  relative z-10 items-center justify-center md:px-2 w-full md:w-auto text-[var(--black-white)]"
           >
-            <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] pointer-events-none -mt-[5rem] -ml-[2.5rem]">
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] dark:text-[#1e1e1e]/40 pointer-events-none -mt-[5rem] -ml-[2.5rem]">
               {idx + 1}
             </div>
             {/* <div
@@ -102,7 +102,7 @@ export default function PioneerAI() {
         <div className="flex items-center justify-between gap-2 mb-6 w-full px-4 relative">
 
           <div className="flex flex-col items-center flex-1 max-w-[140px] relative">
-            <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] pointer-events-none -mt-[4rem] -ml-[2.5rem]">
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] dark:text-[#1e1e1e]/40 pointer-events-none -mt-[4rem] -ml-[2.5rem]">
               1
             </div>
             <div className="rounded-full w-20 h-20 flex items-center justify-center mb-2 -mt-[18px] relative z-10">
@@ -113,17 +113,17 @@ export default function PioneerAI() {
                 className="w-full h-full object-contain"
               />
             </div>
-            <h3 className="font-bold font-poppins-semibold text-[16px] mb-1 text-center">
+            <h3 className="font-bold font-poppins-semibold dark:text-white text-[16px] mb-1 text-center">
               {steps[0].title}
             </h3>
-            <p className="text-[13px] font-poppins text-center">
+            <p className="text-[13px] font-poppins dark:text-white text-center">
               {steps[0].description}
             </p>
           </div>
 
           {/* Inference */}
           <div className="flex flex-col items-center flex-1 max-w-[140px] relative">
-            <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] pointer-events-none -mt-[2.5rem] -ml-[3rem]">
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] dark:text-[#1e1e1e]/40 pointer-events-none -mt-[2.5rem] -ml-[3rem]">
               2
             </div>
             <div className="rounded-full w-20 h-20 flex items-center justify-center mb-2 relative z-10">
@@ -134,10 +134,10 @@ export default function PioneerAI() {
                 className="w-full h-full object-contain"
               />
             </div>
-            <h3 className="font-bold font-poppins-semibold text-[16px] mb-1 text-center">
+            <h3 className="font-bold font-poppins-semibold dark:text-white text-[16px] mb-1 text-center">
               {steps[1].title}
             </h3>
-            <p className="text-[13px] font-poppins text-center">
+            <p className="text-[13px] font-poppins dark:text-white text-center">
               {steps[1].description}
             </p>
           </div>
@@ -148,7 +148,7 @@ export default function PioneerAI() {
         <div className="flex justify-between gap-2 w-full px-4 mb-6 relative">
           {/* Process */}
           <div className="flex flex-col items-center flex-1 max-w-[140px] relative">
-             <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold  text-[#eeeeee] pointer-events-none -mt-[3rem] -ml-[2.5rem]">
+             <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold  text-[#eeeeee] dark:text-[#1e1e1e]/40 pointer-events-none -mt-[3rem] -ml-[2.5rem]">
               3
             </div>
            
@@ -160,17 +160,17 @@ export default function PioneerAI() {
                 className="w-full h-full object-contain"
               />
             </div>
-            <h3 className="font-bold font-poppins-semibold text-[16px] mb-1 text-center">
+            <h3 className="font-bold font-poppins-semibold dark:text-white text-[16px] mb-1 text-center">
               {steps[2].title}
             </h3>
-            <p className="text-[13px] font-poppins text-center">
+            <p className="text-[13px] font-poppins dark:text-white text-center">
               {steps[2].description}
             </p>
           </div>
 
           {/* Move */}
           <div className="flex flex-col items-center flex-1 max-w-[140px] relative">
-            <div className="absolute top-0 right-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] pointer-events-none  -mt-[2.5rem] -mr-[0.5rem]">
+            <div className="absolute top-0 right-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] dark:text-[#1e1e1e]/40 pointer-events-none  -mt-[2.5rem] -mr-[0.5rem]">
               4
             </div>
             <div className="rounded-full w-20 h-20 flex items-center justify-center mb-2 relative z-10">
@@ -181,10 +181,10 @@ export default function PioneerAI() {
                 className="w-full h-full object-contain"
               />
             </div>
-            <h3 className="font-bold font-poppins-semibold text-[16px] mb-1 text-center">
+            <h3 className="font-bold font-poppins-semibold dark:text-white text-[16px] mb-1 text-center">
               {steps[3].title}
             </h3>
-            <p className="text-[13px] font-poppins text-center">
+            <p className="text-[13px] font-poppins dark:text-white text-center">
               {steps[3].description}
             </p>
           </div>
@@ -196,7 +196,7 @@ export default function PioneerAI() {
           <div className="flex justify-center w-full ">
 
             <div className="flex flex-col items-center max-w-[140px] relative">
-              <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] pointer-events-none -mt-[3rem] -ml-[2.5rem]">
+              <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] dark:text-[#1e1e1e]/40 pointer-events-none -mt-[3rem] -ml-[2.5rem]">
                 5
               </div>
               <div className="rounded-full w-20 h-20 flex items-center justify-center mb-2 relative z-10">
@@ -207,10 +207,10 @@ export default function PioneerAI() {
                   className="w-full h-full object-contain"
                 />
               </div>
-              <h3 className="font-bold font-poppins-semibold text-[16px] mb-1 text-center">
+              <h3 className="font-bold font-poppins-semibold dark:text-white text-[16px] mb-1 text-center">
                 {steps[4].title}
               </h3>
-              <p className="text-[13px] font-poppins text-center">
+              <p className="text-[13px] font-poppins dark:text-white text-center">
                 {steps[4].description}
               </p>
             </div>
