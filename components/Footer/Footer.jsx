@@ -29,6 +29,17 @@ export default function Footer() {
   const { executeRecaptcha } = useSafeGoogleReCaptcha();
 
   useEffect(() => {
+  if (window.location.hash === "#footer") {
+    setTimeout(() => {
+      const footer = document.getElementById("footer");
+      if (footer) {
+        footer.scrollIntoView({ behavior: "smooth" });
+      }
+    }, 100);
+  }
+}, [router]);
+
+  useEffect(() => {
     const updateTheme = () => {
       const currentTheme = localStorage.getItem("theme") || "light";
       setTheme(currentTheme);

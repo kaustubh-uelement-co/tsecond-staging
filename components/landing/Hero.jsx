@@ -226,7 +226,7 @@ export default function Hero() {
             <div className="gradient-btn-wrapper min-w-[170px]">
               <button
                 className="gradient-btn min-w-[170px]"
-                onClick={() => router.push("/contact")}
+                onClick={() => router.push("/contact#footer")}
               >
                 Schedule a Demo
               </button>

@@ -32,7 +32,7 @@ const steps = [
 
 export default function PioneerAI() {
   return (
-    <div className=" w-full flex flex-col items-center justify-center bg-[var(--background)] pb-18 md:pb-18 3xl:pb-24 pt-10 md:pt-16 3xl:pt-24 px-4">
+    <div className=" w-full flex flex-col items-center justify-center bg-[var(--background)] pb-18 md:pb-18 3xl:pb-24 pt-4 md:pt-10 3xl:pt-16 px-4">
       <div className="title-content-gap">
         <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[30px] !text-[22px] text-[var(--foreground)]">
           Enabling AI-driven
@@ -99,7 +99,7 @@ export default function PioneerAI() {
       {/* mobile view */}
       <div className="flex md:hidden flex-col items-center w-full gap-8 mt-8">
 
-        <div className="flex items-center justify-between gap-2 w-full px-4 relative">
+        <div className="flex items-center justify-between gap-2 mb-6 w-full px-4 relative">
 
           <div className="flex flex-col items-center flex-1 max-w-[140px] relative">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold text-[#eeeeee] pointer-events-none -mt-[4rem] -ml-[2.5rem]">
@@ -145,7 +145,7 @@ export default function PioneerAI() {
 
 
         {/* Row 2: Process → Move */}
-        <div className="flex justify-between gap-2 w-full px-4 relative">
+        <div className="flex justify-between gap-2 w-full px-4 mb-6 relative">
           {/* Process */}
           <div className="flex flex-col items-center flex-1 max-w-[140px] relative">
              <div className="absolute top-0 left-1/2 -translate-x-1/2 z-5 text-[6rem] sm:text-[7rem] font-bold  text-[#eeeeee] pointer-events-none -mt-[3rem] -ml-[2.5rem]">

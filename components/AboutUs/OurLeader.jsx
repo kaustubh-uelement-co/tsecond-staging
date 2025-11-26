@@ -304,13 +304,12 @@ export default function OurLeaders() {
                   <div className="flex items-center gap-3 sm:gap-4">
                     {/* Avatar */}
                     <div className="relative shrink-0">
-                      <div className="relative w-14 h-14">
+                      <div className="relative w-14 h-14 rounded-full overflow-hidden">
                         <Image
                           src={member.avatar}
                           alt={member.name}
-                          width={56}
-                          height={56}
-                          className="rounded-full object-cover group-hover:scale-105 transition-transform"
+                          fill
+                          className="object-cover"
                           loading="lazy"
                           quality={75}
                           sizes="56px"
