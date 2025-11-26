@@ -20,7 +20,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "AI Drive's U.2 form factor brings AI and storage together for seamless edge operations",
-    img: "/ai-drive-front.png",
+    img: "/publicOPT/ai-drive-front.webp",
     logoImg: "/productsNewOPT/ai-drive-logo.webp",
     link: "/products/edge-ai?tab=ai-drive",
   },
@@ -31,7 +31,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "Delivering unmatched AI compute and storage at the tactical edge",
-    img: "/Products/Bryck Ai Cube.png",
+    img: "/ProductsOPT/Bryck Ai Cube.webp",
     logoImg: "/productsNewOPT/Bryck-Ai-Cube.webp",
     link: "/products/edge-ai?tab=bryck-ai-cube",
   },
@@ -42,7 +42,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "Real-time AI inferencing and massive local storage - engineered for edge environments",
-    img: "/BRYCK-Mini.png",
+    img: "/publicOPT/BRYCK-Mini.webp",
     logoImg: "/productsNewOPT/BRYCKAIMini_Logo.webp",
     link: "/products/edge-ai?tab=bryck-ai-mini",
   },
@@ -53,7 +53,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "High-performance GPU server optimized for real-time AI inferencing at the tactical edge",
-    img: "/Products/BRYCK-AI-Mini-GPU.png",
+    img: "/ProductsOPT/BRYCK-AI-Mini-GPU.webp",
     logoImg: "/productsNewOPT/BRYCK-AI-Gpu-logo.webp",
     link: "/products/edge-ai?tab=bryck-ai-mini-gpu",
   },
@@ -64,7 +64,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "High-speed, rugged storage solution built for AI pipelines and edge data capture",
-    img: "/BRYCK_isolated.png",
+    img: "/publicOPT/BRYCK_isolated.webp",
     logoImg: "/productsNewOPT/BRYCKAI_Logo.webp",
     link: "/products/edge-ai?tab=bryck-ai",
   },
@@ -77,7 +77,7 @@ const allProducts = [
     category: "Edge Storage",
     description:
       "In the demanding world of mission-critical operations, where data integrity define success",
-    img: "/block-image.png",
+    img: "/publicOPT/block-image.webp",
     logoImg: "/productsNewOPT/BRYCKBlock_Logo.webp",
     link: "/products/edge-storage?tab=bryck-block",
   },
@@ -99,7 +99,7 @@ const allProducts = [
     category: "Edge Storage",
     description:
       "BRYCK Mini: rugged, portable storage up to 512TB with low power use and seamless data transfer",
-    img: "/BRYCK-Mini.png",
+    img: "/publicOPT/BRYCK-Mini.webp",
     logoImg: "/productsNewOPT/BRYCKMini_Logo.webp",
     link: "/products/edge-storage?tab=bryck-mini",
   },
@@ -110,7 +110,7 @@ const allProducts = [
     category: "Edge Storage",
     description:
       "Scalable petabyte-class edge storage for air-gapped and DDIL environments",
-    img: "/BRYCK_isolated.png",
+    img: "/publicOPT/BRYCK_isolated.webp",
     logoImg: "/productsNewOPT/BRYCK-Logo.webp",
     link: "/products/edge-storage?tab=bryck",
   },
@@ -135,7 +135,7 @@ const allProducts = [
     category: "Data Center",
     description:
       "Massive-capacity storage system engineered for enterprise data centers and petabyte-scale workloads",
-    img: "/dashboarddemo/bronto-stor (2)v2.jpg",
+    img: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
     logoImg: "/productsNewOPT/BRONTO_STORlogo.webp",
     link: "/products/data-center?tab=bronto-stor",
   },
@@ -146,7 +146,7 @@ const allProducts = [
     category: "Data Center",
     description:
       "High-density compute node optimized for performance, energy efficiency, and enterprise-grade reliability",
-    img: "/landing/bronto-stor11.png",
+    img: "/landingOPT/bronto-stor11.webp",
     logoImg: "/productsNewOPT/T2-FX.webp",
     link: "/products/data-center?tab=t2-fx",
   },
@@ -157,7 +157,7 @@ const allProducts = [
     category: "Data Center",
     description:
       "Powerful hybrid compute node for data center AI and HPC workloads, supporting GPU acceleration and scalability",
-    img: "/products/t2hx.png",
+    img: "/productsOPT/t2hx.webp",
     logoImg: "/productsNewOPT/T2-HX.webp",
     link: "/products/data-center?tab=t2-hx",
   },
@@ -170,7 +170,7 @@ const allProducts = [
     category: "Drive",
     description:
       "AI-accelerated U.2 drive built for high-speed data movement and edge inferencing in rugged environments",
-    img: "/ai-drive-front.png",
+    img: "/publicOPT/ai-drive-front.webp",
     logoImg: "/productsNewOPT/ai-drive-logo.webp",
     link: "/products/drive?tab=drive-bryck-ai-block",
   },
@@ -181,7 +181,7 @@ const allProducts = [
     category: "Drive",
     description:
       "Rugged U.2 portable storage drive designed for secure data transport in mission-critical operations",
-    img: "/products/subpage/block-image.png",
+    img: "/productsOPT/subpage/block-image.webp",
     logoImg: "/productsNewOPT/BRYCKBlock_Logo.webp",
     link: "/products/drive?tab=bryck-block",
   },
@@ -208,7 +208,7 @@ const Products = () => {
 
   return (
     <div className="bg-[var(--background)] text-[var(--foreground)] min-h-screen transition-colors">
-      <div className="pt-6 mb-12 container-padding">
+      <div className="pt-6 mb-12">
         <Breadcrumb breadObj={breadObj} />
       </div>
 
@@ -274,11 +274,11 @@ const HeroSection = ({ products }) => {
                   <div className="relative w-full max-w-md h-[280px] md:h-[300px] rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center">
                     <div className="relative w-full h-full">
                       <Image
-                        src={product.img}
+                        src={product?.img}
                         alt={product.displayName}
                         fill
+                        loading="lazy"
                         className="object-contain"
-                        priority={index === 0}
                         sizes="(max-width: 768px) 90vw, 45vw"
                       />
                     </div>
