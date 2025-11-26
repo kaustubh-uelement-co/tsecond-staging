@@ -319,7 +319,7 @@ export default function OurLeaders() {
 
                     {/* Name & Designation */}
                     <div className="flex-1 min-w-0">
-                      <h4 className="font-semibold text-[var(--foreground)] truncate transition-colors text-sm sm:text-base">
+                      <h4 className="font-poppins text-[var(--foreground)] truncate transition-colors text-sm sm:text-base">
                         {member.name}
                       </h4>
                       <p className="text-xs sm:text-[13px] text-[var(--gray-white)] font-medium">

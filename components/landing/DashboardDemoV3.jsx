@@ -79,7 +79,7 @@ const DashboardDemoV3 = () => {
   };
 
   const handleScheduleDemo = () => {
-    router.push("/contact");
+    router.push("/contact#footer");
   };
 
   return (
@@ -162,7 +162,7 @@ const DashboardDemoV3 = () => {
                         <h2 className="text-white font-poppins-semibold text-xl md:text-3xl 3xl:text-4xl">
                           {slide.subtitle}
                         </h2>
-                        <p className="text-sm md:text-base 3xl:text-lg text-gray-200 leading-relaxed max-w-xl">
+                        <p className="text-sm md:text-base 3xl:text-lg text-gray-200 leading-relaxed  lg:text-left text-center">
                           {slide.shortDescription}
                         </p>
                       </div>
@@ -182,7 +182,7 @@ const DashboardDemoV3 = () => {
                       </div>
 
                       {/* Buttons */}
-                      <div className="flex flex-col md:flex-row md:justify-center items-center gap-4 pt-2 md:pt-4">
+                      <div className="flex flex-col md:flex-row lg:justify-start justify-center items-center gap-4 pt-2 md:pt-4">
                         <button
                           className="gradient-bg-btn w-[270px]"
                           onClick={() => handleKnowMore(slide)}
@@ -191,7 +191,7 @@ const DashboardDemoV3 = () => {
                         </button>
 
                         <button
-                          className="w-[270px] py-[9px] rounded-[6px] border border-white/70 bg-transparent text-white text-sm md:text-base font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all bg-red-600"
+                          className="w-[270px] md:py-[9px] py-[6px] rounded-[6px] border border-white/70 bg-transparent text-white text-sm md:text-base font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all bg-red-600"
                           onClick={handleScheduleDemo}
                         >
                           <svg

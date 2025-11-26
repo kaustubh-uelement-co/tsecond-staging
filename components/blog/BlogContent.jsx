@@ -41,11 +41,11 @@ export default function BlogContent({ data }) {
             <div className="w-full container-padding bg-[#EEE] dark:bg-[#555] p-4 md:p-8 3xl:p-14 rounded-[12px]">
               <div className="flex flex-col-reverse lg:flex-row gap-8">
                 <div className="w-full lg:w-1/2 space-y-6">
-                  <h1 className="title lg:text-left text-center">
+                  <h1 className="title !font-poppins-semibold lg:text-left text-center">
                     {mainhero.title}
                   </h1>
 
-                  <p className="md:text-[22px] text-[16px] font-poppins-semibold lg:text-left text-center line-clamp-3">
+                  <p className="md:text-[22px] text-[16px] font-poppins lg:text-left text-center line-clamp-3">
                     {mainhero.description}
                   </p>
 

@@ -1,8 +1,23 @@
 "use client";
 import { useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
 
 const OurMission = () => {
+  const [theme, setTheme] = useState("light");
+
+  useEffect(() => {
+    const updateTheme = () => {
+      const currentTheme = localStorage.getItem("theme") || "light";
+      setTheme(currentTheme);
+    };
+
+    updateTheme();
+    window.addEventListener("themeChange", updateTheme);
+    return () => window.removeEventListener("themeChange", updateTheme);
+  }, []);
+
   const router = useRouter();
+
   return (
     <section className="w-full bg-[var(--background)] text-black pt-10 md:pt-16 3xl:pt-20 container-padding mb-6 md:mb-0">
       <div className=" mx-auto text-center">
@@ -21,7 +36,7 @@ const OurMission = () => {
           <span
             className="font-poppins-semibold"
             style={{
-              WebkitTextFillColor: "black",
+              WebkitTextFillColor: theme === "light" ? "black" : "white",
               background: "none",
             }}
           >
@@ -45,7 +60,7 @@ const OurMission = () => {
         <div className="mt-8">
           <button
             className="gradient-bg-btn"
-            onClick={() => router.push("/contact")}
+            onClick={() => router.push("/contact#footer")}
           >
             Schedule a demo
           </button>
