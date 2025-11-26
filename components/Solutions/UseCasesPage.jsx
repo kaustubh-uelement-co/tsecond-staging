@@ -94,7 +94,7 @@ const UseCasesPage = () => {
   const router = useRouter();
   const breadObj = {
     home: "/",
-    solutions: "/solutions",
+    Solutions: "/solutions",
     uses: "/solutions",
   };
 
@@ -128,18 +128,13 @@ const UseCasesPage = () => {
 
   return (
     <div className="bg-white dark:bg-[#323232] min-h-screen">
-      {/* Breadcrumb */}
-      <div className="pt-10 mb-6 md:mb-16 container-padding">
+      {/* <div className="pt-10 mb-16">
         <Breadcrumb breadObj={breadObj} />
-      </div>
+      </div> */}
 
-      {/* Hero Section */}
-      <HeroSection />
-
-      {/* NEW: Intro Section */}
+      <HeroSection showBreadcrumb={true} breadObj={breadObj} />
       <IntroSection />
 
-      {/* Use Cases Title */}
       <div className="container-padding pb-4 bg-white dark:bg-[#323232]">
         <h1 className="title text-center md:text-left text-black dark:text-white">
           Use Cases
@@ -172,7 +167,7 @@ const UseCasesPage = () => {
   );
 };
 
-const HeroSection = () => {
+const HeroSection = ({ showBreadcrumb = false, breadObj }) => {
   return (
     <div className="relative h-[400px] md:h-[500px] overflow-hidden flex items-center justify-center">
       <Image
@@ -187,6 +182,12 @@ const HeroSection = () => {
       />
 
       <div className="absolute inset-0 bg-black/60 dark:bg-black/70"></div>
+
+      {showBreadcrumb && (
+        <div className="absolute top-10 left-1/2 -translate-x-1/2 z-20">
+          <Breadcrumb breadObj={breadObj} />
+        </div>
+      )}
 
       <div className="relative z-10 text-center text-white px-6">
         <h1 className="text-3xl md:text-5xl font-bold mb-4">

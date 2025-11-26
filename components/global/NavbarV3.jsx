@@ -449,7 +449,7 @@ left-1/2 -translate-x-1/2 z-50`}
                       <div className="h-[1px] w-[71%] bg-white/50 mt-2 mx-6"></div>
                       <div className="grid grid-cols-4 w-full min-w-[1200px] ">
                         {/* Column 1 */}
-                        <div className="flex flex-col text-nowrap p-6">
+                        <div className="flex flex-col text-nowrap p-6 pt-5">
                           <Link
                             href="/products/edge-ai"
                             className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
@@ -477,7 +477,7 @@ left-1/2 -translate-x-1/2 z-50`}
                         </div>
 
                         {/* Column 2 */}
-                        <div className="flex flex-col relative text-nowrap p-6">
+                        <div className="flex flex-col relative text-nowrap p-6 pt-5">
                           <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                           <Link
                             href="/products/edge-storage"
@@ -531,7 +531,7 @@ left-1/2 -translate-x-1/2 z-50`}
                         </div>
 
                         {/* Column 3 */}
-                        <div className="flex flex-col relative  text-nowrap p-6">
+                        <div className="flex flex-col relative  text-nowrap p-6 pt-5">
                           <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                           <Link
                             href="/products/data-center?tab=ai-rack"

@@ -194,26 +194,28 @@ const Products = () => {
     products: "/products",
   };
 
-  // Group products by category
   const categories = ["Edge AI", "Edge Storage", "Data Center", "Drive"];
   const productsByCategory = categories.reduce((acc, category) => {
     acc[category] = allProducts.filter((p) => p.category === category);
     return acc;
   }, {});
 
-  // Get first product from each category for hero
   const heroProducts = categories
     .map((cat) => productsByCategory[cat][0])
     .filter(Boolean);
 
   return (
     <div className="bg-[var(--background)] text-[var(--foreground)] min-h-screen transition-colors">
-      <div className="pt-6 mb-12">
+      {/* <div className="pt-6 mb-12">
         <Breadcrumb breadObj={breadObj} />
-      </div>
+      </div> */}
 
       {/* Hero Section */}
-      <HeroSection products={heroProducts} />
+      <HeroSection
+        products={heroProducts}
+        showBreadcrumb={true}
+        breadObj={breadObj}
+      />
 
       {/* Category Sections */}
       <section className="py-4 bg-[#ffffff] dark:bg-[var(--background)]">
@@ -229,8 +231,7 @@ const Products = () => {
   );
 };
 
-// Hero Section Component
-const HeroSection = ({ products }) => {
+const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
   const router = useRouter();
   const [activeIndex, setActiveIndex] = useState(0);
   const swiperRef = useRef(null);
@@ -247,6 +248,11 @@ const HeroSection = ({ products }) => {
       }}
     >
       <div className="absolute inset-0 bg-black/50" />
+      {showBreadcrumb && (
+        <div className="absolute top-10 left-1/2 -translate-x-1/2 z-20">
+          <Breadcrumb breadObj={breadObj} />
+        </div>
+      )}
       <div className="px-6 pt-2">
         <Swiper
           modules={[Pagination, Autoplay]}
@@ -401,11 +407,11 @@ const CategorySection = ({ category, products }) => {
           nextEl: nextRef.current,
         }}
         pagination={{
-            clickable: true,
-            bulletClass: "swiper-pagination-bullet hero-bullet",
-            bulletActiveClass:
-              "swiper-pagination-bullet-active hero-bullet-active",
-          }}
+          clickable: true,
+          bulletClass: "swiper-pagination-bullet hero-bullet",
+          bulletActiveClass:
+            "swiper-pagination-bullet-active hero-bullet-active",
+        }}
         className="hero-swiper "
       >
         {products.map((product, index) => (
