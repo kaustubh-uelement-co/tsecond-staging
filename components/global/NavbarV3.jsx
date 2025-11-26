@@ -40,7 +40,7 @@ const NavbarV3 = () => {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  console.log({hoveredItem})
+  console.log({ hoveredItem });
 
   // Initialize currentLang from localStorage on mount
   useEffect(() => {
@@ -357,7 +357,16 @@ const NavbarV3 = () => {
               alt="Logo"
               width={130}
               height={50}
-              className="object-contain"
+              className="object-contain block dark:hidden"
+              loading="lazy"
+              quality={75}
+            />
+            <Image
+              src="/publicOPT/TSECOND-Logo-White.png"
+              alt="Logo"
+              width={120}
+              height={50}
+              className="object-contain hidden dark:block"
               loading="lazy"
               quality={75}
             />
@@ -436,16 +445,18 @@ left-1/2 -translate-x-1/2 z-50`}
                   {item.name === "Products" &&
                   dropdownData.Products.categories ? (
                     <>
-                    <div className="flex gap-4 items-center pt-6 pl-6">
-                    <div className="text-[17px] 3xl:text-[18px] font-mont font-semibold">Products</div>
-                    <div>|</div>
-                     <div
-                        className="text-[16px] 3xl:text-[18px] hover:underline hover:underline-offset-2 cursor-pointer font-mont font-medium flex items-center gap-2"
-                        onClick={() => router.push("/products")}
+                      <div className="flex gap-4 items-center pt-6 pl-6">
+                        <div className="text-[17px] 3xl:text-[18px] font-mont font-semibold">
+                          Products
+                        </div>
+                        <div>|</div>
+                        <div
+                          className="text-[16px] 3xl:text-[18px] hover:underline hover:underline-offset-2 cursor-pointer font-mont font-medium flex items-center gap-2"
+                          onClick={() => router.push("/products")}
                         >
-                        View All Products <FiArrowRight />
+                          View All Products <FiArrowRight />
+                        </div>
                       </div>
-                          </div>
                       <div className="h-[1px] w-[71%] bg-white/50 mt-2 mx-6"></div>
                       <div className="grid grid-cols-4 w-full min-w-[1200px] ">
                         {/* Column 1 */}
@@ -584,7 +595,10 @@ left-1/2 -translate-x-1/2 z-50`}
                               </a>
                             ))}
                         </div>
-                        <NavbarImageDropdown {...defaultImageData} marginClass="-mt-16"/>
+                        <NavbarImageDropdown
+                          {...defaultImageData}
+                          marginClass="-mt-16"
+                        />
                       </div>
                     </>
                   ) : (
@@ -754,7 +768,6 @@ left-1/2 -translate-x-1/2 z-50`}
           </button>
           <div className="flex flex-col gap-4">
             {navItems.map((item) => (
-            
               <div key={item.name} className="flex flex-col">
                 {/* Main Item with +/- icon - Clickable entire row */}
                 <div
@@ -917,9 +930,8 @@ left-1/2 -translate-x-1/2 z-50`}
                   )}
                 </div>
               </div>
-             
             ))}
-            <NavbarImageDropdown {...defaultImageData}/>
+            <NavbarImageDropdown {...defaultImageData} />
           </div>
         </div>
       </div>
