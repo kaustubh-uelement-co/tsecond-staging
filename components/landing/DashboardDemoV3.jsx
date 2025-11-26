@@ -191,7 +191,7 @@ const DashboardDemoV3 = () => {
                         </button>
 
                         <button
-                          className="w-[270px] py-3 md:py-3.5 rounded-[6px] border border-white/70 bg-transparent text-white text-sm md:text-base font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all"
+                          className="w-[270px] py-[9px] rounded-[6px] border border-white/70 bg-transparent text-white text-sm md:text-base font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all bg-red-600"
                           onClick={handleScheduleDemo}
                         >
                           <svg
