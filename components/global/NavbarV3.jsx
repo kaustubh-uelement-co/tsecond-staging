@@ -364,7 +364,7 @@ const NavbarV3 = () => {
             <Image
               src="/publicOPT/TSECOND-Logo-White.png"
               alt="Logo"
-              width={120}
+              width={130}
               height={50}
               className="object-contain hidden dark:block"
               loading="lazy"

@@ -251,7 +251,7 @@ const BryBlockV5 = () => {
                     </h1>
 
                     {/* Content */}
-                    <p className="text-center text-sm text-[var(--black-white)] dark:text-white leading-relaxed">
+                    <p className="text-center text-sm text-[var(--black-white)] dark:text-white leading-relaxed mb-4">
                       {tab.content}
                     </p>
 
@@ -373,7 +373,7 @@ const BryBlockV5 = () => {
                         Pioneering Edge AI + Storage
                       </h1>
 
-                      <p className="text-lg text-[#232323] dark:text-white mb-4 leading-relaxed">
+                      <p className="text-lg text-[#232323] dark:text-white mb-6 leading-relaxed">
                         {tab.content}
                       </p>
 
