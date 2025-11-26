@@ -41,11 +41,11 @@ export default function BlogContent({ data }) {
             <div className="w-full container-padding bg-[#EEE] dark:bg-[#555] p-4 md:p-8 3xl:p-14 rounded-[12px]">
               <div className="flex flex-col-reverse lg:flex-row gap-8">
                 <div className="w-full lg:w-1/2 space-y-6">
-                  <h1 className="title !font-poppins-semibold lg:text-left text-center">
+                  <h1 className="md:!text-[30px] !text-[18px] !font-poppins-semibold lg:text-left text-center">
                     {mainhero.title}
                   </h1>
 
-                  <p className="md:text-[22px] text-[16px] font-poppins lg:text-left text-center line-clamp-3">
+                  <p className="md:text-[20px] text-[14px] font-poppins-semibold lg:text-left text-center line-clamp-3">
                     {mainhero.description}
                   </p>
 
@@ -56,14 +56,14 @@ export default function BlogContent({ data }) {
                       className="w-12 h-12 rounded-full object-cover"
                     />
                     <div>
-                      <p className="font-semibold text-gray-900 dark:text-white">{mainhero.author.name}</p>
-                      <p className="text-sm mt-1 text-gray-500 dark:text-white">{mainhero.date}</p>
+                      <p className="text-sm md:text-base 3xl:text-lg !font-poppins text-gray-900 dark:text-white">{mainhero.author.name}</p>
+                      <p className="text-sm md:text-base 3xl:text-lg font-poppins mt-1 text-gray-500 dark:text-white">{mainhero.date}</p>
 
                     </div>
                   </div>
 
                   <div className="flex w-full justify-center lg:justify-start">
-                    <button className="gradient-bg-btn mt-4 !min-w-[200px]">Know More</button>
+                    <button className="gradient-bg-btn mt-4 !min-w-[200px] font-poppins">Know More</button>
                   </div>
                 </div>
 
@@ -177,8 +177,8 @@ export default function BlogContent({ data }) {
       <section className="container-padding section-block-padding bg-[var(--background)]">
         {/* Header */}
         <div className="mb-[32px] text-center">
-          <h2 className="title title-content-gap ">Dive into Our Top Blogs</h2>
-          <p className="md:w-[70%] mx-auto text-[var(--forground)] text-[14px] md:text-[20px] font-mont-bold md:pb-[25px] px-[8px] md:px-0">
+          <h2 className="md:!text-[30px] !text-[18px] !font-poppins-semibold title-content-gap ">Dive into Our Top Blogs</h2>
+          <p className="md:w-[70%] mx-auto text-[var(--forground)] md:text-[20px] text-[14px] font-poppins-semibold md:pb-[25px] px-[8px] md:px-0">
             Your go-to resource for architecture, implementation and strategy in
             cloud-native network functions and mission-critical systems.
           </p>
@@ -202,10 +202,10 @@ export default function BlogContent({ data }) {
                         }`}
                     >
                       <div className="px-[16px] pt-[24px] pb-[8px] sm:px-[24px] sm:pt-[32px] sm:pb-[12px] flex flex-col">
-                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
+                        <h3 className="text-[var(--foreground)] md:text-[20px] text-[14px] font-poppins-semibold mb-[8px] line-clamp-2">
                           {blog.title}
                         </h3>
-                        <p className="desc text-black dark:text-white line-clamp-2 mb-[16px] flex-1  ">
+                        <p className="text-sm md:text-base 3xl:text-lg font-poppins dark:text-white line-clamp-2 mb-[16px] flex-1 ">
                           {blog.description}
                         </p>
                       </div>
@@ -244,7 +244,7 @@ export default function BlogContent({ data }) {
                             )}
                           </div>
                           <div className="flex-1 min-w-0">
-                            <p className="text-[var(--foreground)] font-medium text-[12px] sm:text-[14px] truncate">
+                            <p className="text-[var(--foreground)] font-poppins text-[12px] sm:text-[14px] truncate">
                               {blog.author?.name || "Dr. Bhakti Reddy"}
                             </p>
                             <p className="text-[var(--muted)] text-[12px] sm:text-[14px]">
@@ -270,7 +270,7 @@ export default function BlogContent({ data }) {
                             height={16}
                             className="w-[16px] h-[16px] hidden dark:block"
                           />
-                          <span className="text-[#909090] text-[14px] sm:text-[12px] font-medium">
+                          <span className="text-[#909090] text-[14px] sm:text-[12px] font-poppins">
                             {blog.readTime || "20 min"}
                           </span>
                         </div>
@@ -322,14 +322,14 @@ export default function BlogContent({ data }) {
 
                       <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-1 flex flex-col">
                         {/* Title */}
-                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
+                        <h3 className="text-[var(--foreground)] md:text-[20px] text-[14px] font-poppins-semibold mb-[8px] line-clamp-2">
                           {blog.title}
                         </h3>
-                        <p className="desc text-[var(--foreground)] line-clamp-2 mb-[16px] text-[14px]">
+                        <p className="text-[var(--foreground)] line-clamp-2 mb-[16px] text-sm md:text-base 3xl:text-lg font-poppins">
                           {blog.description}
                         </p>
 
-                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]">
+                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] font-poppins text-[var(--muted)] mt-auto pt-[8px]">
                           <span className="truncate flex-1">
                             {blog.author?.name || "Dr. Bhakti Reddy"}
                           </span>
@@ -350,7 +350,7 @@ export default function BlogContent({ data }) {
                               height={16}
                               className="w-[16px] h-[16px] hidden dark:block"
                             />
-                            <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
+                            <span className="text-[#909090] text-[10px] md:text-[12px] font-poppins">
                               {blog.readTime || "20 min"}
                             </span>
                           </div>
@@ -400,15 +400,15 @@ export default function BlogContent({ data }) {
                       </div>
 
                       <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex flex-col">
-                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
+                        <h3 className="text-[var(--foreground)] md:text-[20px] text-[14px] font-poppins-semibold mb-[8px] line-clamp-2">
                           {blog.title}
                         </h3>
 
-                        <p className="desc text-[var(--foreground)] line-clamp-2 mb-[16px] text-[14px]">
+                        <p className="text-[var(--foreground)] line-clamp-2 mb-[16px] text-sm md:text-base 3xl:text-lg">
                           {blog.description}
                         </p>
 
-                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] text-[var(--muted)] mt-auto pt-[8px]  ">
+                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] font-poppins text-[var(--muted)] mt-auto pt-[8px]  ">
                           <span className="truncate flex-1">
                             {blog.author?.name || "Dr. Bhakti Reddy"}
                           </span>
@@ -429,7 +429,7 @@ export default function BlogContent({ data }) {
                               height={16}
                               className="w-[16px] h-[16px] hidden dark:block"
                             />
-                            <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
+                            <span className="text-[#909090] text-[10px] md:text-[12px] font-poppins">
                               {blog.readTime || "20 min"}
                             </span>
                           </div>
@@ -549,16 +549,16 @@ export default function BlogContent({ data }) {
                             height={16}
                             className="w-[16px] h-[16px] hidden dark:block"
                           />
-                          <span className="text-[#909090] text-[10px] md:text-[12px] font-medium">
+                          <span className="text-[#909090] text-[10px] md:text-[12px] font-poppins">
                             {article.readTime || "5 min"}
                           </span>
                         </div>
 
-                        <h3 className="font-mont-bold text-[var(--foreground)] text-[14px] md:text-[16px] mb-[8px] line-clamp-2">
+                        <h3 className="text-[var(--foreground)] md:text-[20px] text-[14px] font-poppins-semibold mb-[8px] line-clamp-2">
                           {article.title}
                         </h3>
 
-                        <p className="desc text-[var(--foreground)] line-clamp-3 mb-[16px] text-[14px]">
+                        <p className="text-[var(--foreground)] line-clamp-3 mb-[16px] text-sm md:text-base 3xl:text-lg">
                           {article.description}
                         </p>
                       </div>
@@ -579,10 +579,10 @@ export default function BlogContent({ data }) {
                           )}
                         </div>
                         <div className="flex-1 min-w-0">
-                          <p className="text-[var(--foreground)] font-medium text-[12px] md:text-[14px]">
+                          <p className="text-[var(--foreground)] font-poppins text-[12px] md:text-[14px]">
                             {article.author?.name || "Dr. Bhakti Reddy"}
                           </p>
-                          <p className="text-[var(--muted)] text-[12px] md:text-[14px]">
+                          <p className="text-[var(--muted)] font-poppins text-[12px] md:text-[14px]">
                             {article.date || "Jan 24, 2025"}
                           </p>
                         </div>

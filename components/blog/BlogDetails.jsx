@@ -42,7 +42,7 @@ export default function BlogDetail() {
         <h1 className="title">Blog not found</h1>
         <Link
           href="/blog"
-          className="text-purple-600 hover:text-purple-700 mt-4 inline-block"
+          className="text-purple-600 hover:text-purple-700 mt-4 inline-block font-poppins"
         >
           Back to Blogs
         </Link>
@@ -73,10 +73,10 @@ export default function BlogDetail() {
             />
           </div>
           <div>
-            <p className="font-semibold text-[var(--foreground)] text-sm sm:text-base text-center">
+            <p className="text-sm md:text-base 3xl:text-lg !font-poppins text-gray-900 dark:text-white">
               {blog?.author.name}
             </p>
-            <p className="desc text-[var(--muted)] text-[12px] md:text-[14px] text-center">
+            <p className="text-sm md:text-base 3xl:text-lg font-poppins mt-1 text-gray-500 dark:text-white text-center">
               {blog?.date}
             </p>
           </div>
@@ -84,12 +84,12 @@ export default function BlogDetail() {
 
         {/* Title */}
         <div className="flex justify-center items-center flex-col px-2 sm:px-4">
-          <h1 className="title title-content-gap w-full sm:w-[90%] md:w-[75%] lg:w-[80%] text-center dark:text-white mb-4 sm:mb-6">
+          <h1 className="md:!text-[30px] !text-[18px] !font-poppins-semibold title-content-gap w-full sm:w-[90%] md:w-[75%] lg:w-[80%] text-center dark:text-white mb-4 sm:mb-6">
             {blog.title}
           </h1>
 
           {/* Subtitle */}
-          <p className="text-sm sm:text-base md:text-lg lg:text-[20px] text-center mb-4 sm:mb-6 w-full sm:w-[85%] md:w-[70%] lg:w-[60%] font-poppins-semibold dark:text-white leading-relaxed">
+          <p className="text-sm sm:text-base md:text-lg lg:text-[20px] text-center mb-4 sm:mb-6 w-full sm:w-[85%] md:w-[70%] lg:w-[60%] font-poppins dark:text-white leading-relaxed">
             {blog.description}
           </p>
         </div>
@@ -131,7 +131,7 @@ export default function BlogDetail() {
           {blog.content?.introduction?.map((paragraph, index) => (
             <p
               key={index}
-              className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6 desc text-sm sm:text-base"
+              className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6 text-sm md:text-base 3xl:text-lg font-poppins "
             >
               {paragraph}
             </p>
@@ -148,10 +148,10 @@ export default function BlogDetail() {
         <div className="space-y-4 sm:space-y-6">
           {blog?.content?.keyAdvantages?.points.map((point, index) => (
             <div key={index}>
-              <p className="text-[var(--foreground)] font-semibold mb-2 desc text-sm sm:text-base md:text-lg">
+              <p className="text-[var(--foreground)] font-poppins mb-2 text-sm sm:text-base md:text-lg">
                 • {point.title}
               </p>
-              <p className="text-[var(--muted)] pl-4 sm:pl-6 desc text-sm sm:text-base leading-relaxed text-justify">
+              <p className="text-[var(--muted)] pl-4 sm:pl-6 text-sm md:text-base 3xl:text-lg font-poppins leading-relaxed text-justify">
                 {point.description}
               </p>
             </div>
@@ -166,7 +166,7 @@ export default function BlogDetail() {
           {blog.content?.continuation?.map((paragraph, index) => (
             <p
               key={index}
-              className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6 desc text-justify md:text-left"
+              className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6  text-sm md:text-base 3xl:text-lg font-poppins  text-justify md:text-left"
             >
               {paragraph}
             </p>
@@ -174,7 +174,7 @@ export default function BlogDetail() {
         </article>
         <section className="w-full bg-[#EDEDED] dark:bg-[#323232] rounded-lg container-padding section-block-padding">
           {/* Heading */}
-          <h2 className="text-xl md:text-3xl font-bold leading-snug font-poppins-semibold mb-8">
+          <h2 className="text-xl md:text-3xl font-poppins-semibold leading-snug font-poppins-semibold mb-8">
             For more information about BRYCK Platform visit our{" "}
             <a href="#" className="underline hover:text-blue-600 transition">
               Website
@@ -186,7 +186,7 @@ export default function BlogDetail() {
           </h2>
 
           <div className="flex gap-6 border-l-2 border-black dark:border-white pl-4 flex-col">
-            <div className="desc">Article Written By</div>
+            <div className="font-poppins-semibold">Article Written By</div>
             <div className="flex gap-2 items-center">
               <div className="w-11 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-full overflow-hidden">
                 <img
@@ -196,7 +196,7 @@ export default function BlogDetail() {
                 />
               </div>
               <div>
-                <p className="font-semibold text-[var(--foreground)] text-sm sm:text-base">
+                <p className="font-poppins-semibold text-[var(--foreground)] text-sm sm:text-base">
                   {blog.author.name}
                 </p>
               </div>
