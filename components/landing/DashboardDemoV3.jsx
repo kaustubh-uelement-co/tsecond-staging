@@ -123,7 +123,7 @@ const DashboardDemoV3 = () => {
                   {/* Optional inner gradient sheen */}
                   <div className="absolute inset-0 pointer-events-none " />
 
-                  <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-24 px-6 md:px-10 py-8 md:py-10">
+                  <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-14 px-6 md:px-8  py-8 md:py-10">
                     {/* Left: Text content */}
                     <div className="flex-1 flex flex-col justify-evenly gap-6 md:gap-8 lg:w-1/2">
                       {/* Logo */}
@@ -209,7 +209,7 @@ const DashboardDemoV3 = () => {
                     </div>
 
                     {/* Right: Dashboard image desktop*/}
-                    <div className="flex-1 hidden lg:flex items-center justify-center w-full lg:w-1/2 md:h-[55vh] ">
+                    <div className="flex-1 hidden lg:flex items-center justify-center w-full lg:w-1/2 md:h-[55vh]">
                       <div className="w-full ">
                         <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 w-full ">
                           <Image
