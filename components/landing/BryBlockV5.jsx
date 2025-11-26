@@ -168,7 +168,7 @@ const BryBlockV5 = () => {
             {tabs.map((tab, index) => (
               <SwiperSlide key={index}>
                 {/* Mobile layout */}
-                <div className="flex md:hidden flex-col gap-6 pb-4 ">
+                <div className="flex md:hidden flex-col gap-6 ">
                   <div className="bg-[#f6f6f6] dark:bg-[#1e1e1e] rounded-[8px] pb-4 pt-4 px-6 flex flex-col gap-5">
                     {/* Logo */}
                     <div className="flex justify-center">
@@ -288,7 +288,7 @@ const BryBlockV5 = () => {
                 </div>
 
                 {/* Desktop layout */}
-                <div className="hidden md:flex py-6">
+                <div className="hidden md:flex pt-6">
                   <div className="bg-[#f6f6f6] dark:bg-[#1e1e1e] rounded-[8px] shadow-md p-8 flex items-center gap-10 w-full min-h-[50vh]">
                     {/* Left: image box */}
                     <div className="w-[55%] h-full ">
