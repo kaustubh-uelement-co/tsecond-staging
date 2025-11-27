@@ -184,7 +184,7 @@ const CertificatesAndAwards = () => {
             {certificates.map((cert) => (
               <SwiperSlide key={cert.id}>
                 <div
-                  className="bg-[var(--white-gray)] content-threesixt w-full h-[250px] 2xl:h-[300px] md:min-h-[300px] transition-all transform 
+                  className="bg-[var(--white-gray)] shadow-global w-full h-[250px] 2xl:h-[300px] md:min-h-[300px] transition-all transform 
       !rounded-[10px] p-4 group  flex items-center justify-center text-center"
                 >
                   <div className="flex flex-col items-center justify-start h-full">

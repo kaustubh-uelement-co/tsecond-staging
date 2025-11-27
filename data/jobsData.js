@@ -7,7 +7,7 @@ export const jobsData = [
     experience: "3–6 Years",
     jobType: "Full Time",
     Department: "Sales",
-    reporting: "",
+    reporting: "President, Global Public Sector Markets",
 
     summary: `We are seeking a Logistics Operation Specialist based in Texas or Midwest to manage US
 domestic and international logistics operations for Tsecond hardware products. This

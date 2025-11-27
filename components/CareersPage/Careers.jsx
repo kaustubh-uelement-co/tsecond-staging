@@ -138,7 +138,7 @@ export default function Careers() {
       <div className="bg-gray-100  min-h-screen">
         {/* HERO SECTION */}
         <div
-          className="relative bg-cover bg-center h-[350px] flex items-center justify-center text-white"
+          className="relative bg-cover bg-center h-[350px] md:h-[450px] 3xl:h-[550px] flex items-center justify-center text-white"
           style={{
             backgroundColor: "#050816",
             backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
@@ -147,7 +147,7 @@ export default function Careers() {
             backgroundRepeat: "no-repeat",
           }}
         >
-          <div className="absolute inset-0 bg-black/80"></div>
+          <div className="absolute inset-0 bg-black/50"></div>
           <div className="relative text-center px-6">
             <h1 className="text-[26px] md:text-[38px] font-poppins-semibold">
               Your Next Career
@@ -296,7 +296,7 @@ export default function Careers() {
                 paginatedJobs.map((job) => (
                   <div
                     key={job.id}
-                    className="bg-white dark:bg-[#555] dark:text-[var(--foreground)] hover:scale-102 transition ease-in-out relative p-8 rounded-[10px] shadow-sm hover:shadow-md transition cursor-pointer"
+                    className="bg-white dark:bg-[#555] dark:text-[var(--foreground)] hover:scale-102 transition ease-in-out relative p-8 rounded-[10px] shadow-global hover:shadow-md transition-all ease-in-out duration-500 cursor-pointer"
                     onClick={() => {
                       const jobIndex = filteredJobs.indexOf(job);
                       router.push(

@@ -12,14 +12,13 @@ const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
         {heading}
       </h2>
 
-      {/* Desktop - Show grid if 3 or less, Swiper if more */}
       <div className="hidden md:block">
         {cases.length <= 3 ? (
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {cases.map((item, index) => (
               <div
                 key={index}
-                className="rounded-2xl p-6 shadow-md border border-[#e6e6e6] dark:border-[#2a2a2a] 
+                className="rounded-2xl p-6 shadow-global border border-[#e6e6e6] dark:border-[#2a2a2a] 
                        bg-gradient-to-br from-[#f9f9f9] to-[#e4e4e4]
                        dark:from-[#1a1a1a] dark:to-[#2b2b2b]
                        hover:shadow-lg hover:-translate-y-1 transition-all duration-300"

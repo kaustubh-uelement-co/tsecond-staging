@@ -289,7 +289,7 @@ const BryBlockV5 = () => {
 
                 {/* Desktop layout */}
                 <div className="hidden md:flex pt-6 2xl:pb-6">
-                  <div className="bg-[#f6f6f6] dark:bg-[#1e1e1e] rounded-[8px] shadow-[12px_8px_12px_rgba(0,0,0,0.25)] p-8 flex items-center gap-10 w-full min-h-[50vh]">
+                  <div className="bg-[#f6f6f6] dark:bg-[#1e1e1e] rounded-[8px] shadow-global p-8 flex items-center gap-10 w-full min-h-[50vh]">
                     {/* Left: image box */}
                     <div className="w-[55%] h-full ">
                       <div className="relative w-full h-full bg-[#e9e9e9] dark:bg-[#252525] rounded-[8px] flex items-center justify-center">

@@ -582,7 +582,7 @@ export default function BlogContent({ data }) {
         </div>
 
         {/* Fixed width container with overflow */}
-        <div className="w-full overflow-x-auto scrollbar-hide py-2">
+        <div className="w-full overflow-x-auto scrollbar-hide p-2">
           <Swiper
             modules={[Navigation]}
             spaceBetween={16}
@@ -616,7 +616,7 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-[420px] sm:h-[440px] md:h-[500px] flex flex-col transition-all duration-300 bg-white dark:bg-[#555] px-[8px] md:px-0 ${hoveredArticle === article.id ? "scale-[1.01]" : ""
+                    className={`rounded-lg overflow-hidden h-[420px] sm:h-[440px] shadow-global md:h-[500px] flex flex-col transition-all duration-300 bg-white dark:bg-[#555] px-[8px] md:px-0 ${hoveredArticle === article.id ? "scale-[1.01]" : ""
                       }`}
                   >
                     {/* Image Section - Fixed Height */}

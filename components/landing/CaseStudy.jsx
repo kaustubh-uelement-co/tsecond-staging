@@ -289,7 +289,7 @@ const CaseStudy = () => {
 // Case Study Card Component with Viewport-Based Height
 const CaseStudyCard = ({ study }) => {
   return (
-    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-[4px_5px_8px_rgba(0,0,0,0.15)] flex flex-col case-study-card ">
+    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-global flex flex-col case-study-card ">
       {/* Category Header */}
       <div className="px-4 md:px-6 pt-4 md:pt-5 pb-5 flex-shrink-0">
         <h3

@@ -357,12 +357,16 @@ const CareerDetails = () => {
       </div>
 
       <div
-        className="relative bg-cover bg-center h-[350px] flex items-center justify-center text-white"
+        className="relative bg-cover bg-center h-[350px] md:h-[450px] 3xl:h-[550px] flex items-center justify-center text-white"
         style={{
-          backgroundImage: "url('/careers/head-career.svg')",
-        }}
+            backgroundColor: "#050816",
+            backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
+          }}
       >
-        <div className="absolute inset-0 bg-black/80"></div>
+        <div className="absolute inset-0 bg-black/50"></div>
         <div className="relative text-center px-6">
           <h1 className="text-[26px] md:text-[38px] font-poppins-semibold mb-1 font-bold">
             Your Next Career
@@ -378,7 +382,7 @@ const CareerDetails = () => {
       </div>
       <div className="container-padding section-block-padding bg-[#EEE] dark:bg-[var(--background)]">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
-          <div className="order-2 lg:order-1 bg-white dark:bg-[#555] rounded-[10px] p-8">
+          <div className="order-2 lg:order-1 bg-white dark:bg-[#555] rounded-[10px] p-8 shadow-global">
             <h1 className="text-[20px] md:text-[24px] lg:text-[28px] font-poppins-semibold mb-6 border-b pb-2 border-[#8a8a8a] dark:border-[#fff] inline-block">
               {jobData.title}
             </h1>
@@ -540,7 +544,7 @@ const CareerDetails = () => {
 
           {/* Right Section - Application Form */}
           <div className="order-2">
-            <div className="bg-white dark:bg-[#555] backdrop-blur-[6px] border border-white/20 shadow-xl rounded-[10px] p-8 lg:sticky lg:top-24">
+            <div className="bg-white dark:bg-[#555] backdrop-blur-[6px] border border-white/20 shadow-global rounded-[10px] p-8 lg:sticky lg:top-24">
               <h3 className="text-[22px] md:text-[28px] font-bold text-left mb-6 font-poppins-semibold">
                 Apply for this Opportunity
               </h3>
