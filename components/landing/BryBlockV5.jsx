@@ -232,14 +232,14 @@ const BryBlockV5 = () => {
                       {/* nav arrows - mobile */}
                       <button
                         ref={prevRef}
-                        className="absolute left-2 top-1/2 -translate-y-1/2 flex md:hidden w-7 h-7 rounded-full bg-[#ACACAC] text-white text-lg shadow-md items-center justify-center hover:bg-[#ACACAC]/80 transition z-10"
+                        className="absolute left-2 top-1/2 -translate-y-1/2 flex md:hidden w-7 h-7 rounded-full bg-white dark:bg-[#ACACAC] dark:text-white text-gray-800 text-lg shadow-md items-center justify-center transition z-10"
                         onClick={() => swiperRef.current?.slidePrev()}
                       >
                         <FiChevronLeft />
                       </button>
                       <button
                         ref={nextRef}
-                        className="absolute right-2 top-1/2 -translate-y-1/2 flex md:hidden w-7 h-7 rounded-full bg-[#ACACAC] text-white text-lg shadow-md items-center justify-center hover:bg-[#ACACAC]/80 transition z-10"
+                        className="absolute right-2 top-1/2 -translate-y-1/2 flex md:hidden w-7 h-7 rounded-full bg-white dark:bg-[#ACACAC] dark:text-white text-gray-800 text-lg shadow-md items-center justify-center transition z-10"
                         onClick={() => swiperRef.current?.slideNext()}
                       >
                         <FiChevronRight />
@@ -335,14 +335,14 @@ const BryBlockV5 = () => {
                         {/* nav arrows - desktop */}
                         <button
                           ref={prevRef}
-                          className="hidden md:flex absolute left-4 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-[#ACACAC] text-white text-2xl shadow-md items-center justify-center hover:bg-[#ACACAC]/80 transition z-10"
+                          className="hidden md:flex absolute left-4 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white dark:bg-[#ACACAC] dark:text-white text-gray-800 text-[20px] shadow-md items-center justify-center hover:bg-[#ffffff]/50 transition z-10"
                           onClick={() => swiperRef.current?.slidePrev()}
                         >
                           <FiChevronLeft />
                         </button>
                         <button
                           ref={nextRef}
-                          className="hidden md:flex absolute right-4 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-[#ACACAC] text-white text-2xl shadow-md items-center justify-center hover:bg-[#ACACAC]/80 transition z-10"
+                          className="hidden md:flex absolute right-4 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white dark:bg-[#ACACAC] dark:text-white text-gray-800 text-[20px] shadow-md items-center justify-center hover:bg-[#ffffff]/50 transition z-10"
                           onClick={() => swiperRef.current?.slideNext()}
                         >
                           <FiChevronRight />

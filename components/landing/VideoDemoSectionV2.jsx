@@ -125,8 +125,8 @@ const VideoDemoSectionV2 = () => {
   };
 
   return (
-    <div className="w-full relative bg-black ">
-      <div className="p-6 z-10 hidden lg:flex mx-6 justify-between bg-[#080B11]">
+    <div className="w-full md:h-[calc(100vh-80px)] relative bg-black ">
+      <div className="p-6 z-10 hidden lg:flex justify-between bg-[#080B11]">
         {videos.map((video, index) => {
           const isActive = activeIndex === index;
 
@@ -198,14 +198,14 @@ const VideoDemoSectionV2 = () => {
                   alt={video.title}
                   width={1920}
                   height={1080}
-                  className="w-full h-[calc(100vh-var(--navbar-height))] object-cover"
+                  className="w-full h-[calc(100vh-150px)] object-cover"
                   priority
                 />
 
                 <div className="absolute inset-0 bg-black/70"></div>
 
-                <div className="absolute md:bottom-[60px] 3xl:bottom-[80px] 3xl:right-[80px] md:right-[60px] bottom-4 right-2 z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-[#434956] md:p-6 p-4 border-[0.5px] border-white rounded-[12px] backdrop-blur-lg text-left">
-                  <div className="title md:!text-[22px] !text-[16px] !text-white font-poppins-semibold mb-6">
+                <div className="absolute md:bottom-[40px] 3xl:bottom-[60px] 3xl:right-[60px] md:right-[40px] bottom-4 right-2 z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-[#434956] md:p-6 p-4 border-[0.5px] border-white rounded-[12px] backdrop-blur-lg text-left">
+                  <div className="title md:!text-[20px] !text-[15px] !text-white font-poppins-semibold mb-6">
                     {video.text}
                   </div>
 

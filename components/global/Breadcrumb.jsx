@@ -4,7 +4,7 @@ import { homeIcon } from "../../app/utils/constants.jsx";
 import { IoChevronForward } from "react-icons/io5";
 
 const Breadcrumb = ({ breadObj }) => {
-  const nonClickableItems = ["products", "industries","Solutions"];
+  const nonClickableItems = ["industries","Solutions"];
 
   return (
     <div

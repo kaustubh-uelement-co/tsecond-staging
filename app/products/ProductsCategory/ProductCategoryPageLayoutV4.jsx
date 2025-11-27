@@ -83,7 +83,7 @@ const ProductsCategoryPageLayoutV4 = ({
                       {tabContent[activeTab?.label]?.category}
                     </h1>
 
-                    <div className="w-[2px] ml-6 mr-3 h-12 bg-white  opacity-40 dark:opacity-90"></div>
+                    <div className="w-[2px] ml-6 mr-3 h-6 md:h-12 bg-white opacity-40 dark:opacity-90"></div>
 
                     <div className="relative">
                       <div
@@ -229,16 +229,16 @@ const ProductsCategoryPageLayoutV4 = ({
 
               <section className="w-full flex flex-col gap-6 pt-10 md:pt-16 3xl:pt-20">
                 <h6
-                  className="text-[18px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8"
+                  className="text-[20px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8"
                 >
                   Key Capabilities
                 </h6>
                 {tabContent[activeTab.label]?.keycapabilities?.map((data) => (
                   <div key={data.title}>
-                    <h1 className="text-lg md:text-[24px] font-poppins text-[var(--black-white)] font-medium">
+                    <h1 className="text-[16px] md:text-[24px] font-poppins text-[var(--black-white)] font-medium">
                       {data.title}
                     </h1>
-                    <p className="mt-2 text-[var(--black-white)] font-poppins-light">
+                    <p className="text-[var(--black-white)] font-poppins-light">
                       {data.desc}
                     </p>
                   </div>
@@ -371,7 +371,7 @@ const ProductsCategoryPageLayoutV4 = ({
                 }`}
               >
                 <h4
-                  className="text-[18px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8"
+                  className="text-[20px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8"
                  
                 >
                   Technical Specifications
