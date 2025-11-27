@@ -1182,3 +1182,15 @@ body {
     display: none;
   }
 }
+
+/* Glassmorphism effect */
+.glass-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.grecaptcha-badge {
+  z-index: 100000;
+}

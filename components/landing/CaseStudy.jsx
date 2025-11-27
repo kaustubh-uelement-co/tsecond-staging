@@ -184,9 +184,9 @@ const CaseStudy = () => {
   return (
     <div className="w-full bg-[var(--eee-gray)] text-[var(--foreground)] section-block-padding transition-colors duration-300 overflow-hidden">
       {/* Header */}
-      <div className="container-padding mb-6">
+      <div className="container-padding ">
         <h1
-          className="title"
+          className="title title-content-gap"
           // style={{
           //   background: "linear-gradient(90deg, #7214FF, #14B7FF)",
           //   WebkitBackgroundClip: "text",
@@ -295,7 +295,7 @@ const CaseStudy = () => {
 // Case Study Card Component with Viewport-Based Height
 const CaseStudyCard = ({ study }) => {
   return (
-    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg flex flex-col case-study-card ">
+    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-[4px_5px_8px_rgba(0,0,0,0.15)] flex flex-col case-study-card ">
       {/* Category Header */}
       <div className="px-4 md:px-6 pt-4 md:pt-5 pb-5 flex-shrink-0">
         <h3
@@ -323,12 +323,12 @@ const CaseStudyCard = ({ study }) => {
       {/* Content */}
       <div className="px-4 md:px-6 flex-1 flex flex-col min-h-0">
         {/* Title */}
-        <h4 className="text-base md:text-lg lg:text-xl font-poppins-semibold text-[#232323] dark:text-white mb-2 flex-shrink-0">
+        <h4 className="text-[16px] md:text-[20px] font-poppins-semibold text-[#232323] dark:text-white mb-2 flex-shrink-0">
           {study.title}
         </h4>
 
         {/* Description */}
-        <p className="text-xs md:text-[12px] text-gray-600 dark:text-gray-400 leading-relaxed mb-3 flex-shrink-0">
+        <p className="text-xs md:text-[12px] text-gray-600 dark:text-gray-400 leading-relaxed font-poppins-light mb-3 flex-shrink-0">
           {study.desc}
         </p>
 

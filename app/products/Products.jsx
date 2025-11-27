@@ -361,8 +361,8 @@ const CategorySection = ({ category, products }) => {
 
   return (
     <div className="container-padding mb-16">
-      <div className="flex items-center justify-between mb-6">
-        <h2 className="sub-title !font-poppins-semibold text-[var(--foreground)]">
+      <div className="flex items-center justify-between text-center md:text-start mb-6 ">
+        <h2 className="sub-title !font-poppins-semibold text-[var(--foreground)] !w-full">
           {category}
         </h2>
 
