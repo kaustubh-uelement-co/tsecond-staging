@@ -73,10 +73,10 @@ export default function BlogDetail() {
             />
           </div>
           <div>
-            <p className="text-sm md:text-base 3xl:text-lg !font-poppins text-gray-900 dark:text-white">
+            <p className="font-poppins font-medium text-[14px] text-gray-900 dark:text-white md:text-base 3xl:text-lg">
               {blog?.author.name}
             </p>
-            <p className="text-sm md:text-base 3xl:text-lg font-poppins mt-1 text-gray-500 dark:text-white text-center">
+            <p className="font-poppins font-medium text-[12px] text-gray-500 dark:text-white text-center md:text-base 3xl:text-lg">
               {blog?.date}
             </p>
           </div>

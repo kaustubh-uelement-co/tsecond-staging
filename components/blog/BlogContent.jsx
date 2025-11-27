@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef } from "react";
+import Breadcrumb from "@components/global/Breadcrumb";
 import Image from "next/image";
 import Link from "next/link";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -13,6 +14,11 @@ import ArrowLeft from "../icons/ArrowLeft";
 import ArrowRight from "../icons/ArrowRight";
 
 export default function BlogContent({ data }) {
+
+   const breadObj = {
+    home: "/",
+    Blog: "/blog",
+  };
   const [hoveredArticle, setHoveredArticle] = useState(null);
   const swiperRef = useRef(null);
 
@@ -31,6 +37,11 @@ export default function BlogContent({ data }) {
 
   return (
     <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
+
+      <div className=" pt-10 mb-16">
+        <Breadcrumb breadObj={breadObj} />
+      </div>
+
       {/* Hero Section */}
       {mainhero && (
         <div
