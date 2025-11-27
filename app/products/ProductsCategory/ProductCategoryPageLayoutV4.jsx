@@ -196,7 +196,10 @@ const ProductsCategoryPageLayoutV4 = ({
             <div className="container-padding pb-10 md:pb-16 3xl:pb-20">
               <section className="w-full flex flex-col gap-4 md:gap-6">
                 {tabContent[activeTab.label]?.sectionTwo?.map((item, index) => (
-                  <div key={index} className="border-[#23222350] dark:border-[#ffffff60] border-b">
+                  <div
+                    key={index}
+                    className="border-[#23222350] dark:border-[#ffffff60] border-b"
+                  >
                     <button
                       onClick={() =>
                         setOpenSectionTwo(
@@ -228,9 +231,7 @@ const ProductsCategoryPageLayoutV4 = ({
               </section>
 
               <section className="w-full flex flex-col gap-6 pt-10 md:pt-16 3xl:pt-20">
-                <h6
-                  className="text-[20px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8"
-                >
+                <h6 className="text-[20px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8">
                   Key Capabilities
                 </h6>
                 {tabContent[activeTab.label]?.keycapabilities?.map((data) => (
@@ -248,10 +249,8 @@ const ProductsCategoryPageLayoutV4 = ({
 
             {/* Deployment-Ready Platforms with Swiper */}
             {deploymentPlatforms.length > 0 && (
-              <section className="w-full flex flex-col p-4 gap-6 bg-[#EEE] dark:bg-[#555] container-padding section-block-padding">
-                <h6
-                  className="text-[18px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8"
-                >
+              <section className="w-full flex flex-col p-4 gap-6 bg-[#fafafa] dark:bg-[#555] container-padding section-block-padding">
+                <h6 className="text-[18px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8">
                   Deployment-Ready Platforms
                 </h6>
 
@@ -262,13 +261,13 @@ const ProductsCategoryPageLayoutV4 = ({
                       {deploymentPlatforms.map((data) => (
                         <div
                           key={data.title}
-                          className="bg-white dark:bg-[#323232] shadow-[3px_3px_6px_0px_rgba(0,0,0,0.25)] p-4 rounded-[12px] flex flex-col items-center h-full"
+                          className="bg-[#f4f4f4] dark:bg-[#323232] shadow-[3px_3px_6px_0px_rgba(0,0,0,0.25)] p-4 rounded-[12px] flex flex-col items-center h-full"
                         >
                           <h1 className="text-lg sm:text-2xl font-poppins-semibold text-center font-bold text-[var(--black-white)] min-h-[80px] flex items-center justify-center">
                             {data.title}
                           </h1>
 
-                          <p className="mt-1 font-poppins text-center dark:text-white leading-relaxed">
+                          <p className="mt-1 font-poppins text-center dark:text-white leading-relaxed font-poppins-light">
                             {data.desc}
                           </p>
                         </div>
@@ -314,7 +313,7 @@ const ProductsCategoryPageLayoutV4 = ({
                       {deploymentPlatforms.map((data) => (
                         <div
                           key={data.title}
-                          className="bg-white dark:bg-[#323232] pb-8 rounded-[12px] flex flex-col items-center justify-center w-full min-h-[200px] mx-8"
+                          className="bg-[#f4f4f4] dark:bg-[#323232] pb-8 rounded-[12px] flex flex-col items-center justify-center w-full min-h-[200px] mx-8"
                         >
                           <h1 className="text-lg sm:text-2xl font-poppins-semibold text-center text-[var(--black-white)] min-h-[60px] flex items-center justify-center">
                             {data.title}
@@ -343,8 +342,8 @@ const ProductsCategoryPageLayoutV4 = ({
                       className="hero-swiper"
                     >
                       {deploymentPlatforms.map((data, idx) => (
-                        <SwiperSlide key={idx}>
-                          <div className="bg-white dark:bg-[#323232] shadow-[3px_3px_6px_0px_rgba(0,0,0,0.25)] pb-8 rounded-[12px] flex flex-col items-center justify-center min-h-[200px] mx-8">
+                        <SwiperSlide key={idx} className="mb-6">
+                          <div className="bg-[#f4f4f4] dark:bg-[#323232] shadow-[3px_3px_6px_0px_rgba(0,0,0,0.25)] pb-8 rounded-[12px] flex flex-col items-center justify-center min-h-[200px] mx-8 px-4">
                             <h1 className="text-[20px] font-poppins-semibold text-center font-bold text-[var(--black-white)] min-h-[60px]  flex items-center justify-center">
                               {data.title}
                             </h1>
@@ -370,10 +369,7 @@ const ProductsCategoryPageLayoutV4 = ({
                     : "pb-10 md:pb-16 3xl:pb-20"
                 }`}
               >
-                <h4
-                  className="text-[20px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8"
-                 
-                >
+                <h4 className="text-[20px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8">
                   Technical Specifications
                 </h4>
 
