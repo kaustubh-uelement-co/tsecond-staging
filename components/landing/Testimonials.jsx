@@ -80,7 +80,7 @@ export default function Testimonials() {
   return (
     <>
       <section
-        className="container-padding section-block-padding relative !bg-[var(--eee-gray)]"
+        className="container-padding section-block-padding relative !bg-[var(--eee-gray)] !pb-8"
         style={{
           backgroundColor: "var(--background)",
           color: "var(--foreground)",

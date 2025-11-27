@@ -238,7 +238,7 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
 
   return (
     <div
-      className="w-full relative mb-12 transition-colors"
+      className="w-full relative mb-12 transition-colors pt-6 px-4"
       style={{
         backgroundColor: "#050816",
         backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
@@ -513,9 +513,9 @@ const StandardCard = ({ product, index }) => {
         <div className="mb-4 h-10 flex justify-center items-center flex-shrink-0">
           {product.logoImg ? (
             <div
-              className={`relative ${
+              className={`relative flex justify-center items-center ${
                 product.name === "bryck-ai-mini"
-                  ? "h-[50px] w-42 "
+                  ? "h-full w-42 "
                   : "h-full w-42 "
               }`}
             >
@@ -523,17 +523,17 @@ const StandardCard = ({ product, index }) => {
                 src={product.logoImg}
                 alt={product.displayName}
                 fill
-                className="object-contain object-left -ml-1"
+                className="object-contain"
               />
             </div>
           ) : (
-            <span className="px-3 py-1 bg-blue-100 text-blue-600 rounded text-sm font-semibold">
+            <span className="px-3 py-1 bg-blue-100 rounded text-sm font-semibold">
               {product.displayName}
             </span>
           )}
         </div>
 
-        <p className="text-[var(--muted)] text-sm mb-6 flex-1 line-clamp-4 text-center">
+        <p className="text-[#232323] font-poppins-light text-sm mb-6 flex-1 line-clamp-4 text-center">
           {product.description}
         </p>
 
@@ -587,7 +587,7 @@ const DriveCard = ({ product }) => {
           )}
         </div>
 
-        <p className="text-[var(--muted)] mb-6 flex-1 line-clamp-3 text-center">
+        <p className="text-[#232323] font-poppins-light mb-6 flex-1 line-clamp-3 text-center">
           {product.description}
         </p>
 

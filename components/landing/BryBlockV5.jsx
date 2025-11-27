@@ -246,7 +246,7 @@ const BryBlockV5 = () => {
                       </button>
                     </div>
 
-                    <h1 className="title text-left text-[var(--black-white)] mb-0">
+                    <h1 className="title text-center md:text-left text-[var(--black-white)] mb-0">
                       Pioneering Edge AI + Storage
                     </h1>
 
@@ -268,7 +268,7 @@ const BryBlockV5 = () => {
                     </ul>
 
                     {/* Buttons */}
-                    <div className="flex flex-row sm:flex-row gap-4 pt-2">
+                    <div className="flex flex-row sm:flex-row gap-4 pt-6">
                       <button
                         className="flex-1 py-2 rounded-[6px] bg-gradient-to-r from-[#aa00f8] to-[#2080f9] text-white text-sm font-semibold"
                         onClick={() => router.push(tab.activelink)}
