@@ -261,7 +261,7 @@ const ProductsCategoryPageLayoutV4 = ({
                       {deploymentPlatforms.map((data) => (
                         <div
                           key={data.title}
-                          className="bg-[#f4f4f4] dark:bg-[#323232] shadow-[3px_3px_6px_0px_rgba(0,0,0,0.25)] p-4 rounded-[12px] flex flex-col items-center h-full"
+                          className="bg-[#f4f4f4] dark:bg-[#323232] shadow-global p-4 rounded-[12px] flex flex-col items-center h-full"
                         >
                           <h1 className="text-lg sm:text-2xl font-poppins-semibold text-center font-bold text-[var(--black-white)] min-h-[80px] flex items-center justify-center">
                             {data.title}
