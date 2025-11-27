@@ -43,10 +43,10 @@ function SolutionHeroV2({
               {features.map((feature, index) => (
                 <div
                   key={index}
-                  className={`flex items-center gap-4 pb-5 ${
+                  className={`flex items-center gap-4  ${
                     index !== features.length - 1
-                      ? "border-b border-white/20"
-                      : ""
+                      ? "border-b border-white/20 pb-5"
+                      : " "
                   }`}
                 >
                   {/* Filled Radio Button Circle with Ring */}
@@ -83,9 +83,9 @@ function SolutionHeroV2({
               {features.map((feature, index) => (
                 <div
                   key={index}
-                  className={`flex items-center gap-4 pb-5 ${
+                  className={`flex items-center gap-4  ${
                     index !== features.length - 1
-                      ? "border-b border-white/20"
+                      ? "border-b border-white/20 pb-5"
                       : ""
                   }`}
                 >
