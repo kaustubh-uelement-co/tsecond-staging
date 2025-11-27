@@ -249,7 +249,7 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
     >
       <div className="absolute inset-0 bg-black/50" />
       {showBreadcrumb && (
-        <div className="absolute top-10 left-1/2 -translate-x-1/2 z-20">
+        <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
           <Breadcrumb breadObj={breadObj} />
         </div>
       )}
