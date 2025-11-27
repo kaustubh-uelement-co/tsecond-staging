@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { blogData } from "../../data/blogData";
 import { ArrowLeft, MessageCircle, Share2, ThumbsUp } from "lucide-react";
-
+import Breadcrumb from "@components/global/Breadcrumb";
 export default function BlogDetail() {
   const handleShare = async () => {
     const shareData = {
@@ -49,9 +49,19 @@ export default function BlogDetail() {
       </div>
     );
   }
+  const breadObj = {
+  Home: "/",
+  Blog: "/blog",
+  [blog.title]: `/blog/${blog.slug}`,
+};
 
   return (
     <div className="min-h-screen bg-[var(--background)] transition-colors">
+
+      <div className="pt-6 mb-6">
+        <Breadcrumb breadObj={breadObj} />
+      </div>
+
       {/* Header */}
       <div className="container-padding mx-auto py-6 sm:py-8 lg:py-12">
         {/* Back Button */}
