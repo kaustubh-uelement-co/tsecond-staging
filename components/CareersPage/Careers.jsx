@@ -361,11 +361,11 @@ export default function Careers() {
 
                     {/* Apply Now Button */}
                     <div className="w-full flex md:justify-end justify-center">
-                      <div className="gradient-border md:py-2 py-1 md:px-5 px-4 rounded-full flex gap-2 items-center font-bold w-fit">
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#aa00f8] to-[#2080f9] dark:text-white dark:bg-none">
+                  
+                        <span className="gradient-bg-btn">
                           Apply Now
                         </span>
-                      </div>
+                    
                     </div>
                   </div>
                 ))
