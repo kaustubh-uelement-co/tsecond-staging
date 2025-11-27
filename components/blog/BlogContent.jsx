@@ -7,11 +7,14 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
+import "swiper/css/pagination";
+import { Pagination, Autoplay } from "swiper/modules";
 import ArrowLeft from "../icons/ArrowLeft";
 import ArrowRight from "../icons/ArrowRight";
 
 export default function BlogContent({ data }) {
   const [hoveredArticle, setHoveredArticle] = useState(null);
+  const swiperRef = useRef(null);
 
   // Articles Section refs
   const prevArticlesRef = useRef(null);
@@ -29,23 +32,46 @@ export default function BlogContent({ data }) {
   return (
     <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
       {/* Hero Section */}
-
-
       {mainhero && (
-        <div className="container-padding mt-6 md:mt-10 3xl:mt-16">
-
+        <div
+          className="w-full relative mb-12 transition-colors"
+          style={{
+            backgroundColor: "#050816",
+            backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
+          }}
+        >
           <Link
             href={`/blog/${mainhero.slug}`}
-            className='block w-full'
+            className='block w-full px-6 pt-4 pb-1'
           >
-            <div className="w-full container-padding bg-[#EEE] dark:bg-[#555] p-4 md:p-8 3xl:p-14 rounded-[12px]">
-              <div className="flex flex-col-reverse lg:flex-row gap-8">
-                <div className="w-full lg:w-1/2 space-y-6">
-                  <h1 className="md:!text-[30px] !text-[18px] !font-poppins-semibold lg:text-left text-center">
+            <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8 p-10 mb-6 rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
+              {/* Right - Image (First on mobile) */}
+              <div className="flex-1 flex justify-center order-1 md:order-2 w-full ">
+                <div className="relative w-full sm:w-[560px] lg:w-[616px] rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center overflow-hidden">
+                  <div className="relative w-full aspect-[16/9] rounded-[12px] overflow-hidden">
+                    <Image
+                      src={mainhero.image}
+                      alt={mainhero.title}
+                      fill
+                      loading="lazy"
+                      className="object-cover"
+                      sizes="(max-width: 640px) 90vw, (max-width: 1024px) 50vw, 616px"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              {/* Left - Content (Second on mobile) */}
+              <div className="flex-1 text-center md:text-left pl-2 order-2 md:order-1">
+                <div className="w-full space-y-6">
+                  <h1 className="font-mont text-[14px] leading-[23px] text-center text-white md:text-[32px] md:leading-[42px] md:font-medium md:text-left">
                     {mainhero.title}
                   </h1>
 
-                  <p className="md:text-[20px] text-[14px] font-poppins-semibold lg:text-left text-center line-clamp-3">
+                  <p className="font-poppins !font-light text-[10px] leading-[16px] text-center text-white md:text-[22px] md:leading-[34px] lg:text-left line-clamp-3">
                     {mainhero.description}
                   </p>
 
@@ -56,78 +82,53 @@ export default function BlogContent({ data }) {
                       className="w-12 h-12 rounded-full object-cover"
                     />
                     <div>
-                      <p className="text-sm md:text-base 3xl:text-lg !font-poppins text-gray-900 dark:text-white">{mainhero.author.name}</p>
-                      <p className="text-sm md:text-base 3xl:text-lg font-poppins mt-1 text-gray-500 dark:text-white">{mainhero.date}</p>
+                      <p className="font-poppins text-[12px] sm:text-[14px] md:text-[15px] text-gray-900 text-white">{mainhero.author.name}</p>
+                      <p className="font-poppins text-[12px] sm:text-[14px] md:text-[10px] mt-1 text-gray-500 text-white">{mainhero.date}</p>
 
                     </div>
                   </div>
 
                   <div className="flex w-full justify-center lg:justify-start">
-                    <button className="gradient-bg-btn mt-4 !min-w-[200px] font-poppins">Know More</button>
+                    <button className="gradient-bg-btn mt-4 !min-w-[200px] !font-poppins text-[14px] sm:text-[16px] md:text-[18px]">Know More</button>
                   </div>
                 </div>
-
-                <div className="w-full lg:w-1/2">
-                  <img
-                    src={mainhero.image}
-                    alt={mainhero.title}
-                    className="w-full md:h-[500px] h-[250px] 3xl:h-[420px] object-cover rounded-[12px]"
-                  />
-                </div>
               </div>
+
             </div>
+
           </Link>
-        </div>
-      )}
+        </div >
+      )
+      }
 
       {/* TOP CATEGORIES SECTION  */}
-      {/* <section className="container-padding section-gap bg-[var(--background)]">
+      <section className="container-padding section-gap bg-[var(--background)]">
         <div className="flex items-center justify-between mb-[24px] md:mb-[32px] px-[8px] md:px-0">
-          <h2 className="title">Top Categories</h2>
-
-          <div className="flex items-center gap-[16px]">
-            <button
-              ref={prevCategoriesRef}
-              className="p-[8px] md:p-[12px] rounded-full w-[40px] h-[40px] md:w-[48px] md:h-[48px] flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01]"
-              aria-label="Previous"
-            >
-              <ArrowLeft className="w-[20px] h-[20px] text-gray-800 dark:text-white" />
-            </button>
-            <button
-              ref={nextCategoriesRef}
-              className="p-[8px] md:p-[12px] rounded-full w-[40px] h-[40px] md:w-[48px] md:h-[48px] flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01]"
-              aria-label="Next"
-            >
-              <ArrowRight className="w-[20px] h-[20px] text-gray-800 dark:text-white" />
-            </button>
-          </div>
+          <h2 className="font-['Montserrat'] font-semibold text-[20px] leading-[100%] md:text-[32px]">Top Categories</h2>
         </div>
 
         <div className="w-full overflow-x-auto scrollbar-hide">
           <Swiper
-            modules={[Navigation]}
+            modules={[Pagination, Autoplay]}
             spaceBetween={16}
             slidesPerView={1}
             speed={600}
+            autoplay={{
+              delay: 5000,
+              disableOnInteraction: false,
+            }}
+            pagination={{
+              clickable: true,
+              bulletClass: "swiper-pagination-bullet hero-bullet blog-cat-dot",
+              bulletActiveClass:
+                "swiper-pagination-bullet-active hero-bullet-active",
+            }}
             breakpoints={{
               640: { slidesPerView: 2, spaceBetween: 16 },
               1024: { slidesPerView: 3, spaceBetween: 20 },
               1280: { slidesPerView: 4, spaceBetween: 24 },
             }}
-            onBeforeInit={(swiper) => {
-              swiper.params.navigation.prevEl = prevCategoriesRef.current;
-              swiper.params.navigation.nextEl = nextCategoriesRef.current;
-            }}
-            onInit={(swiper) => {
-              swiper.navigation.init();
-              swiper.navigation.update();
-            }}
-            navigation={{
-              prevEl: prevCategoriesRef.current,
-              nextEl: nextCategoriesRef.current,
-              disabledClass: "opacity-30 cursor-not-allowed",
-            }}
-            className="!overflow-visible"
+            className="hero-swiper"
           >
             {data.categories.map((category) => (
               <SwiperSlide key={category.id}>
@@ -137,12 +138,11 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-[12px] overflow-hidden bg-[#EEEEEE] dark:bg-[#555] transition-all duration-300 px-[8px] md:px-0 ${hoveredArticle === `cat-${category.id}` ? "scale-[1.02]" : ""
+                    className={`rounded-[8px] overflow-hidden bg-[#EEEEEE] dark:bg-[#555] transition-all duration-300 px-[8px] md:px-0 ${hoveredArticle === `cat-${category.id}` ? "scale-[1.01]" : ""
                       }`}
                   >
-                    <div className="flex items-center gap-4 p-4">
-                      
-                      <div className="relative w-[80px] h-[80px] md:w-[90px] md:h-[90px] rounded-[12px] overflow-hidden flex-shrink-0">
+                    <div className="flex items-center gap-4 p-2">
+                      <div className="relative w-[80px] h-[80px] md:w-[90px] md:h-[90px] rounded-[8px] overflow-hidden flex-shrink-0 m-1">
                         <Image
                           src={category.image}
                           alt={category.name}
@@ -152,9 +152,8 @@ export default function BlogContent({ data }) {
                         />
                       </div>
 
-                      
                       <div className="flex-1 min-w-0">
-                        <h3 className="font-mont-bold text-[var(--foreground)] text-[16px] md:text-[18px] mb-1 truncate">
+                        <h3 className="font-poppins font-normal text-[14px] leading-[100%] md:text-[24px] text-[var(--foreground)] mb-1 truncate">
                           {category.name}
                         </h3>
                         <div className="flex items-center gap-2 text-[var(--muted)]">
@@ -170,22 +169,25 @@ export default function BlogContent({ data }) {
             ))}
           </Swiper>
         </div>
-      </section> */}
+      </section>
+
 
 
       {/* ===== DIVE INTO TOP BLOGS SECTION ===== */}
       <section className="container-padding section-block-padding bg-[var(--background)]">
         {/* Header */}
         <div className="mb-[32px] text-center">
-          <h2 className="md:!text-[30px] !text-[18px] !font-poppins-semibold title-content-gap ">Dive into Our Top Blogs</h2>
-          <p className="md:w-[70%] mx-auto text-[var(--forground)] md:text-[20px] text-[14px] font-poppins-semibold md:pb-[25px] px-[8px] md:px-0">
+          <h2 className="!font-['Montserrat'] !font-semibold !text-[16px] !leading-[100%] !text-center md:!text-[32px] title-content-gap">
+            Dive into Our Top Blogs
+          </h2>
+          <p className="md:w-[70%] mx-auto text-[var(--forground)] md:text-[22px] text-[12px] font-poppins md:font-medium font-light md:leading-[100%] leading-[100%] text-center md:pb-[25px] px-[8px] md:px-0">
             Your go-to resource for architecture, implementation and strategy in
             cloud-native network functions and mission-critical systems.
           </p>
         </div>
 
-        {/* Main Grid - X-Axis Aligned */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-[16px] md:gap-[24px]">
+        {/* DESKTOP VIEW - Grid Layout (UNCHANGED) */}
+        <div className="hidden md:grid grid-cols-1 lg:grid-cols-3 gap-[16px] md:gap-[24px]">
           <div className="lg:col-span-2 flex flex-col h-full">
             {data.topBlogs.map(
               (blog, idx) =>
@@ -198,28 +200,26 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#555] transition-all duration-300 h-full px-[8px] md:px-0 ${hoveredArticle === blog.id ? "scale-[1.01]  " : ""
+                      className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#555] transition-all duration-300 h-full px-[8px] md:px-0 ${hoveredArticle === blog.id ? "scale-[1.01]" : ""
                         }`}
                     >
                       <div className="px-[16px] pt-[24px] pb-[8px] sm:px-[24px] sm:pt-[32px] sm:pb-[12px] flex flex-col">
-                        <h3 className="text-[var(--foreground)] md:text-[20px] text-[14px] font-poppins-semibold mb-[8px] line-clamp-2">
+                        <h3 className="text-[var(--foreground)] text-[18px] font-['Montserrat'] font-semibold leading-[25px] mb-[8px] line-clamp-2">
                           {blog.title}
                         </h3>
-                        <p className="text-sm md:text-base 3xl:text-lg font-poppins dark:text-white line-clamp-2 mb-[16px] flex-1 ">
+                        <p className="text-sm md:text-base font-normal font-roboto leading-[21px] dark:text-white line-clamp-2 mb-4 flex-1">
                           {blog.description}
                         </p>
                       </div>
 
                       {/* IMAGE */}
                       <div className="px-[16px] sm:px-[24px] pb-[16px] flex-grow flex flex-col">
-                        <div className="relative h-full aspect-video overflow-hidden rounded-xl bg-gradient-to-br from-purple-900/20 to-blue-900/20">
+                        <div className="relative h-full aspect-video overflow-hidden rounded-xl ">
                           <Image
                             src={blog.image}
                             alt={blog.title}
                             fill
-                            className={`object-cover transition-transform duration-500 rounded-xl ${hoveredArticle === blog.id
-                              ? "scale-[1.01]"
-                              : "scale-100"
+                            className={`object-cover transition-transform duration-500 rounded-xl ${hoveredArticle === blog.id ? "scale-[1.01]" : "scale-100"
                               }`}
                             quality={75}
                           />
@@ -252,7 +252,7 @@ export default function BlogContent({ data }) {
                             </p>
                           </div>
                         </div>
-                        {/* Time Badge - Bottom Right */}
+                        {/* Time Badge */}
                         <div className="relative bottom-[12px] md:top-0 sm:bottom-[16px] sm:right-[16px] flex items-center gap-[6px] px-[10px] sm:px-[12px] py-[4px] rounded-md">
                           <Image
                             loading="lazy"
@@ -293,9 +293,7 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#555] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
-                        ? "scale-[1.01] "
-                        : ""
+                      className={`rounded-lg overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#555] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}` ? "scale-[1.01]" : ""
                         }`}
                     >
                       {/* IMAGE - LEFT Side */}
@@ -322,10 +320,10 @@ export default function BlogContent({ data }) {
 
                       <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-1 flex flex-col">
                         {/* Title */}
-                        <h3 className="text-[var(--foreground)] md:text-[20px] text-[14px] font-poppins-semibold mb-[8px] line-clamp-2">
+                        <h3 className="text-[12px] md:text-[20px] leading-[18px] md:leading-[28px] font-poppins font-bold text-[var(--foreground)] mb-2 line-clamp-2">
                           {blog.title}
                         </h3>
-                        <p className="text-[var(--foreground)] line-clamp-2 mb-[16px] text-sm md:text-base 3xl:text-lg font-poppins">
+                        <p className="text-[10px] md:text-[14px] leading-[15px] md:leading-[21px] font-poppins font-normal text-[var(--foreground)] line-clamp-2 mb-4">
                           {blog.description}
                         </p>
 
@@ -361,7 +359,7 @@ export default function BlogContent({ data }) {
                 );
               }
 
-              // Card 3: Vertical (Image Top + Text Below)
+              // Card 3: Vertical
               if (idx === 3) {
                 return (
                   <Link
@@ -372,9 +370,7 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#555] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}`
-                        ? " scale-[1.01] "
-                        : ""
+                      className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#555] px-[8px] md:px-0 ${hoveredArticle === `side-${blog.id}` ? "scale-[1.01]" : ""
                         }`}
                     >
                       {/* IMAGE - TOP */}
@@ -400,15 +396,15 @@ export default function BlogContent({ data }) {
                       </div>
 
                       <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex flex-col">
-                        <h3 className="text-[var(--foreground)] md:text-[20px] text-[14px] font-poppins-semibold mb-[8px] line-clamp-2">
+                        <h3 className="text-[14px] md:text-[20px] leading-[24px] md:leading-[28px] font-poppins font-bold text-[var(--foreground)] mb-2 line-clamp-2">
                           {blog.title}
                         </h3>
 
-                        <p className="text-[var(--foreground)] line-clamp-2 mb-[16px] text-sm md:text-base 3xl:text-lg">
+                        <p className="text-[12px] md:text-[14px] leading-[20px] md:leading-[22px] font-roboto font-normal text-[var(--foreground)] line-clamp-2 mb-4">
                           {blog.description}
                         </p>
 
-                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] font-poppins text-[var(--muted)] mt-auto pt-[8px]  ">
+                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] font-poppins text-[var(--muted)] mt-auto pt-[8px]">
                           <span className="truncate flex-1">
                             {blog.author?.name || "Dr. Bhakti Reddy"}
                           </span>
@@ -442,7 +438,113 @@ export default function BlogContent({ data }) {
             })}
           </div>
         </div>
+
+        {/* MOBILE VIEW - Swiper Carousel */}
+        <div className="md:hidden">
+          <Swiper
+            ref={swiperRef}
+            modules={[Pagination, Autoplay]}
+            spaceBetween={20}
+            slidesPerView={1}
+            autoplay={{
+              delay: 5000,
+              disableOnInteraction: false,
+            }}
+            pagination={{
+              clickable: true,
+              bulletClass: "swiper-pagination-bullet hero-bullet blog-cat-dot",
+              bulletActiveClass: "swiper-pagination-bullet-active hero-bullet-active",
+            }}
+            className="hero-swiper"
+          >
+            {data.topBlogs.map((blog) => (
+              <SwiperSlide key={blog.id}>
+                <Link href={`/blog/${blog.slug}`} className="block">
+                  <div className="rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#555] transition-all duration-300">
+                    {/* IMAGE */}
+
+
+                    {/* CONTENT */}
+                    <div className="p-[20px] pb-[5px] flex flex-col">
+                      <h3 className="text-[var(--foreground)] text-[12px] font-['Montserrat'] font-semibold leading-[21px] text-center mb-[8px] line-clamp-2">
+                        {blog.title}
+                      </h3>
+                      <p className="text-[10px] font-poppins font-normal leading-[16px] text-center text-[var(--foreground)] dark:text-white line-clamp-2 mb-[16px] flex-1">
+                        {blog.description}
+                      </p>
+
+                    </div>
+                    <div className="px-[20px] sm:px-[24px] pb-[20px] flex-grow flex flex-col">
+                      <div className="relative aspect-video overflow-hidden rounded-[6px] ">
+                        <Image
+                          src={blog.image}
+                          alt={blog.title}
+                          fill
+                          className="object-cover transition-transform duration-500"
+                          quality={75}
+                        />
+                      </div>
+                    </div>
+
+                    {/* Author & Time */}
+                    <div className="flex justify-between items-center px-[12px] sm:px-[18px] pb-[12px] pt-[8px] md:pt-[2px] mt-auto">
+                      <div className="flex items-center gap-[12px]">
+                        <div className="relative size-7 rounded-full bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0 overflow-hidden">
+                          {blog.author?.avatar ? (
+                            <Image
+                              src={blog.author.avatar}
+                              alt={blog.author.name}
+                              fill
+                              className="object-cover"
+                            />
+                          ) : (
+                            <div className="w-full h-full flex items-center justify-center text-white text-[12px] font-bold">
+                              {blog.author?.name?.charAt(0) || "T"}
+                            </div>
+                          )}
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <p className="text-[var(--foreground)] font-poppins text-[12px] truncate">
+                            {blog.author?.name || "Dr. Bhakti Reddy"}
+                          </p>
+                          <p className="text-[var(--muted)] text-[12px]">
+                            {blog.date || "Jan 24, 2025"}
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* Time Badge */}
+                      <div className="flex items-center gap-[6px] px-[10px] py-[4px] rounded-md">
+                        <Image
+                          loading="lazy"
+                          src="/blogOPT/time.svg"
+                          alt="time icon"
+                          width={16}
+                          height={16}
+                          className="w-[16px] h-[16px] dark:hidden"
+                        />
+                        <Image
+                          loading="lazy"
+                          src="/blogOPT/timedark.svg"
+                          alt="time icon"
+                          width={16}
+                          height={16}
+                          className="w-[16px] h-[16px] hidden dark:block"
+                        />
+                        <span className="text-[#909090] text-[12px] font-poppins">
+                          {blog.readTime || "20 min"}
+                        </span>
+                      </div>
+                    </div>
+
+                  </div>
+                </Link>
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
       </section>
+
 
       {/* ===== ARTICLES SECTION ===== */}
       <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[var(--background)]">
@@ -469,7 +571,7 @@ export default function BlogContent({ data }) {
         </div>
 
         {/* Fixed width container with overflow */}
-        <div className="w-full overflow-x-auto scrollbar-hide">
+        <div className="w-full overflow-x-auto scrollbar-hide py-2">
           <Swiper
             modules={[Navigation]}
             spaceBetween={16}
@@ -554,11 +656,11 @@ export default function BlogContent({ data }) {
                           </span>
                         </div>
 
-                        <h3 className="text-[var(--foreground)] md:text-[20px] text-[14px] font-poppins-semibold mb-[8px] line-clamp-2">
+                        <h3 className="text-[14px] leading-[21px] font-montserrat font-semibold text-[var(--foreground)]  md:text-[20px] md:leading-[28px] md:font-poppins md:font-medium line-clamp-2 mb-2">
                           {article.title}
                         </h3>
 
-                        <p className="text-[var(--foreground)] line-clamp-3 mb-[16px] text-sm md:text-base 3xl:text-lg">
+                        <p className="text-[10px] leading-[18px] font-poppins font-normal text-[var(--foreground)]  md:text-[12px] md:leading-[19px] md:font-light line-clamp-3 mb-4">
                           {article.description}
                         </p>
                       </div>
@@ -751,6 +853,6 @@ export default function BlogContent({ data }) {
           </Swiper>
         </div>
       </section> */}
-    </main>
+    </main >
   );
 }

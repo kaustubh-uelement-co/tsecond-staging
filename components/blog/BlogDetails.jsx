@@ -57,7 +57,7 @@ export default function BlogDetail() {
         {/* Back Button */}
         <Link
           href="/blog"
-          className="flex items-center gap-2 text-[var(--muted)] hover:text-[var(--foreground)] mb-6 sm:mb-8 transition-colors text-sm sm:text-base"
+          className="flex items-center gap-2 text-[var(--muted)] hover:text-[var(--foreground)] mb-6 sm:mb-8 transition-colors text-sm sm:text-base font-poppins"
         >
           <ArrowLeft size={18} className="sm:w-5 sm:h-5" />
           <span>Back to Blogs</span>

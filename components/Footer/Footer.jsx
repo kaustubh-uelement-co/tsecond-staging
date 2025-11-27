@@ -29,15 +29,15 @@ export default function Footer() {
   const { executeRecaptcha } = useSafeGoogleReCaptcha();
 
   useEffect(() => {
-  if (window.location.hash === "#footer") {
-    setTimeout(() => {
-      const footer = document.getElementById("footer");
-      if (footer) {
-        footer.scrollIntoView({ behavior: "smooth" });
-      }
-    }, 100);
-  }
-}, [router]);
+    if (window.location.hash === "#footer") {
+      setTimeout(() => {
+        const footer = document.getElementById("footer");
+        if (footer) {
+          footer.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 100);
+    }
+  }, [router]);
 
   useEffect(() => {
     const updateTheme = () => {
@@ -469,7 +469,13 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <FaTwitter />
+                  <Image
+                    src="/newtwitter-footer.png"
+                    alt="Twitter"
+                    width={22}
+                    height={22}
+                    className="object-contain"
+                  />
                 </a>
               </div>
               <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
@@ -524,9 +530,8 @@ export default function Footer() {
                     value={formData.name}
                     onChange={handleChange}
                     className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 
-      px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
-        errors.name ? "focus:ring-red-500" : "focus:ring-pink-500"
-      }`}
+      px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.name ? "focus:ring-red-500" : "focus:ring-pink-500"
+                      }`}
                     placeholder="Enter Name"
                   />
                   {isSubmitted && errors.phone && (
@@ -544,11 +549,10 @@ export default function Footer() {
                       type="text"
                       value={formData.company}
                       onChange={handleChange}
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
-                        errors.company
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.company
                           ? "focus:ring-red-500"
                           : "focus:ring-pink-500"
-                      }`}
+                        }`}
                       placeholder="Company Name"
                     />
                     {isSubmitted && errors.phone && (
@@ -567,11 +571,10 @@ export default function Footer() {
                       type="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
-                        errors.email
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.email
                           ? "focus:ring-red-500"
                           : "focus:ring-pink-500"
-                      }`}
+                        }`}
                       placeholder="Enter Email"
                     />
                     {isSubmitted && errors.phone && (

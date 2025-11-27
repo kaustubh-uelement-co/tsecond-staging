@@ -1062,6 +1062,10 @@ body {
   bottom: 10px !important;
 }
 
+.blog-cat-dot{
+  margin-bottom: -15px !important; 
+}
+
 .category-bullet {
   width: 10px;
   height: 10px;
