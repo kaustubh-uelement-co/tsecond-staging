@@ -46,6 +46,7 @@ export const blogData = {
   blogmain: [
     {
       id: 0,
+      BreadcrumbTitle: "Tsecond & Picture Shop",
       title:
         "Picture Shop Accelerates Its Dailies Workflow With Tsecond's BRYCK Storage",
       slug: "picture-shop-accelerates-dailies-workflow-with-bryck",
@@ -127,6 +128,7 @@ export const blogData = {
   articles: [
     {
       id: 1,
+      BreadcrumbTitle: "Tsecond & RED",
       title: "RED and Tsecond: Streamlining Multi-Camera Recording and Data",
       slug: "red-tsecond-multi-camera-workflow",
       description:
@@ -184,6 +186,7 @@ export const blogData = {
     },
     {
       id: 2,
+      BreadcrumbTitle: "Tsecond",
       title:
         "Tsecond Launches BRYCK®, a Revolutionary Solution to Capture, Process, Move and Store Up to a Petabyte of Data from Any System, Anywhere",
       slug: "bryck-launch-petabyte-portable-storage",
@@ -264,6 +267,7 @@ export const blogData = {
     },
     {
       id: 3,
+      BreadcrumbTitle: "Tsecond",
       title: "Envisioning a great future – India as a SuperPower",
       slug: "india-superpower-vision-sahil-chawla",
       description:
@@ -331,6 +335,7 @@ export const blogData = {
     },
     {
       id: 4,
+      BreadcrumbTitle: "Tsecond",
       title:
         "Newfound flexibility for data migration to and from any cloud provider",
       slug: "flexibility-data-migration-cloud-provider",
@@ -390,6 +395,7 @@ export const blogData = {
     },
     {
       id: 5,
+       BreadcrumbTitle: "Tsecond & SOSA Consortium",
       title:
         "Tsecond Joins the Open Group SOSA Consortium, Advancing Standards-based Edge Data Solutions for U.S. Defense",
       slug: "tsecond-joins-sosa-consortium-us-defense",
@@ -438,6 +444,7 @@ export const blogData = {
     },
     {
       id: 10,
+       BreadcrumbTitle: "Tsecond & CRN",
       title: "The 10 Hottest Data Storage Startups Of 2021",
       slug: "crn-hottest-storage-startups-2021",
       description:
@@ -484,6 +491,7 @@ export const blogData = {
   topBlogs: [
     {
       id: 6,
+       BreadcrumbTitle: "Tsecond & Carahsoft",
       title:
         "Tsecond and Carahsoft Partner to Bring Low SWaP, High-Performance Data Solutions for AI, Analytics and Data Management to the Public Sector",
       slug: "tsecond-carahsoft-public-sector-partnership",
@@ -540,6 +548,7 @@ export const blogData = {
     },
     {
       id: 7,
+      BreadcrumbTitle: "Tsecond & BigBear.ai",
       title: "BigBear.ai Shares Rise After AI Partnership With Tsecond",
       slug: "bigbear-ai-tsecond-partnership-us-military",
       description:
@@ -579,6 +588,7 @@ export const blogData = {
     },
     {
       id: 8,
+      BreadcrumbTitle: "Tsecond & Picture Shop",
       title:
         "Picture Shop Accelerates Its Dailies Workflow With Tsecond's BRYCK Storage",
       slug: "picture-shop-accelerates-dailies-workflow-with-bryck",
@@ -644,6 +654,7 @@ export const blogData = {
     },
     {
       id: 9,
+      BreadcrumbTitle: "Tsecond",
       title:
         "Tsecond Names Former U.S. Army CIO to Spearhead Public Sector Growth",
       slug: "raj-iyer-president-public-sector",

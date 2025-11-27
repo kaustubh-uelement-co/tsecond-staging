@@ -1,8 +1,9 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
+import Partners from "../Partners";
 
-const Partners = dynamic(() => import("../Partners"), { ssr: false });
+
 
 export const metadata = {
   title:

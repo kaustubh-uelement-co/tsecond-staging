@@ -2,11 +2,7 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
-
-const Terms = dynamic(() => import("@app/terms/Terms"), {
-  ssr: false,
-  loading: () => <PageLoader />,
-});
+import Terms from "./Terms";
 
 export default function Page() {
   return (
@@ -15,5 +11,3 @@ export default function Page() {
     </Suspense>
   );
 }
-
-

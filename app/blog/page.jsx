@@ -2,8 +2,9 @@ import dynamic from 'next/dynamic';
 import { Suspense } from 'react';
 import PageLoader from '../../components/global/PageLoder';
 import { blogData } from './../../data/blogData';
+import BlogContent from '@components/blog/BlogContent';
 
-const BlogContent = dynamic(() => import('../../components/blog/BlogContent'), { ssr: false });
+
 
 export const metadata = {
     title: "Blog | Tsecond",
