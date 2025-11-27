@@ -148,7 +148,7 @@ export default function Careers() {
           }}
         >
           <div className="absolute inset-0 bg-black/50"></div>
-          <div className="relative text-center px-6">
+          <div className="relative text-center px-6 bg-[#d4d4d410] backdrop-blur-lg md:p-20 p-10 rounded-[10px] border border-white/50">
             <h1 className="text-[26px] md:text-[38px] font-poppins-semibold">
               Your Next Career
             </h1>
@@ -181,11 +181,11 @@ export default function Careers() {
 
             {/* Text Section */}
             <div className="flex-1 flex flex-col justify-center bg-transparent p-2 pl-0 md:p-0">
-              <h4 className="text-[18px] md:text-[24px] font-poppins-semibold mb-4 lg:mb-10 md:-mt-2 text-justify md:!text-left">
+              <h4 className="text-[18px] md:text-[24px] font-poppins mb-4 lg:mb-10 md:-mt-2 text-justify md:!text-left">
                 Empowering organizations to act faster, think smarter, and
                 operate anywhere
               </h4>
-              <p className="text-[15px] md:text-[19px] lg:text-[23px] leading-snug text-justify">
+              <p className="text-[15px] md:text-[19px] lg:text-[23px] leading-snug font-poppins-light text-justify">
                 We believe the most powerful decisions happen at the edge—where
                 speed, resilience, and intelligence converge. Whether you're
                 defending nations, securing infrastructure, or driving
@@ -307,7 +307,7 @@ export default function Careers() {
                     }}
                   >
                     <div className="inline-block">
-                      <h3 className="font-poppins md:text-[18px] text-[15px] text-[#000] dark:text-[var(--foreground)]">
+                      <h3 className="font-mont-semibold md:text-[20px] text-[16px] text-[#000] dark:text-[var(--foreground)]">
                         {job.title}
                       </h3>
                       {/* Divider line same width as heading */}

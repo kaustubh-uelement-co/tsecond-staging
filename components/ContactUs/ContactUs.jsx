@@ -129,19 +129,13 @@ export default function ContactUs() {
         <Breadcrumb breadObj={breadObj} />
       </div>
       <main className="">
-        <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-10 md:pb-16 3xl:pb-20  container-padding">
+        <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-2 md:pb-66 3xl:pb-10 container-padding">
           <div className="title-content-gap">
-            <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[38px] !text-[28px]">
+            <h2 className="text-center title mb-2">
               Connect with Us
             </h2>
             <h2
-              className="text-center title !font-mont-bold font-bold  md:!text-[31px] !text-[26px]"
-              style={{
-                background: "linear-gradient(90deg, #7214FF, #14B7FF)",
-                WebkitBackgroundClip: "text",
-                WebkitTextFillColor: "transparent",
-                backgroundClip: "text",
-              }}
+              className="text-center !font-poppins md:!text-[26px] !text-[20px]"
             >
               Ready to accelerate your journey into hyperconverged, intelligent
               data ecosystems?
@@ -149,7 +143,7 @@ export default function ContactUs() {
           </div>
         </div>
 
-        <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-5 md:pt-10 3xl:pt-12 container-padding bg-[#EEE] dark:bg-black ">
+        <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-2 md:pt-4 3xl:pt-6 container-padding bg-[#EEE] dark:bg-black ">
           <div className="text-center title-content-gap">
             <div className="flex items-center flex-col justify-center mb-2">
               <h2 className="title">Our Locations</h2>

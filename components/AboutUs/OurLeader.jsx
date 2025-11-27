@@ -245,16 +245,16 @@ export default function OurLeaders() {
       {/* Section Header */}
       <div className="flex flex-col lg:flex-row w-full items-start gap-6 mb-10">
         <div className="flex flex-col lg:w-1/2 w-full">
-          <h2 className="title text-xl sm:text-2xl md:text-3xl mb-6">
+          <h2 className="title">
             Tsecond Leadership
           </h2>
-          <h3 className="title mb-4 sm:mb-6 text-lg sm:text-xl md:text-2xl lg:text-3xl leading-snug">
+          <h3 className="title mb-6">
             {" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-blue-600 md:w-[90%] w-full">
+            <span className="font-poppins md:!text-[26px] !text-[20px] md:w-[90%] w-full">
               Driving Innovation. Shaping the Future.
             </span>
           </h3>
-          <p className="desc text-[var(--muted)] leading-relaxed text-sm sm:text-base md:w-[90%] w-full">
+          <p className="desc !font-poppins-light text-[var(--muted)] leading-relaxed text-sm sm:text-base md:w-[90%] w-full">
             Tsecond’s leadership team blends decades of industry expertise with
             a bold vision for AI-powered transformation. United by a passion for
             cutting-edge technology and strategic foresight, they lead
@@ -270,7 +270,7 @@ export default function OurLeaders() {
           </p>
         </div>
         <div className="relative group lg:w-1/2 w-full">
-          <div className="relative w-full aspect-video overflow-hidden rounded-xl">
+          <div className="relative w-full aspect-video overflow-hidden rounded-[10px]">
             <Image
               src="/aboutimages/optimise/tsec-our-leaders-web.webp"
               alt="Tsecond leadership team driving innovation and strategy"

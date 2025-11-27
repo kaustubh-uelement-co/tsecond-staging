@@ -39,23 +39,17 @@ export default function AboutUs() {
 
       <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-10 md:pb-16 3xl:pb-20  container-padding">
         <div className="title-content-gap">
-          <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[38px] !text-[28px]">
+          <h2 className="text-center title !font-mont-semibold mb-4 ">
             About Tsecond
           </h2>
           <h2
-            className="text-center title !font-mont-bold font-bold  md:!text-[34px] !text-[26px]"
-            style={{
-              background: "linear-gradient(90deg, #7214FF, #14B7FF)",
-              WebkitBackgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-              backgroundClip: "text",
-            }}
+            className="text-center title !font-poppins md:!text-[26px] !text-[20px]"
           >
             Empowering organizations to act faster, think smarter, and operate
             anywhere
           </h2>
         </div>
-        <div className="text-center desc text-[var(--muted)] md:w-[80%] w-full">
+        <div className="text-center font-poppins-light text-[var(--muted)] md:w-[80%] w-full">
           We believe the most powerful decisions happen at the edge—where speed,
           resilience, and intelligence converge. Whether you’re defending
           nations, securing infrastructure, or driving innovation, Tsecond is
