@@ -510,7 +510,7 @@ const StandardCard = ({ product, index }) => {
       </div>
 
       <div className="p-6 flex-1 flex flex-col bg-[#EFEFEF] dark:bg-[#2a2a2a] justify-between transition-colors">
-        <div className="mb-4 h-10 flex items-center flex-shrink-0">
+        <div className="mb-4 h-10 flex justify-center items-center flex-shrink-0">
           {product.logoImg ? (
             <div
               className={`relative ${
@@ -533,7 +533,7 @@ const StandardCard = ({ product, index }) => {
           )}
         </div>
 
-        <p className="text-[var(--muted)] text-sm mb-6 flex-1 line-clamp-4">
+        <p className="text-[var(--muted)] text-sm mb-6 flex-1 line-clamp-4 text-center">
           {product.description}
         </p>
 
@@ -570,7 +570,7 @@ const DriveCard = ({ product }) => {
       </div>
 
       <div className="p-6 flex-1 flex flex-col bg-[#EFEFEF] dark:bg-[#252525] justify-between transition-colors">
-        <div className="mb-6 h-10 flex items-center flex-shrink-0">
+        <div className="mb-6 h-10 flex justify-center items-center flex-shrink-0">
           {product.logoImg ? (
             <div className="relative h-full w-32">
               <Image
@@ -587,7 +587,7 @@ const DriveCard = ({ product }) => {
           )}
         </div>
 
-        <p className="text-[var(--muted)] mb-6 flex-1 line-clamp-3">
+        <p className="text-[var(--muted)] mb-6 flex-1 line-clamp-3 text-center">
           {product.description}
         </p>
 
