@@ -57,10 +57,10 @@ const SolutionIntro = ({
                   </h3>
                   <div className="flex-shrink-0 ml-4">
                     {openIndex === index ? (
-                      <Minus className="w-6 h-6 dark:text-white" strokeWidth={3} />
-                    ) : (
-                      <Plus className="w-6 h-6 dark:text-white" strokeWidth={3} />
-                    )}
+                        <Minus className="md:w-7 md:h-7 h-5 w-5 text-gray-500 dark:text-white ml-2 text-gradient-primary" />
+                      ) : (
+                        <Plus className="md:w-7 md:h-7 h-5 w-5 text-gray-500 dark:text-white ml-2" />
+                      )}
                   </div>
                 </button>
 
