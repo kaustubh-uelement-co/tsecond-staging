@@ -337,15 +337,27 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
   );
 };
 
-// Category Section Component
 const CategorySection = ({ category, products }) => {
-  const prevRef = useRef(null);
-  const nextRef = useRef(null);
+  // Separate refs for desktop and mobile
+  const prevRefDesktop = useRef(null);
+  const nextRefDesktop = useRef(null);
+  const prevRefMobile = useRef(null);
+  const nextRefMobile = useRef(null);
+
   const [isBeginning, setIsBeginning] = useState(true);
   const [isEnd, setIsEnd] = useState(false);
 
   const isDrive = category === "Drive";
-  const slidesPerView = isDrive ? 2 : 3.2;
+  const slidesPerView = isDrive ? 2.01 : 3.2;
+
+  // Simple and reliable check
+  // Desktop: For Drive (2 slides shown), need > 2 products. For others (3.2 slides), need > 3 products
+  const needsDesktopNavigation = isDrive
+    ? products.length > 2
+    : products.length > 3;
+
+  // Mobile: Always show if more than 1 product (since we show ~1.1 slides)
+  const needsMobileNavigation = products.length > 1;
 
   return (
     <div className="container-padding mb-16">
@@ -354,76 +366,120 @@ const CategorySection = ({ category, products }) => {
           {category}
         </h2>
 
-        <div className="flex gap-2">
-          <button
-            ref={prevRef}
-            className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-black shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
-              isBeginning ? "opacity-50 cursor-not-allowed" : ""
-            }`}
-            disabled={isBeginning}
-          >
-            <FiChevronLeft className="w-[20px] h-[20px]" />
-          </button>
-          <button
-            ref={nextRef}
-            className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-black shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
-              isEnd ? "opacity-50 cursor-not-allowed" : ""
-            }`}
-            disabled={isEnd}
-          >
-            <FiChevronRight className="w-[20px] h-[20px]" />
-          </button>
-        </div>
+        {/* Desktop Navigation Buttons - Top Right */}
+        {needsDesktopNavigation && (
+          <div className="hidden md:flex gap-2">
+            <button
+              ref={prevRefDesktop}
+              className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-black shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
+                isBeginning ? "opacity-0 pointer-events-none" : "opacity-100"
+              }`}
+            >
+              <FiChevronLeft className="w-[20px] h-[20px]" />
+            </button>
+            <button
+              ref={nextRefDesktop}
+              className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-black shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
+                isEnd ? "opacity-0 pointer-events-none" : "opacity-100"
+              }`}
+            >
+              <FiChevronRight className="w-[20px] h-[20px]" />
+            </button>
+          </div>
+        )}
       </div>
 
-      <Swiper
-        modules={[Navigation, Pagination]}
-        spaceBetween={20}
-        slidesPerView={1}
-        breakpoints={{
-          640: {
-            slidesPerView: isDrive ? 1 : 2,
-          },
-          1024: {
-            slidesPerView: slidesPerView,
-          },
-        }}
-        onBeforeInit={(swiper) => {
-          swiper.params.navigation.prevEl = prevRef.current;
-          swiper.params.navigation.nextEl = nextRef.current;
-        }}
-        onSlideChange={(swiper) => {
-          setIsBeginning(swiper.isBeginning);
-          setIsEnd(swiper.isEnd);
-        }}
-        onInit={(swiper) => {
-          swiper.navigation.init();
-          swiper.navigation.update();
-          setIsBeginning(swiper.isBeginning);
-          setIsEnd(swiper.isEnd);
-        }}
-        navigation={{
-          prevEl: prevRef.current,
-          nextEl: nextRef.current,
-        }}
-        pagination={{
-          clickable: true,
-          bulletClass: "swiper-pagination-bullet hero-bullet",
-          bulletActiveClass:
-            "swiper-pagination-bullet-active hero-bullet-active",
-        }}
-        className="hero-swiper "
-      >
-        {products.map((product, index) => (
-          <SwiperSlide key={index} >
-            {isDrive ? (
-              <DriveCard product={product} />
-            ) : (
-              <StandardCard product={product} index={index} />
-            )}
-          </SwiperSlide>
-        ))}
-      </Swiper>
+      {/* Wrapper for mobile navigation positioning */}
+      <div className="relative">
+        {/* Mobile Navigation Buttons - On Sides, Vertically Centered */}
+        {needsMobileNavigation && (
+          <div className="md:hidden">
+            <button
+              ref={prevRefMobile}
+              className={`category-nav-btn-mobile category-nav-btn-left transition-opacity ${
+                isBeginning ? "opacity-0 pointer-events-none" : "opacity-100"
+              }`}
+            >
+              <FiChevronLeft className="w-[20px] h-[20px]" />
+            </button>
+            <button
+              ref={nextRefMobile}
+              className={`category-nav-btn-mobile category-nav-btn-right transition-opacity ${
+                isEnd ? "opacity-0 pointer-events-none" : "opacity-100"
+              }`}
+            >
+              <FiChevronRight className="w-[20px] h-[20px]" />
+            </button>
+          </div>
+        )}
+
+        <Swiper
+          modules={[Navigation, Pagination]}
+          spaceBetween={20}
+          slidesPerView={1}
+          centeredSlides={true}
+          loop={false}
+          breakpoints={{
+            0: {
+              slidesPerView: 1.1,
+              spaceBetween: 0,
+              centeredSlides: true,
+            },
+            640: {
+              slidesPerView: isDrive ? 1 : 2,
+              centeredSlides: false,
+              spaceBetween: 15,
+            },
+            1024: {
+              slidesPerView: slidesPerView,
+              centeredSlides: false,
+              spaceBetween: 20,
+            },
+          }}
+          onBeforeInit={(swiper) => {
+            // Assign both desktop and mobile refs
+            swiper.params.navigation.prevEl = [
+              prevRefDesktop.current,
+              prevRefMobile.current,
+            ];
+            swiper.params.navigation.nextEl = [
+              nextRefDesktop.current,
+              nextRefMobile.current,
+            ];
+          }}
+          onSlideChange={(swiper) => {
+            setIsBeginning(swiper.isBeginning);
+            setIsEnd(swiper.isEnd);
+          }}
+          onInit={(swiper) => {
+            swiper.navigation.init();
+            swiper.navigation.update();
+            setIsBeginning(swiper.isBeginning);
+            setIsEnd(swiper.isEnd);
+          }}
+          navigation={{
+            prevEl: [prevRefDesktop.current, prevRefMobile.current],
+            nextEl: [nextRefDesktop.current, nextRefMobile.current],
+          }}
+          pagination={{
+            clickable: true,
+            bulletClass: "swiper-pagination-bullet hero-bullet",
+            bulletActiveClass:
+              "swiper-pagination-bullet-active hero-bullet-active",
+          }}
+          className="hero-swiper category-swiper-mobile"
+        >
+          {products.map((product, index) => (
+            <SwiperSlide key={index} className="">
+              {isDrive ? (
+                <DriveCard product={product} />
+              ) : (
+                <StandardCard product={product} index={index} />
+              )}
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
     </div>
   );
 };
@@ -454,7 +510,7 @@ const StandardCard = ({ product, index }) => {
       </div>
 
       <div className="p-6 flex-1 flex flex-col bg-[#EFEFEF] dark:bg-[#2a2a2a] justify-between transition-colors">
-        <div className="mb-4 h-10 flex items-center flex-shrink-0">
+        <div className="mb-4 h-10 flex justify-center items-center flex-shrink-0">
           {product.logoImg ? (
             <div
               className={`relative ${
@@ -477,7 +533,7 @@ const StandardCard = ({ product, index }) => {
           )}
         </div>
 
-        <p className="text-[var(--muted)] text-sm mb-6 flex-1 line-clamp-4">
+        <p className="text-[var(--muted)] text-sm mb-6 flex-1 line-clamp-4 text-center">
           {product.description}
         </p>
 
@@ -514,7 +570,7 @@ const DriveCard = ({ product }) => {
       </div>
 
       <div className="p-6 flex-1 flex flex-col bg-[#EFEFEF] dark:bg-[#252525] justify-between transition-colors">
-        <div className="mb-6 h-10 flex items-center flex-shrink-0">
+        <div className="mb-6 h-10 flex justify-center items-center flex-shrink-0">
           {product.logoImg ? (
             <div className="relative h-full w-32">
               <Image
@@ -531,7 +587,7 @@ const DriveCard = ({ product }) => {
           )}
         </div>
 
-        <p className="text-[var(--muted)] mb-6 flex-1 line-clamp-3">
+        <p className="text-[var(--muted)] mb-6 flex-1 line-clamp-3 text-center">
           {product.description}
         </p>
 
