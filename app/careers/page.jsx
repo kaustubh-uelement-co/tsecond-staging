@@ -1,8 +1,8 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
+import Careers from "@components/CareersPage/Careers";
 
-const CareersPage = dynamic(() => import("../../components/CareersPage/Careers"), { ssr: false });
 
 export const metadata = {
   title: "Careers | TSecond",
@@ -40,7 +40,7 @@ export const metadata = {
 export default function Page() {
   return (
     <Suspense fallback={<PageLoader />}>
-      <CareersPage />
+      <Careers />
     </Suspense>
   );
 }
