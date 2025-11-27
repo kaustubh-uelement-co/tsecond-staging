@@ -6,6 +6,9 @@ import Link from "next/link";
 import { blogData } from "../../data/blogData";
 import { ArrowLeft, MessageCircle, Share2, ThumbsUp } from "lucide-react";
 import Breadcrumb from "@components/global/Breadcrumb";
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Pagination, Autoplay } from 'swiper/modules';
+
 export default function BlogDetail() {
   const handleShare = async () => {
     const shareData = {
@@ -50,15 +53,15 @@ export default function BlogDetail() {
     );
   }
   const breadObj = {
-  Home: "/",
-  Blog: "/blog",
-  [blog.BreadcrumbTitle]: `/blog/${blog.slug}`,
-};
+    Home: "/",
+    Blog: "/blog",
+    [blog.BreadcrumbTitle]: `/blog/${blog.slug}`,
+  };
 
   return (
     <div className="min-h-screen bg-[var(--background)] transition-colors">
 
-      <div className="pt-6 mb-6">
+      <div className="pt-6 ">
         <Breadcrumb breadObj={breadObj} />
       </div>
 
@@ -151,26 +154,55 @@ export default function BlogDetail() {
           ))}
         </article>
       </div>
-
       {/* Key Advantages - Full Width Background */}
-      <div className="bg-[var(--eee-gray)] dark:bg-[#252525] section-block-padding transition-colors container-padding mx-auto">
-        <h2 className="sub-title font-montserrat font-semibold text-[var(--foreground)]  text-[16px] leading-[25px] text-center md:text-[32px] md:leading-[48px] md:text-center mb-4 sm:mb-6">
-          {blog?.content?.keyAdvantages?.title}
-        </h2>
+      <div className="bg-[#FAFAFA] dark:bg-[#252525] section-block-padding transition-colors">
+        <div className="container-padding mx-auto">
+          <h2 className="sub-title font-montserrat font-semibold text-[var(--foreground)] text-[16px] leading-[25px] text-center md:text-[32px] md:leading-[48px] mb-4 sm:mb-6">
+            {blog?.content?.keyAdvantages?.title}
+          </h2>
 
-        <div className="space-y-4 sm:space-y-6">
-          {blog?.content?.keyAdvantages?.points.map((point, index) => (
-            <div key={index}>
-              <p className="text-[var(--foreground)] font-poppins mb-2 text-[10px] leading-[14px] font-normal md:text-[20px] md:leading-[34px] md:font-medium md:text-left">
-                • {point.title}
-              </p>
-              <p className="font-poppins font-light text-[var(--muted)] text-[8px] leading-[13px] md:text-[16px] md:leading-[26px] md:text-left pl-4 sm:pl-6">
-                {point.description}
-              </p>
-            </div>
-          ))}
+          <div className="w-full overflow-x-auto scrollbar-hide">
+            <Swiper
+              modules={[Pagination, Autoplay]}
+              spaceBetween={16}
+              slidesPerView={1}
+              speed={600}
+              autoplay={{
+                delay: 5000,
+                disableOnInteraction: true,
+              }}
+              pagination={{
+                clickable: true,
+                bulletClass: "swiper-pagination-bullet hero-bullet blog-cat-dot",
+                bulletActiveClass: "swiper-pagination-bullet-active hero-bullet-active",
+              }}
+              breakpoints={{
+                1024: { slidesPerView: 3, spaceBetween: 20 },
+              }}
+              className="hero-swiper"
+            >
+              {blog?.content?.keyAdvantages?.points.map((point, index) => (
+                <SwiperSlide key={index}>
+                  <div
+                    className="rounded-lg overflow-hidden shadow-global h-[150px] md:h-[405px] bg-[#EEEEEE] dark:bg-[#1a1a1a] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 px-[8px] md:px-0 hover:shadow-md hover:scale-[1.01]"
+                  >
+                    <div className="p-4 sm:p-6">
+                      <p className="text-[var(--foreground)] font-poppins mb-2 text-[10px] leading-[14px] font-normal md:text-[20px] md:leading-[34px] md:font-medium">
+                        {point.title}
+                      </p>
+                      <p className="font-poppins font-light text-[var(--muted)] text-[8px] leading-[13px] md:text-[16px] md:leading-[26px]">
+                        {point.description}
+                      </p>
+                    </div>
+                  </div>
+                </SwiperSlide>
+              ))}
+            </Swiper>
+          </div>
         </div>
       </div>
+
+
 
       {/* Continue Article Content */}
       <div className=" mx-auto">
@@ -185,38 +217,53 @@ export default function BlogDetail() {
             </p>
           ))}
         </article>
-        <section className="w-full bg-[#EDEDED] dark:bg-[#323232] rounded-lg container-padding section-block-padding">
-          {/* Heading */}
-          <h2 className="font-montserrat font-semibold text-[14px] leading-[28px] text-center
-               md:text-[32px] md:leading-[46px] md:text-left mb-8">
-            For more information about BRYCK Platform visit our{" "}
-            <a href="#" className="underline hover:text-blue-600 transition">
-              Website
-            </a>{" "}
-            or{" "}
-            <a href="#" className="underline hover:text-blue-600 transition">
-              Download Whitepaper
-            </a>
-          </h2>
 
-          <div className="flex gap-6 border-l-2 border-black dark:border-white pl-4 flex-col">
-            <div className="font-poppins font-normal text-[18px] leading-[46px] md:text-[24px] md:leading-[46px]">Article Written By</div>
-            <div className="flex gap-2 items-center">
-              <div className="w-11 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-full overflow-hidden">
-                <img
-                  src={blog.author.avatar}
-                  alt={blog.author.name}
-                  className="w-full h-full object-cover"
-                />
+
+        <section className="w-full">
+
+          <div className="flex flex-col md:flex-row items-center md:justify-between gap-8">
+
+            <div className="bg-[#EDEDED] dark:bg-[#323232] rounded-lg p-8 md:p-13 flex-1">
+              <h2 className="font-montserrat font-semibold text-[14px] leading-[28px] md:text-[32px] md:leading-[46px]">
+                For more information about BRYCK Platform visit our{" "}
+                <a href="#" className="underline transition">
+                  Website
+                </a>{" "}
+                or{" "}
+                <a href="#" className="underline transition">
+                  Download Whitepaper
+                </a>
+              </h2>
+            </div>
+
+
+            <div className="flex flex-col gap-4 border-l-4 border-black dark:border-white px-8 md:px-13 mb-4 md:mb-0">
+              <div className="font-poppins font-normal text-[16px] leading-[24px] md:text-[18px] md:leading-[28px] text-[var(--foreground)]">
+                Article Written by
               </div>
-              <div>
-                <p className="font-poppins font-medium text-[var(--foreground)] text-[12px] leading-[30px] md:text-[14px] md:leading-[30px]">
-                  {blog.author.name}
-                </p>
+
+              <div className="flex gap-3 items-center">
+                <div className="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden flex-shrink-0">
+                  <img
+                    src={blog.author.avatar}
+                    alt={blog.author.name}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div>
+                  <p className="font-poppins font-medium text-[var(--foreground)] text-[12px] leading-[20px] md:text-[14px] md:leading-[24px]">
+                    {blog.author.name}
+                  </p>
+                  <p className="font-poppins font-normal text-[var(--muted)] text-[11px] leading-[18px] md:text-[12px] md:leading-[20px]">
+                    {blog.author.followers} followers • {blog.author.following} following
+                  </p>
+                </div>
               </div>
             </div>
           </div>
         </section>
+
+
       </div>
     </div>
   );
