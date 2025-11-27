@@ -52,7 +52,7 @@ export default function BlogDetail() {
   const breadObj = {
   Home: "/",
   Blog: "/blog",
-  [blog.title]: `/blog/${blog.slug}`,
+  [blog.BreadcrumbTitle]: `/blog/${blog.slug}`,
 };
 
   return (

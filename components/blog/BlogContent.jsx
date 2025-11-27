@@ -113,7 +113,7 @@ export default function BlogContent({ data }) {
       }
 
       {/* TOP CATEGORIES SECTION  */}
-      <section className="container-padding section-gap bg-[var(--background)]">
+      {/* <section className="container-padding section-gap bg-[var(--background)]">
         <div className="flex items-center justify-between mb-[24px] md:mb-[32px] px-[8px] md:px-0">
           <h2 className="font-['Montserrat'] font-semibold text-[20px] leading-[100%] md:text-[32px]">Top Categories</h2>
         </div>
@@ -180,7 +180,7 @@ export default function BlogContent({ data }) {
             ))}
           </Swiper>
         </div>
-      </section>
+      </section> */}
 
 
 
