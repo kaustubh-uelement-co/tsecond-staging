@@ -1,8 +1,7 @@
-import React, { useEffect, useRef } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
-import { FaAward } from "react-icons/fa";
 import Image from "next/image";
 
 import "swiper/css";
@@ -33,7 +32,7 @@ const certificates = [
       </>
     ),
   },
-   {
+  {
     id: 7,
     img: "/certificatesOPT/tsecond-sosa2.webp",
     desc: (
@@ -44,7 +43,7 @@ const certificates = [
       </>
     ),
   },
-   {
+  {
     id: 9,
     img: "/certificatesOPT/the-open-group-logo.webp",
     desc: (
@@ -128,23 +127,63 @@ const certificates = [
 ];
 
 const CertificatesAndAwards = () => {
+  const [progress, setProgress] = useState(0);
+  const [isBeginning, setIsBeginning] = useState(true);
+  const [isEnd, setIsEnd] = useState(false);
   const prevRef = useRef(null);
   const nextRef = useRef(null);
   const swiperRef = useRef(null);
 
+  const handleSlideChange = (swiper) => {
+    // Calculate progress based on visible slides
+    const totalSlides = swiper.slides.length;
+    const slidesPerView =
+      swiper.params.slidesPerView === "auto"
+        ? swiper.slidesPerViewDynamic()
+        : swiper.params.slidesPerView;
+
+    const currentIndex = swiper.activeIndex;
+    const maxIndex = totalSlides - slidesPerView;
+
+    // Calculate percentage
+    const progressPercentage =
+      maxIndex > 0
+        ? Math.min(((currentIndex + 1) / (maxIndex + 1)) * 100, 100)
+        : 100;
+
+    setProgress(progressPercentage);
+
+    // Update beginning/end states
+    setIsBeginning(swiper.isBeginning);
+    setIsEnd(swiper.isEnd);
+  };
+
   useEffect(() => {
-    if (swiperRef.current && prevRef.current && nextRef.current) {
-      swiperRef.current.params.navigation.prevEl = prevRef.current;
-      swiperRef.current.params.navigation.nextEl = nextRef.current;
-      swiperRef.current.navigation.init();
-      swiperRef.current.navigation.update();
+    if (swiperRef.current) {
+      // Set initial progress
+      const swiper = swiperRef.current;
+      const totalSlides = swiper.slides.length;
+      const slidesPerView =
+        swiper.params.slidesPerView === "auto"
+          ? swiper.slidesPerViewDynamic()
+          : swiper.params.slidesPerView;
+
+      const maxIndex = totalSlides - slidesPerView;
+      // Initial progress shows first segment
+      const initialProgress = maxIndex > 0 ? (1 / (maxIndex + 1)) * 100 : 100;
+      setProgress(initialProgress);
+
+      // Set initial beginning/end states
+      setIsBeginning(swiper.isBeginning);
+      setIsEnd(swiper.isEnd);
     }
-  }, [swiperRef, prevRef, nextRef]);
+  }, []);
 
   return (
-    <section className="section-block-padding container-padding !bg-[var(--eee-gray)] relative">
+    <section className="section-block-padding container-padding !bg-[var(--eee-gray)] relative overflow-hidden">
       <div>
-        <div className="flex items-center gap-4 mb-8">
+        {/* Header */}
+        <div className="flex items-center gap-4 mb-6">
           <h2 className="title">Accolades & Media Coverage</h2>
         </div>
 
@@ -154,43 +193,57 @@ const CertificatesAndAwards = () => {
           technological excellence, innovation, and impact at the edge.
         </p>
 
+        {/* Swiper Section */}
         <div className="relative">
           <Swiper
             modules={[Navigation]}
             spaceBetween={30}
-            slidesPerView={3}
+            slidesPerView={1}
             speed={1400}
+            breakpoints={{
+              0: { 
+                slidesPerView: 1,
+                spaceBetween: 20,
+              },
+              768: { 
+                slidesPerView: 2,
+                spaceBetween: 25,
+              },
+              1024: { 
+                slidesPerView: 3,
+                spaceBetween: 30,
+              },
+            }}
             onBeforeInit={(swiper) => {
               swiper.params.navigation.prevEl = prevRef.current;
               swiper.params.navigation.nextEl = nextRef.current;
               swiperRef.current = swiper;
             }}
+            onSlideChange={handleSlideChange}
             onInit={(swiper) => {
               swiper.navigation.init();
               swiper.navigation.update();
+              swiperRef.current = swiper;
+              handleSlideChange(swiper);
             }}
             navigation={{
               prevEl: prevRef.current,
               nextEl: nextRef.current,
               disabledClass: "opacity-30 pointer-events-none",
             }}
-            breakpoints={{
-              0: { slidesPerView: 1 },
-              768: { slidesPerView: 2 },
-              1024: { slidesPerView: 3 },
-            }}
-            className="overflow-hidden"
+            watchSlidesProgress={true}
+            className="!pb-4"
           >
             {certificates.map((cert) => (
-              <SwiperSlide key={cert.id}>
+              <SwiperSlide key={cert.id} className="p-4">
                 <div
                   className="bg-[var(--white-gray)] shadow-global w-full h-[250px] 2xl:h-[300px] md:min-h-[300px] transition-all transform 
-      !rounded-[10px] p-4 group  flex items-center justify-center text-center"
+                    !rounded-[10px] p-4 group flex items-center justify-center text-center"
                 >
                   <div className="flex flex-col items-center justify-start h-full">
                     <div className="md:h-[120px] h-[100px] flex items-center justify-center">
                       <img
-                          src={cert?.img}
+                        src={cert?.img}
                         loading="lazy"
                         alt="Certificate"
                         className="md:max-h-[120px] max-h-[100px] w-auto object-contain"
@@ -204,25 +257,47 @@ const CertificatesAndAwards = () => {
               </SwiperSlide>
             ))}
           </Swiper>
+        </div>
 
-          <div
-            ref={prevRef}
-            className="absolute top-1/2 -translate-y-1/2 -left-2 md:-left-8 z-20 
-              size-10 md:size-12 flex items-center justify-center 
-              rounded-full bg-black/60 text-white text-xl md:text-2xl 
-              cursor-pointer hover:scale-110 transition"
-          >
-            <FiChevronLeft className="text-xl md:text-2xl" />
-          </div>
+        {/* Progress Bar Section */}
+        <div className="mt-6">
+          <div className="flex items-center gap-4">
+            {/* Left Arrow - Hidden at start */}
+            {!isBeginning && (
+              <button
+                ref={prevRef}
+                onClick={() => swiperRef.current?.slidePrev()}
+                className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
+                  rounded-full bg-white shadow-lg text-gray-800 text-xl md:text-2xl 
+                  cursor-pointer hover:scale-110 transition flex-shrink-0"
+              >
+                <FiChevronLeft />
+              </button>
+            )}
 
-          <div
-            ref={nextRef}
-            className="absolute top-1/2 -translate-y-1/2 -right-2 md:-right-8 z-20 
-              size-10 md:size-12 flex items-center justify-center 
-              rounded-full bg-black/60 text-white text-xl md:text-2xl 
-              cursor-pointer hover:scale-110 transition"
-          >
-            <FiChevronRight className="text-xl md:text-2xl" />
+            {/* Progress Bar */}
+            <div className="flex-1 h-2 bg-gray-300 rounded-full overflow-hidden">
+              <div
+                className="h-full rounded-full transition-all duration-300 ease-out"
+                style={{
+                  width: `${progress}%`,
+                  background: "linear-gradient(90deg, #7214FF, #14B7FF)",
+                }}
+              />
+            </div>
+
+            {/* Right Arrow - Hidden at end */}
+            {!isEnd && (
+              <button
+                ref={nextRef}
+                onClick={() => swiperRef.current?.slideNext()}
+                className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
+                  rounded-full bg-white shadow-lg text-gray-800 text-xl md:text-2xl 
+                  cursor-pointer hover:scale-110 transition flex-shrink-0"
+              >
+                <FiChevronRight />
+              </button>
+            )}
           </div>
         </div>
       </div>
