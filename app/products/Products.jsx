@@ -266,7 +266,7 @@ const HeroSection = ({ products}) => {
           className="hero-swiper"
         >
           {products.map((product, index) => (
-            <SwiperSlide key={index}>
+            <SwiperSlide key={index} className="">
               <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 p-10 mb-6 rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
                 {/* Right - Image (First on mobile) */}
                 <div className="flex-1 flex justify-end order-1 md:order-2 w-full ">
@@ -463,7 +463,7 @@ const CategorySection = ({ category, products }) => {
           className="hero-swiper category-swiper-mobile"
         >
           {products.map((product, index) => (
-            <SwiperSlide key={index} className="">
+            <SwiperSlide key={index} className=" p-2">
               {isDrive ? (
                 <DriveCard product={product} />
               ) : (
@@ -482,7 +482,7 @@ const StandardCard = ({ product, index }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white dark:bg-[#3b3b3b] rounded-[6px] overflow-hidden shadow-[4px_5px_8px_rgba(0,0,0,0.15)] h-[500px] flex flex-col transition-colors mb-6">
+    <div className="bg-white dark:bg-[#3b3b3b] rounded-[6px] overflow-hidden shadow-global h-[500px] flex flex-col transition-colors mb-6">
       <div className="p-4 bg-[#EFEFEF] dark:bg-[#2a2a2a]">
         <div className="h-48 bg-white dark:bg-[#3b3b3b] flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
           <div
@@ -548,7 +548,7 @@ const DriveCard = ({ product }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white dark:bg-[#1e1e1e] rounded-lg overflow-hidden shadow-[4px_5px_8px_rgba(0,0,0,0.15)] h-[600px] flex flex-col transition-colors mb-6">
+    <div className="bg-white dark:bg-[#1e1e1e] rounded-lg overflow-hidden shadow-global h-[600px] flex flex-col transition-colors mb-6">
       <div className="p-4 bg-[#EFEFEF] dark:bg-[#252525]">
         <div className="h-72 bg-white dark:bg-[#1e1e1e] flex items-center justify-center p-6 flex-shrink-0 rounded-[4px]">
           <div className="relative w-full h-full">
