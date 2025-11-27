@@ -15,7 +15,7 @@ import ArrowRight from "../icons/ArrowRight";
 
 export default function BlogContent({ data }) {
 
-   const breadObj = {
+  const breadObj = {
     home: "/",
     Blogs: "/blog",
   };
@@ -563,7 +563,7 @@ export default function BlogContent({ data }) {
           <h2 className="title ">Articles</h2>
 
           {/* Desktop Arrows */}
-          <div className="flex items-center gap-[16px]">
+          <div className="hidden md:flex items-center gap-[16px]">
             <button
               ref={prevArticlesRef}
               className="p-[8px] md:p-[12px] rounded-full w-[40px] h-[40px] md:w-[48px] md:h-[48px] flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all hover:scale-[1.01]"
@@ -582,16 +582,16 @@ export default function BlogContent({ data }) {
         </div>
 
         {/* Fixed width container with overflow */}
-        <div className="w-full overflow-x-auto scrollbar-hide p-2">
+        <div className="w-full overflow-x-auto scrollbar-hide p-2 relative">
           <Swiper
             modules={[Navigation]}
             spaceBetween={16}
             slidesPerView={1}
             speed={600}
             breakpoints={{
-              640: { slidesPerView: 2, spaceBetween: 12 },
-              1024: { slidesPerView: 3, spaceBetween: 16 },
-              1280: { slidesPerView: 4, spaceBetween: 16 },
+              640: { slidesPerView: 2, spaceBetween: 12 , centeredSlides: false},
+              1024: { slidesPerView: 3, spaceBetween: 16, centeredSlides: false },
+              1280: { slidesPerView: 4, spaceBetween: 16 , centeredSlides: false},
             }}
             onBeforeInit={(swiper) => {
               swiper.params.navigation.prevEl = prevArticlesRef.current;
@@ -608,15 +608,33 @@ export default function BlogContent({ data }) {
             }}
             className="!overflow-visible"
           >
+
+            
+            <div className="md:hidden absolute top-1/2 left-0 right-0 transform -translate-y-1/2 flex items-center justify-between px-2 z-10 pointer-events-none">
+              <button
+                ref={prevArticlesRef}
+                className="p-2 rounded-full w-8 h-8 flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all pointer-events-auto"
+                aria-label="Previous"
+              >
+                <ArrowLeft className="w-4 h-4 text-gray-800" />
+              </button>
+              <button
+                ref={nextArticlesRef}
+                className="p-2 rounded-full w-8 h-8 flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all pointer-events-auto"
+                aria-label="Next"
+              >
+                <ArrowRight className="w-4 h-4 text-gray-800" />
+              </button>
+            </div>
             {data.articles.map((article) => (
-              <SwiperSlide key={article.id}>
+              <SwiperSlide key={article.id} className="!flex !justify-center" >
                 <Link
                   href={`/blog/${article.slug}`}
                   onMouseEnter={() => setHoveredArticle(article.id)}
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-[420px] sm:h-[440px] shadow-global md:h-[500px] flex flex-col transition-all duration-300 bg-white dark:bg-[#555] px-[8px] md:px-0 ${hoveredArticle === article.id ? "scale-[1.01]" : ""
+                    className={`rounded-lg overflow-hidden w-[325px] md:w-[335px] h-[420px] sm:h-[440px] shadow-global md:h-[500px] flex flex-col transition-all duration-300 bg-[#F4F4F4] dark:bg-[#555] px-[8px] md:px-0 ${hoveredArticle === article.id ? "scale-[1.01]" : ""
                       }`}
                   >
                     {/* Image Section - Fixed Height */}
