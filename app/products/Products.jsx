@@ -31,7 +31,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "Delivering unmatched AI compute and storage at the tactical edge",
-    img: "/ProductsOPT/Bryck Ai Cube.webp",
+    img: "/productsOPT/Bryck Ai Cube.webp",
     logoImg: "/productsNewOPT/Bryck-Ai-Cube.webp",
     link: "/products/edge-ai?tab=bryck-ai-cube",
   },
@@ -53,7 +53,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "High-performance GPU server optimized for real-time AI inferencing at the tactical edge",
-    img: "/ProductsOPT/BRYCK-AI-Mini-GPU.webp",
+    img: "/productsOPT/BRYCK-AI-Mini-GPU.webp",
     logoImg: "/productsNewOPT/BRYCK-AI-Gpu-logo.webp",
     link: "/products/edge-ai?tab=bryck-ai-mini-gpu",
   },
@@ -88,7 +88,7 @@ const allProducts = [
     category: "Edge Storage",
     description:
       "High-density edge storage system engineered for secure, deployable data centers",
-    img: "/ProductsNewOPT/Bryck-Cubelogo.webp",
+    img: "/productsNewOPT/Bryck-Cubelogo.webp",
     logoImg: "/productsNewOPT/Bryck-Cubelogo.webp",
     link: "/products/edge-storage?tab=bryck-cube",
   },
