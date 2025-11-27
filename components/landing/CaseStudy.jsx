@@ -187,12 +187,6 @@ const CaseStudy = () => {
       <div className="container-padding ">
         <h1
           className="title title-content-gap"
-          // style={{
-          //   background: "linear-gradient(90deg, #7214FF, #14B7FF)",
-          //   WebkitBackgroundClip: "text",
-          //   WebkitTextFillColor: "transparent",
-          //   backgroundClip: "text",
-          // }}
         >
           Case Studies
         </h1>
@@ -339,7 +333,7 @@ const CaseStudyCard = ({ study }) => {
         <div className="grid grid-cols-4 gap-2 md:gap-3 pb-4 md:pb-5 flex-shrink-0">
           {study.labels.map((label, idx) => (
             <div key={idx} className="flex flex-col items-center text-center">
-              <div className="relative w-12 h-12 md:w-12 md:h-12 rounded-full overflow-hidden mb-1.5 ">
+              <div className="relative w-12 h-12 md:w-14 3xl:w-17 md:h-14 3xl:h-17 rounded-full overflow-hidden mb-1.5 ">
                 <Image
                   src={study.images[idx]}
                   alt={label}

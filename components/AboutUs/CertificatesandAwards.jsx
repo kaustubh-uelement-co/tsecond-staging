@@ -148,7 +148,7 @@ const CertificatesAndAwards = () => {
           <h2 className="title">Accolades & Media Coverage</h2>
         </div>
 
-        <p className="desc text-[var(--muted)] mb-12">
+        <p className="font-poppins-light text-[18px] md:text-[24px] text-[var(--muted)] mb-12">
           Tsecond is proud to be recognized with industry-leading certifications
           and prestigious awards, reflecting our unwavering commitment to
           technological excellence, innovation, and impact at the edge.

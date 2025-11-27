@@ -54,7 +54,7 @@ const allLogos = Object.values(grid).flat();
 
 const baseCell =
   "flex items-center justify-center bg-[var(--card-bg)] md:min-h-[90px] min-h-[45px] min-w-[45px]";
-const borderColor = " border-dotted border-[#808080]/13 ";
+const borderColor = " border-dotted border-[#808080]/18 ";
 
 const TrustedBy = () => {
   return (
@@ -111,7 +111,7 @@ const TrustedBy = () => {
               return (
                 <div
                   key={idx}
-                  className={`flex items-center justify-center  border-dotted border-[#808080]/13
+                  className={`flex items-center justify-center  border-dotted border-[#808080]/18
                 ${colIndex !== 5 ? "border-r-[2px]" : ""} 
                 ${rowIndex !== 5 ? "border-b-[2px]" : ""}`}
                 >

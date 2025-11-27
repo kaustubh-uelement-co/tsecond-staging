@@ -206,15 +206,13 @@ const Products = () => {
 
   return (
     <div className="bg-[var(--background)] text-[var(--foreground)] min-h-screen transition-colors">
-      {/* <div className="pt-6 mb-12">
+      <div className="pt-6 mb-12">
         <Breadcrumb breadObj={breadObj} />
-      </div> */}
+      </div>
 
       {/* Hero Section */}
       <HeroSection
         products={heroProducts}
-        showBreadcrumb={true}
-        breadObj={breadObj}
       />
 
       {/* Category Sections */}
@@ -231,14 +229,14 @@ const Products = () => {
   );
 };
 
-const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
+const HeroSection = ({ products}) => {
   const router = useRouter();
   const [activeIndex, setActiveIndex] = useState(0);
   const swiperRef = useRef(null);
 
   return (
     <div
-      className="w-full relative mb-12 transition-colors pt-6 px-4"
+      className="w-full relative mb-12 transition-colors pt-6 px-4 py-16 md:py-22 3xl:py-26"
       style={{
         backgroundColor: "#050816",
         backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
@@ -248,11 +246,6 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
       }}
     >
       <div className="absolute inset-0 bg-black/50" />
-      {showBreadcrumb && (
-        <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
-          <Breadcrumb breadObj={breadObj} />
-        </div>
-      )}
       <div className="px-6 pt-2">
         <Swiper
           modules={[Pagination, Autoplay]}

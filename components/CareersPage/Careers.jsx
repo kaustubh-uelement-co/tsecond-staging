@@ -14,8 +14,7 @@ import {
 import { jobsData } from "../../data/jobsData";
 
 export default function Careers() {
-
-   const breadObj = {
+  const breadObj = {
     home: "/",
     Career: "/careers",
   };
@@ -65,7 +64,7 @@ export default function Careers() {
     { label: "Sales", value: "Sales" },
     { label: "Marketing", value: "Marketing" },
     { label: "Engineering", value: "Engineering" },
-  ]
+  ];
 
   useEffect(() => {
     setFilters((prev) => ({ ...prev, Department: null }));
@@ -132,7 +131,7 @@ export default function Careers() {
 
   return (
     <>
-    <div className=" pt-10 mb-16">
+      <div className=" pt-10 mb-16">
         <Breadcrumb breadObj={breadObj} />
       </div>
 
@@ -141,7 +140,11 @@ export default function Careers() {
         <div
           className="relative bg-cover bg-center h-[350px] flex items-center justify-center text-white"
           style={{
-            backgroundImage: "url('/careers/head-career.svg')",
+            backgroundColor: "#050816",
+            backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
           }}
         >
           <div className="absolute inset-0 bg-black/80"></div>
@@ -162,14 +165,7 @@ export default function Careers() {
         {/* ABOUT SECTION */}
         <div className="bg-[#EEE] dark:bg-[var(--background)] dark:text-[var(--foreground)] container-padding section-block-padding">
           <h3
-            className="title font-bold mb-4 title-content-gap"
-            style={{
-              background:
-                "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
-              WebkitBackgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-              backgroundClip: "text",
-            }}
+            className="title title-content-gap"
           >
             About Tsecond
           </h3>
@@ -186,14 +182,15 @@ export default function Careers() {
             {/* Text Section */}
             <div className="flex-1 flex flex-col justify-center bg-transparent p-2 pl-0 md:p-0">
               <h4 className="text-[18px] md:text-[24px] font-poppins-semibold mb-4 lg:mb-10 md:-mt-2 text-justify md:!text-left">
-                Empowering organizations to act faster, think smarter, and operate
-                anywhere
+                Empowering organizations to act faster, think smarter, and
+                operate anywhere
               </h4>
               <p className="text-[15px] md:text-[19px] lg:text-[23px] leading-snug text-justify">
                 We believe the most powerful decisions happen at the edge—where
                 speed, resilience, and intelligence converge. Whether you're
-                defending nations, securing infrastructure, or driving innovation,
-                Tsecond is your force multiplier at the tactical edge.
+                defending nations, securing infrastructure, or driving
+                innovation, Tsecond is your force multiplier at the tactical
+                edge.
               </p>
             </div>
           </div>
@@ -303,7 +300,9 @@ export default function Careers() {
                     onClick={() => {
                       const jobIndex = filteredJobs.indexOf(job);
                       router.push(
-                        `/careers/details?id=${jobIndex}&page=${currentPage + 1}`
+                        `/careers/details?id=${jobIndex}&page=${
+                          currentPage + 1
+                        }`
                       );
                     }}
                   >
@@ -400,7 +399,6 @@ export default function Careers() {
           </div>
         </div>
       </div>
-
     </>
   );
 }

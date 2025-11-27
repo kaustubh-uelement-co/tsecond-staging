@@ -128,11 +128,11 @@ const UseCasesPage = () => {
 
   return (
     <div className="bg-white dark:bg-[#323232] min-h-screen">
-      {/* <div className="pt-10 mb-16">
+      <div className="pt-10 mb-16">
         <Breadcrumb breadObj={breadObj} />
-      </div> */}
+      </div>
 
-      <HeroSection showBreadcrumb={true} breadObj={breadObj} />
+      <HeroSection />
       <IntroSection />
 
       <div className="container-padding pb-4 bg-white dark:bg-[#323232]">
@@ -167,7 +167,7 @@ const UseCasesPage = () => {
   );
 };
 
-const HeroSection = ({ showBreadcrumb = false, breadObj }) => {
+const HeroSection = () => {
   return (
     <div className="relative h-[400px] md:h-[500px] overflow-hidden flex items-center justify-center">
       <Image
@@ -182,17 +182,9 @@ const HeroSection = ({ showBreadcrumb = false, breadObj }) => {
       />
 
       <div className="absolute inset-0 bg-black/60 dark:bg-black/70"></div>
-
-      {showBreadcrumb && (
-        <div className="absolute top-6 md:top-10 left-1/2 -translate-x-1/2 z-20">
-          <Breadcrumb breadObj={breadObj} />
-        </div>
-      )}
-
-      <div className="relative z-10 text-center text-white px-6">
-        <h1 className="text-3xl md:text-5xl font-bold mb-4">
+      <div className="relative z-10 text-center text-white px-6 bg-white/10 backdrop-blur-lg md:p-20 p-10 rounded-[10px] border border-white/50">
+        <h1 className="text-[20px] md:text-[32px] font-mont-semibold mb-4">
           NO CLOUD DEPENDENCY.
-          <br />
           NO COMPROMISE.
         </h1>
         <p className="text-lg md:text-xl max-w-3xl mx-auto">
