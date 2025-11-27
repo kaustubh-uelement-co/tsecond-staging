@@ -348,7 +348,7 @@ const CategorySection = ({ category, products }) => {
   const [isEnd, setIsEnd] = useState(false);
 
   const isDrive = category === "Drive";
-  const slidesPerView = isDrive ? 2 : 3.2;
+  const slidesPerView = isDrive ? 2.01 : 3.2;
 
   // Simple and reliable check
   // Desktop: For Drive (2 slides shown), need > 2 products. For others (3.2 slides), need > 3 products
