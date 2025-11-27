@@ -109,13 +109,13 @@ export default function Testimonials() {
             allowTouchMove={true}
             breakpoints={{
               0: { slidesPerView: 1 },
-              768: { slidesPerView: 2 },
-              1024: { slidesPerView: 3 },
+              768: { slidesPerView: 2.4 },
+              1024: { slidesPerView: 3.4 },
             }}
             className="overflow-hidden hero-swiper"
           >
             {testimonials.map((t) => (
-              <SwiperSlide key={t.id} className="!h-auto pb-6">
+              <SwiperSlide key={t.id} className="!h-auto p-4 pb-6 ">
                 <div
                   className="bg-[var(--white-black)] rounded-[10px] p-6 flex flex-col gap-6 
        w-full h-full md:min-h-[300px] transition-all transform shadow-global

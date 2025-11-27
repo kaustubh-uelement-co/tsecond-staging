@@ -12,7 +12,7 @@ const caseStudiesData = {
   Defense: [
     {
       title: "Operation Sentinel",
-      desc: `An advanced defense initiative designed to modernize communication systems, enhance secure tactical networks, and improve rapid response capabilities in high-stakes environments. This project demonstrates how robust edge computing platforms can provide real-time intelligence, interoperability with legacy systems, and seamless integration into mission-critical operations.`,
+      desc: `Highlights how modern defense operations leverage secure, upgraded communication systems and edge computing to deliver real-time intelligence, improved interoperability, and faster response in mission-critical environments.`,
       image: "/casestudyOPT/1-case-study.webp",
       labels: ["BRYCK AI", "Data Capture", "Edge Compute", "Backup"],
       images: [
@@ -185,11 +185,7 @@ const CaseStudy = () => {
     <div className="w-full bg-[var(--eee-gray)] text-[var(--foreground)] section-block-padding transition-colors duration-300 overflow-hidden">
       {/* Header */}
       <div className="container-padding ">
-        <h1
-          className="title title-content-gap"
-        >
-          Case Studies
-        </h1>
+        <h1 className="title title-content-gap">Case Studies</h1>
       </div>
 
       {/* Swiper Section */}
@@ -212,7 +208,6 @@ const CaseStudy = () => {
                 slidesPerView: 2.7,
                 spaceBetween: 20,
               },
-             
             }}
             onBeforeInit={(swiper) => {
               swiper.params.navigation.prevEl = prevRef.current;
@@ -235,7 +230,7 @@ const CaseStudy = () => {
             className="!pb-4 case-study-swiper"
           >
             {allCaseStudies.map((study, index) => (
-              <SwiperSlide key={index}>
+              <SwiperSlide key={index} className="p-4">
                 <CaseStudyCard study={study} />
               </SwiperSlide>
             ))}
