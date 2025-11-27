@@ -1,4 +1,3 @@
-import SolutionFeature from "./SolutionFeature";
 import Image from "next/image";
 
 function SolutionHeroV2({
@@ -9,56 +8,102 @@ function SolutionHeroV2({
   activeFeature = 0,
 }) {
   return (
-    <div className="relative w-full bg-gradient-to-r from-primary to-secondary text-white">
+    <div className="relative w-full h-[500px] md:h-[600px] overflow-hidden">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <Image
-          loading="lazy"
           src={imageSrc}
           alt={title}
           fill
           sizes="100vw"
-          className="object-cover w-full h-full"
+          className="object-cover"
+          priority
         />
       </div>
-      <div className="absolute inset-0 w-full bg-black/40"></div>
 
-      {/* Content */}
-      <div className="relative z-10 container mx-auto px-6 h-full flex flex-col md:flex-row items-center">
-        {/* Left side - Title */}
-        <div className="flex flex-col justify-center py-8 md:w-1/2 w-full text-center md:text-left">
-          <h1 className="title mb-4 capitalize !text-white">{title}</h1>
-          <div className="sub-title !text-white">{subtitle}</div>
+      {/* Dark Overlay */}
+      <div className="absolute inset-0 bg-black/40 z-10"></div>
+
+      {/* Content Container */}
+      <div className="relative z-20 h-full px-6 md:px-16">
+        {/* Desktop - Title & Subtitle (Bottom Left) */}
+        <div className="hidden md:block absolute left-16 bottom-16 max-w-2xl">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 capitalize">
+            {title}
+          </h1>
+          <p className="text-lg md:text-xl text-white/90 max-w-xl">
+            {subtitle}
+          </p>
         </div>
 
-        {/* Right side - Features Box */}
-        <div className="flex-1 flex items-center justify-center md:my-8 md:w-1/2 w-full">
-          <div
-            className="
-              px-6 sm:px-10 md:px-12
-              mb-8 md:mb-0
-              rounded-lg 
-              shadow-lg
-              flex flex-col items-center justify-center gap-4
-              w-full 
-              max-w-full sm:max-w-md 
-              min-h-[250px] sm:h-80 md:h-100
-              border-2 border-[#fff]
-            "
-          >
-            {features.map((feature, index) => (
-              <div
-                key={index}
-                className={`w-full mx-2 md:mx-4  flex justify-start items-center ${
-                  index !== features.length - 1 ? "border-b border-white" : ""
-                }`}
-              >
-                <SolutionFeature
-                  title={feature}
-                  isActive={index === activeFeature}
-                />
-              </div>
-            ))}
+        {/* Desktop - Glass Box (Top Right) */}
+        <div className="hidden md:block absolute right-16 top-20 w-auto max-w-md">
+          <div className="glass-box p-6 md:p-8 rounded-lg border border-white/30 bg-white/10 backdrop-blur-md shadow-2xl">
+            <div className="space-y-5">
+              {features.map((feature, index) => (
+                <div
+                  key={index}
+                  className={`flex items-center gap-4 pb-5 ${
+                    index !== features.length - 1
+                      ? "border-b border-white/20"
+                      : ""
+                  }`}
+                >
+                  {/* Filled Radio Button Circle with Ring */}
+                  <div className="relative w-6 h-6 flex-shrink-0">
+                    {/* Outer ring */}
+                    <div className="absolute inset-0 rounded-full border-2 border-white"></div>
+                    {/* Inner filled circle */}
+                    <div className="absolute inset-[5px] rounded-full bg-white"></div>
+                  </div>
+
+                  {/* Feature Text */}
+                  <span className="text-white text-sm md:text-base font-medium tracking-wide uppercase">
+                    {feature}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Mobile - Title and Glass Box (Bottom Center) */}
+        <div className="md:hidden absolute bottom-8 left-1/2 -translate-x-1/2 w-full max-w-md px-6 ">
+          {/* Mobile - Title Above Box */}
+          <div className="text-center mb-6">
+            <h1 className="text-3xl font-bold text-white mb-2 capitalize">
+              {title}
+            </h1>
+            <p className="text-base text-white/90">{subtitle}</p>
+          </div>
+
+          {/*  Box */}
+          <div className="glass-box p-6 rounded-lg border border-white/30 bg-white/10 backdrop-blur-md shadow-2xl">
+            <div className="space-y-5">
+              {features.map((feature, index) => (
+                <div
+                  key={index}
+                  className={`flex items-center gap-4 pb-5 ${
+                    index !== features.length - 1
+                      ? "border-b border-white/20"
+                      : ""
+                  }`}
+                >
+                  {/* Filled Radio Button Circle with Ring */}
+                  <div className="relative w-6 h-6 flex-shrink-0">
+                    {/* Outer ring */}
+                    <div className="absolute inset-0 rounded-full border-2 border-white"></div>
+                    {/* Inner filled circle */}
+                    <div className="absolute inset-[5px] rounded-full bg-white"></div>
+                  </div>
+
+                  {/* Feature Text */}
+                  <span className="text-white text-sm md:text-base font-medium tracking-wide uppercase">
+                    {feature}
+                  </span>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>
