@@ -33,10 +33,10 @@ const SolutionIntro = ({
             <h1 className="sub-title font-bold !font-poppins-semibold text-black mb-6 dark:text-white text-center lg:text-left">
               {title}
             </h1>
-            <h1 className="!font-poppins-semibold text-[16px] md:text-[18px] md:w-[80%] w-full text-gray-900 dark:text-white mb-6 text-center lg:text-left">
+            <h1 className="!font-poppins text-[16px] md:text-[18px] md:w-[80%] w-full text-[#232323] dark:text-white mb-6 text-center lg:text-left">
               {subtitle}
             </h1>
-            <p className="desc text-gray-600 leading-relaxed whitespace-pre-line dark:text-[#ccc] text-center lg:text-left">
+            <p className="desc text-[#232323] leading-relaxed whitespace-pre-line dark:text-[#ccc] text-center lg:text-left !font-poppins-light">
               {description}
             </p>
           </div>
@@ -71,7 +71,7 @@ const SolutionIntro = ({
                       : "max-h-0 opacity-0"
                   }`}
                 >
-                  <p className="text-gray-600 dark:text-[#ccc] text-base lg:text-lg pb-6 leading-relaxed">
+                  <p className="text-[#232323] dark:text-[#ccc] text-base lg:text-lg pb-6 leading-relaxed font-poppins-light">
                     {feature.description}
                   </p>
                 </div>
