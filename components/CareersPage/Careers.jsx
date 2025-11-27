@@ -16,7 +16,7 @@ import { jobsData } from "../../data/jobsData";
 export default function Careers() {
   const breadObj = {
     home: "/",
-    Career: "/careers",
+    Careers: "/careers",
   };
   const [searchTerm, setSearchTerm] = useState("");
   const [filters, setFilters] = useState({

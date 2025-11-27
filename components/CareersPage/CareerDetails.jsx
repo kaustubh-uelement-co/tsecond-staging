@@ -14,6 +14,7 @@ import {
   RECAPTCHA_SITE_KEY,
 } from "utils/runtimeEnv";
 import useSafeGoogleReCaptcha from "utils/useSafeGoogleReCaptcha";
+import Breadcrumb from "@components/global/Breadcrumb";
 
 const CareerDetails = () => {
   const router = useRouter();
@@ -321,7 +322,7 @@ const CareerDetails = () => {
 
   const handleFileChange = (e) => {
     const file = e.target.files[0];
-    
+
     // Immediately validate file size
     if (file && file.size > 10 * 1024 * 1024) {
       toast.error("File size must be less than 10MB. Please choose a smaller file.", {
@@ -333,17 +334,28 @@ const CareerDetails = () => {
       setErrors({ ...errors, cv: "File size must be less than 10MB" });
       return;
     }
-    
+
     setFormData({ ...formData, cv: file });
-    
+
     // Clear any existing file errors when a new file is selected
     if (errors.cv) {
       setErrors({ ...errors, cv: "" });
     }
   };
 
+  const breadObj = {
+    Home: "/",
+    Careers: "/careers",
+    [jobData.title]: `/careers?id=${jobData.title}&page=${fromPage + 1}`,
+  };
+
   return (
     <div className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
+      
+      <div className="pt-10 mb-10">
+        <Breadcrumb breadObj={breadObj} />
+      </div>
+
       <div
         className="relative bg-cover bg-center h-[350px] flex items-center justify-center text-white"
         style={{
@@ -441,9 +453,8 @@ const CareerDetails = () => {
                   return (
                     <li
                       key={index}
-                      className={`text-[15px] md:text-[16px] leading-relaxed opacity-90 ${
-                        hasNestedList ? "list-none pl-0" : "flex gap-3"
-                      }`}
+                      className={`text-[15px] md:text-[16px] leading-relaxed opacity-90 ${hasNestedList ? "list-none pl-0" : "flex gap-3"
+                        }`}
                     >
                       {!hasNestedList && (
                         <span className="text-[var(--foreground)] flex-shrink-0">
@@ -544,9 +555,8 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.name}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
-                        isSubmitted && errors.name ? "ring-2 ring-red-500" : ""
-                      }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.name ? "ring-2 ring-red-500" : ""
+                        }`}
                       placeholder="Name"
                     />
                     {isSubmitted && errors.name && (
@@ -632,9 +642,8 @@ const CareerDetails = () => {
                       type="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
-                        isSubmitted && errors.email ? "ring-2 ring-red-500" : ""
-                      }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.email ? "ring-2 ring-red-500" : ""
+                        }`}
                       placeholder="Email"
                       onBlur={(e) => {
                         const error = validateField("email", e.target.value);
@@ -676,9 +685,8 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.city}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
-                        isSubmitted && errors.city ? "ring-2 ring-red-500" : ""
-                      }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.city ? "ring-2 ring-red-500" : ""
+                        }`}
                       placeholder="City"
                     />
                     {isSubmitted && errors.city && (
@@ -695,9 +703,8 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.state}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
-                        isSubmitted && errors.state ? "ring-2 ring-red-500" : ""
-                      }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.state ? "ring-2 ring-red-500" : ""
+                        }`}
                       placeholder="State"
                     />
                     {isSubmitted && errors.state && (
@@ -716,11 +723,10 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.country}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
-                        isSubmitted && errors.country
-                          ? "ring-2 ring-red-500"
-                          : ""
-                      }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.country
+                        ? "ring-2 ring-red-500"
+                        : ""
+                        }`}
                       placeholder="Country"
                     />
                     {isSubmitted && errors.country && (
@@ -785,8 +791,8 @@ const CareerDetails = () => {
                         borderColor: state.isFocused
                           ? "#a855f7"
                           : theme === "dark"
-                          ? "#444"
-                          : "#d1d5db",
+                            ? "#444"
+                            : "#d1d5db",
                         boxShadow: state.isFocused ? "0 0 0 2px #a855f7" : "",
                         borderRadius: "0.5rem",
                         minHeight: "2.5rem",
@@ -805,8 +811,8 @@ const CareerDetails = () => {
                             ? "#333"
                             : "#f3f4f6"
                           : theme === "dark"
-                          ? "#232323"
-                          : "#fff",
+                            ? "#232323"
+                            : "#fff",
                         color: theme === "dark" ? "#fff" : "#000",
                         cursor: "pointer",
                       }),
@@ -856,8 +862,8 @@ const CareerDetails = () => {
                         borderColor: state.isFocused
                           ? "#a855f7"
                           : theme === "dark"
-                          ? "#444"
-                          : "#d1d5db",
+                            ? "#444"
+                            : "#d1d5db",
                         boxShadow: state.isFocused ? "0 0 0 2px #a855f7" : "",
                         borderRadius: "0.5rem",
                         minHeight: "2.5rem",
@@ -876,8 +882,8 @@ const CareerDetails = () => {
                             ? "#333"
                             : "#f3f4f6"
                           : theme === "dark"
-                          ? "#232323"
-                          : "#fff",
+                            ? "#232323"
+                            : "#fff",
                         color: theme === "dark" ? "#fff" : "#000",
                         cursor: "pointer",
                       }),
