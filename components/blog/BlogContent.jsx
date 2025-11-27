@@ -17,7 +17,7 @@ export default function BlogContent({ data }) {
 
    const breadObj = {
     home: "/",
-    Blog: "/blog",
+    Blogs: "/blog",
   };
   const [hoveredArticle, setHoveredArticle] = useState(null);
   const swiperRef = useRef(null);
@@ -45,7 +45,7 @@ export default function BlogContent({ data }) {
       {/* Hero Section */}
       {mainhero && (
         <div
-          className="w-full relative mb-12 transition-colors"
+          className="w-full relative transition-colors container-padding section-block-padding"
           style={{
             backgroundColor: "#050816",
             backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
@@ -56,9 +56,9 @@ export default function BlogContent({ data }) {
         >
           <Link
             href={`/blog/${mainhero.slug}`}
-            className='block w-full px-6 pt-4 pb-1'
+            className='block w-full'
           >
-            <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8 p-10 mb-6 rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
+            <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8 p-10 rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
               {/* Right - Image (First on mobile) */}
               <div className="flex-1 flex justify-center order-1 md:order-2 w-full ">
                 <div className="relative w-full sm:w-[560px] lg:w-[616px] rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center overflow-hidden">
@@ -187,8 +187,8 @@ export default function BlogContent({ data }) {
       {/* ===== DIVE INTO TOP BLOGS SECTION ===== */}
       <section className="container-padding section-block-padding bg-[var(--background)]">
         {/* Header */}
-        <div className="mb-[32px] text-center">
-          <h2 className="!font-['Montserrat'] !font-semibold !text-[16px] !leading-[100%] !text-center md:!text-[32px] title-content-gap">
+        <div className="mb-[22px] text-center">
+          <h2 className="font-mont-semibold !text-[16px] !leading-[100%] !text-center md:!text-[32px] mb-5 md:mb-7">
             Dive into Our Top Blogs
           </h2>
           <p className="md:w-[70%] mx-auto text-[var(--forground)] md:text-[22px] text-[12px] font-poppins md:font-medium font-light md:leading-[100%] leading-[100%] text-center md:pb-[25px] px-[8px] md:px-0">
