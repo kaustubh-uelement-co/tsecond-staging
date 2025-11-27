@@ -84,7 +84,7 @@ const DashboardDemoV3 = () => {
 
   return (
     <section
-      className="w-full relative py-10 "
+      className="w-full relative pt-12 pb-2 px-4"
       style={{
         backgroundColor: "#050816",
         backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
@@ -184,14 +184,14 @@ const DashboardDemoV3 = () => {
                       {/* Buttons */}
                       <div className="flex flex-col md:flex-row lg:justify-start justify-center items-center gap-4 pt-2 md:pt-4">
                         <button
-                          className="gradient-bg-btn w-[270px]"
+                          className="gradient-bg-btn w-[250px]"
                           onClick={() => handleKnowMore(slide)}
                         >
                           {slide.primaryBtn}
                         </button>
 
                         <button
-                          className="w-[270px] md:py-[9px] py-[6px] rounded-[6px] border border-white/70 bg-transparent text-white text-sm md:text-base font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all bg-red-600"
+                          className="w-[250px] md:py-[9px] py-[6px] rounded-[6px] border border-white/70 bg-transparent text-white text-sm md:text-base font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all bg-red-600"
                           onClick={handleScheduleDemo}
                         >
                           <svg

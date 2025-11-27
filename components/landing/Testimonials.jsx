@@ -118,7 +118,7 @@ export default function Testimonials() {
               <SwiperSlide key={t.id} className="!h-auto pb-6">
                 <div
                   className="bg-[var(--white-black)] rounded-[10px] p-6 flex flex-col gap-6 
-       w-full h-full md:min-h-[300px] transition-all transform shadow-md
+       w-full h-full md:min-h-[300px] transition-all transform shadow-[4px_5px_8px_rgba(0,0,0,0.15)]
        "
                 >
                   {/* Top */}
