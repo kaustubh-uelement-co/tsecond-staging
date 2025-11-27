@@ -433,7 +433,7 @@ const StandardCard = ({ product, index }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white dark:bg-[#3b3b3b] rounded-[6px] overflow-hidden shadow-[4px_5px_8px_rgba(0,0,0,0.15)] h-[500px] flex flex-col transition-colors mb-8">
+    <div className="bg-white dark:bg-[#3b3b3b] rounded-[6px] overflow-hidden shadow-[4px_5px_8px_rgba(0,0,0,0.15)] h-[500px] flex flex-col transition-colors mb-6">
       <div className="p-4 bg-[#EFEFEF] dark:bg-[#2a2a2a]">
         <div className="h-48 bg-white dark:bg-[#3b3b3b] flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
           <div
@@ -499,7 +499,7 @@ const DriveCard = ({ product }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white dark:bg-[#1e1e1e] rounded-lg overflow-hidden shadow-[4px_5px_8px_rgba(0,0,0,0.15)] h-[600px] flex flex-col transition-colors">
+    <div className="bg-white dark:bg-[#1e1e1e] rounded-lg overflow-hidden shadow-[4px_5px_8px_rgba(0,0,0,0.15)] h-[600px] flex flex-col transition-colors mb-6">
       <div className="p-4 bg-[#EFEFEF] dark:bg-[#252525]">
         <div className="h-72 bg-white dark:bg-[#1e1e1e] flex items-center justify-center p-6 flex-shrink-0 rounded-[4px]">
           <div className="relative w-full h-full">
