@@ -350,6 +350,15 @@ const CategorySection = ({ category, products }) => {
   const isDrive = category === "Drive";
   const slidesPerView = isDrive ? 2 : 3.2;
 
+  // Simple and reliable check
+  // Desktop: For Drive (2 slides shown), need > 2 products. For others (3.2 slides), need > 3 products
+  const needsDesktopNavigation = isDrive
+    ? products.length > 2
+    : products.length > 3;
+
+  // Mobile: Always show if more than 1 product (since we show ~1.1 slides)
+  const needsMobileNavigation = products.length > 1;
+
   return (
     <div className="container-padding mb-16">
       <div className="flex items-center justify-between mb-6">
@@ -358,51 +367,51 @@ const CategorySection = ({ category, products }) => {
         </h2>
 
         {/* Desktop Navigation Buttons - Top Right */}
-        <div className="hidden md:flex gap-2">
-          <button
-            ref={prevRefDesktop}
-            className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-black shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
-              isBeginning ? "opacity-50 cursor-not-allowed" : ""
-            }`}
-            disabled={isBeginning}
-          >
-            <FiChevronLeft className="w-[20px] h-[20px]" />
-          </button>
-          <button
-            ref={nextRefDesktop}
-            className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-black shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
-              isEnd ? "opacity-50 cursor-not-allowed" : ""
-            }`}
-            disabled={isEnd}
-          >
-            <FiChevronRight className="w-[20px] h-[20px]" />
-          </button>
-        </div>
+        {needsDesktopNavigation && (
+          <div className="hidden md:flex gap-2">
+            <button
+              ref={prevRefDesktop}
+              className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-black shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
+                isBeginning ? "opacity-0 pointer-events-none" : "opacity-100"
+              }`}
+            >
+              <FiChevronLeft className="w-[20px] h-[20px]" />
+            </button>
+            <button
+              ref={nextRefDesktop}
+              className={`w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary-700 text-gray-800 dark:text-black shadow-md hover:shadow-lg transition-all hover:scale-[1.01] ${
+                isEnd ? "opacity-0 pointer-events-none" : "opacity-100"
+              }`}
+            >
+              <FiChevronRight className="w-[20px] h-[20px]" />
+            </button>
+          </div>
+        )}
       </div>
 
       {/* Wrapper for mobile navigation positioning */}
       <div className="relative">
         {/* Mobile Navigation Buttons - On Sides, Vertically Centered */}
-        <div className="md:hidden">
-          <button
-            ref={prevRefMobile}
-            className={`category-nav-btn-mobile category-nav-btn-left ${
-              isBeginning ? "opacity-50 cursor-not-allowed" : ""
-            }`}
-            disabled={isBeginning}
-          >
-            <FiChevronLeft className="w-[20px] h-[20px]" />
-          </button>
-          <button
-            ref={nextRefMobile}
-            className={`category-nav-btn-mobile category-nav-btn-right ${
-              isEnd ? "opacity-50 cursor-not-allowed" : ""
-            }`}
-            disabled={isEnd}
-          >
-            <FiChevronRight className="w-[20px] h-[20px]" />
-          </button>
-        </div>
+        {needsMobileNavigation && (
+          <div className="md:hidden">
+            <button
+              ref={prevRefMobile}
+              className={`category-nav-btn-mobile category-nav-btn-left transition-opacity ${
+                isBeginning ? "opacity-0 pointer-events-none" : "opacity-100"
+              }`}
+            >
+              <FiChevronLeft className="w-[20px] h-[20px]" />
+            </button>
+            <button
+              ref={nextRefMobile}
+              className={`category-nav-btn-mobile category-nav-btn-right transition-opacity ${
+                isEnd ? "opacity-0 pointer-events-none" : "opacity-100"
+              }`}
+            >
+              <FiChevronRight className="w-[20px] h-[20px]" />
+            </button>
+          </div>
+        )}
 
         <Swiper
           modules={[Navigation, Pagination]}
