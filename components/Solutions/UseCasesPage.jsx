@@ -136,7 +136,7 @@ const UseCasesPage = () => {
       <IntroSection />
 
       <div className="container-padding pb-4 bg-white dark:bg-[#323232]">
-        <h1 className="title text-center md:text-left text-black dark:text-white">
+        <h1 className="title text-center md:text-left text-black dark:text-white title-content-gap">
           Use Cases
         </h1>
       </div>
@@ -200,11 +200,11 @@ const IntroSection = () => {
   const router = useRouter();
 
   return (
-    <div className="bg-white dark:bg-[#323232] py-16">
+    <div className="bg-white dark:bg-[#323232] section-block-padding">
       <div className="container-padding">
         <div className="flex flex-col-reverse lg:flex-row gap-12">
-          <div className="flex-1">
-            <p className="text-gray-700 dark:text-gray-300 text-base md:text-lg mb-6 leading-relaxed text-center lg:text-left">
+          <div className="flex-1 flex flex-col justify-between">
+            <p className="text-gray-700 font-poppins-semibold dark:text-gray-300 text-base md:text-lg mb-6 leading-relaxed text-center lg:text-left">
               Our advanced Edge AI and storage platforms are engineered for the
               most demanding conditions disconnected, power-denied, and
               communication restricted.
@@ -214,8 +214,8 @@ const IntroSection = () => {
               From Rugged & compact devices to petabyte-scale systems:
             </p>
 
-            <div className="flex flex-row items-center justify-between gap-2 md:gap-0 mb-8 bg-[#eeeeee] dark:bg-[#444444] rounded-lg overflow-hidden p-4 md:p-6">
-              <div className="flex-1 text-center lg:text-left">
+            <div className="flex flex-row items-center justify-center gap-2 md:gap-0 mb-8 overflow-hidden p-4 md:p-6 md:!pl-0">
+              <div className="flex-1 lg:text-left">
                 <p className="text-gray-800 dark:text-gray-200 font-medium text-[10px] md:text-base">
                   Onboard AI inferencing for instant insights
                 </p>
@@ -239,9 +239,9 @@ const IntroSection = () => {
             </div>
 
             <div className="flex justify-center lg:justify-start">
-              <div className="gradient-border md:py-2 py-1 md:px-5 px-4 rounded-full flex gap-2 items-center justify-center text-center font-bold min-w-[180px]">
+              <div className="border border-[#232323] dark:border-[#fff] md:py-2 py-1 md:px-5 px-4 rounded-[6px] flex gap-2 items-center justify-center text-center font-bold min-w-[180px]">
                 <button
-                  className={`text-transparent bg-clip-text bg-gradient-to-r from-[#aa00f8] to-[#2080f9] dark:text-white dark:bg-none text-center`}
+                  className={`dark:text-white dark:bg-none text-center`}
                   onClick={() => router.push("/products")}
                 >
                   Know More
@@ -282,14 +282,14 @@ const UseCaseSection = ({ section, index, router }) => {
           : "bg-white dark:bg-[#323232]"
       }`}
     >
-      <div className="container-padding">
+      <div className="container-padding py-6 md:py-8 3xl:py-10">
         <div
           className={`flex flex-col ${
             isEven ? "md:flex-row" : "md:flex-row-reverse"
-          } gap-4 md:gap-12 items-center`}
+          } gap-4 md:gap-12 items-stretch`}
         >
           <div className="flex-1 w-full">
-            <div className="relative w-full h-[250px] md:h-[400px] 3xl:h-[300px]">
+            <div className="relative w-full h-[250px] md:h-[400px] 3xl:h-[375px]">
               <Image
                 src={section.img}
                 alt={section.imgTitle}
@@ -302,20 +302,20 @@ const UseCaseSection = ({ section, index, router }) => {
             </div>
           </div>
 
-          <div className="flex-1 text-center md:text-left">
-            <h2 className="sub-title font-bold !font-poppins-semibold text-black dark:text-white mb-4 md:mb-6">
+          <div className="flex-1 text-center md:text-left justify-between flex flex-col">
+            <h2 className="!font-mont-semibold title text-black dark:text-white mb-3">
               {section.imgTitle}
             </h2>
-            <h3 className="!font-poppins-semibold text-[18px] md:text-[25px] text-black dark:text-white mb-4 md:mb-6">
+            <h3 className="font-poppins text-[18px] md:text-[25px] text-black dark:text-white mb-6">
               {section.title}
             </h3>
-            <p className="text-gray-600 dark:text-gray-400 text-sm md:text-base mb-6 leading-relaxed">
+            <p className="text-gray-600 font-poppins-light dark:text-gray-400 text-sm md:text-base mb-6 leading-relaxed">
               {section.text}
             </p>
-            <div className="flex justify-center md:justify-start">
-              <div className="gradient-border md:py-2 py-1 md:px-5 px-4 rounded-full flex gap-2 items-center font-bold w-fit">
+            <div className="flex justify-center md:justify-start mt-12">
+              <div className="md:py-2 py-1 md:px-5 px-4 border border-[#232323] dark:border-[#fff] rounded-[6px] flex gap-2 items-center font-bold w-fit">
                 <button
-                  className={`text-transparent bg-clip-text bg-gradient-to-r from-[#aa00f8] to-[#2080f9] dark:text-white dark:bg-none`}
+                  className={`dark:text-white dark:bg-none`}
                   onClick={() => router.push("/contact")}
                 >
                   {section.btn}
@@ -331,9 +331,9 @@ const UseCaseSection = ({ section, index, router }) => {
 
 const OtherUseCasesSection = ({ useCases, router }) => {
   return (
-    <div className="bg-gray-100 dark:bg-[#3a3a3a] py-8">
-      <div className="container-padding">
-        <h2 className="title text-center md:text-left text-black dark:text-white mb-4">
+    <div className="bg-white dark:bg-[#323232]">
+      <div className="container-padding section-block-padding">
+        <h2 className="title text-center md:text-left text-black dark:text-white title-content-gap dark:text-white">
           Other Use Cases
         </h2>
 
@@ -370,7 +370,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
 
 const OtherUseCaseCard = ({ useCase, router }) => {
   return (
-    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg dark:shadow-black/50 p-2 md:p-6 flex flex-col h-full min-h-[630px]">
+    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-global dark:shadow-black/50 p-2 md:p-6 flex flex-col h-full min-h-[630px]">
       <div className="relative h-64 w-full flex-shrink-0">
         <Image
           src={useCase.img}
@@ -383,20 +383,20 @@ const OtherUseCaseCard = ({ useCase, router }) => {
       </div>
 
       <div className="py-6 flex-1 flex flex-col">
-        <h3 className="!font-poppins-semibold text-[20px] md:text-[22px] text-black dark:text-white mb-3">
+        <h3 className="font-mont-semibold text-[20px] md:text-[22px] text-black dark:text-white mb-3">
           {useCase.imgTitle}
         </h3>
-        <h4 className="!font-poppins-semibold text-[16px] md:text-[18px] text-black dark:text-white mb-3">
+        <h4 className="font-poppins text-[16px] md:text-[18px] text-black dark:text-white mb-3">
           {useCase.title}
         </h4>
-        <p className="text-gray-600 dark:text-gray-400 text-sm mb-6 flex-1">
+        <p className="text-gray-600 font-poppins-light dark:text-gray-400 text-sm mb-6 flex-1">
           {useCase.text}
         </p>
 
         <div className="flex justify-center">
-          <div className="gradient-border md:py-2 py-1 md:px-5 px-4 rounded-full flex gap-2 items-center font-bold w-fit">
+          <div className="border border-[#232323] dark:border-[#fff] md:py-2 py-1 md:px-5 px-4 rounded-[6px] flex gap-2 items-center font-bold w-fit">
             <button
-              className={`text-transparent bg-clip-text bg-gradient-to-r from-[#aa00f8] to-[#2080f9] dark:text-white dark:bg-none`}
+              className={`dark:text-white dark:bg-none`}
               onClick={() => router.push("/contact")}
             >
               {useCase.btn}
