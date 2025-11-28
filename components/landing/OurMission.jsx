@@ -19,10 +19,10 @@ const OurMission = () => {
   const router = useRouter();
 
   return (
-    <section className="w-full bg-[var(--background)] text-black pt-10 md:pt-16 3xl:pt-20 container-padding mb-8 md:mb-10">
+    <section className="w-full bg-[var(--background)] text-black section-block-padding container-padding">
       <div className=" mx-auto text-center">
         <h1
-          className="text-[16px] font-poppins leading-[1.7] md:text-[30px] text-center break-words mb-6 md:w-[80%] w-[90%] mx-auto"
+          className="fl2 leading-[1.7] text-center break-words mb-6 md:w-[80%] w-[90%] mx-auto"
           style={{
             background:
               "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -49,12 +49,12 @@ const OurMission = () => {
           <div className="w-full flex justify-center my-6 md:my-10">
             <div className="w-full border-t-[3px] border-dotted border-[#808080]/20 mx-6 md:mx-0" />
           </div>
-          <h2 className="md:text-[20px] text-[14px] font-poppins mb-4 text-center text-[#232323] dark:text-white w-full">
+          <h2 className="fl3 mb-4 text-center text-[#232323] dark:text-white w-full">
             Engineered for mission-critical operations in disconnected, power
             and communication denied environments
           </h2>
         </div>
-        <p className="md:text-[16px] text-[12px] text-[#232223] bg-[#F4F4F4] dark:bg-[#555] w-fit p-3 rounded-[4px] mx-auto dark:text-white">
+        <p className="fl4 text-[#232223] bg-[#F4F4F4] dark:bg-[#555] w-fit p-3 rounded-[4px] mx-auto dark:text-white">
           Low-SWaP | Petabyte-scale | Air Gapped Compute & Inferencing
         </p>
         <div className="mt-8">
@@ -62,7 +62,7 @@ const OurMission = () => {
             className="gradient-bg-btn"
             onClick={() => router.push("/contact#footer")}
           >
-            Schedule a demo
+            Schedule a Demo
           </button>
         </div>
       </div>

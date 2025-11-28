@@ -288,7 +288,7 @@ const CaseStudyCard = ({ study }) => {
       {/* Category Header */}
       <div className="px-4 md:px-6 pt-4 md:pt-5 pb-5 flex-shrink-0">
         <h3
-          className="text-lg md:text-xl lg:text-2xl font-poppins-semibold text-black/60 dark:text-white"
+          className="fl2 text-black/60 dark:text-white"
           style={{ fontWeight: 900 }}
         >
           {study.category}
@@ -312,12 +312,12 @@ const CaseStudyCard = ({ study }) => {
       {/* Content */}
       <div className="px-4 md:px-6 flex-1 flex flex-col min-h-0">
         {/* Title */}
-        <h4 className="text-[16px] md:text-[20px] font-poppins-semibold text-[#232323] dark:text-white mb-2 flex-shrink-0">
+        <h4 className="fl3 text-[#232323] dark:text-white mb-2 flex-shrink-0">
           {study.title}
         </h4>
 
         {/* Description */}
-        <p className="text-xs md:text-[12px] text-gray-600 dark:text-gray-400 leading-relaxed font-poppins-light mb-3 flex-shrink-0">
+        <p className="fl5 leading-relaxed mb-3 flex-shrink-0">
           {study.desc}
         </p>
 
@@ -338,7 +338,7 @@ const CaseStudyCard = ({ study }) => {
                   quality={75}
                 />
               </div>
-              <span className="text-[10px] md:text-xs font-medium text-gray-700 line-clamp-2">
+              <span className="fl5 text-gray-700 line-clamp-2">
                 {label}
               </span>
             </div>

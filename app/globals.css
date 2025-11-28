@@ -115,7 +115,7 @@
   }
 
   @font-face {
-    font-family: "Montserrat";
+    font-family: "MontserratLight";
     src: url("/fonts/Montserrat-Light.woff2");
     font-weight: 300;
     font-display: swap;
@@ -190,6 +190,7 @@
   --font-poppins-light: "PoppinsLight", sans-serif;
   --font-mont: "Montserrat", sans-serif;
   --font-mont-bold: "MontserratBold", sans-serif;
+  --font-mont-light: "MontserratLight", sans-serif;
   --font-mont-semibold: "MontserratSemiBold", sans-serif;
 }
 
@@ -204,7 +205,15 @@
   }
 
   .section-block-padding {
-    @apply py-10 md:py-16 3xl:py-20;
+    @apply py-10 md:py-20 3xl:py-22;
+  }
+
+  .section-block-top {
+    @apply pt-10 md:pt-20 3xl:pt-22;
+  }
+
+  .section-block-bottom {
+    @apply pb-10 md:pb-20 3xl:pb-22;
   }
 
   .title-content-gap {
@@ -301,7 +310,7 @@
   padding: 8px 28px;
   border-radius: 6px;
   cursor: pointer;
-  font-size: 18px;
+  font-size: 22px;
   font-weight: 400;
   backdrop-filter: blur(6px);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
@@ -330,6 +339,26 @@
 
 .desc {
   @apply text-[14px] md:text-[16px] 3xl:text-[18px] font-poppins-semibold text-[#232323] dark:text-[#ccc];
+}
+
+.fl1{
+  @apply text-[18px] leading-[1.15] md:text-[32px] font-mont-bold text-[#232323] dark:text-[#fff];
+}
+
+.fl2{
+  @apply font-poppins-semibold md:text-[28px] text-[16px] text-[#232323] dark:text-[#fff];
+}
+
+.fl3{
+  @apply font-poppins md:text-[22px] text-[14px] text-[#232323] dark:text-[#fff];
+}
+
+.fl4{
+  @apply font-poppins-light md:text-[16px] text-[12px] text-[#232323] dark:text-[#fff];
+}
+
+.fl5{
+  @apply font-mont-light md:text-[14px] text-[10px] text-[#232323] dark:text-white;
 }
 
 #footer {
@@ -368,12 +397,12 @@
 }
 
 .gradient-btn-wrapper {
-  @apply p-[1px] rounded-[6px] text-[18px];
+  @apply p-[1px] rounded-[6px] text-[22px];
   background: linear-gradient(90deg, #aa00f8 0%, #008dff 100%);
 }
 
 .gradient-btn {
-  @apply px-6 py-2 rounded-[6px] cursor-pointer text-white shadow-lg transition transform duration-300 backdrop-blur-md text-sm md:text-[18px] bg-[#212121];
+  @apply px-6 py-2 rounded-[6px] cursor-pointer text-white shadow-lg transition transform duration-300 backdrop-blur-md text-[14px] md:text-[22px] bg-[#212121];
 }
 
 /* .gradient-btn:hover {
@@ -533,7 +562,7 @@
   overflow: hidden;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .gradient-bg-btn {
     font-size: 14px;
     padding: 8px 16px;

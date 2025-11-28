@@ -129,13 +129,13 @@ export default function ContactUs() {
         <Breadcrumb breadObj={breadObj} />
       </div>
       <main className="">
-        <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-2 md:pb-66 3xl:pb-10 container-padding">
+        <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-2 md:pb-6 3xl:pb-10 container-padding">
           <div className="title-content-gap">
-            <h2 className="text-center title mb-2">
+            <h2 className="text-center fl1 mb-2">
               Connect with Us
             </h2>
             <h2
-              className="text-center !font-poppins md:!text-[26px] !text-[20px]"
+              className="text-center fl3"
             >
               Ready to accelerate your journey into hyperconverged, intelligent
               data ecosystems?
@@ -146,7 +146,7 @@ export default function ContactUs() {
         <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-2 md:pt-4 3xl:pt-6 container-padding bg-[#EEE] dark:bg-black ">
           <div className="text-center title-content-gap">
             <div className="flex items-center flex-col justify-center mb-2">
-              <h2 className="title">Our Locations</h2>
+              <h2 className="fl1">Our Locations</h2>
             </div>
           </div>
 
@@ -165,7 +165,7 @@ export default function ContactUs() {
                       <MapPin size={20} className="text-white" />
                     </div>
                     <div className="flex-1">
-                      <h3 className="text-lg sm:text-xl font-bold text-[var(--foreground)] mb-1">
+                      <h3 className="fl3 mb-1">
                         {loc.city}
                       </h3>
                     </div>
@@ -197,7 +197,7 @@ export default function ContactUs() {
                       </div>
                       <a
                         // href={`tel:${loc.phone}`}
-                        className="text-sm font-medium text-[var(--foreground)] hover:text-purple-600 transition-colors"
+                        className="fl5 hover:text-purple-600 transition-colors"
                       >
                         {loc.address}
                       </a>
@@ -209,7 +209,7 @@ export default function ContactUs() {
                       </div>
                       <a
                         href={`mailto:${loc.email}`}
-                        className="text-sm font-medium text-[var(--foreground)] hover:text-purple-600 transition-colors truncate"
+                        className="fl5 hover:text-purple-600 transition-colors truncate"
                       >
                         {loc.email}
                       </a>

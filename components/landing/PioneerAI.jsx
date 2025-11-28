@@ -32,13 +32,13 @@ const steps = [
 
 export default function PioneerAI() {
   return (
-    <div className=" w-full flex flex-col items-center justify-center bg-[var(--background)] pb-18 md:pb-18 3xl:pb-24 pt-4 md:pt-10 3xl:pt-16 px-4">
+    <div className=" w-full flex flex-col items-center justify-center bg-[var(--background)] section-block-bottom px-4">
       <div className="title-content-gap">
-        <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[30px] !text-[18px] text-[var(--foreground)]">
+        <h2 className="text-center fl1 mb-2">
           Enabling AI-driven
         </h2>
         <h2
-          className="text-center title !font-poppins font-bold  md:!text-[30px] !text-[18px] pb-2"
+          className="text-center font-poppins-semibold  md:!text-[30px] !text-[18px] pb-2"
           style={{
             background: "linear-gradient(90deg, #7214FF, #14B7FF)",
             WebkitBackgroundClip: "text",
@@ -76,8 +76,8 @@ export default function PioneerAI() {
                 className="w-25 h-25 object-contain"
               />
             </div>
-            <h3 className="font-bold font-poppins-semibold text-[15px] md:text-[17px] 3xl:text-[19px] mb-1">{step.title}</h3>
-            <p className="text-[11px] md:text-[13px] 3xl:text-[15px] font-poppins text-center max-w-[170px] md:h-[120px]">
+            <h3 className="fl3 mb-1">{step.title}</h3>
+            <p className="fl4 text-center max-w-[170px] md:h-[120px]">
               {step.description}
             </p>
             {idx < steps.length - 1 && (

@@ -86,7 +86,7 @@ export default function Testimonials() {
           color: "var(--foreground)",
         }}
       >
-        <div className="title text-left title-content-gap">Testimonials</div>
+        <div className="fl1 text-left title-content-gap">Testimonials</div>
 
         <div className="w-full relative">
           <Swiper
@@ -125,9 +125,9 @@ export default function Testimonials() {
                   <div className="flex items-start justify-between flex-shrink-0  pb-6 relative ">
                     <div className="flex items-center gap-3">
                       <div>
-                        <h3 className="font-extrabold text-[24px]">{t.name}</h3>
+                        <h3 className="fl2">{t.name}</h3>
                         <p
-                          className="!text-[15px] desc !font-poppins"
+                          className="fl4"
                           // style={{ color: "var(--muted)" }}
                         >
                           {t.designation}
@@ -151,7 +151,7 @@ export default function Testimonials() {
                   {/* Text content with flex-grow to fill available space */}
                   <div className="flex-1 flex flex-col justify-between min-h-0">
                     <p
-                      className="desc !text-[13px] md:!text-[14px] leading-relaxed !font-poppins"
+                      className="fl5 leading-relaxed"
                       style={{ color: "var(--muted)" }}
                     >
                       {t.text}

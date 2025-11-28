@@ -219,7 +219,7 @@ export default function Hero() {
           <div className="flex flex-wrap gap-4 justify-center md:justify-start items-center w-full md:mt-10 mt-4">
             <button
               className="gradient-bg-btn min-w-[170px]"
-              onClick={() => router.push("/products/edge-ai?tab=ai-drive")}
+              onClick={() => router.push("/products")}
             >
               Explore Products
             </button>

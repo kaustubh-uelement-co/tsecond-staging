@@ -199,12 +199,12 @@ export default function Careers() {
             </div>
 
             {/* Text Section */}
-            <div className="flex-1 flex flex-col justify-center bg-transparent p-2 pl-0 md:p-0">
-              <h4 className="text-[18px] md:text-[24px] font-poppins mb-4 lg:mb-10 md:-mt-2 text-justify md:!text-left">
+            <div className="flex-1 flex flex-col justify-between bg-transparent p-2 pl-0 md:p-0">
+              <h4 className="fl2 mb-4 lg:mb-10 md:-mt-2 text-justify md:!text-left">
                 Empowering organizations to act faster, think smarter, and
                 operate anywhere
               </h4>
-              <p className="text-[15px] md:text-[19px] lg:text-[23px] leading-snug font-poppins-light text-justify">
+              <p className=" leading-snug fl3 text-justify">
                 We believe the most powerful decisions happen at the edge—where
                 speed, resilience, and intelligence converge. Whether you're
                 defending nations, securing infrastructure, or driving

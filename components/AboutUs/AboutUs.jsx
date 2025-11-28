@@ -39,17 +39,17 @@ export default function AboutUs() {
 
       <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-10 md:pb-16 3xl:pb-20  container-padding">
         <div className="title-content-gap">
-          <h2 className="text-center title !font-mont-semibold mb-4 ">
+          <h2 className="text-center fl1 mb-4 ">
             About Tsecond
           </h2>
           <h2
-            className="text-center title !font-poppins md:!text-[26px] !text-[20px]"
+            className="text-center fl3"
           >
             Empowering organizations to act faster, think smarter, and operate
             anywhere
           </h2>
         </div>
-        <div className="text-center font-poppins-light text-[var(--muted)] md:w-[80%] w-full">
+        <div className="text-center fl4 md:w-[80%] w-full">
           We believe the most powerful decisions happen at the edge—where speed,
           resilience, and intelligence converge. Whether you’re defending
           nations, securing infrastructure, or driving innovation, Tsecond is
@@ -211,7 +211,7 @@ export default function AboutUs() {
       </section> */}
 
       {/* Our Leaders */}
-      <section className="section-block-padding container-padding">
+      <section className="pb-10 md:pb-16 3xl:pb-20 container-padding">
         <div className="">
           <OurLeaders />
         </div>

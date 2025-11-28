@@ -21,7 +21,7 @@ const slides = [
     image: "/dashboarddemoOPT/datadart.webp",
     primaryBtn: "Know More",
     redirectlink: "https://datadart.services/",
-    secondaryBtn: "Schedule a demo",
+    secondaryBtn: "Schedule a Demo",
     highlights: [
       "Migrate Multiple PB's of data simultaneously",
       "Cloud Agnostic",
@@ -39,7 +39,7 @@ const slides = [
     image: "/dashboarddemoOPT/bronto-stor.webp",
     primaryBtn: "Know More",
     redirectlink: "/products/data-center?tab=bronto-stor",
-    secondaryBtn: "Schedule a demo",
+    secondaryBtn: "Schedule a Demo",
     highlights: [
       "Up to 3 PB NVMe storage per server",
       "Up to 8000 server nodes",
@@ -57,7 +57,7 @@ const slides = [
     image: "/dashboarddemoOPT/bryck-os.webp",
     primaryBtn: "Know More",
     redirectlink: "/products/data-center?tab=bronto-stor",
-    secondaryBtn: "Schedule a demo",
+    secondaryBtn: "Schedule a Demo",
     highlights: [
       "Eliminating cloud dependency",
       "Low latency",
@@ -123,9 +123,9 @@ const DashboardDemoV3 = () => {
                   {/* Optional inner gradient sheen */}
                   <div className="absolute inset-0 pointer-events-none " />
 
-                  <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-14 px-6 md:px-8  py-8 md:py-10">
+                  <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-14 section-block-padding container-padding">
                     {/* Left: Text content */}
-                    <div className="flex-1 flex flex-col justify-evenly gap-6 md:gap-8 lg:w-1/2">
+                    <div className="flex-1 flex flex-col justify-between gap-6 md:gap-8 lg:w-1/2">
                       {/* Logo */}
                       <div className="w-full flex lg:block justify-center lg:justify-start">
                         <div className="relative h-10 md:h-12 w-40 md:w-52">
@@ -159,10 +159,10 @@ const DashboardDemoV3 = () => {
 
                       {/* Heading & description */}
                       <div className="space-y-3 md:space-y-4 text-center lg:text-start">
-                        <h2 className="text-white font-poppins-semibold text-xl md:text-3xl 3xl:text-4xl">
+                        <h2 className="fl1 !text-white">
                           {slide.subtitle}
                         </h2>
-                        <p className="text-sm md:text-base 3xl:text-lg text-gray-200 leading-relaxed  lg:text-left text-center">
+                        <p className="fl3 text-gray-200 leading-relaxed lg:text-left text-center">
                           {slide.shortDescription}
                         </p>
                       </div>
@@ -171,7 +171,7 @@ const DashboardDemoV3 = () => {
                       <div className="flex flex-row items-center gap-4 sm:gap-6 text-xs md:text-sm text-gray-100 h-[80px] py-4">
                         {slide.highlights.map((h, idx) => (
                           <React.Fragment key={idx}>
-                            <span className="px-2 text-center w-full md:w-auto">
+                            <span className="fl4 px-2 text-center w-full md:w-auto">
                               {h}
                             </span>
                             {idx < slide.highlights.length - 1 && (
@@ -191,7 +191,7 @@ const DashboardDemoV3 = () => {
                         </button>
 
                         <button
-                          className="w-[250px] md:py-[9px] py-[6px] rounded-[6px] border border-white/70 bg-transparent text-white text-sm md:text-base font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all bg-red-600"
+                          className="w-[250px] md:py-[9px] py-[6px] rounded-[6px] border border-white/70 bg-transparent text-white text-[13px] md:text-[20px] font-medium flex items-center justify-center gap-2 hover:bg-white/10 transition-all bg-red-600"
                           onClick={handleScheduleDemo}
                         >
                           <svg
@@ -209,7 +209,7 @@ const DashboardDemoV3 = () => {
                     </div>
 
                     {/* Right: Dashboard image desktop*/}
-                    <div className="flex-1 hidden lg:flex items-center justify-center w-full lg:w-1/2 md:h-[55vh]">
+                    <div className="flex-1 hidden lg:flex items-center justify-center w-full lg:w-1/2 ">
                       <div className="w-full ">
                         <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 w-full ">
                           <Image

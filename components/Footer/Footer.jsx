@@ -278,7 +278,7 @@ export default function Footer() {
       <div className="gap-12 flex flex-col-reverse lg:flex-row z-10 justify-between">
         {/* LEFT CONTENT */}
         <div className="z-10 3xl:flex-1 max-w-[1200px]">
-          <div className="mb-6">
+          <div className="md:mb-6 mb-4">
             <img
               loading="lazy"
               src="/publicOPT/tsecond-logo.webp"
@@ -288,7 +288,7 @@ export default function Footer() {
           </div>
 
           <div className="ml-2">
-            <p className="text-gray-300 mb-6 leading-relaxed text-[12px] sm:text-[14px] 3xl:text-[16px]">
+            <p className="!text-gray-300 md:mb-10 mb-6 leading-relaxed fl4">
               Tsecond is a defense-tech company specializing in
               mission-critical, low-SWaP Edge AI and storage infrastructure for
               tactical operations. Its hyperconverged BRYCK platform integrates
@@ -302,11 +302,11 @@ export default function Footer() {
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 md:mb-10 mb-14">
               <div>
                 <Link href={"/products"}>
-                  <h3 className="font-semibold mb-3 text-[14px] sm:text-[16px] 3xl:text-[18px]">
+                  <h3 className="mb-3 fl3 !text-white">
                     Products
                   </h3>
                 </Link>
-                <ul className="text-gray-400 space-y-2 text-[13px] sm:text-[14px] 3xl:text-[16px]">
+                <ul className="!text-gray-400 space-y-2 fl4">
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/products/edge-ai"}>EdgeAI</Link>
                   </li>
@@ -332,10 +332,10 @@ export default function Footer() {
               </div>
 
               <div>
-                <h3 className="font-semibold mb-3 text-[14px] sm:text-[16px] 3xl:text-[18px]">
+                <h3 className="mb-3 fl3 !text-white">
                   Industries
                 </h3>
-                <ul className="text-gray-400 space-y-2 text-[13px] sm:text-[14px] 3xl:text-[16px]">
+                <ul className="!text-gray-400 space-y-2 fl4">
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/industries/federal-defence"}>
                       Federal & Defense
@@ -362,10 +362,10 @@ export default function Footer() {
               </div>
 
               <div>
-                <h3 className="font-semibold mb-3 text-[14px] sm:text-[16px] 3xl:text-[18px]">
+                <h3 className="mb-3 fl3 !text-white">
                   Support
                 </h3>
-                <ul className="text-gray-400 space-y-2 text-[13px] sm:text-[14px] 3xl:text-[16px]">
+                <ul className="!text-gray-400 space-y-2 fl4">
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/contact"}>Help Center</Link>
                   </li>
@@ -390,10 +390,10 @@ export default function Footer() {
               </div>
 
               <div className="">
-                <h3 className="font-semibold mb-3 text-[14px] sm:text-[16px] 3xl:text-[18px]">
+                <h3 className="mb-3 fl3 !text-white">
                   Partnerships
                 </h3>
-                <ul className="text-gray-400 space-y-2 text-[13px] sm:text-[14px] 3xl:text-[16px]">
+                <ul className="!text-gray-400 space-y-2 fl4">
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/solutions/partners"}>NVIDIA</Link>
                   </li>

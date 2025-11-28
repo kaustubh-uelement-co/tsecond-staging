@@ -246,7 +246,7 @@ const BryBlockV5 = () => {
                       </button>
                     </div>
 
-                    <h1 className="title text-center md:text-left text-[var(--black-white)] mb-0">
+                    <h1 className="fl1 text-center md:text-left mb-0">
                       Pioneering Edge AI + Storage
                     </h1>
 
@@ -369,11 +369,11 @@ const BryBlockV5 = () => {
                         )}
                       </div>
 
-                      <h1 className="title text-left text-[var(--black-white)] mb-2">
+                      <h1 className="fl1 text-left  mb-2">
                         Pioneering Edge AI + Storage
                       </h1>
 
-                      <p className="text-lg text-[#232323] dark:text-white mb-6 leading-relaxed">
+                      <p className="fl3 text-[#232323] dark:text-white mb-6 leading-relaxed">
                         {tab.content}
                       </p>
 
@@ -381,7 +381,7 @@ const BryBlockV5 = () => {
                         {tab.highlights?.map((highlight, idx) => (
                           <li
                             key={idx}
-                            className="pb-3 border-b-[3px] border-dotted border-[#808080]/20 text-[15px] text-gray-800 dark:text-white flex items-center justify-between"
+                            className="pb-3 border-b-[3px] border-dotted border-[#808080]/20 fl4 text-gray-800 dark:text-white flex items-center justify-between"
                           >
                             <span>{highlight}</span>
                           </li>
@@ -390,13 +390,13 @@ const BryBlockV5 = () => {
 
                       <div className="flex gap-4">
                         <button
-                          className="px-8 py-2 rounded-[6px] bg-gradient-to-r from-[#aa00f8] to-[#2080f9] text-white text-sm font-semibold min-w-[160px]"
+                          className="gradient-bg-btn min-w-[190px]"
                           onClick={() => router.push(tab.activelink)}
                         >
                           Learn More
                         </button>
                         <a
-                          className="px-8 py-2 rounded-[6px]  text-white text-sm font-medium flex items-center justify-center gap-2 bg-[#323232] hover:bg-[#323232]/90 transition min-w-[160px]"
+                          className="px-8 py-2 rounded-[6px]  text-white text-[14px] md:text-[22px] font-medium flex items-center justify-center gap-2 bg-[#323232] hover:bg-[#323232]/90 transition min-w-[190px]"
                           href={tab.datasheet}
                           download
                         >

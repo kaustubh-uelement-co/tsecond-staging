@@ -243,18 +243,20 @@ export default function OurLeaders() {
   return (
     <div className="w-full">
       {/* Section Header */}
-      <div className="flex flex-col lg:flex-row w-full items-start gap-6 mb-10">
-        <div className="flex flex-col lg:w-1/2 w-full">
-          <h2 className="title">
+      <div className="flex flex-col lg:flex-row w-full 3xl:items-center lg:items-stretch gap-6">
+        <div className="flex flex-col justify-between lg:w-1/2 w-full">
+        <div className="title-content-gap">
+          <h2 className="fl1 mb-2">
             Tsecond Leadership
           </h2>
-          <h3 className="title mb-6">
+          <h3 className="">
             {" "}
-            <span className="font-poppins md:!text-[26px] !text-[20px] md:w-[90%] w-full">
+            <span className="fl2 md:w-[90%] w-full">
               Driving Innovation. Shaping the Future.
             </span>
           </h3>
-          <p className="desc !font-poppins-light text-[var(--muted)] leading-relaxed text-sm sm:text-base md:w-[90%] w-full">
+        </div>
+          <p className="fl4 leading-relaxed md:w-[90%] w-full">
             Tsecond’s leadership team blends decades of industry expertise with
             a bold vision for AI-powered transformation. United by a passion for
             cutting-edge technology and strategic foresight, they lead
@@ -284,13 +286,13 @@ export default function OurLeaders() {
         </div>
       </div>
 
-      <section className="w-full">
+      <section className="w-full md:mt-20 mt-10">
         {/* Grid: 3 columns for Leadership, Business, and Sales */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {teams.map((team, colIdx) => (
             <div key={colIdx} className="space-y-4">
               {/* Column Heading */}
-              <h3 className="title text-[var(--foreground)] mb-6 text-left">
+              <h3 className="fl1 title-content-gap mb-6 text-left">
                 {team.title}
               </h3>
 
@@ -319,10 +321,10 @@ export default function OurLeaders() {
 
                     {/* Name & Designation */}
                     <div className="flex-1 min-w-0">
-                      <h4 className="font-poppins text-[var(--foreground)] truncate transition-colors text-sm sm:text-base">
+                      <h4 className="fl3 truncate transition-colors">
                         {member.name}
                       </h4>
-                      <p className="text-xs sm:text-[13px] text-[var(--gray-white)] font-medium">
+                      <p className="fl4">
                         {member.designation}
                       </p>
                     </div>

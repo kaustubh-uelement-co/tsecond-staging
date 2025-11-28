@@ -180,14 +180,14 @@ const CertificatesAndAwards = () => {
   }, []);
 
   return (
-    <section className="section-block-padding container-padding !bg-[var(--eee-gray)] relative overflow-hidden">
+    <section className="pt-10 md:pt-16 3xl:pt-20 container-padding !bg-[var(--eee-gray)] relative overflow-hidden">
       <div>
         {/* Header */}
         <div className="flex items-center gap-4 mb-6">
-          <h2 className="title">Accolades & Media Coverage</h2>
+          <h2 className="fl1">Accolades & Media Coverage</h2>
         </div>
 
-        <p className="font-poppins-light text-[18px] md:text-[24px] text-[var(--muted)] mb-12">
+        <p className="fl3 text-[var(--muted)] mb-12">
           Tsecond is proud to be recognized with industry-leading certifications
           and prestigious awards, reflecting our unwavering commitment to
           technological excellence, innovation, and impact at the edge.
@@ -249,7 +249,7 @@ const CertificatesAndAwards = () => {
                         className="md:max-h-[120px] max-h-[100px] w-auto object-contain"
                       />
                     </div>
-                    <p className="md:text-[16px] text-[15px] font-bold text-[var(--muted)] mt-4 leading-snug">
+                    <p className="fl5 mt-4 leading-snug">
                       {cert.desc}
                     </p>
                   </div>
