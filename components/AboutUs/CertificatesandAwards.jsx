@@ -197,23 +197,23 @@ const CertificatesAndAwards = () => {
         <div className="relative">
           <Swiper
             modules={[Navigation]}
-            spaceBetween={30}
-            slidesPerView={1}
+            spaceBetween={15}
+            slidesPerView="auto"
             speed={1400}
-            breakpoints={{
-              0: { 
-                slidesPerView: 1,
-                spaceBetween: 20,
-              },
-              768: { 
-                slidesPerView: 2,
-                spaceBetween: 25,
-              },
-              1024: { 
-                slidesPerView: 3,
-                spaceBetween: 30,
-              },
-            }}
+            // breakpoints={{
+            //   0: {
+            //     slidesPerView: 1,
+            //     spaceBetween: 20,
+            //   },
+            //   768: {
+            //     slidesPerView: 2,
+            //     spaceBetween: 25,
+            //   },
+            //   1024: {
+            //     slidesPerView: 3,
+            //     spaceBetween: 30,
+            //   },
+            // }}
             onBeforeInit={(swiper) => {
               swiper.params.navigation.prevEl = prevRef.current;
               swiper.params.navigation.nextEl = nextRef.current;
@@ -235,7 +235,11 @@ const CertificatesAndAwards = () => {
             className="!pb-4"
           >
             {certificates.map((cert) => (
-              <SwiperSlide key={cert.id} className="p-4">
+              <SwiperSlide
+                key={cert.id}
+                className="p-4"
+                style={{ width: "480px" }}
+              >
                 <div
                   className="bg-[var(--white-gray)] shadow-global w-full h-[250px] 2xl:h-[300px] md:min-h-[300px] transition-all transform 
                     !rounded-[10px] p-4 group flex items-center justify-center text-center"
@@ -249,9 +253,7 @@ const CertificatesAndAwards = () => {
                         className="md:max-h-[120px] max-h-[100px] w-auto object-contain"
                       />
                     </div>
-                    <p className="fl5 mt-4 leading-snug">
-                      {cert.desc}
-                    </p>
+                    <p className="fl5 mt-4 leading-snug">{cert.desc}</p>
                   </div>
                 </div>
               </SwiperSlide>

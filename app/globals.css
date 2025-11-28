@@ -971,7 +971,7 @@ body {
 
 @media (min-width: 1440px) {
   .case-study-card {
-    height: 600px;
+    height: 660px;
     /* Slightly taller on large screens */
   }
 

@@ -91,8 +91,8 @@ export default function Testimonials() {
         <div className="w-full relative">
           <Swiper
             modules={[Autoplay, Pagination]}
-            spaceBetween={30}
-            slidesPerView={3}
+            spaceBetween={15}
+            slidesPerView="auto"
             autoplay={{
               delay: 3000,
               disableOnInteraction: true,
@@ -107,15 +107,19 @@ export default function Testimonials() {
             touchEventsTarget="container"
             simulateTouch={true}
             allowTouchMove={true}
-            breakpoints={{
-              0: { slidesPerView: 1 },
-              768: { slidesPerView: 2.4 },
-              1024: { slidesPerView: 3.4 },
-            }}
+            // breakpoints={{
+            //   0: { slidesPerView: 1 },
+            //   768: { slidesPerView: 2.4 },
+            //   1024: { slidesPerView: 3.4 },
+            // }}
             className="overflow-hidden hero-swiper"
           >
             {testimonials.map((t) => (
-              <SwiperSlide key={t.id} className="!h-auto p-4 pb-6 ">
+              <SwiperSlide
+                key={t.id}
+                className="!h-auto p-4 pb-6 "
+                style={{ width: "480px" }}
+              >
                 <div
                   className="bg-[var(--white-black)] rounded-[10px] p-6 flex flex-col gap-6 
        w-full h-full md:min-h-[300px] transition-all transform shadow-global
