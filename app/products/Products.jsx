@@ -211,9 +211,7 @@ const Products = () => {
       </div>
 
       {/* Hero Section */}
-      <HeroSection
-        products={heroProducts}
-      />
+      <HeroSection products={heroProducts} />
 
       {/* Category Sections */}
       <section className="py-4 bg-[#ffffff] dark:bg-[var(--background)]">
@@ -229,7 +227,7 @@ const Products = () => {
   );
 };
 
-const HeroSection = ({ products}) => {
+const HeroSection = ({ products }) => {
   const router = useRouter();
   const [activeIndex, setActiveIndex] = useState(0);
   const swiperRef = useRef(null);
@@ -287,9 +285,7 @@ const HeroSection = ({ products}) => {
                 {/* Left - Content (Second on mobile) */}
                 <div className="flex-1 text-center md:text-left pl-2 order-2 md:order-1">
                   <div className="mb-4 flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-0">
-                    <span className="text-2xl md:text-3xl font-poppins-semibold text-white">
-                      {product.category}
-                    </span>
+                    <span className="fl1 !text-white">{product.category}</span>
                     <div className="hidden md:block w-[1px] h-12 bg-gray-500 dark:bg-gray-400 mx-4"></div>
                     <div className="mb-2 md:mb-4 h-10 flex items-center">
                       {product.logoImg ? (
@@ -302,16 +298,14 @@ const HeroSection = ({ products}) => {
                           />
                         </div>
                       ) : (
-                        <span className="px-3 py-1 bg-blue-100 text-blue-600 rounded text-sm font-semibold">
+                        <span className="px-3 py-1 bg-blue-100 !text-blue-600 rounded fl1">
                           {product.displayName}
                         </span>
                       )}
                     </div>
                   </div>
-                  <h2 className="text-2xl md:text-4xl font-bold mb-4 text-white">
-                    {product.title}
-                  </h2>
-                  <p className="text-white mb-6 max-w-xl mx-auto md:mx-0">
+                  <h2 className="fl2 mb-4 !text-white">{product.title}</h2>
+                  <p className="fl4 !text-white mb-6 max-w-xl mx-auto md:mx-0">
                     {product.description}
                   </p>
                   <button
@@ -355,9 +349,7 @@ const CategorySection = ({ category, products }) => {
   return (
     <div className="container-padding mb-16">
       <div className="flex items-center justify-between text-center md:text-start mb-6 ">
-        <h2 className="sub-title !font-poppins-semibold text-[var(--foreground)] !w-full">
-          {category}
-        </h2>
+        <h2 className="fl1 !w-full">{category}</h2>
 
         {/* Desktop Navigation Buttons - Top Right */}
         {needsDesktopNavigation && (
@@ -526,7 +518,7 @@ const StandardCard = ({ product, index }) => {
           )}
         </div>
 
-        <p className="text-[#232323] font-poppins-light text-sm mb-6 flex-1 line-clamp-4 text-center">
+        <p className="fl5 mb-6 flex-1 line-clamp-4 text-center">
           {product.description}
         </p>
 
@@ -580,7 +572,7 @@ const DriveCard = ({ product }) => {
           )}
         </div>
 
-        <p className="text-[#232323] font-poppins-light mb-6 flex-1 line-clamp-3 text-center">
+        <p className="fl5 mb-6 flex-1 line-clamp-3 text-center">
           {product.description}
         </p>
 

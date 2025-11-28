@@ -18,14 +18,12 @@ function SolutionContent({
       <div className="w-full items-stretch flex md:flex-row flex-col-reverse gap-8 md:gap-16">
         {/* Left: image card */}
         <div className="flex flex-col h-full md:w-1/2 w-full">
-          <h2 className="title mb-6 md:mb-8 dark:text-white md:text-left text-center !font-poppins-semibold">
+          <h2 className="fl1 mb-6 md:mb-8 md:text-left text-center ">
             {sectionHeading}
           </h2>
-          <h3 className="sub-title mb-3 dark:text-[var(--muted)] !font-poppins md:text-left text-center">
-            {title}
-          </h3>
+          <h3 className="fl3 mb-3 md:text-left text-center">{title}</h3>
 
-          <p className="desc leading-relaxed flex-1 dark:text-[var(--muted)] md:w-[80%] w-full !text-[18px] md:text-left text-center !font-poppins-light">
+          <p className="fl4 leading-relaxed flex-1 md:w-[80%] w-full  md:text-left text-center ">
             {description}
           </p>
 
