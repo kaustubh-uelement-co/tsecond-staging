@@ -179,7 +179,7 @@ const HeroSection = ({showBreadcrumb = false, breadObj}) => {
         backgroundRepeat: "no-repeat",
       }}
       >
-      <div className="absolute inset-0 bg-black/60 dark:bg-black/70"></div>
+      <div className="absolute inset-0 bg-black/70"></div>
       {showBreadcrumb && (
         <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
           <Breadcrumb breadObj={breadObj} />
@@ -241,7 +241,7 @@ const IntroSection = () => {
             </div>
 
             <div className="flex justify-center lg:justify-start">
-              <div className="border border-[#232323] dark:border-[#fff] md:py-2 py-1 md:px-5 px-4 rounded-[6px] flex gap-2 items-center justify-center text-center font-bold min-w-[180px]">
+              <div className="border border-[#232323] dark:border-[#fff] md:py-2 py-1 md:px-5 px-4 rounded-[6px] flex gap-2 items-center text-[20px] justify-center text-center font-bold min-w-[180px]">
                 <button
                   className={`dark:text-white dark:bg-none text-center`}
                   onClick={() => router.push("/products")}
@@ -346,7 +346,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
         <div className="flex justify-center w-full">
           <Swiper
             modules={[Pagination]}
-            spaceBetween={15}
+            spaceBetween={10}
             slidesPerView="auto"
             pagination={{
               clickable: true,
@@ -367,7 +367,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
             {useCases.map((useCase, index) => (
               <SwiperSlide
                 key={index}
-                className="!h-auto p-4 pb-6 "
+                className="!h-auto p-4 pr-0 pb-6 "
                 style={{ width: "min(435px, 90vw)" }}
               >
                 <OtherUseCaseCard useCase={useCase} router={router} />

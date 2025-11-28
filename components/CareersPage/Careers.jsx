@@ -170,19 +170,19 @@ export default function Careers() {
         backgroundRepeat: "no-repeat",
       }}
       >
-        <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+        <div className="absolute md:top-10 left-1/2 -translate-x-1/2 z-20">
           <Breadcrumb breadObj={breadObj} />
         </div>
       
           <div className="absolute inset-0 bg-black/50"></div>
-          <div className="relative text-center px-6 glass-box md:p-20 p-10 rounded-[6px] border border-white/50">
-            <h1 className="text-[26px] md:text-[38px] font-poppins-semibold">
+          <div className="relative text-center px-6 glass-box md:p-20 p-10 w-fit mx-auto rounded-[6px] border border-white/50">
+            <h1 className="fl2 !text-white">
               Your Next Career
             </h1>
-            <h2 className="text-[26px] md:text-[38px] font-poppins-semibold mb-2 font-bold">
+            <h2 className="fl2-1 mb-6 !text-white">
               Where AI Meets Real-World Impact
             </h2>
-            <p className="md:w-[70%] w-full mx-auto text-gray-200 text-sm md:text-[20px] font-poppins">
+            <p className="md:w-[60%] w-full mx-auto !text-gray-200 fl3 ">
               At Tsecond, you'll work at the intersection of cutting-edge
               technology & global mission-critical challenges.
             </p>

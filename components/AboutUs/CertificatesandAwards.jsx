@@ -187,7 +187,7 @@ const CertificatesAndAwards = () => {
           <h2 className="fl1">Accolades & Media Coverage</h2>
         </div>
 
-        <p className="fl3 text-[var(--muted)] mb-12">
+        <p className="fl3 text-[var(--muted)] mb-6 md:mb-12 md:w-[70%] w-full">
           Tsecond is proud to be recognized with industry-leading certifications
           and prestigious awards, reflecting our unwavering commitment to
           technological excellence, innovation, and impact at the edge.
@@ -197,7 +197,7 @@ const CertificatesAndAwards = () => {
         <div className="relative">
           <Swiper
             modules={[Navigation]}
-            spaceBetween={15}
+            spaceBetween={10}
             slidesPerView="auto"
             speed={1400}
             // breakpoints={{
@@ -237,7 +237,7 @@ const CertificatesAndAwards = () => {
             {certificates.map((cert) => (
               <SwiperSlide
                 key={cert.id}
-                className="p-4"
+                className="p-4 pr-0"
                 style={{ width: "min(480px, 90vw)" }}
               >
                 <div

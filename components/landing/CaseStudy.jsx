@@ -193,7 +193,7 @@ const CaseStudy = () => {
         <div className="container-padding">
           <Swiper
             modules={[Navigation]}
-            spaceBetween={15}
+            spaceBetween={10}
             slidesPerView="auto"
             // breakpoints={{
             //   640: {
@@ -232,7 +232,7 @@ const CaseStudy = () => {
             {allCaseStudies.map((study, index) => (
               <SwiperSlide
                 key={index}
-                className="p-4"
+                className="p-4 pr-0"
                 style={{ width: "min(480px, 90vw)" }}
               >
                 <CaseStudyCard study={study} />

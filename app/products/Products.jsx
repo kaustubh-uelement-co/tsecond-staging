@@ -238,7 +238,7 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
 
   return (
     <div
-      className="w-full mb-16 relative transition-colors pt-6 px-4 py-16 md:py-22 3xl:py-26"
+      className="w-full mb-16 relative transition-colors container-padding px-4 pt-16 pb-12 md:pt-22 3xl:pt-26"
       style={{
         backgroundColor: "#050816",
         backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
@@ -404,7 +404,7 @@ const CategorySection = ({ category, products }) => {
 
         <Swiper
           modules={[Navigation, Pagination]}
-          spaceBetween={15}
+          spaceBetween={10}
           slidesPerView="auto"
           centeredSlides={false} // CHANGED: Set to false for desktop
           loop={false}
@@ -460,7 +460,7 @@ const CategorySection = ({ category, products }) => {
           {products.map((product, index) => (
             <SwiperSlide
               key={index}
-              className="p-2"
+              className="p-2 pr-0"
               style={{
                 width: "min(400px, 90vw)",
               }}
@@ -527,7 +527,7 @@ const StandardCard = ({ product, index }) => {
           )}
         </div>
 
-        <p className="fl5 mb-6 flex-1 line-clamp-4 text-center">
+        <p className="fl5 mb-6 3xl:mx-10 md:mx-6 mx-2 flex-1 line-clamp-4 text-center">
           {product.description}
         </p>
 
@@ -581,7 +581,7 @@ const DriveCard = ({ product }) => {
           )}
         </div>
 
-        <p className="fl5 mb-6 flex-1 line-clamp-3 text-center">
+        <p className="fl5 mb-6 flex-1 3xl:mx-10 md:mx-6 mx-2 line-clamp-3 text-center">
           {product.description}
         </p>
 

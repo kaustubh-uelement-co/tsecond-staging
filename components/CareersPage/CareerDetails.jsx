@@ -101,11 +101,18 @@ const CareerDetails = () => {
         break;
       case "email":
         if (!value.trim()) error = "Email is required";
-        else if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}(\.[a-zA-Z]{2,})?$/.test(value))
+        else if (
+          !/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}(\.[a-zA-Z]{2,})?$/.test(
+            value
+          )
+        )
           error = "Please enter a valid email address";
         break;
       case "linkedinProfile":
-        if (value && !/^https?:\/\/(www\.)?linkedin\.com\/in\/[a-zA-Z0-9-]+$/.test(value))
+        if (
+          value &&
+          !/^https?:\/\/(www\.)?linkedin\.com\/in\/[a-zA-Z0-9-]+$/.test(value)
+        )
           error = "Please enter your LinkedIn Profile URL";
         break;
       case "phone":
@@ -325,11 +332,14 @@ const CareerDetails = () => {
 
     // Immediately validate file size
     if (file && file.size > 10 * 1024 * 1024) {
-      toast.error("File size must be less than 10MB. Please choose a smaller file.", {
-        duration: 5000,
-        position: "top-right"
-      });
-      e.target.value = ''; // Clear the file input
+      toast.error(
+        "File size must be less than 10MB. Please choose a smaller file.",
+        {
+          duration: 5000,
+          position: "top-right",
+        }
+      );
+      e.target.value = ""; // Clear the file input
       setFormData({ ...formData, cv: null });
       setErrors({ ...errors, cv: "File size must be less than 10MB" });
       return;
@@ -351,7 +361,6 @@ const CareerDetails = () => {
 
   return (
     <div className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
-      
       {/* <div className="pt-10 mb-10">
         <Breadcrumb breadObj={breadObj} />
       </div> */}
@@ -359,26 +368,24 @@ const CareerDetails = () => {
       <div
         className="w-full relative transition-colors pt-6 py-16 md:py-22 3xl:py-26 container-padding !text-white"
         style={{
-        backgroundColor: "#050816",
-        backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        backgroundRepeat: "no-repeat",
-      }}
+          backgroundColor: "#050816",
+          backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+        }}
       >
         <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
           <Breadcrumb breadObj={breadObj} />
         </div>
-      
+
         <div className="absolute inset-0 bg-black/50"></div>
-        <div className="relative text-center px-6 glass-box md:p-20 p-10 rounded-[6px] border border-white/50">
-          <h1 className="text-[26px] md:text-[38px] font-poppins-semibold mb-1 font-bold">
-            Your Next Career
-          </h1>
-          <h2 className="ttext-[26px] md:text-[38px] font-poppins-semibold mb-2 font-bold">
+        <div className="relative text-center px-6 glass-box md:p-20 p-10 w-fit mx-auto rounded-[6px] border border-white/50">
+          <h1 className="fl2 !text-white">Your Next Career</h1>
+          <h2 className="fl2-1 mb-6 !text-white">
             Where AI Meets Real-World Impact
           </h2>
-          <p className="md:w-[70%] w-full mx-auto text-gray-200 text-sm md:text-[20px] font-poppins-semibold">
+          <p className="md:w-[60%] w-full mx-auto !text-gray-200 fl3 ">
             At Tsecond, you'll work at the intersection of cutting-edge
             technology & global mission-critical challenges.
           </p>
@@ -461,8 +468,9 @@ const CareerDetails = () => {
                   return (
                     <li
                       key={index}
-                      className={`text-[15px] md:text-[16px] leading-relaxed opacity-90 ${hasNestedList ? "list-none pl-0" : "flex gap-3"
-                        }`}
+                      className={`text-[15px] md:text-[16px] leading-relaxed opacity-90 ${
+                        hasNestedList ? "list-none pl-0" : "flex gap-3"
+                      }`}
                     >
                       {!hasNestedList && (
                         <span className="text-[var(--foreground)] flex-shrink-0">
@@ -563,8 +571,9 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.name}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.name ? "ring-2 ring-red-500" : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.name ? "ring-2 ring-red-500" : ""
+                      }`}
                       placeholder="Name"
                     />
                     {isSubmitted && errors.name && (
@@ -650,8 +659,9 @@ const CareerDetails = () => {
                       type="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.email ? "ring-2 ring-red-500" : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.email ? "ring-2 ring-red-500" : ""
+                      }`}
                       placeholder="Email"
                       onBlur={(e) => {
                         const error = validateField("email", e.target.value);
@@ -693,8 +703,9 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.city}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.city ? "ring-2 ring-red-500" : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.city ? "ring-2 ring-red-500" : ""
+                      }`}
                       placeholder="City"
                     />
                     {isSubmitted && errors.city && (
@@ -711,8 +722,9 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.state}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.state ? "ring-2 ring-red-500" : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.state ? "ring-2 ring-red-500" : ""
+                      }`}
                       placeholder="State"
                     />
                     {isSubmitted && errors.state && (
@@ -731,10 +743,11 @@ const CareerDetails = () => {
                       type="text"
                       value={formData.country}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.country
-                        ? "ring-2 ring-red-500"
-                        : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.country
+                          ? "ring-2 ring-red-500"
+                          : ""
+                      }`}
                       placeholder="Country"
                     />
                     {isSubmitted && errors.country && (
@@ -756,7 +769,10 @@ const CareerDetails = () => {
                       className="form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223]"
                       placeholder="https://linkedin.com/in/username"
                       onBlur={(e) => {
-                        const error = validateField("linkedinProfile", e.target.value);
+                        const error = validateField(
+                          "linkedinProfile",
+                          e.target.value
+                        );
                         if (error) {
                           setErrors({ ...errors, linkedinProfile: error });
                         } else if (errors.linkedinProfile) {
@@ -799,8 +815,8 @@ const CareerDetails = () => {
                         borderColor: state.isFocused
                           ? "#a855f7"
                           : theme === "dark"
-                            ? "#444"
-                            : "#d1d5db",
+                          ? "#444"
+                          : "#d1d5db",
                         boxShadow: state.isFocused ? "0 0 0 2px #a855f7" : "",
                         borderRadius: "0.5rem",
                         minHeight: "2.5rem",
@@ -819,8 +835,8 @@ const CareerDetails = () => {
                             ? "#333"
                             : "#f3f4f6"
                           : theme === "dark"
-                            ? "#232323"
-                            : "#fff",
+                          ? "#232323"
+                          : "#fff",
                         color: theme === "dark" ? "#fff" : "#000",
                         cursor: "pointer",
                       }),
@@ -870,8 +886,8 @@ const CareerDetails = () => {
                         borderColor: state.isFocused
                           ? "#a855f7"
                           : theme === "dark"
-                            ? "#444"
-                            : "#d1d5db",
+                          ? "#444"
+                          : "#d1d5db",
                         boxShadow: state.isFocused ? "0 0 0 2px #a855f7" : "",
                         borderRadius: "0.5rem",
                         minHeight: "2.5rem",
@@ -890,8 +906,8 @@ const CareerDetails = () => {
                             ? "#333"
                             : "#f3f4f6"
                           : theme === "dark"
-                            ? "#232323"
-                            : "#fff",
+                          ? "#232323"
+                          : "#fff",
                         color: theme === "dark" ? "#fff" : "#000",
                         cursor: "pointer",
                       }),

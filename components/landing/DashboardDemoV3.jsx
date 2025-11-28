@@ -117,7 +117,7 @@ const DashboardDemoV3 = () => {
         >
           {slides.map((slide) => (
             <SwiperSlide key={slide.id}>
-              <div className="pb-6 mx-auto">
+              <div className="pb-8 mx-auto">
                 {/* Card container */}
                 <div className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60  glass-box">
                   {/* Optional inner gradient sheen */}
@@ -211,7 +211,7 @@ const DashboardDemoV3 = () => {
                     {/* Right: Dashboard image desktop*/}
                     <div className="flex-1 hidden lg:flex items-center justify-center w-full lg:w-1/2 ">
                       <div className="w-full ">
-                        <div className="relative overflow-hidden rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 w-full ">
+                        <div className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60 bg-black/10 backdrop-blur-[1px] p-4 w-full ">
                           <Image
                             src={slide.image}
                             alt={slide.subtitle}

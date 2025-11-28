@@ -235,8 +235,8 @@ const ProductsCategoryPageLayoutV4 = ({
                 ))}
               </section>
 
-              <section className="w-full flex flex-col gap-6 pt-10 md:pt-16 3xl:pt-20">
-                <h6 className="fl1 text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8">
+              <section className="w-full flex flex-col gap-6 section-block-top">
+                <h6 className="fl1 text-[var(--black-white)]">
                   Key Capabilities
                 </h6>
                 {tabContent[activeTab.label]?.keycapabilities?.map((data) => (
@@ -253,7 +253,7 @@ const ProductsCategoryPageLayoutV4 = ({
             {/* Deployment-Ready Platforms with Swiper */}
             {deploymentPlatforms.length > 0 && (
               <section className="w-full flex flex-col p-4 gap-6 bg-[#fafafa] dark:bg-[#555] container-padding section-block-padding">
-                <h6 className="fl1 mb-4 md:mb-6 3xl:mb-8">
+                <h6 className="fl1">
                   Deployment-Ready Platforms
                 </h6>
 
@@ -261,7 +261,7 @@ const ProductsCategoryPageLayoutV4 = ({
                 <div className="">
                   <Swiper
                     modules={[Pagination, Autoplay]}
-                    spaceBetween={15}
+                    spaceBetween={10}
                     slidesPerView="auto"
                     autoplay={{
                       delay: 3000,
@@ -281,7 +281,7 @@ const ProductsCategoryPageLayoutV4 = ({
                     {deploymentPlatforms.map((data, idx) => (
                       <SwiperSlide
                         key={idx}
-                        className="!h-auto p-4 pb-6 "
+                        className="!h-auto p-4 pr-0 pb-6 "
                         style={{
                           width: "min(400px, 90vw)",
                         }}

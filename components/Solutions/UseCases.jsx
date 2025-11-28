@@ -8,12 +8,12 @@ import "swiper/css/pagination";
 const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
   return (
     <section className="bg-[#ffffff] dark:bg-[#0e0e0e] section-block-padding container-padding transition-colors duration-300">
-      <h2 className="fl1 mb-8 md:mb-12 ">{heading}</h2>
+      <h2 className="fl1 mb-8">{heading}</h2>
 
       <div className="flex justify-center w-full">
         <Swiper
           modules={[Pagination, Autoplay]}
-          spaceBetween={15}
+          spaceBetween={10}
           slidesPerView="auto"
           autoplay={{
             delay: 3000,
@@ -34,7 +34,7 @@ const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
           {cases.map((item, index) => (
             <SwiperSlide
               key={index}
-              className="!h-auto p-4 pb-6 "
+              className="!h-auto p-4 pr-0 pb-6 "
               style={{ width: "min(420px, 90vw)" }}
             >
               <div

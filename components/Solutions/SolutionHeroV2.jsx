@@ -23,7 +23,7 @@ function SolutionHeroV2({
       </div>
 
       {/* Dark Overlay */}
-      <div className="absolute inset-0 bg-black/40 z-10"></div>
+      <div className="absolute inset-0 bg-black/60 z-10"></div>
 
       {showBreadcrumb && (
         <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">

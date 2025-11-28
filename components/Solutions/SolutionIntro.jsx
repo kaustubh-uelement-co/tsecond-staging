@@ -50,21 +50,20 @@ const SolutionIntro = ({
           {features &&
             features.length > 0 &&
             features.map((feature, index) => (
-              <div key={index} className="border-b border-[#23232350]">
+              <div key={index} className="border-b border-[#23232330] dark:border-[#ffffff30]">
                 <button
                   onClick={() => toggle(index)}
-                  className="w-full flex justify-between items-center py-6 text-left transition-colors duration-200"
+                  className="w-full flex justify-between items-center py-6 pb-3 text-left transition-colors duration-200"
                 >
                   <h3 className="fl2-1">{feature.title}</h3>
                   <div className="flex-shrink-0 ml-4">
                     {openIndex === index ? (
-                      <Minus className="md:w-7 md:h-7 h-5 w-5 text-gray-500 dark:text-white ml-2 text-gradient-primary" />
+                      <Minus className="md:w-7 md:h-7 h-5 w-5 text-[#008DFF] ml-2 text-gradient-primary" />
                     ) : (
-                      <Plus className="md:w-7 md:h-7 h-5 w-5 text-gray-500 dark:text-white ml-2" />
+                      <Plus className="md:w-7 md:h-7 h-5 w-5 text-[#008DFF] ml-2" />
                     )}
                   </div>
                 </button>
-
                 <div
                   className={`overflow-hidden transition-all duration-500 ease-in-out ${
                     openIndex === index

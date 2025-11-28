@@ -91,7 +91,7 @@ export default function Testimonials() {
         <div className="w-full relative">
           <Swiper
             modules={[Autoplay, Pagination]}
-            spaceBetween={15}
+            spaceBetween={10}
             slidesPerView="auto"
             autoplay={{
               delay: 3000,
@@ -117,7 +117,7 @@ export default function Testimonials() {
             {testimonials.map((t) => (
               <SwiperSlide
                 key={t.id}
-                className="!h-auto p-4 pb-6 "
+                className="!h-auto p-4 pr-0 pb-6 "
                 style={{ width: "min(480px, 90vw)" }}
               >
                 <div
