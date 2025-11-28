@@ -55,7 +55,7 @@ const SolutionIntro = ({
                   onClick={() => toggle(index)}
                   className="w-full flex justify-between items-center py-6 text-left transition-colors duration-200"
                 >
-                  <h3 className="fl2">{feature.title}</h3>
+                  <h3 className="fl2-1">{feature.title}</h3>
                   <div className="flex-shrink-0 ml-4">
                     {openIndex === index ? (
                       <Minus className="md:w-7 md:h-7 h-5 w-5 text-gray-500 dark:text-white ml-2 text-gradient-primary" />

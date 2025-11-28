@@ -38,7 +38,7 @@
   --indicator-background: #ecf0f3;
   --ebeb-gray: #ebebeb;
   --shadow-neomorphism: 5px 5px 15px #cccccc, -5px -5px 15px #ffffff;
-  --shadow-neomorphism--white-bg: 5px 5px 6px #cccccc, -5px -5px 6px #e7e7e750;
+  --shadow-neomorphism--white-bg: 5px 5px 6px #00000060, -5px -5px 6px #e7e7e710;
 }
 
 .dark {

@@ -206,15 +206,19 @@ const Products = () => {
 
   return (
     <div className="bg-[var(--background)] text-[var(--foreground)] min-h-screen transition-colors">
-      <div className="pt-6 mb-12">
+      {/* <div className="pt-6 mb-12">
         <Breadcrumb breadObj={breadObj} />
-      </div>
+      </div> */}
 
       {/* Hero Section */}
-      <HeroSection products={heroProducts} />
+      <HeroSection
+        products={heroProducts}
+        showBreadcrumb={true}
+        breadObj={breadObj}
+      />
 
       {/* Category Sections */}
-      <section className="py-4 bg-[#ffffff] dark:bg-[var(--background)]">
+      <section className=" bg-[#ffffff] dark:bg-[var(--background)]">
         {categories.map((category) => (
           <CategorySection
             key={category}
@@ -227,14 +231,14 @@ const Products = () => {
   );
 };
 
-const HeroSection = ({ products }) => {
+const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
   const router = useRouter();
   const [activeIndex, setActiveIndex] = useState(0);
   const swiperRef = useRef(null);
 
   return (
     <div
-      className="w-full relative mb-12 transition-colors pt-6 px-4 py-16 md:py-22 3xl:py-26"
+      className="w-full mb-16 relative transition-colors pt-6 px-4 py-16 md:py-22 3xl:py-26"
       style={{
         backgroundColor: "#050816",
         backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
@@ -244,6 +248,11 @@ const HeroSection = ({ products }) => {
       }}
     >
       <div className="absolute inset-0 bg-black/50" />
+      {showBreadcrumb && (
+        <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+          <Breadcrumb breadObj={breadObj} />
+        </div>
+      )}
       <div className="px-6 pt-2">
         <Swiper
           modules={[Pagination, Autoplay]}
@@ -343,7 +352,7 @@ const CategorySection = ({ category, products }) => {
   const needsMobileNavigation = products.length > 1;
 
   return (
-    <div className="container-padding mb-16">
+    <div className="container-padding section-block-bottom">
       <div className="flex items-center justify-between text-center md:text-start mb-6">
         <h2 className="fl1 !w-full">{category}</h2>
 

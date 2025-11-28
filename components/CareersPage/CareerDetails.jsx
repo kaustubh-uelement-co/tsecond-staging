@@ -352,20 +352,24 @@ const CareerDetails = () => {
   return (
     <div className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
       
-      <div className="pt-10 mb-10">
+      {/* <div className="pt-10 mb-10">
         <Breadcrumb breadObj={breadObj} />
-      </div>
+      </div> */}
 
       <div
-        className="relative bg-cover bg-center h-[350px] md:h-[450px] 3xl:h-[550px] flex items-center justify-center text-white"
+        className="w-full relative transition-colors pt-6 py-16 md:py-22 3xl:py-26 container-padding !text-white"
         style={{
-            backgroundColor: "#050816",
-            backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            backgroundRepeat: "no-repeat",
-          }}
+        backgroundColor: "#050816",
+        backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundRepeat: "no-repeat",
+      }}
       >
+        <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+          <Breadcrumb breadObj={breadObj} />
+        </div>
+      
         <div className="absolute inset-0 bg-black/50"></div>
         <div className="relative text-center px-6 glass-box md:p-20 p-10 rounded-[6px] border border-white/50">
           <h1 className="text-[26px] md:text-[38px] font-poppins-semibold mb-1 font-bold">

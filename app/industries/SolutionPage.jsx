@@ -600,16 +600,16 @@ const SolutionPage = () => {
       onTouchMove={onTouchMove}
       onTouchEnd={onTouchEnd}
     >
-      <div className="pt-10 mb-16">
+      {/* <div className="pt-10 mb-16">
         <Breadcrumb breadObj={breadObj} />
-      </div>
+      </div> */}
 
       <SolutionHeroV2
         title={solution.title}
         subtitle={solution?.subtitle}
         imageSrc={solution.heroImage}
         features={solution.features}
-        activeFeature={0}
+        showBreadcrumb={true} breadObj={breadObj} 
       />
 
       <SolutionIntro

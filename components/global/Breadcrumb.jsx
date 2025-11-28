@@ -9,7 +9,7 @@ const Breadcrumb = ({ breadObj }) => {
   return (
     <div
       style={{ boxShadow: "var(--shadow-neomorphism--white-bg)" }}
-      className="flex gap-[6px] w-fit px-5 py-2 rounded-full mx-auto bg-[var(--white-black)]"
+      className="md:flex gap-[6px] w-fit px-5 py-2 rounded-full mx-auto bg-[var(--white-black)] hidden"
     >
       {Object.entries(breadObj).map(([key, value], ind) => (
         <div key={ind}>

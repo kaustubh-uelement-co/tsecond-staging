@@ -59,15 +59,15 @@ const ProductsCategoryPageLayoutV4 = ({
 
   return (
     <div>
-      <div className="pt-10 mb-12">
+      {/* <div className="pt-10 mb-12">
         <Breadcrumb breadObj={breadObj} />
-      </div>
+      </div> */}
 
       <div className="pb-8 sm:pb-10 ">
         <div className="">
           <div className="flex flex-col items-center">
             <div
-              className="flex flex-col w-full md:p-20 p-4"
+              className="flex flex-col w-full relative py-16 md:py-22 3xl:py-26 container-padding"
               style={{
                 backgroundColor: "#050816",
                 backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
@@ -76,6 +76,11 @@ const ProductsCategoryPageLayoutV4 = ({
                 backgroundRepeat: "no-repeat",
               }}
             >
+             
+                <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+                  <Breadcrumb breadObj={breadObj} />
+                </div>
+            
               <section className="w-full text-center flex md:flex-row items-center container-padding flex-col gap-10 md:gap-2 md:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60 glass-box">
                 <div className="text-left md:w-[60%] w-full">
                   <div className="flex w-fit items-center justify-between mx-auto md:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 px-3">
@@ -206,7 +211,7 @@ const ProductsCategoryPageLayoutV4 = ({
                           openSectionTwo === index ? null : index
                         )
                       }
-                      className="fl3 text-[var(--black-white)] flex justify-between items-center w-full bg-white dark:bg-[#323232] py-6 rounded-[10px]"
+                      className="fl2-1 text-[var(--black-white)] flex justify-between items-center w-full bg-white dark:bg-[#323232] py-6 rounded-[10px]"
                     >
                       {item.title}
 
@@ -236,7 +241,7 @@ const ProductsCategoryPageLayoutV4 = ({
                 </h6>
                 {tabContent[activeTab.label]?.keycapabilities?.map((data) => (
                   <div key={data.title}>
-                    <h1 className="fl3 text-[var(--black-white)]">
+                    <h1 className="fl2-1 text-[var(--black-white)]">
                       {data.title}
                     </h1>
                     <p className="text-[var(--black-white)] fl4">{data.desc}</p>

@@ -128,11 +128,11 @@ const UseCasesPage = () => {
 
   return (
     <div className="bg-white dark:bg-[#323232] min-h-screen">
-      <div className="pt-10 mb-16">
+      {/* <div className="pt-10 mb-16">
         <Breadcrumb breadObj={breadObj} />
-      </div>
+      </div> */}
 
-      <HeroSection />
+      <HeroSection showBreadcrumb={true} breadObj={breadObj} />
       <IntroSection />
 
       <div className="container-padding pb-4 bg-white dark:bg-[#323232]">
@@ -167,22 +167,25 @@ const UseCasesPage = () => {
   );
 };
 
-const HeroSection = () => {
+const HeroSection = ({showBreadcrumb = false, breadObj}) => {
   return (
-    <div className="relative h-[400px] md:h-[500px] overflow-hidden flex items-center justify-center">
-      <Image
-        src="/applicationsOPT/solutionHeroSectionimg.png"
-        alt="Hero Background"
-        fill
-        className="object-cover"
-        priority
-        loading="eager"
-        sizes="100vw"
-        quality={85}
-      />
-
+   <div
+        className="w-full relative transition-colors pt-6 py-16 md:py-22 3xl:py-26 container-padding !text-white"
+        style={{
+        backgroundColor: "#050816",
+        backgroundImage: "url('/applicationsOPT/solutionHeroSectionimg.png')",
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundRepeat: "no-repeat",
+      }}
+      >
       <div className="absolute inset-0 bg-black/60 dark:bg-black/70"></div>
-      <div className="relative z-10 text-center text-white px-6 glass-box md:p-20 p-10 rounded-[6px] border border-white/50">
+      {showBreadcrumb && (
+        <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+          <Breadcrumb breadObj={breadObj} />
+        </div>
+      )}
+      <div className="relative z-10 text-center mt-6 w-fit mx-auto text-white px-6 glass-box md:p-20 p-10 rounded-[6px] border border-white/50">
         <h1 className="fl1 !text-white mb-4">
           No Cloud Dependency. No Compromise.
         </h1>

@@ -1,3 +1,4 @@
+import Breadcrumb from "@components/global/Breadcrumb";
 import Image from "next/image";
 
 function SolutionHeroV2({
@@ -5,7 +6,7 @@ function SolutionHeroV2({
   subtitle,
   imageSrc,
   features,
-  activeFeature = 0,
+  showBreadcrumb = false, breadObj
 }) {
   return (
     <div className="relative w-full h-[500px] md:h-[600px] overflow-hidden">
@@ -23,6 +24,12 @@ function SolutionHeroV2({
 
       {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/40 z-10"></div>
+
+      {showBreadcrumb && (
+        <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+          <Breadcrumb breadObj={breadObj} />
+        </div>
+      )}
 
       {/* Content Container */}
       <div className="relative z-20 h-full px-6 md:px-16">

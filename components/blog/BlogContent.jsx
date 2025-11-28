@@ -37,15 +37,14 @@ export default function BlogContent({ data }) {
 
   return (
     <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
-
-      <div className=" pt-10 mb-16">
+      {/* <div className=" pt-10 mb-16">
         <Breadcrumb breadObj={breadObj} />
-      </div>
+      </div> */}
 
       {/* Hero Section */}
       {mainhero && (
         <div
-          className="w-full relative transition-colors container-padding section-block-padding"
+          className="w-full relative transition-colors container-padding  py-16 md:py-22 3xl:py-26"
           style={{
             backgroundColor: "#050816",
             backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
@@ -54,6 +53,9 @@ export default function BlogContent({ data }) {
             backgroundRepeat: "no-repeat",
           }}
         >
+        <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+          <Breadcrumb breadObj={breadObj} />
+        </div>
           <Link
             href={`/blog/${mainhero.slug}`}
             className='block w-full'
