@@ -58,11 +58,11 @@ export default function BlogContent({ data }) {
             href={`/blog/${mainhero.slug}`}
             className='block w-full'
           >
-            <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8 p-10 rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
+            <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8 p-10 rounded-[10px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
               {/* Right - Image (First on mobile) */}
               <div className="flex-1 flex justify-center order-1 md:order-2 w-full ">
-                <div className="relative w-full sm:w-[560px] lg:w-[616px] rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center overflow-hidden">
-                  <div className="relative w-full aspect-[16/9] rounded-[12px] overflow-hidden">
+                <div className="relative w-full sm:w-[560px] lg:w-[616px] rounded-[10px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center overflow-hidden">
+                  <div className="relative w-full aspect-[16/9] rounded-[8px] overflow-hidden">
                     <Image
                       src={mainhero.image}
                       alt={mainhero.title}
@@ -78,11 +78,11 @@ export default function BlogContent({ data }) {
               {/* Left - Content (Second on mobile) */}
               <div className="flex-1 text-center md:text-left pl-2 order-2 md:order-1">
                 <div className="w-full space-y-6">
-                  <h1 className="font-mont text-[14px] leading-[23px] text-center text-white md:text-[32px] md:leading-[42px] md:font-medium md:text-left">
+                  <h1 className="fl2 !text-white text-center md:leading-[42px] md:text-left">
                     {mainhero.title}
                   </h1>
 
-                  <p className="font-poppins !font-light text-[10px] leading-[16px] text-center text-white md:text-[22px] md:leading-[34px] lg:text-left line-clamp-3">
+                  <p className="fl3 text-center !text-white lg:text-left line-clamp-3">
                     {mainhero.description}
                   </p>
 
@@ -93,8 +93,8 @@ export default function BlogContent({ data }) {
                       className="w-12 h-12 rounded-full object-cover"
                     />
                     <div>
-                      <p className="font-poppins text-[12px] sm:text-[14px] md:text-[15px] text-gray-900 text-white">{mainhero.author.name}</p>
-                      <p className="font-poppins text-[12px] sm:text-[14px] md:text-[10px] mt-1 text-gray-500 text-white">{mainhero.date}</p>
+                      <p className="fl4 text-gray-900 !text-white">{mainhero.author.name}</p>
+                      <p className="fl5 mt-1 text-gray-500 !text-white">{mainhero.date}</p>
 
                     </div>
                   </div>
@@ -187,11 +187,11 @@ export default function BlogContent({ data }) {
       {/* ===== DIVE INTO TOP BLOGS SECTION ===== */}
       <section className="container-padding section-block-padding bg-[var(--background)]">
         {/* Header */}
-        <div className="mb-[22px] text-center">
-          <h2 className="font-mont-semibold !text-[16px] !leading-[100%] !text-center md:!text-[32px] mb-5 md:mb-7">
+        <div className="title-content-gap text-center">
+          <h2 className="fl1 !text-center mb-5 md:mb-7">
             Dive into Our Top Blogs
           </h2>
-          <p className="md:w-[70%] mx-auto text-[var(--forground)] md:text-[22px] text-[12px] font-poppins md:font-medium font-light md:leading-[100%] leading-[100%] text-center md:pb-[25px] px-[8px] md:px-0">
+          <p className="md:w-[70%] mx-auto fl3 text-center md:pb-[25px] px-[8px] md:px-0">
             Your go-to resource for architecture, implementation and strategy in
             cloud-native network functions and mission-critical systems.
           </p>
@@ -215,10 +215,10 @@ export default function BlogContent({ data }) {
                         }`}
                     >
                       <div className="px-[16px] pt-[24px] pb-[8px] sm:px-[24px] sm:pt-[32px] sm:pb-[12px] flex flex-col">
-                        <h3 className="text-[var(--foreground)] text-[18px] font-['Montserrat'] font-semibold leading-[25px] mb-[8px] line-clamp-2">
+                        <h3 className="fl3 mb-[8px]">
                           {blog.title}
                         </h3>
-                        <p className="text-sm md:text-base font-normal font-roboto leading-[21px] dark:text-white line-clamp-2 mb-4 flex-1">
+                        <p className="fl4 mb-4 flex-1">
                           {blog.description}
                         </p>
                       </div>
@@ -255,10 +255,10 @@ export default function BlogContent({ data }) {
                             )}
                           </div>
                           <div className="flex-1 min-w-0">
-                            <p className="text-[var(--foreground)] font-poppins text-[12px] sm:text-[14px] truncate">
+                            <p className="fl4">
                               {blog.author?.name || "Dr. Bhakti Reddy"}
                             </p>
-                            <p className="text-[var(--muted)] text-[12px] sm:text-[14px]">
+                            <p className="fl5">
                               {blog.date || "Jan 24, 2025"}
                             </p>
                           </div>
@@ -281,7 +281,7 @@ export default function BlogContent({ data }) {
                             height={16}
                             className="w-[16px] h-[16px] hidden dark:block"
                           />
-                          <span className="text-[#909090] text-[14px] sm:text-[12px] font-poppins">
+                          <span className="fl4">
                             {blog.readTime || "20 min"}
                           </span>
                         </div>
@@ -315,7 +315,7 @@ export default function BlogContent({ data }) {
                               src={blog.image}
                               alt={blog.title}
                               fill
-                              className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === `side-${blog.id}`
+                              className={`object-cover transition-transform duration-500 rounded-lg flex-shrink-0 ${hoveredArticle === `side-${blog.id}`
                                 ? "scale-[1.01]"
                                 : "scale-100"
                                 }`}
@@ -329,16 +329,16 @@ export default function BlogContent({ data }) {
                         </div>
                       </div>
 
-                      <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-1 flex flex-col">
+                      <div className="p-3 md:p-4 flex-1 flex flex-col">
                         {/* Title */}
-                        <h3 className="text-[12px] md:text-[20px] leading-[18px] md:leading-[28px] font-poppins font-bold text-[var(--foreground)] mb-2 line-clamp-2">
+                        <h3 className="fl3 mb-2 ">
                           {blog.title}
                         </h3>
-                        <p className="text-[10px] md:text-[14px] leading-[15px] md:leading-[21px] font-poppins font-normal text-[var(--foreground)] line-clamp-2 mb-4">
+                        <p className="fl4 mb-4 line-clamp-2">
                           {blog.description}
                         </p>
 
-                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] font-poppins text-[var(--muted)] mt-auto pt-[8px]">
+                        <div className="flex items-center justify-between fl4 mt-auto pt-[8px]">
                           <span className="truncate flex-1">
                             {blog.author?.name || "Dr. Bhakti Reddy"}
                           </span>
@@ -359,7 +359,7 @@ export default function BlogContent({ data }) {
                               height={16}
                               className="w-[16px] h-[16px] hidden dark:block"
                             />
-                            <span className="text-[#909090] text-[10px] md:text-[12px] font-poppins">
+                            <span className="text-[#909090] fl4">
                               {blog.readTime || "20 min"}
                             </span>
                           </div>
@@ -392,7 +392,7 @@ export default function BlogContent({ data }) {
                               src={blog.image}
                               alt={blog.title}
                               fill
-                              className={`object-cover transition-transform duration-500 rounded-lg ${hoveredArticle === `side-${blog.id}`
+                              className={`object-cover transition-transform duration-500 flex-shrink-0 rounded-lg ${hoveredArticle === `side-${blog.id}`
                                 ? "scale-[1.01]"
                                 : "scale-100"
                                 }`}
@@ -407,15 +407,15 @@ export default function BlogContent({ data }) {
                       </div>
 
                       <div className="px-[12px] sm:px-[14px] md:px-[16px] pb-[12px] sm:pb-[14px] md:pb-[16px] flex flex-col">
-                        <h3 className="text-[14px] md:text-[20px] leading-[24px] md:leading-[28px] font-poppins font-bold text-[var(--foreground)] mb-2 line-clamp-2">
+                        <h3 className="fl3 mb-2 line-clamp-2">
                           {blog.title}
                         </h3>
 
-                        <p className="text-[12px] md:text-[14px] leading-[20px] md:leading-[22px] font-roboto font-normal text-[var(--foreground)] line-clamp-2 mb-4">
+                        <p className="fl4 line-clamp-2 mb-4">
                           {blog.description}
                         </p>
 
-                        <div className="flex items-center justify-between text-[10px] sm:text-[12px] font-poppins text-[var(--muted)] mt-auto pt-[8px]">
+                        <div className="flex items-center justify-between fl4 mt-auto pt-[8px]">
                           <span className="truncate flex-1">
                             {blog.author?.name || "Dr. Bhakti Reddy"}
                           </span>
@@ -436,7 +436,7 @@ export default function BlogContent({ data }) {
                               height={16}
                               className="w-[16px] h-[16px] hidden dark:block"
                             />
-                            <span className="text-[#909090] text-[10px] md:text-[12px] font-poppins">
+                            <span className="fl4">
                               {blog.readTime || "20 min"}
                             </span>
                           </div>
@@ -471,21 +471,21 @@ export default function BlogContent({ data }) {
             {data.topBlogs.map((blog) => (
               <SwiperSlide key={blog.id}>
                 <Link href={`/blog/${blog.slug}`} className="block">
-                  <div className="rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#555] transition-all duration-300">
+                  <div className="rounded-[10px] overflow-hidden p-5 flex flex-col bg-[#f3f3f3] dark:bg-[#555] transition-all duration-300">
                     {/* IMAGE */}
 
 
                     {/* CONTENT */}
-                    <div className="p-[20px] pb-[5px] flex flex-col">
-                      <h3 className="text-[var(--foreground)] text-[12px] font-['Montserrat'] font-semibold leading-[21px] text-center mb-[8px] line-clamp-2">
+                    <div className="flex flex-col">
+                      <h3 className="fl3 text-center mb-[8px] line-clamp-2">
                         {blog.title}
                       </h3>
-                      <p className="text-[10px] font-poppins font-normal leading-[16px] text-center text-[var(--foreground)] dark:text-white line-clamp-2 mb-[16px] flex-1">
+                      <p className="fl4 text-center line-clamp-2 mb-4 flex-1">
                         {blog.description}
                       </p>
 
                     </div>
-                    <div className="px-[20px] sm:px-[24px] pb-[20px] flex-grow flex flex-col">
+                    <div className="flex-grow flex flex-col py-2">
                       <div className="relative aspect-video overflow-hidden rounded-[6px] ">
                         <Image
                           src={blog.image}
@@ -498,7 +498,7 @@ export default function BlogContent({ data }) {
                     </div>
 
                     {/* Author & Time */}
-                    <div className="flex justify-between items-center px-[12px] sm:px-[18px] pb-[12px] pt-[8px] md:pt-[2px] mt-auto">
+                    <div className="flex justify-between items-center py-4 mt-auto">
                       <div className="flex items-center gap-[12px]">
                         <div className="relative size-7 rounded-full bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0 overflow-hidden">
                           {blog.author?.avatar ? (
@@ -509,16 +509,16 @@ export default function BlogContent({ data }) {
                               className="object-cover"
                             />
                           ) : (
-                            <div className="w-full h-full flex items-center justify-center text-white text-[12px] font-bold">
+                            <div className="w-full h-full flex items-center justify-center text-white fl4">
                               {blog.author?.name?.charAt(0) || "T"}
                             </div>
                           )}
                         </div>
                         <div className="flex-1 min-w-0">
-                          <p className="text-[var(--foreground)] font-poppins text-[12px] truncate">
+                          <p className="fl4 truncate">
                             {blog.author?.name || "Dr. Bhakti Reddy"}
                           </p>
-                          <p className="text-[var(--muted)] text-[12px]">
+                          <p className="fl4">
                             {blog.date || "Jan 24, 2025"}
                           </p>
                         </div>
@@ -542,7 +542,7 @@ export default function BlogContent({ data }) {
                           height={16}
                           className="w-[16px] h-[16px] hidden dark:block"
                         />
-                        <span className="text-[#909090] text-[12px] font-poppins">
+                        <span className="fl4">
                           {blog.readTime || "20 min"}
                         </span>
                       </div>
@@ -558,9 +558,9 @@ export default function BlogContent({ data }) {
 
 
       {/* ===== ARTICLES SECTION ===== */}
-      <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[var(--background)]">
-        <div className="flex items-center justify-between mb-[24px] md:mb-[32px] px-[8px] md:px-0">
-          <h2 className="title ">Articles</h2>
+      <section className="container-padding section-block-padding bg-white dark:bg-[#323232]">
+        <div className="flex items-center justify-between">
+          <h2 className="fl1 title-content-gap">Articles</h2>
 
           {/* Desktop Arrows */}
           <div className="hidden md:flex items-center gap-[16px]">
@@ -591,7 +591,7 @@ export default function BlogContent({ data }) {
             breakpoints={{
               640: { slidesPerView: 2, spaceBetween: 12 , centeredSlides: false},
               1024: { slidesPerView: 3, spaceBetween: 16, centeredSlides: false },
-              1280: { slidesPerView: 4, spaceBetween: 16 , centeredSlides: false},
+              1280: { slidesPerView: 4, spaceBetween: 10 , centeredSlides: false},
             }}
             onBeforeInit={(swiper) => {
               swiper.params.navigation.prevEl = prevArticlesRef.current;
@@ -608,8 +608,6 @@ export default function BlogContent({ data }) {
             }}
             className="!overflow-visible"
           >
-
-            
             <div className="md:hidden absolute top-1/2 left-0 right-0 transform -translate-y-1/2 flex items-center justify-between px-2 z-10 pointer-events-none">
               <button
                 ref={prevArticlesRef}
@@ -634,12 +632,12 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden w-[325px] md:w-[335px] h-[420px] sm:h-[440px] shadow-global md:h-[500px] flex flex-col transition-all duration-300 bg-[#F4F4F4] dark:bg-[#555] px-[8px] md:px-0 ${hoveredArticle === article.id ? "scale-[1.01]" : ""
+                    className={`rounded-lg overflow-hidden w-[325px] md:w-[335px] min-h-[420px] sm:min-h-[440px] shadow-global md:min-h-[500px] flex flex-col transition-all duration-300 bg-[#F4F4F4] dark:bg-[#555] p-5 ${hoveredArticle === article.id ? "scale-[1.01]" : ""
                       }`}
                   >
                     {/* Image Section - Fixed Height */}
-                    <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-shrink-0">
-                      <div className="relative w-full h-[180px] sm:h-[200px] md:h-[220px] bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-lg">
+                    <div className="flex-shrink-0">
+                      <div className="relative w-full h-[180px] sm:h-[200px] md:h-[220px] overflow-hidden rounded-[10px]">
                         {article.image ? (
                           <Image
                             src={article.image}
@@ -680,18 +678,19 @@ export default function BlogContent({ data }) {
                             height={16}
                             className="w-[16px] h-[16px] hidden dark:block"
                           />
-                          <span className="text-[#909090] text-[10px] md:text-[12px] font-poppins">
+                          <span className="fl4">
                             {article.readTime || "5 min"}
                           </span>
                         </div>
 
-                        <h3 className="text-[14px] leading-[21px] font-montserrat font-semibold text-[var(--foreground)]  md:text-[20px] md:leading-[28px] md:font-poppins md:font-medium line-clamp-2 mb-2">
+                        <h3 className="fl3-1 text-center line-clamp-2 mb-4">
                           {article.title}
                         </h3>
 
-                        <p className="text-[10px] leading-[18px] font-poppins font-normal text-[var(--foreground)]  md:text-[12px] md:leading-[19px] md:font-light line-clamp-3 mb-4">
+                        <p className="fl5 text-center line-clamp-3">
                           {article.description}
                         </p>
+                        <div className="w-full h-[1px] bg-[#DEDEDE] my-3"></div>
                       </div>
 
                       <div className="flex items-center gap-[8px] md:gap-[12px]  ">
@@ -710,10 +709,10 @@ export default function BlogContent({ data }) {
                           )}
                         </div>
                         <div className="flex-1 min-w-0">
-                          <p className="text-[var(--foreground)] font-poppins text-[12px] md:text-[14px]">
+                          <p className="fl4">
                             {article.author?.name || "Dr. Bhakti Reddy"}
                           </p>
-                          <p className="text-[var(--muted)] font-poppins text-[12px] md:text-[14px]">
+                          <p className="fl4">
                             {article.date || "Jan 24, 2025"}
                           </p>
                         </div>

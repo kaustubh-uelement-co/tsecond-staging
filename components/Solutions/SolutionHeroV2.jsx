@@ -38,7 +38,7 @@ function SolutionHeroV2({
 
         {/* Desktop - Glass Box (Top Right) */}
         <div className="hidden md:block absolute right-16 top-20 w-auto max-w-md">
-          <div className="glass-box p-6 md:p-8 rounded-lg border border-white/30 bg-white/10 backdrop-blur-md shadow-2xl">
+          <div className="glass-box p-6 md:p-8 rounded-[6px] border border-white/30 bg-white/10 backdrop-blur-md shadow-2xl">
             <div className="space-y-5">
               {features.map((feature, index) => (
                 <div

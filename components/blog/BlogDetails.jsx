@@ -6,8 +6,8 @@ import Link from "next/link";
 import { blogData } from "../../data/blogData";
 import { ArrowLeft, MessageCircle, Share2, ThumbsUp } from "lucide-react";
 import Breadcrumb from "@components/global/Breadcrumb";
-import { Swiper, SwiperSlide } from 'swiper/react';
-import { Pagination, Autoplay } from 'swiper/modules';
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Pagination, Autoplay } from "swiper/modules";
 
 export default function BlogDetail() {
   const handleShare = async () => {
@@ -45,7 +45,7 @@ export default function BlogDetail() {
         <h1 className="title">Blog not found</h1>
         <Link
           href="/blog"
-          className="text-purple-600 hover:text-purple-700 mt-4 inline-block font-poppins"
+          className="text-purple-600 hover:text-purple-700 mt-4 inline-block fl4"
         >
           Back to Blogs
         </Link>
@@ -60,7 +60,6 @@ export default function BlogDetail() {
 
   return (
     <div className="min-h-screen bg-[var(--background)] transition-colors">
-
       <div className="pt-6 ">
         <Breadcrumb breadObj={breadObj} />
       </div>
@@ -70,14 +69,14 @@ export default function BlogDetail() {
         {/* Back Button */}
         <Link
           href="/blog"
-          className="flex items-center gap-2 text-[var(--muted)] hover:text-[var(--foreground)] mb-6 sm:mb-8 transition-colors text-sm sm:text-base font-poppins"
+          className="flex items-center gap-2 mb-6 sm:mb-8 transition-colors fl4"
         >
           <ArrowLeft size={18} className="sm:w-5 sm:h-5" />
           <span>Back to Blogs</span>
         </Link>
 
         {/* Author Header */}
-        <div className="flex items-center gap-2 sm:gap-3 mb-6 sm:mb-8 justify-center flex-col">
+        <div className="flex items-center title-content-gap gap-2 justify-center flex-col">
           <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-full overflow-hidden">
             <img
               src={blog.author.avatar}
@@ -86,31 +85,23 @@ export default function BlogDetail() {
             />
           </div>
           <div>
-            <p className="font-poppins font-medium text-[14px] text-gray-900 dark:text-white md:text-base 3xl:text-lg">
-              {blog?.author.name}
-            </p>
-            <p className="font-poppins font-medium text-[12px] text-gray-500 dark:text-white text-center md:text-base 3xl:text-lg">
-              {blog?.date}
-            </p>
+            <p className="fl4 text-center">{blog?.author.name}</p>
+            <p className="fl4 text-center">{blog?.date}</p>
           </div>
         </div>
 
-        {/* Title */}
-        <div className="flex justify-center items-center flex-col px-2 sm:px-4">
-          <h1 className="md:!text-[30px] !text-[18px] !font-poppins-semibold title-content-gap w-full sm:w-[90%] md:w-[75%] lg:w-[80%] text-center dark:text-white mb-4 sm:mb-6">
+        <div className="flex justify-center items-center flex-col title-content-gap">
+          <h1 className="fl1 mb-4 w-full sm:w-[90%] md:w-[75%] lg:w-[80%] text-center">
             {blog.title}
           </h1>
 
-          {/* Subtitle */}
-          <p className="text-[12px] leading-4 font-poppins font-light text-center dark:text-white
-       md:text-[24px] md:leading-[30px]
-       w-full sm:w-[85%] md:w-[70%] lg:w-[60%]
-       mb-4 sm:mb-6">
+          <p
+            className="text-center fl3 w-full md:w-[70%]"
+          >
             {blog.description}
           </p>
         </div>
 
-        {/* Featured Image */}
         <div className="relative w-full aspect-video sm:aspect-[16/8] md:aspect-[16/7] rounded-[24px] overflow-hidden mb-3 sm:mb-4">
           <Image
             src={blog.image}
@@ -123,18 +114,8 @@ export default function BlogDetail() {
 
         {/* Engagement Bar */}
         <div className="flex flex-col sm:flex-row items-start sm:items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0">
-          {/* <div className="flex items-center gap-4 sm:gap-6 flex-wrap">
-            <button className="flex items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors text-sm sm:text-base">
-              <ThumbsUp size={18} className="sm:w-5 sm:h-5" />
-              <span>{blog.likes} Likes</span>
-            </button>
-            <button className="flex items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors text-sm sm:text-base">
-              <MessageCircle size={18} className="sm:w-5 sm:h-5" />
-              <span>{blog.comments} Comments</span>
-            </button>
-          </div> */}
           <button
-            className="flex items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors text-sm sm:text-base"
+            className="flex items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors fl4"
             onClick={handleShare}
           >
             <Share2 size={18} className="sm:w-5 sm:h-5" />
@@ -147,7 +128,7 @@ export default function BlogDetail() {
           {blog.content?.introduction?.map((paragraph, index) => (
             <p
               key={index}
-              className="font-poppins font-normal text-[var(--muted)] text-[11px] leading-[22px] md:text-[20px] md:leading-[34px] mb-4 sm:mb-6 "
+              className="fl4 mb-4 sm:mb-6 "
             >
               {paragraph}
             </p>
@@ -157,7 +138,7 @@ export default function BlogDetail() {
       {/* Key Advantages - Full Width Background */}
       <div className="bg-[#FAFAFA] dark:bg-[#252525] section-block-padding transition-colors">
         <div className="container-padding mx-auto">
-          <h2 className="sub-title font-montserrat font-semibold text-[var(--foreground)] text-[16px] leading-[25px] text-center md:text-[32px] md:leading-[48px] mb-4 sm:mb-6">
+          <h2 className="fl1 text-center title-content-gap">
             {blog?.content?.keyAdvantages?.title}
           </h2>
 
@@ -173,8 +154,10 @@ export default function BlogDetail() {
               }}
               pagination={{
                 clickable: true,
-                bulletClass: "swiper-pagination-bullet hero-bullet blog-cat-dot",
-                bulletActiveClass: "swiper-pagination-bullet-active hero-bullet-active",
+                bulletClass:
+                  "swiper-pagination-bullet hero-bullet blog-cat-dot",
+                bulletActiveClass:
+                  "swiper-pagination-bullet-active hero-bullet-active",
               }}
               breakpoints={{
                 1024: { slidesPerView: 3, spaceBetween: 20 },
@@ -183,14 +166,12 @@ export default function BlogDetail() {
             >
               {blog?.content?.keyAdvantages?.points.map((point, index) => (
                 <SwiperSlide key={index}>
-                  <div
-                    className="rounded-lg overflow-hidden shadow-global h-[150px] md:h-[405px] bg-[#EEEEEE] dark:bg-[#1a1a1a] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 px-[8px] md:px-0 hover:shadow-md hover:scale-[1.01]"
-                  >
-                    <div className="p-4 sm:p-6">
-                      <p className="text-[var(--foreground)] font-poppins mb-2 text-[10px] leading-[14px] font-normal md:text-[20px] md:leading-[34px] md:font-medium">
+                  <div className="rounded-[10px] overflow-hidden shadow-global min-h-[150px] md:min-h-[375px] 3xl:min-h-[275px] bg-[#EEEEEE] dark:bg-[#1a1a1a] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 p-4">
+                    <div className="">
+                      <p className="fl3 mb-2 md:mb-4">
                         {point.title}
                       </p>
-                      <p className="font-poppins font-light text-[var(--muted)] text-[8px] leading-[13px] md:text-[16px] md:leading-[26px]">
+                      <p className="fl5">
                         {point.description}
                       </p>
                     </div>
@@ -202,8 +183,6 @@ export default function BlogDetail() {
         </div>
       </div>
 
-
-
       {/* Continue Article Content */}
       <div className=" mx-auto">
         <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none container-padding section-block-padding">
@@ -211,20 +190,17 @@ export default function BlogDetail() {
           {blog.content?.continuation?.map((paragraph, index) => (
             <p
               key={index}
-              className="font-poppins font-normal text-[var(--muted)] text-[11px] leading-[22px] md:text-[20px] md:leading-[34px] md:text-left mb-4 sm:mb-6"
+              className="fl4 md:text-left mb-4 sm:mb-6"
             >
               {paragraph}
             </p>
           ))}
         </article>
 
-
         <section className="w-full">
-
           <div className="flex flex-col md:flex-row items-center md:justify-between gap-8">
-
             <div className="bg-[#EDEDED] dark:bg-[#323232] rounded-lg p-8 md:p-13 flex-1">
-              <h2 className="font-montserrat font-semibold text-[14px] leading-[28px] md:text-[32px] md:leading-[46px]">
+              <h2 className="fl2">
                 For more information about BRYCK Platform visit our{" "}
                 <a href="#" className="underline transition">
                   Website
@@ -236,9 +212,8 @@ export default function BlogDetail() {
               </h2>
             </div>
 
-
-            <div className="flex flex-col gap-4 border-l-4 border-black dark:border-white px-8 md:px-13 mb-4 md:mb-0">
-              <div className="font-poppins font-normal text-[16px] leading-[24px] md:text-[18px] md:leading-[28px] text-[var(--foreground)]">
+            <div className="flex flex-col gap-4 border-l-4 border-[#232323] dark:border-white px-8 md:px-13 mb-4 md:mb-0">
+              <div className="fl3">
                 Article Written by
               </div>
 
@@ -251,21 +226,19 @@ export default function BlogDetail() {
                   />
                 </div>
                 <div>
-                  <p className="font-poppins font-medium text-[var(--foreground)] text-[12px] leading-[20px] md:text-[14px] md:leading-[24px]">
+                  <p className="fl4">
                     {blog.author.name}
                   </p>
-                  <p className="font-poppins font-normal text-[var(--muted)] text-[11px] leading-[18px] md:text-[12px] md:leading-[20px]">
-                    {blog.author.followers} followers • {blog.author.following} following
-                  </p>
+                  {/* <p className="font-poppins font-normal text-[var(--muted)] text-[11px] leading-[18px] md:text-[12px] md:leading-[20px]">
+                    {blog.author.followers} followers • {blog.author.following}{" "}
+                    following
+                  </p> */}
                 </div>
               </div>
             </div>
           </div>
         </section>
-
-
       </div>
     </div>
   );
 }
-
