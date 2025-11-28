@@ -453,7 +453,7 @@ const CategorySection = ({ category, products }) => {
               key={index}
               className="p-2"
               style={{
-                width: "min(400px, 90vw)", // Adjusted width for better fit
+                width: "min(400px, 90vw)",
               }}
             >
               {isDrive ? (

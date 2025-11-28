@@ -2,45 +2,36 @@ import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
 import ErrorBoundary from "@components/ErrorBoundary";
-
-const ProductsEdgeAi = dynamic(
-  () => import("@app/products/ProductsCategory/ProductsEdgeAi"),
-  {
-    ssr: false,
-    loading: () => <PageLoader />,
-  }
-);
+import ProductsEdgeAi from "../ProductsCategory/ProductsEdgeAi";
 
 const productsData = {
   "ai-drive": {
     title: "AI Drive | Tsecond",
     description:
       "U.2 form-factor AI accelerator built for rugged, real-time edge inferencing.",
-    image:
-      "https://tsecondtest.thedigitaldrift.in/ai-drive-front.png",
+    image: "https://tsecondtest.thedigitaldrift.in/ai-drive-front.png",
     url: "https://tsecondtest.thedigitaldrift.in/products/edge-ai?tab=ai-drive",
   },
   "bryck-ai-cube": {
     title: "BRYCK AI Cube | Tsecond",
     description:
       "Ruggedized GPU compute platform for mission-critical edge AI workloads.",
-    image:
-      "https://tsecondtest.thedigitaldrift.in/products/bryck-ai-cube.jpeg",
+    image: "https://tsecondtest.thedigitaldrift.in/products/bryck-ai-cube.jpeg",
     url: "https://tsecondtest.thedigitaldrift.in/products/edge-ai?tab=bryck-ai-cube",
   },
   "bryck-ai-mini": {
     title: "BRYCK AI Mini | Tsecond",
     description:
       "Compact and energy-efficient AI compute system for autonomous edge devices.",
-    image:
-      "https://tsecondtest.thedigitaldrift.in/BRYCK-Mini.png",
+    image: "https://tsecondtest.thedigitaldrift.in/BRYCK-Mini.png",
     url: "https://tsecondtest.thedigitaldrift.in/products/edge-ai?tab=bryck-ai-mini",
   },
   "bryck-ai-mini-gpu": {
     title: "BRYCK AI Mini GPU | Tsecond",
     description:
       "High-performance GPU server optimized for real-time AI inferencing at the tactical edge.",
-    image: "https://tsecondtest.thedigitaldrift.in/products/BRYCK-AI-Mini-GPU.png",
+    image:
+      "https://tsecondtest.thedigitaldrift.in/products/BRYCK-AI-Mini-GPU.png",
     url: "https://tsecondtest.thedigitaldrift.in/products/edge-ai?tab=bryck-ai-mini-gpu",
   },
   "bryck-ai": {
