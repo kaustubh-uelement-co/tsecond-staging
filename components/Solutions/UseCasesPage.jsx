@@ -316,7 +316,7 @@ const UseCaseSection = ({ section, index, router }) => {
             </p>
             </div>
             <div className="flex justify-center md:justify-start mt-12">
-              <div className="md:py-2 py-1 md:px-5 px-4 border border-[#232323] dark:border-[#fff] rounded-[6px] flex gap-2 items-center font-bold w-fit">
+              <div className="px-8 py-2 text-[14px] md:text-[22px] border border-[#232323] dark:border-[#fff] rounded-[6px] flex gap-2 items-center font-bold w-fit">
                 <button
                   className={`dark:text-white dark:bg-none`}
                   onClick={() => router.push("/contact")}
@@ -397,7 +397,7 @@ const OtherUseCaseCard = ({ useCase, router }) => {
         </p>
 
         <div className="flex justify-center">
-          <div className="border border-[#232323] dark:border-[#fff] md:py-2 py-1 md:px-5 px-4 rounded-[6px] flex gap-2 items-center font-bold w-fit">
+          <div className="px-8 py-2 text-[14px] md:text-[22px] border border-[#232323] dark:border-[#fff] rounded-[6px] flex gap-2 items-center font-bold w-fit">
             <button
               className={`dark:text-white dark:bg-none`}
               onClick={() => router.push("/contact")}
