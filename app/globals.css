@@ -350,7 +350,7 @@
 }
 
 .fl3{
-  @apply font-poppins md:text-[22px] text-[14px] text-[#232323] dark:text-[#fff];
+  @apply font-poppins md:text-[22px] text-[14px] text-[#232323] dark:text-[#fff] leading-[1.2] md:leading-[1.4];
 }
 
 .fl4{

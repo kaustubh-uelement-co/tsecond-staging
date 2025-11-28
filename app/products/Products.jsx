@@ -287,7 +287,7 @@ const HeroSection = ({ products }) => {
                   <div className="mb-4 flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-0">
                     <span className="fl1 !text-white">{product.category}</span>
                     <div className="hidden md:block w-[1px] h-12 bg-gray-500 dark:bg-gray-400 mx-4"></div>
-                    <div className="mb-2 md:mb-4 h-10 flex items-center">
+                    <div className="mb-4 md:mb-8 h-10 flex items-center">
                       {product.logoImg ? (
                         <div className="relative h-full w-32">
                           <Image
@@ -304,8 +304,8 @@ const HeroSection = ({ products }) => {
                       )}
                     </div>
                   </div>
-                  <h2 className="fl2 mb-4 !text-white">{product.title}</h2>
-                  <p className="fl4 !text-white mb-6 max-w-xl mx-auto md:mx-0">
+                  <h2 className="fl2 mb-2 !text-white">{product.title}</h2>
+                  <p className="fl4 !text-white mb-8 md:mb-10 max-w-xl mx-auto md:mx-0">
                     {product.description}
                   </p>
                   <button

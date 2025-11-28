@@ -369,11 +369,11 @@ const BryBlockV5 = () => {
                         )}
                       </div>
 
-                      <h1 className="fl1 text-left  mb-2">
+                      <h1 className="fl1 text-left mb-4">
                         Pioneering Edge AI + Storage
                       </h1>
 
-                      <p className="fl3 text-[#232323] dark:text-white mb-6 leading-relaxed">
+                      <p className="fl3 text-[#232323] dark:text-white mb-6">
                         {tab.content}
                       </p>
 
