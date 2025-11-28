@@ -542,7 +542,7 @@ export default function BlogContent({ data }) {
 
           <Swiper
             modules={[Navigation, Pagination]}
-            spaceBetween={15}
+            spaceBetween={10}
             slidesPerView="auto"
             speed={600}
             loop={false}
@@ -603,7 +603,7 @@ export default function BlogContent({ data }) {
             {data.articles.map((article) => (
               <SwiperSlide
                 key={article.id}
-                className="!transition-opacity !duration-500 !h-auto p-4 pb-6 my-10 md:my-0"
+                className="!transition-opacity !duration-500 !h-auto p-4 pr-0 pb-6 my-10 md:my-0"
                 style={{
                   width: "min(400px, 90vw)",
                 }}
