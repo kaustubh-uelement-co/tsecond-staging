@@ -79,7 +79,7 @@ const ProductsCategoryPageLayoutV4 = ({
               <section className="w-full text-center flex md:flex-row items-center container-padding flex-col gap-10 md:gap-2 md:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg">
                 <div className="text-left md:w-[60%] w-full">
                   <div className="flex w-fit items-center justify-between mx-auto md:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 px-3">
-                    <h1 className="text-[16px] md:text-[22px] font-bold text-white font-poppins-semibold">
+                    <h1 className="fl3 !text-white">
                       {tabContent[activeTab?.label]?.category}
                     </h1>
 
@@ -131,10 +131,10 @@ const ProductsCategoryPageLayoutV4 = ({
                   </div>
 
                   <div className="md:mt-20">
-                    <h1 className="text-xl md:text-3xl font-mont-semibold text-center md:text-left text-white">
+                    <h1 className="fl2 text-center md:text-left !text-white">
                       {tabContent[activeTab?.label]?.hero?.title}
                     </h1>
-                    <p className="mt-5 text-[#FFFBFB] text-center md:text-left md:w-[85%] text-[18px] md:text-[22px] w-full font-poppins-light">
+                    <p className="mt-5 !text-white text-center md:text-left md:w-[85%] fl3 w-full">
                       {tabContent[activeTab?.label]?.hero?.desc}
                     </p>
                   </div>
@@ -185,10 +185,10 @@ const ProductsCategoryPageLayoutV4 = ({
             </div>
 
             <div className="w-full flex flex-col items-center container-padding section-block-padding">
-              <p className="font-poppins-semibold text-[var(--black-white)] title-content-gap text-center md:text-[32px] text-[18px] md:w-[75%] w-full font-bold">
+              <p className="fl2 title-content-gap text-center  md:w-[75%] w-full">
                 {tabContent[activeTab?.label]?.hero?.desc2}
               </p>
-              <p className="text-[var(--black-white)] md:w-[75%] w-full bg-[#FBFBFB] dark:bg-[#323232] text-center p-8 rounded-[8px] font-poppins-light md:text-[20px] text-[14px]">
+              <p className="text-[var(--black-white)] fl3 md:w-[75%] w-full bg-[#FBFBFB] dark:bg-[#323232] text-center p-8 rounded-[8px]">
                 {tabContent[activeTab?.label]?.hero?.desc3}
               </p>
             </div>
@@ -206,7 +206,7 @@ const ProductsCategoryPageLayoutV4 = ({
                           openSectionTwo === index ? null : index
                         )
                       }
-                      className="text-[16px] text-left sm:text-[24px] font-mont-semibold text-[var(--black-white)] flex justify-between items-center w-full bg-white dark:bg-[#323232] py-6 rounded-[10px]"
+                      className="fl3 text-[var(--black-white)] flex justify-between items-center w-full bg-white dark:bg-[#323232] py-6 rounded-[10px]"
                     >
                       {item.title}
 
@@ -222,7 +222,7 @@ const ProductsCategoryPageLayoutV4 = ({
                         openSectionTwo === index ? "max-h-50" : "max-h-0"
                       }`}
                     >
-                      <div className="mt-1 text-[var(--black-white)] font-poppins-light w-[90%] mb-3 md:mb-6">
+                      <div className="mt-1 fl4 w-[90%] mb-3 md:mb-6">
                         {item.desc}
                       </div>
                     </div>
@@ -231,15 +231,15 @@ const ProductsCategoryPageLayoutV4 = ({
               </section>
 
               <section className="w-full flex flex-col gap-6 pt-10 md:pt-16 3xl:pt-20">
-                <h6 className="text-[20px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8">
+                <h6 className="fl1 text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8">
                   Key Capabilities
                 </h6>
                 {tabContent[activeTab.label]?.keycapabilities?.map((data) => (
                   <div key={data.title}>
-                    <h1 className="text-[16px] md:text-[24px] font-poppins text-[var(--black-white)] font-medium">
+                    <h1 className="fl3 text-[var(--black-white)]">
                       {data.title}
                     </h1>
-                    <p className="text-[var(--black-white)] font-poppins-light">
+                    <p className="text-[var(--black-white)] fl4">
                       {data.desc}
                     </p>
                   </div>
@@ -250,7 +250,7 @@ const ProductsCategoryPageLayoutV4 = ({
             {/* Deployment-Ready Platforms with Swiper */}
             {deploymentPlatforms.length > 0 && (
               <section className="w-full flex flex-col p-4 gap-6 bg-[#fafafa] dark:bg-[#555] container-padding section-block-padding">
-                <h6 className="text-[18px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8">
+                <h6 className="fl1 mb-4 md:mb-6 3xl:mb-8">
                   Deployment-Ready Platforms
                 </h6>
 
@@ -263,11 +263,11 @@ const ProductsCategoryPageLayoutV4 = ({
                           key={data.title}
                           className="bg-[#f4f4f4] dark:bg-[#323232] shadow-global p-4 rounded-[12px] flex flex-col items-center h-full"
                         >
-                          <h1 className="text-lg sm:text-2xl font-poppins-semibold text-center font-bold text-[var(--black-white)] min-h-[80px] flex items-center justify-center">
+                          <h1 className="fl3 text-center min-h-[80px] flex items-center justify-center">
                             {data.title}
                           </h1>
 
-                          <p className="mt-1 font-poppins text-center dark:text-white leading-relaxed font-poppins-light">
+                          <p className="mt-1 fl4 text-center dark:text-white leading-relaxed">
                             {data.desc}
                           </p>
                         </div>
@@ -293,11 +293,11 @@ const ProductsCategoryPageLayoutV4 = ({
                       {deploymentPlatforms.map((data, idx) => (
                         <SwiperSlide key={idx}>
                           <div className="bg-white dark:bg-[#323232] p-4 rounded-[12px] flex flex-col items-center h-full">
-                            <h1 className="text-[26px] font-poppins-semibold text-center font-bold text-[var(--black-white)] min-h-[80px] flex items-center justify-center">
+                            <h1 className="fl3 min-h-[80px] flex items-center justify-center">
                               {data.title}
                             </h1>
 
-                            <p className="text-[18px] font-poppins text-center dark:text-white leading-relaxed">
+                            <p className="fl4 text-center dark:text-white leading-relaxed">
                               {data.desc}
                             </p>
                           </div>
@@ -315,10 +315,10 @@ const ProductsCategoryPageLayoutV4 = ({
                           key={data.title}
                           className="bg-[#f4f4f4] dark:bg-[#323232] pb-8 rounded-[12px] flex flex-col items-center justify-center w-full min-h-[200px] mx-8"
                         >
-                          <h1 className="text-lg sm:text-2xl font-poppins-semibold text-center text-[var(--black-white)] min-h-[60px] flex items-center justify-center">
+                          <h1 className="fl3 text-center min-h-[60px] flex items-center justify-center">
                             {data.title}
                           </h1>
-                          <p className="mt-1 font-poppins text-center dark:text-white leading-relaxed">
+                          <p className="mt-1 fl4 text-center dark:text-white leading-relaxed">
                             {data.desc}
                           </p>
                         </div>
@@ -344,11 +344,11 @@ const ProductsCategoryPageLayoutV4 = ({
                       {deploymentPlatforms.map((data, idx) => (
                         <SwiperSlide key={idx} className="mb-6">
                           <div className="bg-[#f4f4f4] dark:bg-[#323232] shadow-[3px_3px_6px_0px_rgba(0,0,0,0.25)] pb-8 rounded-[12px] flex flex-col items-center justify-center min-h-[200px] mx-8 px-4">
-                            <h1 className="text-[20px] font-poppins-semibold text-center font-bold text-[var(--black-white)] min-h-[60px]  flex items-center justify-center">
+                            <h1 className="fl3 text-center min-h-[60px]  flex items-center justify-center">
                               {data.title}
                             </h1>
 
-                            <p className="text-[14px] font-poppins text-center dark:text-white leading-relaxed">
+                            <p className="fl4 text-center dark:text-white leading-relaxed">
                               {data.desc}
                             </p>
                           </div>
@@ -369,7 +369,7 @@ const ProductsCategoryPageLayoutV4 = ({
                     : "pb-10 md:pb-16 3xl:pb-20"
                 }`}
               >
-                <h4 className="text-[20px] md:text-[32px] font-mont-semibold text-[var(--black-white)] mb-4 md:mb-6 3xl:mb-8">
+                <h4 className="fl1 mb-4 md:mb-6 3xl:mb-8">
                   Technical Specifications
                 </h4>
 
@@ -387,9 +387,7 @@ const ProductsCategoryPageLayoutV4 = ({
                         {/* TITLE */}
                         <div
                           className="
-              font-poppins 
-              text-[15px] sm:text-[18px] md:text-[20px]
-              text-[#232323] dark:text-white
+              fl3
               pr-4
               border-r border-[#00000030] dark:border-[#6b6b6b]
               flex items-center
@@ -401,8 +399,8 @@ const ProductsCategoryPageLayoutV4 = ({
                         {/* VALUE */}
                         <div
                           className="
-              text-gray-700 dark:text-gray-300 
-              text-[14px] sm:text-[16px] md:text-[17px]
+              !text-gray-700 dark:!text-gray-300 
+              fl4
               md:pl-20 pl-6
               flex items-center font-poppins-light
             "

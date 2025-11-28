@@ -183,11 +183,11 @@ const HeroSection = () => {
 
       <div className="absolute inset-0 bg-black/60 dark:bg-black/70"></div>
       <div className="relative z-10 text-center text-white px-6 bg-white/10 backdrop-blur-lg md:p-20 p-10 rounded-[10px] border border-white/50">
-        <h1 className="text-[20px] md:text-[32px] font-mont-semibold mb-4">
-          NO CLOUD DEPENDENCY.
-          NO COMPROMISE.
+        <h1 className="fl1 !text-white mb-4">
+          No Cloud Dependency.
+          No Compromise.
         </h1>
-        <p className="text-lg md:text-xl max-w-3xl mx-auto">
+        <p className="fl3 !text-white max-w-3xl mx-auto">
           Empowering real-time intelligence at the Edge—secure, air-gapped, and
           built for the world's toughest environments.
         </p>
@@ -204,19 +204,19 @@ const IntroSection = () => {
       <div className="container-padding">
         <div className="flex flex-col-reverse lg:flex-row gap-12">
           <div className="flex-1 flex flex-col justify-between">
-            <p className="text-gray-700 font-poppins-semibold dark:text-gray-300 text-base md:text-lg mb-6 leading-relaxed text-center lg:text-left">
+            <p className="text-gray-700 dark:text-gray-300 fl3 mb-6 leading-relaxed text-center lg:text-left">
               Our advanced Edge AI and storage platforms are engineered for the
               most demanding conditions disconnected, power-denied, and
               communication restricted.
             </p>
 
-            <p className="text-gray-700 dark:text-gray-300 text-base md:text-lg mb-8 leading-relaxed text-center lg:text-left">
+            <p className="!text-gray-700 dark:!text-gray-300 fl4 mb-8 leading-relaxed text-center lg:text-left">
               From Rugged & compact devices to petabyte-scale systems:
             </p>
 
             <div className="flex flex-row items-center justify-center gap-2 md:gap-0 mb-8 overflow-hidden p-4 md:p-6 md:!pl-0">
               <div className="flex-1 lg:text-left">
-                <p className="text-gray-800 dark:text-gray-200 font-medium text-[10px] md:text-base">
+                <p className="text-gray-800 dark:text-gray-200 fl4">
                   Onboard AI inferencing for instant insights
                 </p>
               </div>
@@ -224,7 +224,7 @@ const IntroSection = () => {
               <div className="w-px h-12 md:h-16 bg-gray-400 dark:bg-gray-600 mx-2 md:mx-4"></div>
 
               <div className="flex-1 text-center lg:text-left">
-                <p className="text-gray-800 dark:text-gray-200 font-medium text-[10px] md:text-base">
+                <p className="text-gray-800 dark:text-gray-200 fl4">
                   Massive local storage for uninterrupted data capture
                 </p>
               </div>
@@ -232,7 +232,7 @@ const IntroSection = () => {
               <div className="w-px h-12 md:h-16 bg-gray-400 dark:bg-gray-600 mx-2 md:mx-4"></div>
 
               <div className="flex-1 text-center lg:text-left">
-                <p className="text-gray-800 dark:text-gray-200 font-medium text-[10px] md:text-base">
+                <p className="text-gray-800 dark:text-gray-200 fl4">
                   Seamless data mobility across domains
                 </p>
               </div>
@@ -303,15 +303,18 @@ const UseCaseSection = ({ section, index, router }) => {
           </div>
 
           <div className="flex-1 text-center md:text-left justify-between flex flex-col">
-            <h2 className="!font-mont-semibold title text-black dark:text-white mb-3">
+            <h2 className="fl1 mb-2">
               {section.imgTitle}
             </h2>
-            <h3 className="font-poppins text-[18px] md:text-[25px] text-black dark:text-white mb-6">
+            <div className="mb-4">
+
+            <h3 className="fl3 mb-2">
               {section.title}
             </h3>
-            <p className="text-gray-600 font-poppins-light dark:text-gray-400 text-sm md:text-base mb-6 leading-relaxed">
+            <p className="!text-gray-600 fl4 dark:!text-gray-400 mb-6 leading-relaxed">
               {section.text}
             </p>
+            </div>
             <div className="flex justify-center md:justify-start mt-12">
               <div className="md:py-2 py-1 md:px-5 px-4 border border-[#232323] dark:border-[#fff] rounded-[6px] flex gap-2 items-center font-bold w-fit">
                 <button
@@ -383,13 +386,13 @@ const OtherUseCaseCard = ({ useCase, router }) => {
       </div>
 
       <div className="py-6 flex-1 flex flex-col">
-        <h3 className="font-mont-semibold text-[20px] md:text-[22px] text-black dark:text-white mb-3">
+        <h3 className="fl2 text-center text-black dark:text-white mb-3">
           {useCase.imgTitle}
         </h3>
-        <h4 className="font-poppins text-[16px] md:text-[18px] text-black dark:text-white mb-3">
+        <h4 className="fl3 mb-3 text-center">
           {useCase.title}
         </h4>
-        <p className="text-gray-600 font-poppins-light dark:text-gray-400 text-sm mb-6 flex-1">
+        <p className="text-gray-600 fl4 dark:text-gray-400 text-center mb-6 flex-1">
           {useCase.text}
         </p>
 
