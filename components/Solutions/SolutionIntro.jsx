@@ -30,13 +30,11 @@ const SolutionIntro = ({
 
           {/* Content - 50% width */}
           <div className="w-full lg:w-1/2 flex flex-col ">
-            <h1 className="sub-title font-bold !font-poppins-semibold text-black mb-6 dark:text-white text-center lg:text-left">
-              {title}
-            </h1>
-            <h1 className="!font-poppins text-[16px] md:text-[18px] md:w-[80%] w-full text-[#232323] dark:text-white mb-6 text-center lg:text-left">
+            <h1 className="fl1 mb-6 text-center lg:text-left">{title}</h1>
+            <h1 className="fl3 md:w-[80%] w-full mb-6 text-center lg:text-left">
               {subtitle}
             </h1>
-            <p className="desc text-[#232323] leading-relaxed whitespace-pre-line dark:text-[#ccc] text-center lg:text-left !font-poppins-light">
+            <p className="fl4 leading-relaxed whitespace-pre-line text-center lg:text-left">
               {description}
             </p>
           </div>
@@ -52,15 +50,13 @@ const SolutionIntro = ({
                   onClick={() => toggle(index)}
                   className="w-full flex justify-between items-center py-6 text-left transition-colors duration-200"
                 >
-                  <h3 className="text-xl lg:text-2xl font-bold font-poppins-semibold text-gray-900 dark:text-white">
-                    {feature.title}
-                  </h3>
+                  <h3 className="fl2">{feature.title}</h3>
                   <div className="flex-shrink-0 ml-4">
                     {openIndex === index ? (
-                        <Minus className="md:w-7 md:h-7 h-5 w-5 text-gray-500 dark:text-white ml-2 text-gradient-primary" />
-                      ) : (
-                        <Plus className="md:w-7 md:h-7 h-5 w-5 text-gray-500 dark:text-white ml-2" />
-                      )}
+                      <Minus className="md:w-7 md:h-7 h-5 w-5 text-gray-500 dark:text-white ml-2 text-gradient-primary" />
+                    ) : (
+                      <Plus className="md:w-7 md:h-7 h-5 w-5 text-gray-500 dark:text-white ml-2" />
+                    )}
                   </div>
                 </button>
 
@@ -71,7 +67,7 @@ const SolutionIntro = ({
                       : "max-h-0 opacity-0"
                   }`}
                 >
-                  <p className="text-[#232323] dark:text-[#ccc] text-base lg:text-lg pb-6 leading-relaxed font-poppins-light">
+                  <p className="fl4 pb-6 leading-relaxed ">
                     {feature.description}
                   </p>
                 </div>

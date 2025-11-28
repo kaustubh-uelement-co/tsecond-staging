@@ -28,10 +28,10 @@ function SolutionHeroV2({
       <div className="relative z-20 h-full px-6 md:px-16">
         {/* Desktop - Title & Subtitle (Bottom Left) */}
         <div className="hidden md:block absolute left-16 bottom-16 max-w-2xl">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 capitalize">
+          <h1 className="fl1 !text-white mb-4 capitalize">
             {title}
           </h1>
-          <p className="text-lg md:text-xl text-white/90 max-w-xl">
+          <p className="fl3 !text-white/90 max-w-xl">
             {subtitle}
           </p>
         </div>
@@ -58,7 +58,7 @@ function SolutionHeroV2({
                   </div>
 
                   {/* Feature Text */}
-                  <span className="text-white text-sm md:text-base font-medium tracking-wide uppercase">
+                  <span className="!text-white fl4 tracking-wide uppercase">
                     {feature}
                   </span>
                 </div>
@@ -71,10 +71,10 @@ function SolutionHeroV2({
         <div className="md:hidden absolute bottom-8 left-1/2 -translate-x-1/2 w-full max-w-md px-6 ">
           {/* Mobile - Title Above Box */}
           <div className="text-center mb-6">
-            <h1 className="text-3xl font-bold text-white mb-2 capitalize">
+            <h1 className="fl1 !text-white mb-2 capitalize">
               {title}
             </h1>
-            <p className="text-base text-white/90">{subtitle}</p>
+            <p className="fl3 !text-white/90">{subtitle}</p>
           </div>
 
           {/*  Box */}
@@ -98,7 +98,7 @@ function SolutionHeroV2({
                   </div>
 
                   {/* Feature Text */}
-                  <span className="text-white text-sm md:text-base font-medium tracking-wide uppercase">
+                  <span className="!text-white fl4 tracking-wide uppercase">
                     {feature}
                   </span>
                 </div>

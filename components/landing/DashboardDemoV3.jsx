@@ -162,20 +162,20 @@ const DashboardDemoV3 = () => {
                         <h2 className="fl1 !text-white">
                           {slide.subtitle}
                         </h2>
-                        <p className="fl3 text-gray-200 leading-relaxed lg:text-left text-center">
+                        <p className="fl3 !text-gray-200 leading-relaxed lg:text-left text-center">
                           {slide.shortDescription}
                         </p>
                       </div>
 
                       {/* Highlights row */}
-                      <div className="flex flex-row items-center gap-4 sm:gap-6 text-xs md:text-sm text-gray-100 h-[80px] py-4">
+                      <div className="flex flex-row items-center gap-4 sm:gap-6 text-xs md:text-sm !text-gray-100 h-[80px] py-4">
                         {slide.highlights.map((h, idx) => (
                           <React.Fragment key={idx}>
-                            <span className="fl4 px-2 text-center w-full md:w-auto">
+                            <span className="fl4 px-2 text-center w-full md:w-auto !text-gray-100">
                               {h}
                             </span>
                             {idx < slide.highlights.length - 1 && (
-                              <div className="block w-px h-6 bg-white/90 " />
+                              <div className="block w-px h-6 !bg-white/90 " />
                             )}
                           </React.Fragment>
                         ))}
