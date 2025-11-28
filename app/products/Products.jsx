@@ -325,7 +325,6 @@ const HeroSection = ({ products }) => {
 };
 
 const CategorySection = ({ category, products }) => {
-  // Separate refs for desktop and mobile
   const prevRefDesktop = useRef(null);
   const nextRefDesktop = useRef(null);
   const prevRefMobile = useRef(null);
@@ -337,21 +336,18 @@ const CategorySection = ({ category, products }) => {
   const isDrive = category === "Drive";
   const slidesPerView = isDrive ? 2.01 : 3.2;
 
-  // Simple and reliable check
-  // Desktop: For Drive (2 slides shown), need > 2 products. For others (3.2 slides), need > 3 products
   const needsDesktopNavigation = isDrive
     ? products.length > 2
     : products.length > 3;
 
-  // Mobile: Always show if more than 1 product (since we show ~1.1 slides)
   const needsMobileNavigation = products.length > 1;
 
   return (
     <div className="container-padding mb-16">
-      <div className="flex items-center justify-between text-center md:text-start mb-6 ">
+      <div className="flex items-center justify-between text-center md:text-start mb-6">
         <h2 className="fl1 !w-full">{category}</h2>
 
-        {/* Desktop Navigation Buttons - Top Right */}
+        {/* Desktop Navigation Buttons */}
         {needsDesktopNavigation && (
           <div className="hidden md:flex gap-2">
             <button
@@ -374,9 +370,8 @@ const CategorySection = ({ category, products }) => {
         )}
       </div>
 
-      {/* Wrapper for mobile navigation positioning */}
       <div className="relative">
-        {/* Mobile Navigation Buttons - On Sides, Vertically Centered */}
+        {/* Mobile Navigation Buttons */}
         {needsMobileNavigation && (
           <div className="md:hidden">
             <button
@@ -400,29 +395,28 @@ const CategorySection = ({ category, products }) => {
 
         <Swiper
           modules={[Navigation, Pagination]}
-          spaceBetween={20}
-          slidesPerView={1}
-          centeredSlides={true}
+          spaceBetween={15}
+          slidesPerView="auto"
+          centeredSlides={false} // CHANGED: Set to false for desktop
           loop={false}
           breakpoints={{
             0: {
               slidesPerView: 1.1,
-              spaceBetween: 0,
-              centeredSlides: true,
+              spaceBetween: 10,
+              centeredSlides: true, // Keep centered for mobile
             },
             640: {
-              slidesPerView: isDrive ? 1 : 2,
+              slidesPerView: isDrive ? 1.5 : 2,
               centeredSlides: false,
               spaceBetween: 15,
             },
             1024: {
               slidesPerView: slidesPerView,
-              centeredSlides: false,
+              centeredSlides: false, // Disable centering for desktop
               spaceBetween: 20,
             },
           }}
           onBeforeInit={(swiper) => {
-            // Assign both desktop and mobile refs
             swiper.params.navigation.prevEl = [
               prevRefDesktop.current,
               prevRefMobile.current,
@@ -455,7 +449,13 @@ const CategorySection = ({ category, products }) => {
           className="hero-swiper category-swiper-mobile"
         >
           {products.map((product, index) => (
-            <SwiperSlide key={index} className=" p-2">
+            <SwiperSlide
+              key={index}
+              className="p-2"
+              style={{
+                width: "min(400px, 90vw)", // Adjusted width for better fit
+              }}
+            >
               {isDrive ? (
                 <DriveCard product={product} />
               ) : (

@@ -238,7 +238,7 @@ const CertificatesAndAwards = () => {
               <SwiperSlide
                 key={cert.id}
                 className="p-4"
-                style={{ width: "480px" }}
+                style={{ width: "min(480px, 90vw)" }}
               >
                 <div
                   className="bg-[var(--white-gray)] shadow-global w-full h-[250px] 2xl:h-[300px] md:min-h-[300px] transition-all transform 

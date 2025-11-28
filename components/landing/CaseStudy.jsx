@@ -233,7 +233,7 @@ const CaseStudy = () => {
               <SwiperSlide
                 key={index}
                 className="p-4"
-                style={{ width: "480px" }}
+                style={{ width: "min(480px, 90vw)" }}
               >
                 <CaseStudyCard study={study} />
               </SwiperSlide>

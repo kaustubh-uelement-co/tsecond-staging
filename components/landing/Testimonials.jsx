@@ -118,7 +118,7 @@ export default function Testimonials() {
               <SwiperSlide
                 key={t.id}
                 className="!h-auto p-4 pb-6 "
-                style={{ width: "480px" }}
+                style={{ width: "min(480px, 90vw)" }}
               >
                 <div
                   className="bg-[var(--white-black)] rounded-[10px] p-6 flex flex-col gap-6 
