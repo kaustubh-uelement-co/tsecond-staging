@@ -533,7 +533,7 @@ const StandardCard = ({ product, index }) => {
 
         <div className="flex justify-center">
           <button
-            className="px-8 py-2 text-[14px] md:text-[22px] border-1 border-[#232223] dark:border-white text-[#232223] dark:text-white rounded-[6px] hover:bg-[#232223] hover:text-white dark:hover:bg-white dark:hover:text-[#232223] transition min-w-[200px]"
+            className="card-btn"
             onClick={() => router.push(product.link)}
           >
             Know more
@@ -587,7 +587,7 @@ const DriveCard = ({ product }) => {
 
         <div className="flex justify-center">
           <button
-            className="px-8 py-2 text-[14px] md:text-[22px] border-1 border-[#232223] dark:border-white text-[#232223] dark:text-white rounded-[6px] hover:bg-[#232223] hover:text-white dark:hover:bg-white dark:hover:text-[#232223] transition min-w-[200px]"
+            className="card-btn"
             onClick={() => router.push(product.link)}
           >
             Know more

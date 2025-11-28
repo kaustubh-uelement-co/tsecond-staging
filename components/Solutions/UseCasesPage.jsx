@@ -167,18 +167,18 @@ const UseCasesPage = () => {
   );
 };
 
-const HeroSection = ({showBreadcrumb = false, breadObj}) => {
+const HeroSection = ({ showBreadcrumb = false, breadObj }) => {
   return (
-   <div
-        className="w-full relative transition-colors pt-6 py-16 md:py-22 3xl:py-26 container-padding !text-white"
-        style={{
+    <div
+      className="w-full relative transition-colors pt-6 py-16 md:py-22 3xl:py-26 container-padding !text-white"
+      style={{
         backgroundColor: "#050816",
         backgroundImage: "url('/applicationsOPT/solutionHeroSectionimg.png')",
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat",
       }}
-      >
+    >
       <div className="absolute inset-0 bg-black/70"></div>
       {showBreadcrumb && (
         <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
@@ -240,10 +240,10 @@ const IntroSection = () => {
               </div>
             </div>
 
-            <div className="flex justify-center lg:justify-start">
-              <div className="border border-[#232323] dark:border-[#fff] md:py-2 py-1 md:px-5 px-4 rounded-[6px] flex gap-2 items-center text-[20px] justify-center text-center font-bold min-w-[180px]">
+            <div className="flex justify-center lg:justify-start text-center">
+              <div className="card-btn">
                 <button
-                  className={`dark:text-white dark:bg-none text-center`}
+               
                   onClick={() => router.push("/products")}
                 >
                   Know More
@@ -313,7 +313,7 @@ const UseCaseSection = ({ section, index, router }) => {
               </p>
             </div>
             <div className="flex justify-center md:justify-start mt-12">
-              <div className="px-8 py-2 text-[14px] md:text-[22px] border border-[#232323] dark:border-[#fff] rounded-[6px] flex gap-2 items-center font-bold w-fit">
+              <div className="card-btn">
                 <button
                   className={`dark:text-white dark:bg-none`}
                   onClick={() => router.push("/contact")}
@@ -404,7 +404,7 @@ const OtherUseCaseCard = ({ useCase, router }) => {
         </p>
 
         <div className="flex justify-center">
-          <div className="px-8 py-2 text-[14px] md:text-[22px] border border-[#232323] dark:border-[#fff] rounded-[6px] flex gap-2 items-center font-bold w-fit">
+          <div className="card-btn">
             <button
               className={`dark:text-white dark:bg-none`}
               onClick={() => router.push("/contact")}
