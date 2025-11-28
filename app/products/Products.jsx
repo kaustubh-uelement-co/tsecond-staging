@@ -265,10 +265,10 @@ const HeroSection = ({ products }) => {
         >
           {products.map((product, index) => (
             <SwiperSlide key={index} className="">
-              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 p-10 mb-6 rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
+              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 p-10 mb-6 rounded-[6px] border-[0.5px] border-white/60 glass-box">
                 {/* Right - Image (First on mobile) */}
                 <div className="flex-1 flex justify-end order-1 md:order-2 w-full ">
-                  <div className="relative w-full max-w-md h-[280px] md:h-[300px] rounded-[8px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center">
+                  <div className="relative w-full max-w-md h-[280px] md:h-[300px] rounded-[6px] border-[0.5px] border-white/60 glass-box shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center">
                     <div className="relative w-full h-full">
                       <Image
                         src={product?.img}

@@ -431,7 +431,7 @@ const NavbarV3 = () => {
                 <div
                   className={`absolute top-full w-fit
 bg-[var(--megamenu-bg)] backdrop-blur-2xl backdrop-saturate-150
-text-white shadow-xl border border-white/30 rounded-md
+text-white shadow-xl border border-white/30 rounded-[6px]
 overflow-hidden
 transform transition-all duration-500 ease-[cubic-bezier(0.25,0.8,0.25,1)]
 origin-top

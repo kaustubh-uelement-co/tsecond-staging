@@ -182,7 +182,7 @@ const HeroSection = () => {
       />
 
       <div className="absolute inset-0 bg-black/60 dark:bg-black/70"></div>
-      <div className="relative z-10 text-center text-white px-6 bg-white/10 backdrop-blur-lg md:p-20 p-10 rounded-[10px] border border-white/50">
+      <div className="relative z-10 text-center text-white px-6 glass-box md:p-20 p-10 rounded-[6px] border border-white/50">
         <h1 className="fl1 !text-white mb-4">
           No Cloud Dependency.
           No Compromise.

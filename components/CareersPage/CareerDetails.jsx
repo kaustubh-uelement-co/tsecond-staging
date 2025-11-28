@@ -367,7 +367,7 @@ const CareerDetails = () => {
           }}
       >
         <div className="absolute inset-0 bg-black/50"></div>
-        <div className="relative text-center px-6 bg-[#d4d4d410] backdrop-blur-lg md:p-20 p-10 rounded-[10px] border border-white/50">
+        <div className="relative text-center px-6 glass-box md:p-20 p-10 rounded-[6px] border border-white/50">
           <h1 className="text-[26px] md:text-[38px] font-poppins-semibold mb-1 font-bold">
             Your Next Career
           </h1>

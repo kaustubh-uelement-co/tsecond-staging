@@ -29,8 +29,8 @@ export default function CookieBanner() {
   if (!showBanner) return null;
 
   return (
-    <div className="fixed bottom-4 left-4 right-4 rounded-[8px] bg-[#232323] text-white p-3 md:p-4 z-50">
-      <div className="mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-3 md:gap-4">
+    <div className="fixed bottom-4 w-fit left-12 3xl:left-16 right-4 rounded-[6px] glass-box text-white p-3 md:p-4 z-50">
+      <div className="mx-auto flex flex-col items-start gap-3 md:gap-4">
         {/* Message */}
         <p className="flex-1 text-sm md:text-base leading-relaxed text-center md:text-left">
           We use cookies to improve your experience and analyze site traffic.
@@ -40,7 +40,7 @@ export default function CookieBanner() {
         </p>
 
         {/* Buttons */}
-        <div className="flex gap-2 md:gap-3 w-full md:w-auto items-center justify-center">
+        <div className="flex gap-2 md:gap-3 w-full items-center justify-center">
           <button
             onClick={handleReject}
             className="px-4 md:px-7 py-2 bg-[#EEE] rounded-[6px] text-[#232323] font-medium text-[14px] md:text-[18px]"
@@ -49,7 +49,7 @@ export default function CookieBanner() {
           </button>
           <button
             onClick={handleAccept}
-            className="gradient-bg-btn"
+            className="gradient-bg-btn md:!text-[18px] !text-[14px]"
           >
             Accept All
           </button>

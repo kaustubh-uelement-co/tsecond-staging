@@ -76,7 +76,7 @@ const ProductsCategoryPageLayoutV4 = ({
                 backgroundRepeat: "no-repeat",
               }}
             >
-              <section className="w-full text-center flex md:flex-row items-center container-padding flex-col gap-10 md:gap-2 md:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg">
+              <section className="w-full text-center flex md:flex-row items-center container-padding flex-col gap-10 md:gap-2 md:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60 glass-box">
                 <div className="text-left md:w-[60%] w-full">
                   <div className="flex w-fit items-center justify-between mx-auto md:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 px-3">
                     <h1 className="fl3 !text-white">
