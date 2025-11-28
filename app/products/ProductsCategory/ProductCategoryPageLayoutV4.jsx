@@ -253,7 +253,7 @@ const ProductsCategoryPageLayoutV4 = ({
                 </h6>
 
                 {/* Desktop - Show grid if 4 or less, Swiper if more */}
-                <div className="hidden md:block">
+                <div className="">
                   <Swiper
                     modules={[Pagination, Autoplay]}
                     spaceBetween={15}
@@ -281,8 +281,8 @@ const ProductsCategoryPageLayoutV4 = ({
                           width: "min(400px, 90vw)",
                         }}
                       >
-                        <div className="bg-[#f4f4f4] dark:bg-[#323232] shadow-global p-4 rounded-[12px] flex flex-col items-center h-full">
-                          <h1 className="fl3 text-center min-h-[80px] flex items-center justify-center">
+                        <div className="bg-[#f4f4f4] dark:bg-[#323232] shadow-global p-6 rounded-[12px] flex flex-col items-center h-full">
+                          <h1 className="fl3 text-center flex items-center justify-center">
                             {data.title}
                           </h1>
 
@@ -293,64 +293,6 @@ const ProductsCategoryPageLayoutV4 = ({
                       </SwiperSlide>
                     ))}
                   </Swiper>
-                </div>
-
-                {/* Mobile view */}
-                <div className="block md:hidden">
-                  {deploymentPlatforms.length <= 1 ? (
-                    <div className="flex justify-center">
-                      {deploymentPlatforms.map((data) => (
-                        <div
-                          key={data.title}
-                          className="bg-[#f4f4f4] dark:bg-[#323232] pb-8 rounded-[12px] flex flex-col items-center justify-center w-full min-h-[200px] mx-8"
-                        >
-                          <h1 className="fl3 text-center min-h-[60px] flex items-center justify-center">
-                            {data.title}
-                          </h1>
-                          <p className="mt-1 fl4 text-center dark:text-white leading-relaxed">
-                            {data.desc}
-                          </p>
-                        </div>
-                      ))}
-                    </div>
-                  ) : (
-                    <Swiper
-                      modules={[Pagination, Autoplay]}
-                      spaceBetween={15}
-                      slidesPerView="auto"
-                      autoplay={{
-                        delay: 3000,
-                        disableOnInteraction: false,
-                      }}
-                      pagination={{
-                        clickable: true,
-                        bulletClass: "swiper-pagination-bullet hero-bullet",
-                        bulletActiveClass:
-                          "swiper-pagination-bullet-active hero-bullet-active",
-                      }}
-                      className="hero-swiper"
-                    >
-                      {deploymentPlatforms.map((data, idx) => (
-                        <SwiperSlide
-                          key={idx}
-                          className="mb-6"
-                          style={{
-                            width: "min(400px, 90vw)",
-                          }}
-                        >
-                          <div className="bg-[#f4f4f4] dark:bg-[#323232] shadow-[3px_3px_6px_0px_rgba(0,0,0,0.25)] pb-8 rounded-[12px] flex flex-col items-center justify-center min-h-[200px] mx-8 px-4">
-                            <h1 className="fl3 text-center min-h-[60px]  flex items-center justify-center">
-                              {data.title}
-                            </h1>
-
-                            <p className="fl4 text-center dark:text-white leading-relaxed">
-                              {data.desc}
-                            </p>
-                          </div>
-                        </SwiperSlide>
-                      ))}
-                    </Swiper>
-                  )}
                 </div>
               </section>
             )}
