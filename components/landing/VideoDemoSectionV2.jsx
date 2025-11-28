@@ -140,7 +140,7 @@ const VideoDemoSectionV2 = () => {
             >
               <span
                 className={`fl3 ${
-                  isActive ? "text-white" : "text-white/70"
+                  isActive ? "!text-white" : "!text-white/70"
                 }`}
               >
                 {video.title}
@@ -205,7 +205,7 @@ const VideoDemoSectionV2 = () => {
                 <div className="absolute inset-0 bg-black/70"></div>
 
                 <div className="absolute md:bottom-[40px] 3xl:bottom-[60px] 3xl:right-[60px] md:right-[40px] bottom-4 right-2 z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-[#434956] md:p-6 p-4 border-[0.5px] border-white rounded-[12px] backdrop-blur-lg text-left">
-                  <div className="text-white fl3 mb-6">
+                  <div className="!text-white fl3 mb-6">
                     {video.text}
                   </div>
 
@@ -214,7 +214,7 @@ const VideoDemoSectionV2 = () => {
                       <div className="grid grid-cols-1 md:grid-cols-2 md:gap-4 gap-3">
                         {video.bulletPoints.map((p, i) => (
                           <li key={i}
-                            className="relative fl4 text-white leading-[1.4] md:mr-6"
+                            className="relative fl4 !text-white leading-[1.4] md:mr-6"
                           >
                             {p}
                           </li>
