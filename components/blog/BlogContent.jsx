@@ -471,7 +471,7 @@ export default function BlogContent({ data }) {
 
 
       {/* ===== ARTICLES SECTION ===== */}
-      <section className="container-padding section-block-padding bg-white dark:bg-[#323232]">
+      <section className="container-padding section-block-bottom bg-white dark:bg-[#323232]">
         <div className="flex items-center justify-between">
           <h2 className="fl1 title-content-gap">Articles</h2>
 

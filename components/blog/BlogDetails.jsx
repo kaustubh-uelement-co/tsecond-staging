@@ -102,7 +102,7 @@ export default function BlogDetail() {
           </p>
         </div>
 
-        <div className="relative w-full aspect-video sm:aspect-[16/8] md:aspect-[16/7] rounded-[24px] overflow-hidden mb-3 sm:mb-4">
+        <div className="relative w-full aspect-video sm:aspect-[16/8] md:aspect-[16/7] rounded-[12px] overflow-hidden mb-3 sm:mb-4">
           <Image
             src={blog.image}
             alt={blog.title}
@@ -113,12 +113,12 @@ export default function BlogDetail() {
         </div>
 
         {/* Engagement Bar */}
-        <div className="flex flex-col sm:flex-row items-start sm:items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0">
+        <div className="flex flex-col items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0">
           <button
-            className="flex items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors fl4"
+            className="flex flex-col items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors fl4"
             onClick={handleShare}
           >
-            <Share2 size={18} className="sm:w-5 sm:h-5" />
+            <img src="/forward.svg" alt="" className="size-7 md:size-10"/>
             <span>Share</span>
           </button>
         </div>
@@ -197,7 +197,7 @@ export default function BlogDetail() {
           ))}
         </article>
 
-        <section className="w-full">
+        <section className="w-full ">
           <div className="flex flex-col md:flex-row items-center md:justify-between gap-8">
             <div className="bg-[#EDEDED] dark:bg-[#323232] rounded-lg p-8 md:p-13 flex-1">
               <h2 className="fl2">
@@ -212,7 +212,7 @@ export default function BlogDetail() {
               </h2>
             </div>
 
-            <div className="flex flex-col gap-4 border-l-4 border-[#232323] dark:border-white px-8 md:px-13 mb-4 md:mb-0">
+            <div className="flex flex-col gap-4 border-l-2 border-[#232323] dark:border-white px-8 mb-4 md:mb-0">
               <div className="fl3">
                 Article Written by
               </div>
