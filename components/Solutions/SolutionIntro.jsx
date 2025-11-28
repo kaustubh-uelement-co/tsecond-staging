@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
+import Image from "next/image";
 
 const SolutionIntro = ({
   title,
@@ -20,11 +21,13 @@ const SolutionIntro = ({
         {/* Hero Section */}
         <div className="flex flex-col lg:flex-row gap-8 mb-12">
           {/* Image - 50% width */}
-          <div className="w-full lg:w-1/2">
-            <img
+
+          <div className="relative w-full md:w-1/2 h-[260px] md:h-auto shadow-lg rounded-[12px]">
+            <Image
+              fill
               src={imageSrc}
               alt="Solution illustration"
-              className="w-full h-[200px] lg:h-[330px] 3xl:h-[270px] object-cover rounded-[12px]"
+              className="object-cover rounded-[12px]"
             />
           </div>
 
