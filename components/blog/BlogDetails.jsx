@@ -184,19 +184,22 @@ export default function BlogDetail() {
       </div>
 
       {/* Continue Article Content */}
-      <div className=" mx-auto">
+
+        <div className="mx-auto">
+      {blog.content?.continuation && (
         <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none container-padding section-block-padding">
           {/* Continuation Paragraphs */}
           {blog.content?.continuation?.map((paragraph, index) => (
             <p
-              key={index}
-              className="fl4 md:text-left mb-4 sm:mb-6"
+            key={index}
+            className="fl4 md:text-left mb-4 sm:mb-6"
             >
               {paragraph}
             </p>
           ))}
         </article>
 
+        )}
         <section className="w-full ">
           <div className="flex flex-col md:flex-row items-center md:justify-between gap-8">
             <div className="bg-[#EDEDED] dark:bg-[#323232] rounded-lg p-8 md:p-13 flex-1">
@@ -212,7 +215,7 @@ export default function BlogDetail() {
               </h2>
             </div>
 
-            <div className="flex flex-col gap-4 border-l-2 border-[#232323] dark:border-white px-8 mb-4 md:mb-0">
+            <div className="flex flex-col gap-4 border-l-2 border-[#232323] dark:border-white md:pr-14 px-6 mb-4 md:mb-0">
               <div className="fl3">
                 Article Written by
               </div>

@@ -583,7 +583,6 @@ export const blogData = {
             },
           ],
         },
-        continuation: ["The stock is up 413% in the past 12 months."],
       },
     },
     {
