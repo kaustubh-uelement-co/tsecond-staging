@@ -184,8 +184,7 @@ const HeroSection = () => {
       <div className="absolute inset-0 bg-black/60 dark:bg-black/70"></div>
       <div className="relative z-10 text-center text-white px-6 glass-box md:p-20 p-10 rounded-[6px] border border-white/50">
         <h1 className="fl1 !text-white mb-4">
-          No Cloud Dependency.
-          No Compromise.
+          No Cloud Dependency. No Compromise.
         </h1>
         <p className="fl3 !text-white max-w-3xl mx-auto">
           Empowering real-time intelligence at the Edge—secure, air-gapped, and
@@ -303,17 +302,12 @@ const UseCaseSection = ({ section, index, router }) => {
           </div>
 
           <div className="flex-1 text-center md:text-left justify-between flex flex-col">
-            <h2 className="fl1 mb-2">
-              {section.imgTitle}
-            </h2>
+            <h2 className="fl1 mb-2">{section.imgTitle}</h2>
             <div className="mb-4">
-
-            <h3 className="fl3 mb-2">
-              {section.title}
-            </h3>
-            <p className="!text-gray-600 fl4 dark:!text-gray-400 mb-6 leading-relaxed">
-              {section.text}
-            </p>
+              <h3 className="fl3 mb-2">{section.title}</h3>
+              <p className="!text-gray-600 fl4 dark:!text-gray-400 mb-6 leading-relaxed">
+                {section.text}
+              </p>
             </div>
             <div className="flex justify-center md:justify-start mt-12">
               <div className="px-8 py-2 text-[14px] md:text-[22px] border border-[#232323] dark:border-[#fff] rounded-[6px] flex gap-2 items-center font-bold w-fit">
@@ -340,27 +334,39 @@ const OtherUseCasesSection = ({ useCases, router }) => {
           Other Use Cases
         </h2>
 
-        <div className="hidden md:grid grid-cols-3 gap-8">
+        {/* <div className="hidden md:grid grid-cols-3 gap-8">
           {useCases.map((useCase, index) => (
             <OtherUseCaseCard key={index} useCase={useCase} router={router} />
           ))}
-        </div>
+        </div> */}
 
-        <div className="block md:hidden">
+        <div className="flex justify-center w-full">
           <Swiper
             modules={[Pagination]}
-            spaceBetween={20}
-            slidesPerView={1}
+            spaceBetween={15}
+            slidesPerView="auto"
             pagination={{
               clickable: true,
-              bulletClass: "swiper-pagination-bullet other-use-case-bullet",
+              bulletClass: "swiper-pagination-bullet hero-bullet",
               bulletActiveClass:
-                "swiper-pagination-bullet-active other-use-case-bullet-active",
+                "swiper-pagination-bullet-active hero-bullet-active",
             }}
-            className="other-use-case-swiper"
+            touchEventsTarget="container"
+            simulateTouch={true}
+            allowTouchMove={true}
+            // breakpoints={{
+            //   0: { slidesPerView: 1 },
+            //   768: { slidesPerView: 2.4 },
+            //   1024: { slidesPerView: 3.4 },
+            // }}
+            className="overflow-hidden hero-swiper"
           >
             {useCases.map((useCase, index) => (
-              <SwiperSlide key={index}>
+              <SwiperSlide
+                key={index}
+                className="!h-auto p-4 pb-6 "
+                style={{ width: "min(435px, 90vw)" }}
+              >
                 <OtherUseCaseCard useCase={useCase} router={router} />
               </SwiperSlide>
             ))}
@@ -389,9 +395,7 @@ const OtherUseCaseCard = ({ useCase, router }) => {
         <h3 className="fl2 text-center text-black dark:text-white mb-3">
           {useCase.imgTitle}
         </h3>
-        <h4 className="fl3 mb-3 text-center">
-          {useCase.title}
-        </h4>
+        <h4 className="fl3 mb-3 text-center">{useCase.title}</h4>
         <p className="text-gray-600 fl4 dark:text-gray-400 text-center mb-6 flex-1">
           {useCase.text}
         </p>
