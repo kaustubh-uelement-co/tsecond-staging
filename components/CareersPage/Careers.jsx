@@ -36,6 +36,29 @@ export default function Careers() {
     setCurrentPage(pageFromURL - 1);
   }, [pageFromURL]);
 
+  useEffect(() => {
+    const storedCountryCode = localStorage.getItem("selectedCountry");
+
+    if (storedCountryCode) {
+      let selectedLocation = null;
+
+      if (storedCountryCode === "IN") {
+        selectedLocation = LocationOptions.find((opt) => opt.value === "India");
+      } else if (storedCountryCode === "US") {
+        selectedLocation = LocationOptions.find((opt) => opt.value === "USA");
+      } else if (storedCountryCode === "GB") {
+        selectedLocation = LocationOptions.find((opt) => opt.value === "UK");
+      }
+
+      if (selectedLocation) {
+        setFilters((prev) => ({
+          ...prev,
+          Location: selectedLocation,
+        }));
+      }
+    }
+  }, []);
+
   const itemsPerPage = 8;
   useEffect(() => {
     if (location.state?.page !== undefined) {
@@ -164,11 +187,7 @@ export default function Careers() {
 
         {/* ABOUT SECTION */}
         <div className="bg-[#EEE] dark:bg-[var(--background)] dark:text-[var(--foreground)] container-padding section-block-padding">
-          <h3
-            className="title title-content-gap"
-          >
-            About Tsecond
-          </h3>
+          <h3 className="title title-content-gap">About Tsecond</h3>
           <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-stretch">
             {/* Image Section */}
             <div className="flex-1">
@@ -361,11 +380,7 @@ export default function Careers() {
 
                     {/* Apply Now Button */}
                     <div className="w-full flex md:justify-end justify-center">
-                  
-                        <span className="gradient-bg-btn">
-                          Apply Now
-                        </span>
-                    
+                      <span className="gradient-bg-btn">Apply Now</span>
                     </div>
                   </div>
                 ))
