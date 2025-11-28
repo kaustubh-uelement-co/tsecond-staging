@@ -125,7 +125,7 @@ export default function Testimonials() {
                   <div className="flex items-start justify-between flex-shrink-0  pb-6 relative ">
                     <div className="flex items-center gap-3">
                       <div>
-                        <h3 className="fl2">{t.name}</h3>
+                        <h3 className="fl2-1">{t.name}</h3>
                         <p
                           className="fl4"
                           // style={{ color: "var(--muted)" }}

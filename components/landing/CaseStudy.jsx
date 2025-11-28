@@ -288,7 +288,7 @@ const CaseStudyCard = ({ study }) => {
       {/* Category Header */}
       <div className="px-4 md:px-6 pt-4 md:pt-5 pb-5 flex-shrink-0">
         <h3
-          className="fl2 text-black/60 dark:text-white"
+          className="fl2 !text-black/60 dark:!text-white"
           style={{ fontWeight: 900 }}
         >
           {study.category}

@@ -115,6 +115,13 @@
   }
 
   @font-face {
+    font-family: "PoppinsMedium";
+    src: url("/fonts/Poppins-Medium.ttf");
+    font-weight: 200;
+    font-display: swap;
+  }
+
+  @font-face {
     font-family: "MontserratLight";
     src: url("/fonts/Montserrat-Light.woff2");
     font-weight: 300;
@@ -188,6 +195,7 @@
   --font-poppins-bold: "PoppinsBold", sans-serif;
   --font-poppins-semibold: "PoppinsSemiBold", sans-serif;
   --font-poppins-light: "PoppinsLight", sans-serif;
+  --font-poppins-medium: "PoppinsMedium", sans-serif;
   --font-mont: "Montserrat", sans-serif;
   --font-mont-bold: "MontserratBold", sans-serif;
   --font-mont-light: "MontserratLight", sans-serif;
@@ -347,6 +355,10 @@
 
 .fl2{
   @apply font-poppins-semibold md:text-[28px] text-[16px] text-[#232323] dark:text-[#fff];
+}
+
+.fl2-1{
+  @apply font-poppins-medium md:text-[28px] text-[16px] text-[#232323] dark:text-[#fff];
 }
 
 .fl3{
