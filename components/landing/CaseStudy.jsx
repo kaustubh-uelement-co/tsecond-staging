@@ -193,22 +193,22 @@ const CaseStudy = () => {
         <div className="container-padding">
           <Swiper
             modules={[Navigation]}
-            spaceBetween={20}
-            slidesPerView={1}
-            breakpoints={{
-              640: {
-                slidesPerView: 1,
-                spaceBetween: 15,
-              },
-              768: {
-                slidesPerView: 2.3,
-                spaceBetween: 15,
-              },
-              1024: {
-                slidesPerView: 2.7,
-                spaceBetween: 20,
-              },
-            }}
+            spaceBetween={15}
+            slidesPerView="auto"
+            // breakpoints={{
+            //   640: {
+            //     slidesPerView: 1,
+            //     spaceBetween: 15,
+            //   },
+            //   768: {
+            //     slidesPerView: 2.3,
+            //     spaceBetween: 15,
+            //   },
+            //   1024: {
+            //     slidesPerView: 2.7,
+            //     spaceBetween: 20,
+            //   },
+            // }}
             onBeforeInit={(swiper) => {
               swiper.params.navigation.prevEl = prevRef.current;
               swiper.params.navigation.nextEl = nextRef.current;
@@ -230,7 +230,11 @@ const CaseStudy = () => {
             className="!pb-4 case-study-swiper"
           >
             {allCaseStudies.map((study, index) => (
-              <SwiperSlide key={index} className="p-4">
+              <SwiperSlide
+                key={index}
+                className="p-4"
+                style={{ width: "min(480px, 90vw)" }}
+              >
                 <CaseStudyCard study={study} />
               </SwiperSlide>
             ))}
@@ -317,9 +321,7 @@ const CaseStudyCard = ({ study }) => {
         </h4>
 
         {/* Description */}
-        <p className="fl5 leading-relaxed mb-3 flex-shrink-0">
-          {study.desc}
-        </p>
+        <p className="fl5 leading-relaxed mb-3 flex-shrink-0">{study.desc}</p>
 
         {/* Spacer */}
         <div className="flex-grow"></div>
@@ -338,9 +340,7 @@ const CaseStudyCard = ({ study }) => {
                   quality={75}
                 />
               </div>
-              <span className="fl5 text-gray-700 line-clamp-2">
-                {label}
-              </span>
+              <span className="fl5 text-gray-700 line-clamp-2">{label}</span>
             </div>
           ))}
         </div>
