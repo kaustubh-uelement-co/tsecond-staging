@@ -283,6 +283,43 @@ const NavbarV3 = () => {
         },
       ],
     },
+    // Company: {
+    //   title: "Company",
+    //   alignment: "center",
+    //   disabled: true,
+    //   items: [
+    //     {
+    //       id: "case-studies",
+    //       name: "About Us",
+    //       desc: "Who we are & what we do",
+    //     },
+    //     {
+    //       id: "Support & Services",
+    //       name: "Services & Support",
+    //       desc: "Help, training & assistance",
+    //     },
+    //     {
+    //       id: "Investor Relations",
+    //       name: "Investor Relations",
+    //       desc: "Financial updates & reports",
+    //     },
+    //     {
+    //       id: "learning",
+    //       name: "Learning & Skill Building",
+    //       desc: "Grow skills with our programs",
+    //     },
+    //     {
+    //       id: "partners",
+    //       name: "Become a Partner",
+    //       desc: "Join our partner ecosystem",
+    //     },
+    //     {
+    //       id: "communities",
+    //       name: "Communities",
+    //       desc: "Connect, share, and contribute",
+    //     },
+    //   ],
+    // },
   };
 
   const defaultImageData = {
@@ -303,7 +340,7 @@ const NavbarV3 = () => {
     { name: "Products", href: "/products", disabled: true },
     { name: "Industries", href: "/industries", disabled: true },
     { name: "Solutions", href: "/solutions", disabled: true },
-    { name: "About Us", href: "/about-us" },
+    { name: "About us", href: "/about-us" },
     { name: "Careers", href: "/careers" },
     { name: "Contact", href: "/contact" },
     { name: "Blog", href: "/blog", external: false },
