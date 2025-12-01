@@ -470,10 +470,10 @@ export default function Footer() {
                   rel="noopener noreferrer"
                 >
                   <Image
-                    src="/newtwitter-footer.png"
+                    src="/twitter-footer.png"
                     alt="Twitter"
-                    width={22}
-                    height={22}
+                    width={17}
+                    height={17}
                     className="object-contain"
                   />
                 </a>
