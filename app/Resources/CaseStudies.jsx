@@ -84,7 +84,7 @@ const CaseStudies = () => {
                 loading="lazy"
                 src="/publicOPT/BRYCK_isolated.webp"
                 alt="Case Studies illustration"
-                className="rounded-lg w-full max-w-md h-auto object-contain"
+                className="rounded-[10px] w-full max-w-md h-auto object-contain"
               />
           </div>
         </div>
@@ -99,7 +99,7 @@ const CaseStudies = () => {
           <div className="sub-title">
             Capture. Store. Move. <br /> Without limits.
           </div>
-          <div className="p-6 border border-purple-500 rounded-lg bg-black/50 backdrop-blur-md max-w-md">
+          <div className="p-6 border border-purple-500 rounded-[10px] bg-black/50 backdrop-blur-md max-w-md">
             <p className="text-gray-200">
               Bridge the gap between legacy data and modern infrastructure by
               enabling seamless integration, secure migration, and real-time

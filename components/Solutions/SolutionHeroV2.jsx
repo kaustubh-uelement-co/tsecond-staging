@@ -85,7 +85,7 @@ function SolutionHeroV2({
           </div>
 
           {/*  Box */}
-          <div className="glass-box p-6 rounded-lg border border-white/30 bg-white/10 backdrop-blur-md shadow-2xl">
+          <div className="glass-box p-6 rounded-[6px] border border-white/30 bg-white/10 backdrop-blur-md shadow-2xl">
             <div className="space-y-5">
               {features.map((feature, index) => (
                 <div

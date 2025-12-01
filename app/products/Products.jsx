@@ -7,9 +7,10 @@ import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import { FiChevronLeft, FiChevronRight, FiPause, FiPlay } from "react-icons/fi";
+import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { useRouter } from "next/navigation";
 import Breadcrumb from "@components/global/Breadcrumb";
+import { IoPause, IoPlay } from "react-icons/io5";
 
 const allProducts = [
   // EDGE AI
@@ -355,21 +356,21 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
 
         {/* Play/Pause + Pagination Controls */}
         <div className="w-full flex justify-center items-center relative z-10">
-          <div className="flex justify-center items-center gap-5">
-            <div className="h-6 items-center flex justify-center">
-              <div ref={paginationRef} className="custom-pagination"></div>
-            </div>
+          <div className="flex justify-center items-center gap-0">
             <button
               onClick={toggleAutoplay}
-              className="play-pause-btn-white"
+              className="play-pause-btn"
               aria-label={isPlaying ? "Pause" : "Play"}
             >
               {isPlaying ? (
-                <FiPause className="w-4 h-4" />
+                <IoPause className="w-4 h-4" />
               ) : (
-                <FiPlay className="w-4 h-4 ml-0.5" />
+                <IoPlay className="w-4 h-4" />
               )}
             </button>
+            <div className="h-6 items-center flex justify-center">
+              <div ref={paginationRef} className="custom-pagination"></div>
+            </div>
           </div>
         </div>
       </div>
@@ -593,7 +594,7 @@ const DriveCard = ({ product }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white dark:bg-[#1e1e1e] rounded-lg overflow-hidden shadow-global h-[600px] flex flex-col transition-colors mb-6">
+    <div className="bg-white dark:bg-[#1e1e1e] rounded-[10px] overflow-hidden shadow-global h-[600px] flex flex-col transition-colors mb-6">
       <div className="p-4 bg-[#EFEFEF] dark:bg-[#252525]">
         <div className="h-72 bg-white dark:bg-[#1e1e1e] flex items-center justify-center p-6 flex-shrink-0 rounded-[4px]">
           <div className="relative w-full h-full">

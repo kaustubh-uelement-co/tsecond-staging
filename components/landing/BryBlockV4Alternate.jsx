@@ -181,7 +181,7 @@ const BryBlockV4Alternate = () => {
                   <div className="flex items-center justify-center gap-0 w-full max-w-3xl mb-6 px-4">
                     {tab.highlights?.map((highlight, idx) => (
                       <React.Fragment key={idx}>
-                        <div className="bg-white rounded-lg px-4 py-3 text-center shadow-md border border-gray-200 flex-1 min-h-[85px] flex items-center justify-center">
+                        <div className="bg-white rounded-[10px] px-4 py-3 text-center shadow-md border border-gray-200 flex-1 min-h-[85px] flex items-center justify-center">
                           <span className="text-sm font-medium text-gray-800">
                             {highlight}
                           </span>
@@ -240,7 +240,7 @@ const BryBlockV4Alternate = () => {
                     <div className="flex items-center gap-0 mb-8">
                       {tab.highlights?.map((highlight, idx) => (
                         <React.Fragment key={idx}>
-                          <div className="bg-white rounded-lg px-3 py-4 text-center shadow-md border border-gray-200 w-[170px] min-h-[90px] flex items-center justify-center">
+                          <div className="bg-white rounded-[10px] px-3 py-4 text-center shadow-md border border-gray-200 w-[170px] min-h-[90px] flex items-center justify-center">
                             <span className="text-base font-medium text-gray-800 leading-tight">
                               {highlight}
                             </span>

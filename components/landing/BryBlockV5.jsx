@@ -11,14 +11,13 @@ import {
   FiChevronLeft,
   FiChevronRight,
   FiDownloadCloud,
-  FiPause,
-  FiPlay,
 } from "react-icons/fi";
 import { X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { Canvas } from "@react-three/fiber";
 import { Html, OrbitControls, useGLTF } from "@react-three/drei";
 import Loading from "@components/global/Loading";
+import { IoPause, IoPlay } from "react-icons/io5";
 
 const BryBlockV5 = () => {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -422,21 +421,21 @@ const BryBlockV5 = () => {
 
           {/* Play/Pause + Pagination Controls - exact same structure as testimonials */}
           <div className="w-full flex justify-center items-center">
-            <div className="flex justify-center items-center gap-5">
-              <div className="h-6 items-center flex justify-center">
-                <div ref={paginationRef} className="custom-pagination"></div>
-              </div>
+            <div className="flex justify-center items-center gap-0">
               <button
                 onClick={toggleAutoplay}
                 className="play-pause-btn"
                 aria-label={isPlaying ? "Pause" : "Play"}
               >
                 {isPlaying ? (
-                  <FiPause className="w-4 h-4" />
+                  <IoPause className="w-4 h-4" />
                 ) : (
-                  <FiPlay className="w-4 h-4 ml-0.5" />
+                  <IoPlay className="w-4 h-4" />
                 )}
               </button>
+              <div className="h-6 items-center flex justify-center">
+                <div ref={paginationRef} className="custom-pagination"></div>
+              </div>
             </div>
           </div>
         </div>

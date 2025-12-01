@@ -10,6 +10,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
 import { useRef, useState } from "react";
 import { FiPause, FiPlay } from "react-icons/fi";
+import { IoPause, IoPlay } from "react-icons/io5";
 
 export default function BlogDetail() {
   const [isPlaying, setIsPlaying] = useState(true);
@@ -179,7 +180,6 @@ export default function BlogDetail() {
               allowTouchMove={true}
               onSwiper={(swiper) => {
                 swiperRef.current = swiper;
-                // ✅ CRITICAL: Reinitialize pagination after mount
                 if (paginationRef.current) {
                   swiper.params.pagination.el = paginationRef.current;
                   swiper.pagination.destroy();
@@ -208,21 +208,21 @@ export default function BlogDetail() {
 
             {/* Play/Pause + Pagination Controls */}
             <div className="w-full flex justify-center items-center ">
-              <div className="flex justify-center items-center gap-5 ">
-                <div className="h-6 items-center flex justify-center">
-                  <div ref={paginationRef} className="custom-pagination"></div>
-                </div>
+              <div className="flex justify-center items-center gap-0">
                 <button
                   onClick={toggleAutoplay}
                   className="play-pause-btn"
                   aria-label={isPlaying ? "Pause" : "Play"}
                 >
                   {isPlaying ? (
-                    <FiPause className="w-4 h-4" />
+                    <IoPause className="w-4 h-4" />
                   ) : (
-                    <FiPlay className="w-4 h-4 ml-0.5" />
+                    <IoPlay className="w-4 h-4" />
                   )}
                 </button>
+                <div className="h-6 items-center flex justify-center">
+                  <div ref={paginationRef} className="custom-pagination"></div>
+                </div>
               </div>
             </div>
           </div>
@@ -243,7 +243,7 @@ export default function BlogDetail() {
         )}
         <section className="w-full ">
           <div className="flex flex-col md:flex-row items-center md:justify-between gap-8">
-            <div className="bg-[#EDEDED] dark:bg-[#1a1a1a] rounded-lg p-8 md:p-13 flex-1">
+            <div className="bg-[#EDEDED] dark:bg-[#1a1a1a] rounded-[10px] p-8 md:p-13 flex-1">
               <h2 className="fl2">
                 For more information about BRYCK Platform visit our{" "}
                 <a href="#" className="underline transition">

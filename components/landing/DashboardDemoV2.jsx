@@ -256,7 +256,7 @@ const ProductCard = ({
           {/* Dashboard Image with Gradient Shadow */}
           <div className="relative mb-4">
             <div className="gradient-shadow-wrapper">
-              <div className="rounded-lg overflow-hidden relative z-10 bg-white max-w-[500px] mx-auto">
+              <div className="rounded-[10px] overflow-hidden relative z-10 bg-white max-w-[500px] mx-auto">
                 <Image
                   src={slide.image}
                   alt={slide.subtitle}

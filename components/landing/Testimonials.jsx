@@ -5,8 +5,8 @@ import Image from "next/image";
 import "swiper/css";
 import { Autoplay, Pagination } from "swiper/modules";
 import "swiper/css/pagination";
-import { FiPause, FiPlay } from "react-icons/fi";
 import { useRef, useState } from "react";
+import { IoPause, IoPlay } from "react-icons/io5";
 
 const testimonials = [
   {
@@ -216,22 +216,21 @@ export default function Testimonials() {
             ))}
           </Swiper>
           <div className="w-full flex justify-center items-center">
-            <div className="flex justify-center items-center gap-5">
-              <div className="h-6 items-center flex justify-center">
-
-              <div ref={paginationRef} className="custom-pagination"></div>
-              </div>
+            <div className="flex justify-center items-center gap-0">
               <button
                 onClick={toggleAutoplay}
                 className="play-pause-btn"
                 aria-label={isPlaying ? "Pause" : "Play"}
               >
                 {isPlaying ? (
-                  <FiPause className="w-4 h-4" />
+                  <IoPause className="w-4 h-4" />
                 ) : (
-                  <FiPlay className="w-4 h-4 ml-0.5" />
+                  <IoPlay className="w-4 h-4" />
                 )}
               </button>
+              <div className="h-6 items-center flex justify-center">
+              <div ref={paginationRef} className="custom-pagination"></div>
+              </div>
             </div>
           </div>
 

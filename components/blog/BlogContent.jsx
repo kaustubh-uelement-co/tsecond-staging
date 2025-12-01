@@ -289,7 +289,7 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#555] px-[8px] md:px-0 ${
+                      className={`rounded-[10px] overflow-hidden h-full flex transition-all duration-300 bg-[#f3f3f3] dark:bg-[#555] px-[8px] md:px-0 ${
                         hoveredArticle === `side-${blog.id}`
                           ? "scale-[1.01]"
                           : ""
@@ -297,13 +297,13 @@ export default function BlogContent({ data }) {
                     >
                       {/* IMAGE - LEFT Side */}
                       <div className="p-[12px] sm:p-[14px] md:p-[16px] w-[128px] sm:w-[144px] md:w-[160px] flex-shrink-0">
-                        <div className="relative w-full h-full bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-lg">
+                        <div className="relative w-full h-full bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-[10px]">
                           {blog.image ? (
                             <Image
                               src={blog.image}
                               alt={blog.title}
                               fill
-                              className={`object-cover transition-transform duration-500 rounded-lg flex-shrink-0 ${
+                              className={`object-cover transition-transform duration-500 rounded-[10px] flex-shrink-0 ${
                                 hoveredArticle === `side-${blog.id}`
                                   ? "scale-[1.01]"
                                   : "scale-100"
@@ -347,7 +347,7 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-lg overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#555] px-[8px] md:px-0 ${
+                      className={`rounded-[10px] overflow-hidden h-full flex flex-col transition-all duration-300 bg-[#f3f3f3] dark:bg-[#555] px-[8px] md:px-0 ${
                         hoveredArticle === `side-${blog.id}`
                           ? "scale-[1.01]"
                           : ""
@@ -355,13 +355,13 @@ export default function BlogContent({ data }) {
                     >
                       {/* IMAGE - TOP */}
                       <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-1 flex flex-col">
-                        <div className="relative w-full aspect-video bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-lg flex-1">
+                        <div className="relative w-full aspect-video bg-gradient-to-br from-purple-900/20 to-blue-900/20 overflow-hidden rounded-[10px] flex-1">
                           {blog.image ? (
                             <Image
                               src={blog.image}
                               alt={blog.title}
                               fill
-                              className={`object-cover transition-transform duration-500 flex-shrink-0 rounded-lg ${
+                              className={`object-cover transition-transform duration-500 flex-shrink-0 rounded-[10px] ${
                                 hoveredArticle === `side-${blog.id}`
                                   ? "scale-[1.01]"
                                   : "scale-100"
@@ -614,7 +614,7 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden shadow-global h-[500px] flex flex-col transition-all duration-300 bg-[#F4F4F4] dark:bg-[#555] ${
+                    className={`rounded-[10px] overflow-hidden shadow-global h-[500px] flex flex-col transition-all duration-300 bg-[var(--card-bg)] ${
                       hoveredArticle === article.id ? "scale-[1.01]" : ""
                     }`}
                   >
@@ -751,20 +751,20 @@ export default function BlogContent({ data }) {
                   onMouseLeave={() => setHoveredArticle(null)}
                 >
                   <div
-                    className={`rounded-lg overflow-hidden h-[440px] sm:h-[460px] md:h-[520px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] px-[8px] md:px-0 ${
+                    className={`rounded-[10px] overflow-hidden h-[440px] sm:h-[460px] md:h-[520px] flex flex-col transition-all duration-300 bg-white dark:bg-[#1e1e1e] px-[8px] md:px-0 ${
                       hoveredArticle === `rec-${article.id}`
                         ? "scale-[1.01]"
                         : ""
                     }`}
                   >
                     <div className="p-[12px] sm:p-[14px] md:p-[16px] flex-shrink-0">
-                      <div className="relative w-full h-[180px] sm:h-[200px] md:h-[220px] overflow-hidden rounded-lg">
+                      <div className="relative w-full h-[180px] sm:h-[200px] md:h-[220px] overflow-hidden rounded-[10px]">
                         {article.image ? (
                           <Image
                             src={article.image}
                             alt={article.title}
                             fill
-                            className={`object-cover transition-transform duration-500 rounded-lg ${
+                            className={`object-cover transition-transform duration-500 rounded-[10px] ${
                               hoveredArticle === `rec-${article.id}`
                                 ? "scale-[1.01]"
                                 : "scale-100"

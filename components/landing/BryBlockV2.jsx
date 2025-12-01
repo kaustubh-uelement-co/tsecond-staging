@@ -216,7 +216,7 @@ const BryBlockV2 = () => {
 
         <div className="flex flex-col-reverse lg:flex-row gap-4 lg:h-[500px] ">
           {/* Content Area */}
-          <div className="flex-1 !bg-[var(--white-gray)] rounded-lg content-threesixty overflow-hidden relative">
+          <div className="flex-1 !bg-[var(--white-gray)] rounded-[10px] content-threesixty overflow-hidden relative">
             <div className="flex flex-col md:flex-row md:items-center h-full">
               {/* Left: Image */}
               <div className="absolute md:top-15 md:left-15">
@@ -355,7 +355,7 @@ const BryBlockV2 = () => {
           </div>
           {/* Navigation Tabs */}
           <div className="lg:w-[17%] px-1 lg:px-4 overflow-auto flex-shrink-0">
-            <nav className="relative rounded-lg pt-[5px]">
+            <nav className="relative rounded-[10px] pt-[5px]">
               {/* Mobile Dropdown */}
               <div className="block lg:hidden mb-4">
                 <Select

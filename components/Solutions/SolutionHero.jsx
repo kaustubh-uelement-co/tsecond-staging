@@ -26,7 +26,7 @@ function SolutionHero({ title, imageSrc, features, activeFeature = 0 }) {
               bg-[#D4D4D41A] 
               backdrop-blur-[35px] 
               p-4 sm:p-6
-              rounded-lg 
+              rounded-[10px] 
               shadow-lg
               flex flex-col items-center
               w-full 

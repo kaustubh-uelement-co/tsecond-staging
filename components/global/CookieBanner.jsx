@@ -36,26 +36,26 @@ export default function CookieBanner() {
           We use cookies to improve your experience and analyze site traffic.
         </p>
 
-        <div className="w-full justify-between items-center gap-2">
-          <div>
-            <a href="/privacy" className="underline ml-1 hover:text-gray-300">
-              Know More
-            </a>
+        <div className="w-full flex justify-between items-center gap-2">
+          <a href="/legal" className="underline ml-1 hover:text-gray-300">
+            Know More
+          </a>
+
+          <div className="flex space-x-2 items-center">
+            <button
+              onClick={handleReject}
+              className="px-4 md:px-7 py-2 bg-[#EEE] rounded-[6px] text-[#232323] font-medium text-[14px] md:text-[16px]"
+            >
+              Reject All
+            </button>
+
+            <button
+              onClick={handleAccept}
+              className="gradient-bg-btn md:!text-[16px] !text-[14px]"
+            >
+              Accept All
+            </button>
           </div>
-          <div className="flex space-x-2 w-full items-end justify-end">
-          <button
-            onClick={handleReject}
-            className="px-4 md:px-7 py-2 bg-[#EEE] rounded-[6px] text-[#232323] font-medium text-[14px] md:text-[18px]"
-          >
-            Reject All
-          </button>
-          <button
-            onClick={handleAccept}
-            className="gradient-bg-btn md:!text-[18px] !text-[14px]"
-          >
-            Accept All
-          </button>
-        </div>
         </div>
       </div>
     </div>
