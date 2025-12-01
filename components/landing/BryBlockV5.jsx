@@ -7,11 +7,7 @@ import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import {
-  FiChevronLeft,
-  FiChevronRight,
-  FiDownloadCloud,
-} from "react-icons/fi";
+import { FiChevronLeft, FiChevronRight, FiDownloadCloud } from "react-icons/fi";
 import { X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { Canvas } from "@react-three/fiber";
@@ -24,6 +20,7 @@ const BryBlockV5 = () => {
   const [showPopup, setShowPopup] = useState(false);
   const [popupModelUrl, setPopupModelUrl] = useState("");
   const [isPlaying, setIsPlaying] = useState(true);
+  const [isMounted, setIsMounted] = useState(false);
   const swiperRef = useRef(null);
   const paginationRef = useRef(null);
   const router = useRouter();
@@ -152,6 +149,10 @@ const BryBlockV5 = () => {
     setPopupModelUrl("");
   };
 
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
+
   return (
     <div className="bg-[#ffffff] dark:bg-[#323232] text-[var(--foreground)] section-block-padding container-padding overflow-hidden ">
       <div className="">
@@ -171,10 +172,19 @@ const BryBlockV5 = () => {
               swiperRef.current = swiper;
               if (paginationRef.current) {
                 swiper.params.pagination.el = paginationRef.current;
-                swiper.pagination.destroy(); // Destroy default
-                swiper.pagination.init(); // Reinit with custom element
-                swiper.pagination.render(); // Render bullets
-                swiper.pagination.update(); // Update state
+                swiper.pagination.destroy();
+                swiper.pagination.init();
+                swiper.pagination.render();
+                swiper.pagination.update();
+              }
+            }}
+            onInit={(swiper) => {
+              if (paginationRef.current && isMounted) {
+                swiper.params.pagination.el = paginationRef.current;
+                swiper.pagination.destroy();
+                swiper.pagination.init();
+                swiper.pagination.render();
+                swiper.pagination.update();
               }
             }}
             navigation={false}

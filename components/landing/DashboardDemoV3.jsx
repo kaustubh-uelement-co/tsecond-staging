@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useRef, useState } from "react";
+import React, { useRef, useState, useEffect } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
 import Image from "next/image";
@@ -69,6 +69,7 @@ const slides = [
 const DashboardDemoV3 = () => {
   const router = useRouter();
   const [isPlaying, setIsPlaying] = useState(true);
+  const [isMounted, setIsMounted] = useState(false);
   const swiperRef = useRef(null);
   const paginationRef = useRef(null);
 
@@ -95,6 +96,10 @@ const DashboardDemoV3 = () => {
   const handleScheduleDemo = () => {
     router.push("/contact#footer");
   };
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
 
   return (
     <section
@@ -123,13 +128,21 @@ const DashboardDemoV3 = () => {
           }}
           onSwiper={(swiper) => {
             swiperRef.current = swiper;
-            // ✅ CRITICAL: Reinitialize pagination after mount
             if (paginationRef.current) {
               swiper.params.pagination.el = paginationRef.current;
-              swiper.pagination.destroy(); // Destroy default
-              swiper.pagination.init(); // Reinit with custom element
-              swiper.pagination.render(); // Render bullets
-              swiper.pagination.update(); // Update state
+              swiper.pagination.destroy();
+              swiper.pagination.init();
+              swiper.pagination.render();
+              swiper.pagination.update();
+            }
+          }}
+          onInit={(swiper) => {
+            if (paginationRef.current && isMounted) {
+              swiper.params.pagination.el = paginationRef.current;
+              swiper.pagination.destroy();
+              swiper.pagination.init();
+              swiper.pagination.render();
+              swiper.pagination.update();
             }
           }}
           pagination={{

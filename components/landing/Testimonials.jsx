@@ -1,11 +1,11 @@
-"use client ";
+"use client";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import Image from "next/image";
 import "swiper/css";
 import { Autoplay, Pagination } from "swiper/modules";
 import "swiper/css/pagination";
-import { useRef, useState } from "react";
+import { useRef, useState, useEffect } from "react";
 import { IoPause, IoPlay } from "react-icons/io5";
 
 const testimonials = [
@@ -69,6 +69,11 @@ export default function Testimonials() {
   const [isPlaying, setIsPlaying] = useState(true);
   const swiperRef = useRef(null);
   const paginationRef = useRef(null);
+  const [isMounted, setIsMounted] = useState(false);
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
 
   const toggleAutoplay = () => {
     if (swiperRef.current && swiperRef.current.autoplay) {
@@ -80,18 +85,6 @@ export default function Testimonials() {
       setIsPlaying(!isPlaying);
     }
   };
-  // const prevRef = useRef(null);
-  // const nextRef = useRef(null);
-  // const swiperRef = useRef(null);
-
-  // useEffect(() => {
-  //   if (swiperRef.current && prevRef.current && nextRef.current) {
-  //     swiperRef.current.params.navigation.prevEl = prevRef.current;
-  //     swiperRef.current.params.navigation.nextEl = nextRef.current;
-  //     swiperRef.current.navigation.init();
-  //     swiperRef.current.navigation.update();
-  //   }
-  // }, [swiperRef, prevRef, nextRef]);
 
   return (
     <>
@@ -126,20 +119,25 @@ export default function Testimonials() {
             allowTouchMove={true}
             onSwiper={(swiper) => {
               swiperRef.current = swiper;
-              // ✅ CRITICAL: Reinitialize pagination after mount
+              // Reinitialize pagination after mount
               if (paginationRef.current) {
                 swiper.params.pagination.el = paginationRef.current;
-                swiper.pagination.destroy(); // Destroy default
-                swiper.pagination.init(); // Reinit with custom element
-                swiper.pagination.render(); // Render bullets
-                swiper.pagination.update(); // Update state
+                swiper.pagination.destroy();
+                swiper.pagination.init();
+                swiper.pagination.render();
+                swiper.pagination.update();
               }
             }}
-            // breakpoints={{
-            //   0: { slidesPerView: 1 },
-            //   768: { slidesPerView: 2.4 },
-            //   1024: { slidesPerView: 3.4 },
-            // }}
+            onInit={(swiper) => {
+              // Additional init handler to ensure pagination is ready
+              if (paginationRef.current && isMounted) {
+                swiper.params.pagination.el = paginationRef.current;
+                swiper.pagination.destroy();
+                swiper.pagination.init();
+                swiper.pagination.render();
+                swiper.pagination.update();
+              }
+            }}
             className="overflow-hidden hero-swiper has-custom-pagination"
           >
             {testimonials.map((t) => (
@@ -148,22 +146,13 @@ export default function Testimonials() {
                 className="!h-auto p-4 pr-0 pb-6 "
                 style={{ width: "min(480px, 90vw)" }}
               >
-                <div
-                  className="bg-[var(--white-black)] rounded-[10px] p-6 flex flex-col gap-6 
-       w-full h-full md:min-h-[300px] transition-all transform shadow-global
-       "
-                >
+                <div className="bg-[var(--white-black)] rounded-[10px] p-6 flex flex-col gap-6 w-full h-full md:min-h-[300px] transition-all transform shadow-global">
                   {/* Top */}
                   <div className="flex items-start justify-between flex-shrink-0  pb-6 relative ">
                     <div className="flex items-center gap-3">
                       <div>
                         <h3 className="fl2-1">{t.name}</h3>
-                        <p
-                          className="fl4"
-                          // style={{ color: "var(--muted)" }}
-                        >
-                          {t.designation}
-                        </p>
+                        <p className="fl4">{t.designation}</p>
                       </div>
                     </div>
 
@@ -175,10 +164,6 @@ export default function Testimonials() {
                       }}
                     />
                   </div>
-                  {/* <hr
-                    style={{ borderColor: "var(--muted)", opacity: 0.2 }}
-                    className="flex-shrink-0"
-                  /> */}
 
                   {/* Text content with flex-grow to fill available space */}
                   <div className="flex-1 flex flex-col justify-between min-h-0">
@@ -215,7 +200,8 @@ export default function Testimonials() {
               </SwiperSlide>
             ))}
           </Swiper>
-          <div className="w-full flex justify-center items-center">
+          
+          <div className="w-full flex justify-center items-center mt-4">
             <div className="flex justify-center items-center gap-0">
               <button
                 onClick={toggleAutoplay}
@@ -233,8 +219,6 @@ export default function Testimonials() {
               </div>
             </div>
           </div>
-
-          {/* <div className="custom-pagination mt-8 justify-self-center"></div> */}
         </div>
       </section>
     </>

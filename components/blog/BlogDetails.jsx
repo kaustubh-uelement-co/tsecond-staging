@@ -8,12 +8,13 @@ import { ArrowLeft } from "lucide-react";
 import Breadcrumb from "@components/global/Breadcrumb";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { FiPause, FiPlay } from "react-icons/fi";
 import { IoPause, IoPlay } from "react-icons/io5";
 
 export default function BlogDetail() {
   const [isPlaying, setIsPlaying] = useState(true);
+  const [isMounted, setIsMounted] = useState(false);
   const swiperRef = useRef(null);
   const paginationRef = useRef(null);
 
@@ -75,6 +76,10 @@ export default function BlogDetail() {
     Blog: "/blog",
     [blog.BreadcrumbTitle]: `/blog/${blog.slug}`,
   };
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
 
   return (
     <div className="min-h-screen bg-[var(--background)] transition-colors">
@@ -181,6 +186,15 @@ export default function BlogDetail() {
               onSwiper={(swiper) => {
                 swiperRef.current = swiper;
                 if (paginationRef.current) {
+                  swiper.params.pagination.el = paginationRef.current;
+                  swiper.pagination.destroy();
+                  swiper.pagination.init();
+                  swiper.pagination.render();
+                  swiper.pagination.update();
+                }
+              }}
+              onInit={(swiper) => {
+                if (paginationRef.current && isMounted) {
                   swiper.params.pagination.el = paginationRef.current;
                   swiper.pagination.destroy();
                   swiper.pagination.init();

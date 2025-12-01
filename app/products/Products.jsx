@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useRef } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
@@ -236,6 +236,7 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
   const router = useRouter();
   const [activeIndex, setActiveIndex] = useState(0);
   const [isPlaying, setIsPlaying] = useState(true);
+  const [isMounted, setIsMounted] = useState(false);
   const swiperRef = useRef(null);
   const paginationRef = useRef(null);
 
@@ -249,6 +250,10 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
       setIsPlaying(!isPlaying);
     }
   };
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
 
   return (
     <div
@@ -279,13 +284,21 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
           onSlideChange={(swiper) => setActiveIndex(swiper.activeIndex)}
           onSwiper={(swiper) => {
             swiperRef.current = swiper;
-            // ✅ CRITICAL: Reinitialize pagination after mount
             if (paginationRef.current) {
               swiper.params.pagination.el = paginationRef.current;
-              swiper.pagination.destroy(); // Destroy default
-              swiper.pagination.init(); // Reinit with custom element
-              swiper.pagination.render(); // Render bullets
-              swiper.pagination.update(); // Update state
+              swiper.pagination.destroy();
+              swiper.pagination.init();
+              swiper.pagination.render();
+              swiper.pagination.update();
+            }
+          }}
+          onInit={(swiper) => {
+            if (paginationRef.current && isMounted) {
+              swiper.params.pagination.el = paginationRef.current;
+              swiper.pagination.destroy();
+              swiper.pagination.init();
+              swiper.pagination.render();
+              swiper.pagination.update();
             }
           }}
           pagination={{
