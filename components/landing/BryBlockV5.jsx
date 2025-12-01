@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState, Suspense } from "react";
 import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination } from "swiper/modules";
+import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
@@ -147,11 +147,15 @@ const BryBlockV5 = () => {
       <div className="">
         <div className="relative ">
           <Swiper
-            modules={[Navigation, Pagination]}
+            modules={[Pagination, Autoplay]}
             spaceBetween={30}
             slidesPerView={1}
             loop={true}
-            speed={600}
+            speed={1400}
+            autoplay={{
+              delay: 5000,
+              disableOnInteraction: false,
+            }}
             onSlideChange={(swiper) => setActiveIndex(swiper.realIndex)}
             onSwiper={(swiper) => {
               swiperRef.current = swiper;
