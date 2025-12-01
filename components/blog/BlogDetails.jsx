@@ -202,7 +202,7 @@ export default function BlogDetail() {
         )}
         <section className="w-full ">
           <div className="flex flex-col md:flex-row items-center md:justify-between gap-8">
-            <div className="bg-[#EDEDED] dark:bg-[#323232] rounded-lg p-8 md:p-13 flex-1">
+            <div className="bg-[#EDEDED] dark:bg-[#1a1a1a] rounded-lg p-8 md:p-13 flex-1">
               <h2 className="fl2">
                 For more information about BRYCK Platform visit our{" "}
                 <a href="#" className="underline transition">
