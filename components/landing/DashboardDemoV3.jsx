@@ -1,10 +1,11 @@
 "use client";
 
-import React from "react";
+import React, { useRef, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
+import { FiPause, FiPlay } from "react-icons/fi";
 
 import "swiper/css";
 import "swiper/css/pagination";
@@ -68,6 +69,20 @@ const slides = [
 
 const DashboardDemoV3 = () => {
   const router = useRouter();
+  const [isPlaying, setIsPlaying] = useState(true);
+  const swiperRef = useRef(null);
+  const paginationRef = useRef(null);
+
+  const toggleAutoplay = () => {
+    if (swiperRef.current && swiperRef.current.autoplay) {
+      if (isPlaying) {
+        swiperRef.current.autoplay.stop();
+      } else {
+        swiperRef.current.autoplay.start();
+      }
+      setIsPlaying(!isPlaying);
+    }
+  };
 
   const handleKnowMore = (slide) => {
     if (!slide.redirectlink) return;
@@ -107,13 +122,25 @@ const DashboardDemoV3 = () => {
             delay: 5000,
             disableOnInteraction: false,
           }}
+          onSwiper={(swiper) => {
+            swiperRef.current = swiper;
+            // ✅ CRITICAL: Reinitialize pagination after mount
+            if (paginationRef.current) {
+              swiper.params.pagination.el = paginationRef.current;
+              swiper.pagination.destroy(); // Destroy default
+              swiper.pagination.init(); // Reinit with custom element
+              swiper.pagination.render(); // Render bullets
+              swiper.pagination.update(); // Update state
+            }
+          }}
           pagination={{
+            el: paginationRef.current,
             clickable: true,
             bulletClass: "swiper-pagination-bullet hero-bullet",
             bulletActiveClass:
               "swiper-pagination-bullet-active hero-bullet-active",
           }}
-          className="hero-swiper"
+          className="hero-swiper has-custom-pagination"
         >
           {slides.map((slide) => (
             <SwiperSlide key={slide.id}>
@@ -221,6 +248,26 @@ const DashboardDemoV3 = () => {
             </SwiperSlide>
           ))}
         </Swiper>
+
+        {/* Play/Pause + Pagination Controls */}
+        <div className="w-full flex justify-center items-center">
+          <div className="flex justify-center items-center gap-5">
+            <div className="h-6 items-center flex justify-center">
+              <div ref={paginationRef} className="custom-pagination"></div>
+            </div>
+            <button
+              onClick={toggleAutoplay}
+              className="play-pause-btn-white"
+              aria-label={isPlaying ? "Pause" : "Play"}
+            >
+              {isPlaying ? (
+                <FiPause className="w-4 h-4" />
+              ) : (
+                <FiPlay className="w-4 h-4 ml-0.5" />
+              )}
+            </button>
+          </div>
+        </div>
       </div>
     </section>
   );

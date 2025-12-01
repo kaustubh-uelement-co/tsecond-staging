@@ -217,7 +217,7 @@ export default function Testimonials() {
           </Swiper>
 
           <div className="w-full flex justify-center items-center">
-            <div className="flex justify-center items-center gap-2">
+            <div className="flex justify-center items-center gap-5">
               <div className="h-6 items-center flex justify-center">
 
               <div ref={paginationRef} className="custom-pagination"></div>

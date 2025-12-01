@@ -7,7 +7,7 @@ import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import { FiChevronLeft, FiChevronRight, FiPause, FiPlay } from "react-icons/fi";
 import { useRouter } from "next/navigation";
 import Breadcrumb from "@components/global/Breadcrumb";
 
@@ -234,7 +234,20 @@ const Products = () => {
 const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
   const router = useRouter();
   const [activeIndex, setActiveIndex] = useState(0);
+  const [isPlaying, setIsPlaying] = useState(true);
   const swiperRef = useRef(null);
+  const paginationRef = useRef(null);
+
+  const toggleAutoplay = () => {
+    if (swiperRef.current && swiperRef.current.autoplay) {
+      if (isPlaying) {
+        swiperRef.current.autoplay.stop();
+      } else {
+        swiperRef.current.autoplay.start();
+      }
+      setIsPlaying(!isPlaying);
+    }
+  };
 
   return (
     <div
@@ -262,15 +275,26 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
             delay: 5000,
             disableOnInteraction: false,
           }}
+          onSlideChange={(swiper) => setActiveIndex(swiper.activeIndex)}
+          onSwiper={(swiper) => {
+            swiperRef.current = swiper;
+            // ✅ CRITICAL: Reinitialize pagination after mount
+            if (paginationRef.current) {
+              swiper.params.pagination.el = paginationRef.current;
+              swiper.pagination.destroy(); // Destroy default
+              swiper.pagination.init(); // Reinit with custom element
+              swiper.pagination.render(); // Render bullets
+              swiper.pagination.update(); // Update state
+            }
+          }}
           pagination={{
+            el: paginationRef.current,
             clickable: true,
             bulletClass: "swiper-pagination-bullet hero-bullet",
             bulletActiveClass:
               "swiper-pagination-bullet-active hero-bullet-active",
           }}
-          onSlideChange={(swiper) => setActiveIndex(swiper.activeIndex)}
-          onSwiper={(swiper) => (swiperRef.current = swiper)}
-          className="hero-swiper"
+          className="hero-swiper has-custom-pagination"
         >
           {products.map((product, index) => (
             <SwiperSlide key={index} className="">
@@ -328,6 +352,26 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
             </SwiperSlide>
           ))}
         </Swiper>
+
+        {/* Play/Pause + Pagination Controls */}
+        <div className="w-full flex justify-center items-center relative z-10">
+          <div className="flex justify-center items-center gap-5">
+            <div className="h-6 items-center flex justify-center">
+              <div ref={paginationRef} className="custom-pagination"></div>
+            </div>
+            <button
+              onClick={toggleAutoplay}
+              className="play-pause-btn-white"
+              aria-label={isPlaying ? "Pause" : "Play"}
+            >
+              {isPlaying ? (
+                <FiPause className="w-4 h-4" />
+              ) : (
+                <FiPlay className="w-4 h-4 ml-0.5" />
+              )}
+            </button>
+          </div>
+        </div>
       </div>
     </div>
   );

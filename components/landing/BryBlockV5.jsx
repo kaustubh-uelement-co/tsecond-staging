@@ -7,7 +7,13 @@ import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import { FiChevronLeft, FiChevronRight, FiDownloadCloud } from "react-icons/fi";
+import {
+  FiChevronLeft,
+  FiChevronRight,
+  FiDownloadCloud,
+  FiPause,
+  FiPlay,
+} from "react-icons/fi";
 import { X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { Canvas } from "@react-three/fiber";
@@ -18,7 +24,9 @@ const BryBlockV5 = () => {
   const [activeIndex, setActiveIndex] = useState(0);
   const [showPopup, setShowPopup] = useState(false);
   const [popupModelUrl, setPopupModelUrl] = useState("");
+  const [isPlaying, setIsPlaying] = useState(true);
   const swiperRef = useRef(null);
+  const paginationRef = useRef(null);
   const router = useRouter();
   const prevRef = useRef(null);
   const nextRef = useRef(null);
@@ -123,14 +131,17 @@ const BryBlockV5 = () => {
     });
   }, []);
 
-  // Preload 3D models for better performance
-  // useEffect(() => {
-  //   tabs.forEach((tab) => {
-  //     if (tab.modelSrc) {
-  //       useGLTF.preload(tab.modelSrc);
-  //     }
-  //   });
-  // }, []);
+  // Toggle autoplay - exact same pattern as your working testimonials
+  const toggleAutoplay = () => {
+    if (swiperRef.current && swiperRef.current.autoplay) {
+      if (isPlaying) {
+        swiperRef.current.autoplay.stop();
+      } else {
+        swiperRef.current.autoplay.start();
+      }
+      setIsPlaying(!isPlaying);
+    }
+  };
 
   const handleViewIn360 = (modelUrl) => {
     setPopupModelUrl(modelUrl);
@@ -159,15 +170,23 @@ const BryBlockV5 = () => {
             onSlideChange={(swiper) => setActiveIndex(swiper.realIndex)}
             onSwiper={(swiper) => {
               swiperRef.current = swiper;
+              if (paginationRef.current) {
+                swiper.params.pagination.el = paginationRef.current;
+                swiper.pagination.destroy(); // Destroy default
+                swiper.pagination.init(); // Reinit with custom element
+                swiper.pagination.render(); // Render bullets
+                swiper.pagination.update(); // Update state
+              }
             }}
             navigation={false}
             pagination={{
+              el: paginationRef.current,
               clickable: true,
               bulletClass: "swiper-pagination-bullet hero-bullet",
               bulletActiveClass:
                 "swiper-pagination-bullet-active hero-bullet-active",
             }}
-            className="hero-swiper"
+            className="hero-swiper has-custom-pagination"
           >
             {tabs.map((tab, index) => (
               <SwiperSlide key={index}>
@@ -335,22 +354,6 @@ const BryBlockV5 = () => {
                             />
                           </div>
                         </button>
-
-                        {/* nav arrows - desktop */}
-                        {/* <button
-                          ref={prevRef}
-                          className="hidden md:flex absolute left-4 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white dark:bg-[#ACACAC] dark:text-white text-gray-800 text-[20px] shadow-md items-center justify-center hover:bg-[#ffffff]/50 transition z-10"
-                          onClick={() => swiperRef.current?.slidePrev()}
-                        >
-                          <FiChevronLeft />
-                        </button>
-                        <button
-                          ref={nextRef}
-                          className="hidden md:flex absolute right-4 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white dark:bg-[#ACACAC] dark:text-white text-gray-800 text-[20px] shadow-md items-center justify-center hover:bg-[#ffffff]/50 transition z-10"
-                          onClick={() => swiperRef.current?.slideNext()}
-                        >
-                          <FiChevronRight />
-                        </button> */}
                       </div>
                     </div>
 
@@ -414,6 +417,26 @@ const BryBlockV5 = () => {
               </SwiperSlide>
             ))}
           </Swiper>
+
+          {/* Play/Pause + Pagination Controls - exact same structure as testimonials */}
+          <div className="w-full flex justify-center items-center">
+            <div className="flex justify-center items-center gap-5">
+              <div className="h-6 items-center flex justify-center">
+                <div ref={paginationRef} className="custom-pagination"></div>
+              </div>
+              <button
+                onClick={toggleAutoplay}
+                className="play-pause-btn"
+                aria-label={isPlaying ? "Pause" : "Play"}
+              >
+                {isPlaying ? (
+                  <FiPause className="w-4 h-4" />
+                ) : (
+                  <FiPlay className="w-4 h-4 ml-0.5" />
+                )}
+              </button>
+            </div>
+          </div>
         </div>
       </div>
 
