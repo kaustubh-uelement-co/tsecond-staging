@@ -191,7 +191,7 @@ const BryBlockV5 = () => {
               <SwiperSlide key={index}>
                 {/* Mobile layout */}
                 <div className="flex md:hidden flex-col gap-6">
-                  <div className="bg-[#f6f6f6] dark:bg-[#1e1e1e] rounded-[8px] pb-4 pt-4 px-6 flex flex-col gap-5">
+                  <div className=" rounded-[8px] pb-4 pt-4 px-6 flex flex-col gap-5">
                     {/* Logo */}
                     <div className="flex justify-center">
                       {tab.img ? (
