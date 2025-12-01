@@ -5,6 +5,8 @@ import Image from "next/image";
 import "swiper/css";
 import { Autoplay, Pagination } from "swiper/modules";
 import "swiper/css/pagination";
+import { FiPause, FiPlay } from "react-icons/fi";
+import { useRef, useState } from "react";
 
 const testimonials = [
   {
@@ -64,6 +66,20 @@ const testimonials = [
 ];
 
 export default function Testimonials() {
+  const [isPlaying, setIsPlaying] = useState(true);
+  const swiperRef = useRef(null);
+  const paginationRef = useRef(null);
+
+  const toggleAutoplay = () => {
+    if (swiperRef.current && swiperRef.current.autoplay) {
+      if (isPlaying) {
+        swiperRef.current.autoplay.stop();
+      } else {
+        swiperRef.current.autoplay.start();
+      }
+      setIsPlaying(!isPlaying);
+    }
+  };
   // const prevRef = useRef(null);
   // const nextRef = useRef(null);
   // const swiperRef = useRef(null);
@@ -95,10 +111,11 @@ export default function Testimonials() {
             slidesPerView="auto"
             autoplay={{
               delay: 3000,
-              disableOnInteraction: true,
+              disableOnInteraction: false,
               pauseOnMouseEnter: true,
             }}
             pagination={{
+              el: paginationRef.current,
               clickable: true,
               bulletClass: "swiper-pagination-bullet hero-bullet",
               bulletActiveClass:
@@ -107,12 +124,23 @@ export default function Testimonials() {
             touchEventsTarget="container"
             simulateTouch={true}
             allowTouchMove={true}
+            onSwiper={(swiper) => {
+              swiperRef.current = swiper;
+              // ✅ CRITICAL: Reinitialize pagination after mount
+              if (paginationRef.current) {
+                swiper.params.pagination.el = paginationRef.current;
+                swiper.pagination.destroy(); // Destroy default
+                swiper.pagination.init(); // Reinit with custom element
+                swiper.pagination.render(); // Render bullets
+                swiper.pagination.update(); // Update state
+              }
+            }}
             // breakpoints={{
             //   0: { slidesPerView: 1 },
             //   768: { slidesPerView: 2.4 },
             //   1024: { slidesPerView: 3.4 },
             // }}
-            className="overflow-hidden hero-swiper"
+            className="overflow-hidden hero-swiper has-custom-pagination"
           >
             {testimonials.map((t) => (
               <SwiperSlide
@@ -187,53 +215,27 @@ export default function Testimonials() {
               </SwiperSlide>
             ))}
           </Swiper>
-          <div className="custom-pagination mt-8 justify-self-center"></div>
 
-          {/* Navigation Arrows */}
-          {/* <div
-            ref={prevRef}
-            className="absolute top-1/2 -translate-y-1/2 -left-3 md:-left-8 z-20 
-             size-10 md:size-12 flex items-center justify-center 
-             rounded-full bg-black/60 text-white text-xl md:text-2xl 
-             cursor-pointer hover:scale-110 transition"
-          >
-            <FiChevronLeft className="text-xl md:text-2xl" />
+          <div className="w-full flex justify-center items-center">
+            <div className="flex justify-center items-center gap-2">
+              <div ref={paginationRef} className="custom-pagination"></div>
+              <button
+                onClick={toggleAutoplay}
+                className="play-pause-btn"
+                aria-label={isPlaying ? "Pause" : "Play"}
+              >
+                {isPlaying ? (
+                  <FiPause className="w-4 h-4" />
+                ) : (
+                  <FiPlay className="w-4 h-4 ml-0.5" />
+                )}
+              </button>
+            </div>
           </div>
 
-          <div
-            ref={nextRef}
-            className="absolute top-1/2 -translate-y-1/2 -right-3 md:-right-8 z-20 
-             size-10 md:size-12 flex items-center justify-center 
-             rounded-full bg-black/60 text-white text-xl md:text-2xl 
-             cursor-pointer hover:scale-110 transition"
-          >
-            <FiChevronRight className="text-xl md:text-2xl" />
-          </div> */}
+          {/* <div className="custom-pagination mt-8 justify-self-center"></div> */}
         </div>
       </section>
-      {/* Added: Custom CSS for pagination dots styling */}
-      <style jsx>{`
-        :global(.custom-pagination) {
-          display: flex !important;
-          justify-content: center !important;
-          align-items: center !important;
-          gap: 8px !important;
-          margin-top: 2rem !important;
-        }
-
-        :global(.custom-pagination .swiper-pagination-bullet) {
-          background-color: var(--muted) !important;
-          opacity: 0.4 !important;
-          width: 12px !important;
-          height: 12px !important;
-          margin: 0 4px !important;
-        }
-
-        :global(.custom-pagination .swiper-pagination-bullet-active) {
-          background-color: var(--foreground) !important;
-          opacity: 1 !important;
-        }
-      `}</style>
     </>
   );
 }

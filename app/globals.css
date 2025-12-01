@@ -1282,3 +1282,40 @@ body {
   background-color: white;
   color: #232223;
 }
+
+/* Custom Pagination Container */
+.custom-pagination {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0px !important;
+  position: relative !important;
+}
+
+/* Remove default Swiper pagination positioning when using custom container */
+.hero-swiper.has-custom-pagination .swiper-pagination {
+  position: relative !important;
+  bottom: auto !important;
+  left: auto !important;
+  right: auto !important;
+}
+
+/* Play/Pause Button */
+.play-pause-btn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid var(--foreground);
+  background: transparent;
+  color: var(--foreground);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.play-pause-btn:hover {
+  background: var(--foreground);
+  color: var(--background);
+}
