@@ -403,12 +403,14 @@ const BryBlockV5 = () => {
                           Know More
                         </button>
                         <div className="gradient-btn-wrapper min-w-[190px]">
-                          <button
+                          <a
                             className="gradient-btn min-w-[190px] flex gap-2 items-center justify-center"
-                            onClick={() => router.push("/contact#footer")}
+                            href={tab.datasheet}
+                            download
                           >
-                            <FiDownloadCloud /> Datasheet
-                          </button>
+                            <FiDownloadCloud className="text-white" />
+                            Datasheet
+                          </a>
                         </div>
                       </div>
                     </div>
