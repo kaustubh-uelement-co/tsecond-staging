@@ -283,43 +283,43 @@ const NavbarV3 = () => {
         },
       ],
     },
-    // Company: {
-    //   title: "Company",
-    //   alignment: "center",
-    //   disabled: true,
-    //   items: [
-    //     {
-    //       id: "case-studies",
-    //       name: "About Us",
-    //       desc: "Who we are & what we do",
-    //     },
-    //     {
-    //       id: "Support & Services",
-    //       name: "Services & Support",
-    //       desc: "Help, training & assistance",
-    //     },
-    //     {
-    //       id: "Investor Relations",
-    //       name: "Investor Relations",
-    //       desc: "Financial updates & reports",
-    //     },
-    //     {
-    //       id: "learning",
-    //       name: "Learning & Skill Building",
-    //       desc: "Grow skills with our programs",
-    //     },
-    //     {
-    //       id: "partners",
-    //       name: "Become a Partner",
-    //       desc: "Join our partner ecosystem",
-    //     },
-    //     {
-    //       id: "communities",
-    //       name: "Communities",
-    //       desc: "Connect, share, and contribute",
-    //     },
-    //   ],
-    // },
+    Company: {
+      title: "Company",
+      alignment: "center",
+      disabled: true,
+      items: [
+        {
+          id: "about-us",
+          name: "About Us",
+          desc: "Who we are & what we do",
+        },
+        {
+          id: "support-and-services",
+          name: "Services & Support",
+          desc: "Help, training & assistance",
+        },
+        {
+          id: "investor-relations",
+          name: "Investor Relations",
+          desc: "Financial updates & reports",
+        },
+        {
+          id: "learning",
+          name: "Learning & Skill Building",
+          desc: "Grow skills with our programs",
+        },
+        {
+          id: "partners",
+          name: "Become a Partner",
+          desc: "Join our partner ecosystem",
+        },
+        {
+          id: "communities",
+          name: "Communities",
+          desc: "Connect, share, and contribute",
+        },
+      ],
+    },
   };
 
   const defaultImageData = {
@@ -340,6 +340,7 @@ const NavbarV3 = () => {
     { name: "Products", href: "/products", disabled: true },
     { name: "Industries", href: "/industries", disabled: true },
     { name: "Solutions", href: "/solutions", disabled: true },
+    // { name: "Company", href: "/company", disabled: true },
     { name: "About us", href: "/about-us" },
     { name: "Careers", href: "/careers" },
     { name: "Contact", href: "/contact" },
