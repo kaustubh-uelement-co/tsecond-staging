@@ -32,7 +32,7 @@ function SolutionContent({
           <div className="mt-14 flex flex-col md:flex-row items-center justify-center md:justify-start md:gap-4">
             <button
               className="gradient-bg-btn min-w-[200px] md:min-w-0"
-              onClick={() => router.push("/contact")}
+              onClick={() => router.push("/contact#footer")}
             >
               {ctaLabel}
             </button>
