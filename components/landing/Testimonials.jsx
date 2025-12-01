@@ -215,7 +215,6 @@ export default function Testimonials() {
               </SwiperSlide>
             ))}
           </Swiper>
-
           <div className="w-full flex justify-center items-center">
             <div className="flex justify-center items-center gap-5">
               <div className="h-6 items-center flex justify-center">

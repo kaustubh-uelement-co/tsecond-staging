@@ -15,6 +15,7 @@
   --black-white: #232323;
   --eee-gray: #f4f4f4;
   --eee-black: #f4f4f4;
+  --card-bg: #FFFFFF;
   --product-tab: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
   --darkGray-white: #1e2939;
   --gradient-line: linear-gradient(
@@ -53,6 +54,7 @@
   --black-white: #ffffff;
   --eee-gray: #323232;
   --eee-black: #000;
+  --card-bg:#000;
   --product-tab: linear-gradient(135deg, #22222280 0%, #22222280 100%);
   --darkGray-white: #fff;
   --gradient-line: linear-gradient(
@@ -222,6 +224,10 @@
 
   .section-block-bottom {
     @apply pb-10 md:pb-20 3xl:pb-22;
+  }
+
+  .section-block-breadcrumb {
+    @apply pb-10 md:pb-22 3xl:pb-24 pt-10 md:pt-[110px];
   }
 
   .title-content-gap {

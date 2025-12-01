@@ -676,7 +676,7 @@ export default function Footer() {
                       }
                       onChange={handleProductChange}
                       styles={customStyles}
-                      placeholder="Select Product"
+                      placeholder="Select"
                       classNamePrefix="react-select"
                     />
                   </div>

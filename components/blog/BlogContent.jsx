@@ -54,7 +54,7 @@ export default function BlogContent({ data }) {
       {/* Hero Section */}
       {mainhero && (
         <div
-          className="w-full relative transition-colors container-padding  py-16 md:py-22 3xl:py-26"
+          className="w-full relative transition-colors container-padding  section-block-breadcrumb"
           style={{
             backgroundColor: "#050816",
             backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",

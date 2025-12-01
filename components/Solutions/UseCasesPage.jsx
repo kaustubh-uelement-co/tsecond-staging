@@ -170,7 +170,7 @@ const UseCasesPage = () => {
 const HeroSection = ({ showBreadcrumb = false, breadObj }) => {
   return (
     <div
-      className="w-full relative transition-colors pt-6 py-16 md:py-22 3xl:py-26 container-padding !text-white"
+      className="w-full relative transition-colors section-block-breadcrumb container-padding !text-white"
       style={{
         backgroundColor: "#050816",
         backgroundImage: "url('/applicationsOPT/solutionHeroSectionimg.png')",
@@ -181,7 +181,7 @@ const HeroSection = ({ showBreadcrumb = false, breadObj }) => {
     >
       <div className="absolute inset-0 bg-black/70"></div>
       {showBreadcrumb && (
-        <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+        <div className="absolute md:top-12 top-3 left-1/2 -translate-x-1/2 z-20">
           <Breadcrumb breadObj={breadObj} />
         </div>
       )}

@@ -251,7 +251,7 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
 
   return (
     <div
-      className="w-full mb-16 relative transition-colors container-padding px-4 pt-16 pb-12 md:pt-22 3xl:pt-26"
+      className="w-full mb-16 relative transition-colors container-padding section-block-breadcrumb"
       style={{
         backgroundColor: "#050816",
         backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
@@ -262,7 +262,7 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
     >
       <div className="absolute inset-0 bg-black/50" />
       {showBreadcrumb && (
-        <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+        <div className="absolute md:top-12 top-3 left-1/2 -translate-x-1/2 z-20">
           <Breadcrumb breadObj={breadObj} />
         </div>
       )}

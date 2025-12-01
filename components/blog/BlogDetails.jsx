@@ -166,7 +166,7 @@ export default function BlogDetail() {
             >
               {blog?.content?.keyAdvantages?.points.map((point, index) => (
                 <SwiperSlide key={index}>
-                  <div className="rounded-[10px] overflow-hidden shadow-global min-h-[150px] md:min-h-[375px] 3xl:min-h-[275px] bg-[#EEEEEE] dark:bg-[#1a1a1a] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 p-4">
+                  <div className="rounded-[10px] overflow-hidden shadow-global min-h-[150px] md:min-h-[375px] 3xl:min-h-[275px] bg-[var(--card-bg)] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 p-4">
                     <div className="">
                       <p className="fl3 mb-2 md:mb-4">
                         {point.title}

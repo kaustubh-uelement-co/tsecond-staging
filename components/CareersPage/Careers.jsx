@@ -70,16 +70,16 @@ export default function Careers() {
   const LocationOptions = [
     { label: "USA", value: "USA" },
     { label: "India", value: "India" },
-    { label: "UK", value: "UK" },
+    // { label: "UK", value: "UK" },
   ];
   const JobTypeOptions = [
     { label: "Full Time", value: "Full Time" },
-    { label: "Contract", value: "Contract" },
-    { label: "Consulting", value: "Consulting" },
+    // { label: "Contract", value: "Contract" },
+    // { label: "Consulting", value: "Consulting" },
     { label: "Internship", value: "Internship" },
   ];
   const WorkTypeOptions = [
-    { label: "office", value: "office" },
+    { label: "Office", value: "office" },
     { label: "Hybrid", value: "Hybrid" },
     { label: "Remote", value: "Remote" },
   ];
@@ -161,7 +161,7 @@ export default function Careers() {
       <div className="bg-gray-100  min-h-screen">
         {/* HERO SECTION */}
         <div
-        className="w-full relative transition-colors pt-6 py-16 md:py-22 3xl:py-26 container-padding !text-white"
+        className="w-full relative transition-colors section-block-breadcrumb container-padding !text-white"
         style={{
         backgroundColor: "#050816",
         backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",

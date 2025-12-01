@@ -366,7 +366,7 @@ const CareerDetails = () => {
       </div> */}
 
       <div
-        className="w-full relative transition-colors pt-6 py-16 md:py-22 3xl:py-26 container-padding !text-white"
+        className="w-full relative transition-colors section-block-breadcrumb container-padding !text-white"
         style={{
           backgroundColor: "#050816",
           backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
