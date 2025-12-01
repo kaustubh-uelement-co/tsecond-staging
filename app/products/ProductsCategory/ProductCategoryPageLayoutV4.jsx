@@ -173,7 +173,7 @@ const ProductsCategoryPageLayoutV4 = ({
                 `}
                   />
 
-                  {/* {tabContent[activeTab?.label]?.isAi && (
+                  {tabContent[activeTab?.label]?.isAi && (
                     <div className="absolute -top-2 right-1 -translate-x-1/2">
                       <Image
                         loading="lazy"
@@ -184,7 +184,7 @@ const ProductsCategoryPageLayoutV4 = ({
                         className="w-10 z-10"
                       />
                     </div>
-                  )} */}
+                  )}
                 </div>
               </section>
             </div>
