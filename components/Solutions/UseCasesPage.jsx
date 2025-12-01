@@ -253,7 +253,7 @@ const IntroSection = () => {
           </div>
 
           <div className="flex-1 w-full">
-            <div className="relative w-full h-[300px] md:h-[400px] 3xl:h-[340px] rounded-[10px] overflow-hidden bg-gray-200 dark:bg-gray-700">
+            <div className="relative w-full aspect-[16/9] rounded-[10px] overflow-hidden bg-gray-200 dark:bg-gray-700">
               <Image
                 src="/applicationsOPT/solutionIntroSectionimg.png"
                 alt="Edge AI Platform"
@@ -288,10 +288,10 @@ const UseCaseSection = ({ section, index, router }) => {
         <div
           className={`flex flex-col ${
             isEven ? "md:flex-row" : "md:flex-row-reverse"
-          } gap-4 md:gap-12 items-stretch`}
+          } gap-4 md:gap-12 items-stretch h-full`}
         >
           <div className="flex-1 w-full">
-            <div className="relative w-full ">
+            <div className="relative w-full  h-full min-h-[300px] md:min-h-[400px]">
               <Image
                 src={section.img}
                 alt={section.imgTitle}
@@ -333,7 +333,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
   return (
     <div className="bg-white dark:bg-[#323232]">
       <div className="container-padding section-block-padding">
-        <h2 className="title text-center md:text-left text-black dark:text-white title-content-gap dark:text-white">
+        <h2 className="fl1 text-center md:text-left text-black dark:text-white title-content-gap dark:text-white">
           Other Use Cases
         </h2>
 
@@ -367,7 +367,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
             {useCases.map((useCase, index) => (
               <SwiperSlide
                 key={index}
-                className="!h-auto p-4 pr-0 pb-6 "
+                className="!h-auto p-4 pr-0 pb-6"
                 style={{ width: "min(435px, 90vw)" }}
               >
                 <OtherUseCaseCard useCase={useCase} router={router} />
@@ -382,13 +382,13 @@ const OtherUseCasesSection = ({ useCases, router }) => {
 
 const OtherUseCaseCard = ({ useCase, router }) => {
   return (
-    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-global dark:shadow-black/50 p-2 md:p-6 flex flex-col h-full min-h-[630px]">
+    <div className="bg-white dark:bg-[#444444] rounded-[10px] overflow-hidden shadow-global dark:shadow-black/50 p-4 md:p-6 flex flex-col h-full min-h-[400px] md:min-h-[630px]">
       <div className="relative h-64 w-full flex-shrink-0">
         <Image
           src={useCase.img}
           alt={useCase.imgTitle}
           fill
-          className="object-cover rounded-[12px]"
+          className="object-cover rounded-[10px]"
           sizes="(max-width: 768px) 100vw, 33vw"
           quality={75}
         />
