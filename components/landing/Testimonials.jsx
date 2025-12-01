@@ -229,7 +229,7 @@ export default function Testimonials() {
                 )}
               </button>
               <div className="h-6 items-center flex justify-center">
-              <div ref={paginationRef} className="custom-pagination"></div>
+                <div ref={paginationRef} className="custom-pagination"></div>
               </div>
             </div>
           </div>
