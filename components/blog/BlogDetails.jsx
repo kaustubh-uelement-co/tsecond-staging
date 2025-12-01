@@ -12,6 +12,10 @@ import { useEffect, useRef, useState } from "react";
 import { FiPause, FiPlay } from "react-icons/fi";
 import { IoPause, IoPlay } from "react-icons/io5";
 
+import "swiper/css";
+import "swiper/css/pagination";
+import "swiper/css/autoplay";
+
 export default function BlogDetail() {
   const [isPlaying, setIsPlaying] = useState(true);
   const [isMounted, setIsMounted] = useState(false);
