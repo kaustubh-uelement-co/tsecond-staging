@@ -253,7 +253,7 @@ const IntroSection = () => {
           </div>
 
           <div className="flex-1 w-full">
-            <div className="relative w-full h-[300px] md:h-[400px] 3xl:h-[340px] rounded-lg overflow-hidden bg-gray-200 dark:bg-gray-700">
+            <div className="relative w-full h-[300px] md:h-[400px] 3xl:h-[340px] rounded-[10px] overflow-hidden bg-gray-200 dark:bg-gray-700">
               <Image
                 src="/applicationsOPT/solutionIntroSectionimg.png"
                 alt="Edge AI Platform"
@@ -291,12 +291,12 @@ const UseCaseSection = ({ section, index, router }) => {
           } gap-4 md:gap-12 items-stretch`}
         >
           <div className="flex-1 w-full">
-            <div className="relative w-full h-[250px] md:h-[400px] 3xl:h-[375px]">
+            <div className="relative w-full ">
               <Image
                 src={section.img}
                 alt={section.imgTitle}
                 fill
-                className="object-cover rounded-lg"
+                className="object-cover rounded-[10px]"
                 sizes="(max-width: 768px) 100vw, 50vw"
                 quality={80}
                 loading={index < 2 ? "eager" : "lazy"}

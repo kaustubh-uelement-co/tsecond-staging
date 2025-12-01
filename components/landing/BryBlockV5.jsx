@@ -143,7 +143,7 @@ const BryBlockV5 = () => {
   };
 
   return (
-    <div className="bg-[#ffffff] dark:bg-[#323232] text-[var(--foreground)] section-block-padding overflow-hidden ">
+    <div className="bg-[#ffffff] dark:bg-[#323232] text-[var(--foreground)] section-block-padding container-padding overflow-hidden ">
       <div className="">
         <div className="relative ">
           <Swiper
@@ -273,7 +273,7 @@ const BryBlockV5 = () => {
                         className="flex-1 py-2 rounded-[6px] bg-gradient-to-r from-[#aa00f8] to-[#2080f9] text-white text-sm font-semibold"
                         onClick={() => router.push(tab.activelink)}
                       >
-                        Learn More
+                        Know More
                       </button>
                       <a
                         className="flex-1 py-2 rounded-[6px]  text-white text-sm font-medium flex items-center justify-center gap-2 bg-[#323232] hover:bg-[#323232]/90 transition"
@@ -289,7 +289,7 @@ const BryBlockV5 = () => {
 
                 {/* Desktop layout */}
                 <div className="hidden md:flex pt-6 2xl:pb-6">
-                  <div className="bg-[#f6f6f6] dark:bg-[#1e1e1e] rounded-[8px] shadow-global p-8 flex items-center gap-10 w-full min-h-[50vh]">
+                  <div className="p-8 flex items-center gap-10 w-full min-h-[50vh]">
                     {/* Left: image box */}
                     <div className="w-[55%] h-full ">
                       <div className="relative w-full h-full bg-[#e9e9e9] dark:bg-[#252525] rounded-[8px] flex items-center justify-center">
@@ -333,7 +333,7 @@ const BryBlockV5 = () => {
                         </button>
 
                         {/* nav arrows - desktop */}
-                        <button
+                        {/* <button
                           ref={prevRef}
                           className="hidden md:flex absolute left-4 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white dark:bg-[#ACACAC] dark:text-white text-gray-800 text-[20px] shadow-md items-center justify-center hover:bg-[#ffffff]/50 transition z-10"
                           onClick={() => swiperRef.current?.slidePrev()}
@@ -346,7 +346,7 @@ const BryBlockV5 = () => {
                           onClick={() => swiperRef.current?.slideNext()}
                         >
                           <FiChevronRight />
-                        </button>
+                        </button> */}
                       </div>
                     </div>
 
@@ -393,10 +393,10 @@ const BryBlockV5 = () => {
                           className="gradient-bg-btn min-w-[190px]"
                           onClick={() => router.push(tab.activelink)}
                         >
-                          Learn More
+                          Know More
                         </button>
                         <a
-                          className="px-8 py-2 rounded-[6px]  text-white text-[14px] md:text-[22px] font-medium flex items-center justify-center gap-2 bg-[#323232] hover:bg-[#323232]/90 transition min-w-[190px]"
+                          className="px-8 py-2 rounded-[6px]  text-white text-[14px] md:text-[22px] font-medium flex items-center justify-center gap-2 bg-[#323232] dark:bg-[#FFFFFF40] hover:bg-[#323232]/90 transition min-w-[190px]"
                           href={tab.datasheet}
                           download
                         >

@@ -335,7 +335,7 @@ const BryBlockV2 = () => {
                         className="gradient-bg-btn min-w-[170px] md:min-w-0"
                         onClick={() => router.push(`${activeTab?.activelink}`)}
                       >
-                        Learn More
+                        Know More
                       </button>
                       <div className="gradient-btn-wrapper min-w-[170px] md:min-w-0">
                         <a

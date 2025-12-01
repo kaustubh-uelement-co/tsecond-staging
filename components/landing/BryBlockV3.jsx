@@ -240,7 +240,7 @@ export default function BryBlockV3() {
               href={activeTab.activelink}
               className="bg-gradient-to-r from-purple-500 max-w-[200px] md:w-auto to-blue-500 text-white px-5 py-2 font-poppins text-[15px] md:text-[17px] rounded-full font-medium text-center"
             >
-              Learn More
+              Know More
             </a>
             <a
               href={activeTab.datasheet}

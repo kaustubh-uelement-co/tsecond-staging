@@ -145,7 +145,7 @@ const Application = () => {
                         className="gradient-bg-btn"
                         onClick={() => router.push("/industries")}
                     >
-                        Learn more
+                        Know More
                     </button>
                 </div>
             </section>

@@ -40,7 +40,7 @@ const CaseStudies = () => {
             className="gradient-bg-btn"
             onClick={() => navigate("/solutions")}
           >
-            Learn more about our Solutions
+            Know more about our Solutions
           </button>
         </div>
       </section>
@@ -114,7 +114,7 @@ const CaseStudies = () => {
             className="gradient-bg-btn"
             onClick={() => navigate("/applications")}
           >
-            Learn more about our Applications
+            Know More about our Applications
           </button>
         </div>
       </section>

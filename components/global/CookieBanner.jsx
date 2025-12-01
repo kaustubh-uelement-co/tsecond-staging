@@ -34,13 +34,15 @@ export default function CookieBanner() {
         {/* Message */}
         <p className="flex-1 text-sm md:text-base leading-relaxed text-center md:text-left">
           We use cookies to improve your experience and analyze site traffic.
-          <a href="/privacy" className="underline ml-1 hover:text-gray-300">
-            Learn more
-          </a>
         </p>
 
-        {/* Buttons */}
-        <div className="flex gap-2 md:gap-3 w-full items-center justify-center">
+        <div className="w-full justify-between items-center gap-2">
+          <div>
+            <a href="/privacy" className="underline ml-1 hover:text-gray-300">
+              Know More
+            </a>
+          </div>
+          <div className="flex space-x-2 w-full items-end justify-end">
           <button
             onClick={handleReject}
             className="px-4 md:px-7 py-2 bg-[#EEE] rounded-[6px] text-[#232323] font-medium text-[14px] md:text-[18px]"
@@ -53,6 +55,7 @@ export default function CookieBanner() {
           >
             Accept All
           </button>
+        </div>
         </div>
       </div>
     </div>

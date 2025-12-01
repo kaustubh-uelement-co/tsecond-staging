@@ -7,13 +7,13 @@ import AboutUs from "@components/AboutUs/AboutUs";
 
 export const metadata = {
   title: "About Us | TSecond",
-  description: "Learn more about TSecond, our mission, and our team.",
+  description: "Know More about TSecond, our mission, and our team.",
   alternates: {
     canonical: "https://tsecondtest.thedigitaldrift.in/about-us",
   },
   openGraph: {
     title: "About Us | TSecond",
-    description: "Learn more about TSecond, our mission, and our team.",
+    description: "Know More about TSecond, our mission, and our team.",
     url: "https://tsecondtest.thedigitaldrift.in/about-us",
     siteName: "TSecond",
     images: [
@@ -30,7 +30,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "About Us | TSecond",
-    description: "Learn more about TSecond, our mission, and our team.",
+    description: "Know More about TSecond, our mission, and our team.",
     images: ["https://tsecondtest.thedigitaldrift.in/aboutimages/tsec-team-main.jpg"],
   },
 };

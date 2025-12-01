@@ -263,7 +263,7 @@ const BryBlockV4 = () => {
                       className="gradient-bg-btn min-w-[170px]"
                       onClick={() => router.push(tab.activelink)}
                     >
-                      Learn More
+                      Know More
                     </button>
                     <a
                       className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"

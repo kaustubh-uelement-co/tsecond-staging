@@ -104,7 +104,7 @@ export default function Solution() {
             industry needs.
           </p>
           <button className="gradient-bg-btn">
-            Learn more about our Solutions
+            Know More about our Solutions
           </button>
         </div> */}
       </section>
