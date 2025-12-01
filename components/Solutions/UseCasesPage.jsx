@@ -382,7 +382,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
 
 const OtherUseCaseCard = ({ useCase, router }) => {
   return (
-    <div className="bg-white dark:bg-[#444444] rounded-[10px] overflow-hidden shadow-global dark:shadow-black/50 p-4 md:p-6 flex flex-col h-full min-h-[400px] md:min-h-[630px]">
+    <div className="bg-[var(--card-bg)] rounded-[10px] overflow-hidden shadow-global dark:shadow-black/50 p-4 md:p-6 flex flex-col h-full min-h-[400px] md:min-h-[630px]">
       <div className="relative h-64 w-full flex-shrink-0">
         <Image
           src={useCase.img}

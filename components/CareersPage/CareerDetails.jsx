@@ -556,7 +556,7 @@ const CareerDetails = () => {
 
           {/* Right Section - Application Form */}
           <div className="order-2">
-            <div className="bg-white dark:bg-[#555] backdrop-blur-[6px] border border-white/20 shadow-global rounded-[10px] p-8 lg:sticky lg:top-24">
+            <div className="bg-white dark:bg-[#555] backdrop-blur-[6px] shadow-global rounded-[10px] p-8 lg:sticky lg:top-24">
               <h3 className="text-[22px] md:text-[28px] font-bold text-left mb-6 font-poppins-semibold">
                 Apply for this Opportunity
               </h3>

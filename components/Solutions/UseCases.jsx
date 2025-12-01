@@ -7,7 +7,7 @@ import "swiper/css/pagination";
 
 const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
   return (
-    <section className="bg-[#ffffff] dark:bg-[#0e0e0e] section-block-padding container-padding transition-colors duration-300">
+    <section className="bg-[#ffffff] dark:bg-[#232323] section-block-padding container-padding transition-colors duration-300">
       <h2 className="fl1 mb-8">{heading}</h2>
 
       <div className="flex justify-center w-full">
@@ -39,8 +39,7 @@ const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
             >
               <div
                 className="rounded-2xl p-6 shadow-md border border-[#e6e6e6] dark:border-[#2a2a2a] 
-                       bg-gradient-to-br from-[#f9f9f9] to-[#e4e4e4]
-                       dark:from-[#1a1a1a] dark:to-[#2b2b2b]
+                       bg-[var(--card-bg)]
                        hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full"
               >
                 <h3 className="font-bold font-poppins-semibold text-[22px] mb-3 text-gray-900 dark:text-gray-100">
