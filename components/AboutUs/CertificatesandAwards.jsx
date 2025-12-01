@@ -24,6 +24,7 @@ const certificates = [
   {
     id: 8,
     img: "/certificatesOPT/bigbear-ai.webp",
+    darkimg: "/certificatesOPT/dark/bigbear-ai-dark.webp",
     desc: (
       <>
         Proudly announcing Tsecond's collaboration with BigBear.ai to dominate
@@ -35,6 +36,7 @@ const certificates = [
   {
     id: 7,
     img: "/certificatesOPT/tsecond-sosa2.webp",
+    darkimg: "/certificatesOPT/dark/tsecond-sosa2-dark.webp",
     desc: (
       <>
         Tsecond is now a member of <strong>SOSA Consortium</strong>, driving
@@ -46,6 +48,7 @@ const certificates = [
   {
     id: 9,
     img: "/certificatesOPT/the-open-group-logo.webp",
+    darkimg: "/certificatesOPT/dark/the-open-group-logo.webp",
     desc: (
       <>
         Tsecond is a proud member of <strong>The Open Group</strong>,
@@ -56,6 +59,7 @@ const certificates = [
   {
     id: 10,
     img: "/certificatesOPT/xma.webp",
+    darkimg: "/certificatesOPT/dark/xma.webp",
     desc: (
       <>
         Tsecond is a member of <strong>xMach Alliance (XMA)</strong>, advancing
@@ -67,6 +71,7 @@ const certificates = [
   {
     id: 1,
     img: "/certificatesOPT/g20.webp",
+    darkimg: "/certificatesOPT/dark/g20-dark.webp",
     desc: (
       <>
         Tsecond won Best Audience Choice Award at G20 Digital Innovation
@@ -77,6 +82,7 @@ const certificates = [
   {
     id: 2,
     img: "/certificatesOPT/sv.webp",
+    darkimg: "/certificatesOPT/dark/sv-dark.webp",
     desc: (
       <>
         TiECon 2023 Silicon Valley recognized Tsecond as one of the Top 50
@@ -87,6 +93,7 @@ const certificates = [
   {
     id: 3,
     img: "/certificatesOPT/confederation.webp",
+    darkimg: "/certificatesOPT/dark/confederation.webp",
     desc: (
       <>
         Confederation of Indian Industry (CII) recognized Tsecond as one of the
@@ -97,6 +104,7 @@ const certificates = [
   {
     id: 4,
     img: "/certificatesOPT/leaders.webp",
+    darkimg: "/certificatesOPT/dark/leaders-dark.webp",
     desc: (
       <>
         Tsecond won Company of the Year Award at ET Now Leaders of Tomorrow
@@ -107,6 +115,7 @@ const certificates = [
   {
     id: 5,
     img: "/certificatesOPT/coffee.webp",
+    darkimg: "/certificatesOPT/dark/coffee.webp",
     desc: (
       <>
         Tsecond was honoured as Visionaries of Vidarbha in the Coffee Table Book
@@ -117,6 +126,7 @@ const certificates = [
   {
     id: 6,
     img: "/certificatesOPT/crn.webp",
+    darkimg: "/certificatesOPT/dark/crn-dark.webp",
     desc: (
       <>
         Recognized as one of the 10 Hottest Data Storage Startups of 2021 by
@@ -250,7 +260,14 @@ const CertificatesAndAwards = () => {
                         src={cert?.img}
                         loading="lazy"
                         alt="Certificate"
-                        className="md:max-h-[120px] max-h-[100px] w-auto object-contain"
+                        className="dark:hidden md:max-h-[120px] max-h-[100px] w-auto object-contain"
+                      />
+
+                      <img
+                        src={cert?.darkimg}
+                        loading="lazy"
+                        alt="Certificate"
+                        className="hidden dark:block md:max-h-[120px] max-h-[100px] w-auto object-contain"
                       />
                     </div>
                     <p className="fl5 mt-4 leading-snug">{cert.desc}</p>
