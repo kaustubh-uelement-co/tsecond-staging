@@ -31,14 +31,14 @@ function SolutionContent({
 
           <div className="mt-14 flex flex-col md:flex-row items-center justify-center md:justify-start md:gap-4">
             <button
-              className="gradient-bg-btn min-w-[200px] mb-8 md:mb-12 md:min-w-0"
+              className="gradient-bg-btn min-w-[200px] mb-8 md:mb-0 md:min-w-0"
               onClick={() => router.push("/contact")}
             >
               {ctaLabel}
             </button>
 
             {iswhitepaper && (
-              <div className="gradient-btn-wrapper flex flex-wrap justify-center gap-4 min-w-[170px] mb-8 md:mb-12 md:min-w-0">
+              <div className="gradient-btn-wrapper flex flex-wrap justify-center gap-4 min-w-[170px] md:min-w-0">
                 <a
                   href="/Tsecond_AWS_DT2_WP.pdf"
                   download
