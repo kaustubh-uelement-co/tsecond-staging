@@ -4,12 +4,29 @@ import { useParams } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { blogData } from "../../data/blogData";
-import { ArrowLeft, MessageCircle, Share2, ThumbsUp } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import Breadcrumb from "@components/global/Breadcrumb";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
+import { useRef, useState } from "react";
+import { FiPause, FiPlay } from "react-icons/fi";
 
 export default function BlogDetail() {
+  const [isPlaying, setIsPlaying] = useState(true);
+  const swiperRef = useRef(null);
+  const paginationRef = useRef(null);
+
+  const toggleAutoplay = () => {
+    if (swiperRef.current && swiperRef.current.autoplay) {
+      if (isPlaying) {
+        swiperRef.current.autoplay.stop();
+      } else {
+        swiperRef.current.autoplay.start();
+      }
+      setIsPlaying(!isPlaying);
+    }
+  };
+
   const handleShare = async () => {
     const shareData = {
       title: blog.title,
@@ -95,9 +112,7 @@ export default function BlogDetail() {
             {blog.title}
           </h1>
 
-          <p
-            className="text-center fl3 w-full md:w-[70%]"
-          >
+          <p className="text-center fl3 w-full md:w-[70%]">
             {blog.description}
           </p>
         </div>
@@ -118,7 +133,7 @@ export default function BlogDetail() {
             className="flex flex-col items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors fl4"
             onClick={handleShare}
           >
-            <img src="/forward.svg" alt="" className="size-7 md:size-10"/>
+            <img src="/forward.svg" alt="" className="size-7 md:size-10" />
             <span>Share</span>
           </button>
         </div>
@@ -126,15 +141,13 @@ export default function BlogDetail() {
         {/* Article Content */}
         <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none">
           {blog.content?.introduction?.map((paragraph, index) => (
-            <p
-              key={index}
-              className="fl4 mb-4 sm:mb-6 "
-            >
+            <p key={index} className="fl4 mb-4 sm:mb-6 ">
               {paragraph}
             </p>
           ))}
         </article>
       </div>
+
       {/* Key Advantages - Full Width Background */}
       <div className="bg-[#FAFAFA] dark:bg-[#252525] section-block-padding transition-colors">
         <div className="container-padding mx-auto">
@@ -142,63 +155,91 @@ export default function BlogDetail() {
             {blog?.content?.keyAdvantages?.title}
           </h2>
 
-          <div className="w-full overflow-x-auto scrollbar-hide">
+          <div className="w-full relative">
             <Swiper
               modules={[Pagination, Autoplay]}
-              spaceBetween={16}
-              slidesPerView={1}
+              spaceBetween={10}
+              slidesPerView="auto"
               speed={600}
               autoplay={{
                 delay: 5000,
-                disableOnInteraction: true,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true,
               }}
               pagination={{
+                el: paginationRef.current,
                 clickable: true,
                 bulletClass:
                   "swiper-pagination-bullet hero-bullet blog-cat-dot",
                 bulletActiveClass:
                   "swiper-pagination-bullet-active hero-bullet-active",
               }}
-              breakpoints={{
-                1024: { slidesPerView: 3, spaceBetween: 20 },
+              touchEventsTarget="container"
+              simulateTouch={true}
+              allowTouchMove={true}
+              onSwiper={(swiper) => {
+                swiperRef.current = swiper;
+                // ✅ CRITICAL: Reinitialize pagination after mount
+                if (paginationRef.current) {
+                  swiper.params.pagination.el = paginationRef.current;
+                  swiper.pagination.destroy();
+                  swiper.pagination.init();
+                  swiper.pagination.render();
+                  swiper.pagination.update();
+                }
               }}
-              className="hero-swiper"
+              className="overflow-hidden hero-swiper has-custom-pagination "
             >
               {blog?.content?.keyAdvantages?.points.map((point, index) => (
-                <SwiperSlide key={index}>
-                  <div className="rounded-[10px] overflow-hidden shadow-global min-h-[150px] md:min-h-[375px] 3xl:min-h-[275px] bg-[var(--card-bg)] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 p-4">
-                    <div className="">
-                      <p className="fl3 mb-2 md:mb-4">
-                        {point.title}
-                      </p>
-                      <p className="fl5">
-                        {point.description}
-                      </p>
+                <SwiperSlide
+                  key={index}
+                  className="!h-auto p-4 pr-0 "
+                  style={{ width: "min(400px, 90vw)" }}
+                >
+                  <div className="rounded-[10px] overflow-hidden shadow-global min-h-[150px] md:min-h-[375px] 3xl:min-h-[275px] bg-[var(--card-bg)] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 p-4 w-full h-full">
+                    <div>
+                      <p className="fl3 mb-2 md:mb-4">{point.title}</p>
+                      <p className="fl5">{point.description}</p>
                     </div>
                   </div>
                 </SwiperSlide>
               ))}
             </Swiper>
+
+            {/* Play/Pause + Pagination Controls */}
+            <div className="w-full flex justify-center items-center ">
+              <div className="flex justify-center items-center gap-5 ">
+                <div className="h-6 items-center flex justify-center">
+                  <div ref={paginationRef} className="custom-pagination"></div>
+                </div>
+                <button
+                  onClick={toggleAutoplay}
+                  className="play-pause-btn"
+                  aria-label={isPlaying ? "Pause" : "Play"}
+                >
+                  {isPlaying ? (
+                    <FiPause className="w-4 h-4" />
+                  ) : (
+                    <FiPlay className="w-4 h-4 ml-0.5" />
+                  )}
+                </button>
+              </div>
+            </div>
           </div>
         </div>
       </div>
 
       {/* Continue Article Content */}
-
-        <div className="mx-auto">
-      {blog.content?.continuation && (
-        <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none container-padding section-block-padding">
-          {/* Continuation Paragraphs */}
-          {blog.content?.continuation?.map((paragraph, index) => (
-            <p
-            key={index}
-            className="fl4 md:text-left mb-4 sm:mb-6"
-            >
-              {paragraph}
-            </p>
-          ))}
-        </article>
-
+      <div className="mx-auto">
+        {blog.content?.continuation && (
+          <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none container-padding section-block-padding">
+            {/* Continuation Paragraphs */}
+            {blog.content?.continuation?.map((paragraph, index) => (
+              <p key={index} className="fl4 md:text-left mb-4 sm:mb-6">
+                {paragraph}
+              </p>
+            ))}
+          </article>
         )}
         <section className="w-full ">
           <div className="flex flex-col md:flex-row items-center md:justify-between gap-8">
@@ -216,9 +257,7 @@ export default function BlogDetail() {
             </div>
 
             <div className="flex flex-col gap-4 border-l-2 border-[#232323] dark:border-white md:pr-14 px-6 mb-4 md:mb-0">
-              <div className="fl3">
-                Article Written by
-              </div>
+              <div className="fl3">Article Written by</div>
 
               <div className="flex gap-3 items-center">
                 <div className="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden flex-shrink-0">
@@ -229,13 +268,7 @@ export default function BlogDetail() {
                   />
                 </div>
                 <div>
-                  <p className="fl4">
-                    {blog.author.name}
-                  </p>
-                  {/* <p className="font-poppins font-normal text-[var(--muted)] text-[11px] leading-[18px] md:text-[12px] md:leading-[20px]">
-                    {blog.author.followers} followers • {blog.author.following}{" "}
-                    following
-                  </p> */}
+                  <p className="fl4">{blog.author.name}</p>
                 </div>
               </div>
             </div>
