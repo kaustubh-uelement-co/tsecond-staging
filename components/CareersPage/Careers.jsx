@@ -89,9 +89,9 @@ export default function Careers() {
     { label: "Engineering", value: "Engineering" },
   ];
 
-  useEffect(() => {
-    setFilters((prev) => ({ ...prev, Department: null }));
-  }, [filters.Location]);
+  // useEffect(() => {
+  //   setFilters((prev) => ({ ...prev, Department: null }));
+  // }, [filters.Location]);
 
   const filteredJobs = useMemo(() => {
     return jobsData.filter((job) => {
