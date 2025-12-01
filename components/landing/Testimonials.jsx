@@ -126,6 +126,7 @@ export default function Testimonials() {
             allowTouchMove={true}
             onSwiper={(swiper) => {
               swiperRef.current = swiper;
+              // ✅ CRITICAL: Reinitialize pagination after mount
               if (paginationRef.current) {
                 swiper.params.pagination.el = paginationRef.current;
                 swiper.pagination.destroy(); // Destroy default
@@ -216,7 +217,11 @@ export default function Testimonials() {
           </Swiper>
 
           <div className="w-full flex justify-center items-center">
-            <div className="flex justify-center items-center gap-5">
+            <div className="flex justify-center items-center gap-2">
+              <div className="h-6 items-center flex justify-center">
+
+              <div ref={paginationRef} className="custom-pagination"></div>
+              </div>
               <button
                 onClick={toggleAutoplay}
                 className="play-pause-btn"
@@ -228,7 +233,6 @@ export default function Testimonials() {
                   <FiPlay className="w-4 h-4 ml-0.5" />
                 )}
               </button>
-              <div ref={paginationRef} className="custom-pagination !flex"></div>
             </div>
           </div>
 

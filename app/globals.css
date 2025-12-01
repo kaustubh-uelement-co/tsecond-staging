@@ -1287,6 +1287,7 @@ body {
 .custom-pagination {
   display: inline-flex !important;
   align-items: center !important;
+  justify-content: center !important;
   gap: 0px !important;
   position: relative !important;
 }
@@ -1318,4 +1319,8 @@ body {
 .play-pause-btn:hover {
   background: var(--foreground);
   color: var(--background);
+}
+
+.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal {
+  bottom: 0px !important
 }
