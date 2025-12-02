@@ -563,42 +563,14 @@ const SolutionPage = () => {
   const breadObj = {
     home: "/",
     industries: "/industries",
-    [solution?.title]: `/solutions/${id}`,
+   
   };
 
-  const [touchStart, setTouchStart] = useState(null);
-  const [touchEnd, setTouchEnd] = useState(null);
-  const minSwipeDistance = 50;
-
-  const onTouchStart = (e) => {
-    setTouchEnd(null);
-    setTouchStart(e.targetTouches[0].clientX);
-  };
-
-  const onTouchMove = (e) => {
-    setTouchEnd(e.targetTouches[0].clientX);
-  };
-
-  const onTouchEnd = () => {
-    if (touchStart === null || touchEnd === null) return;
-    const distance = touchStart - touchEnd;
-
-    if (distance > minSwipeDistance && solutionIndex < solutions.length - 1) {
-      router.push(`/solutions/${solutions[solutionIndex + 1].id}`);
-    }
-    if (distance < -minSwipeDistance && solutionIndex > 0) {
-      router.push(`/solutions/${solutions[solutionIndex - 1].id}`);
-    }
-  };
-
-  if (!solution) return <p className="p-6">Solution not found</p>;
-
+  
   return (
     <main
       className=" flex flex-col"
-      onTouchStart={onTouchStart}
-      onTouchMove={onTouchMove}
-      onTouchEnd={onTouchEnd}
+     
     >
       {/* <div className="pt-10 mb-16">
         <Breadcrumb breadObj={breadObj} />
