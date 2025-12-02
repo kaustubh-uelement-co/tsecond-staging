@@ -191,7 +191,7 @@ const CertificatesAndAwards = () => {
 
   return (
     <section className="pt-10 md:pt-16 3xl:pt-20 container-padding !bg-[var(--eee-gray)] relative overflow-hidden">
-      <div>
+      <div className="pb-4">
         {/* Header */}
         <div className="flex items-center gap-4 mb-6">
           <h2 className="fl1">Accolades & Media Coverage</h2>
@@ -242,7 +242,7 @@ const CertificatesAndAwards = () => {
               disabledClass: "opacity-30 pointer-events-none",
             }}
             watchSlidesProgress={true}
-            className="!pb-4"
+            className="!pb-4 "
           >
             {certificates.map((cert) => (
               <SwiperSlide
