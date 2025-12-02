@@ -28,6 +28,7 @@ const ProductsDataCenter = () => {
   const tabContent = {
     "AI Rack": {
       category: "Data Center",
+      id: "airack",
       to: "/products/data-center?tab=ai-rack",
       image: "/landingOPT/ai-rack.webp",
       logoimage: "/productsNewOPT/Ai-racklogo.webp",

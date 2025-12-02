@@ -76,11 +76,10 @@ const ProductsCategoryPageLayoutV4 = ({
                 backgroundRepeat: "no-repeat",
               }}
             >
-             
-                <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
-                  <Breadcrumb breadObj={breadObj} />
-                </div>
-            
+              <div className="absolute md:top-7 3xl:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+                <Breadcrumb breadObj={breadObj} />
+              </div>
+
               <section className="w-full text-center flex md:flex-row items-center container-padding flex-col gap-10 md:gap-2 md:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60 glass-box">
                 <div className="text-left md:w-[60%] w-full">
                   <div className="flex w-fit items-center justify-between mx-auto md:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 px-3">
@@ -117,7 +116,7 @@ const ProductsCategoryPageLayoutV4 = ({
 
                       {/* DROPDOWN MENU */}
                       {openDropdown && (
-                        <div className="absolute right-0 mt-3 w-56 bg-white shadow-xl rounded-xl border border-gray-200 z-50">
+                        <div className="absolute right-0 mt-3 w-56 bg-white rounded-[10px] border border-gray-200 z-50">
                           {tabs.map((tab) => (
                             <div
                               key={tab.value}
@@ -156,7 +155,7 @@ const ProductsCategoryPageLayoutV4 = ({
                     />
                   )}
                 </div>
-                <div className="flex items-center justify-end py-3 relative md:w-[40%] w-full">
+                <div className="flex items-center justify-center py-3 md:justify-end relative md:w-[40%] w-full">
                   <img
                     loading="lazy"
                     src={tabContent[activeTab.label]?.image}
@@ -168,7 +167,9 @@ const ProductsCategoryPageLayoutV4 = ({
                       ? "md:h-16 h-8 w-auto"
                       : tabContent[activeTab.label]?.id === "t2fx"
                       ? "md:h-[200px] h-[100px] md:w-[600px] w-[200px]"
-                      : "md:h-[250px] 3xl:h-[350px] h-[125px]"
+                      : tabContent[activeTab.label]?.id === "airack"
+                      ? "md:!h-[300px] 3xl:!h-[400px] !h-[250px]"
+                      : "md:h-[300px] 3xl:h-[350px] h-[125px]"
                   }
                 `}
                   />
@@ -253,9 +254,7 @@ const ProductsCategoryPageLayoutV4 = ({
             {/* Deployment-Ready Platforms with Swiper */}
             {deploymentPlatforms.length > 0 && (
               <section className="w-full flex flex-col p-4 gap-6 bg-[#fafafa] dark:bg-[#555] container-padding section-block-padding">
-                <h6 className="fl1">
-                  Deployment-Ready Platforms
-                </h6>
+                <h6 className="fl1">Deployment-Ready Platforms</h6>
 
                 {/* Desktop - Show grid if 4 or less, Swiper if more */}
                 <div className="">
