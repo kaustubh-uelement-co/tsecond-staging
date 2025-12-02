@@ -1285,8 +1285,8 @@ body {
 }
 
 .dark .card-btn:hover {
-  background-color: white;
-  color: #232223;
+  background-color: #555;
+  color: #fff;
 }
 
 /* Custom Pagination Container */

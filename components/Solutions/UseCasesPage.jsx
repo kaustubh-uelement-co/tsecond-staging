@@ -312,8 +312,8 @@ const UseCaseSection = ({ section, index, router }) => {
                 {section.text}
               </p>
             </div>
-            <div className="flex justify-center md:justify-start mt-12">
-              <div className="card-btn">
+            <div className="flex justify-center md:justify-start md:mt-12">
+              <div className="card-btn flex justify-center">
                 <button
                   className={`dark:text-white dark:bg-none`}
                   onClick={() => router.push("/contact")}
@@ -333,7 +333,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
   return (
     <div className="bg-white dark:bg-[#323232]">
       <div className="container-padding section-block-padding">
-        <h2 className="fl1 text-center md:text-left text-black dark:text-white title-content-gap dark:text-white">
+        <h2 className="fl1 text-center md:text-left text-black title-content-gap dark:text-white">
           Other Use Cases
         </h2>
 
@@ -404,7 +404,7 @@ const OtherUseCaseCard = ({ useCase, router }) => {
         </p>
 
         <div className="flex justify-center">
-          <div className="card-btn">
+          <div className="card-btn flex dark:!hover:bg-black justify-center">
             <button
               className={`dark:text-white dark:bg-none`}
               onClick={() => router.push("/contact")}
