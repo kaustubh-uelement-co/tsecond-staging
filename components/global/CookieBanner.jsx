@@ -29,7 +29,7 @@ export default function CookieBanner() {
   if (!showBanner) return null;
 
   return (
-    <div className="fixed bottom-4 w-fit left-12 3xl:left-16 right-4 rounded-[6px] glass-box text-white p-3 md:p-4 z-50">
+    <div className="fixed bottom-4 w-fit left-4 md:left-12 3xl:left-16 right-4 rounded-[6px] glass-box text-white p-3 md:p-4 z-50">
       <div className="mx-auto flex flex-col items-start gap-3 md:gap-4">
         {/* Message */}
         <p className="flex-1 text-sm md:text-base leading-relaxed text-center md:text-left">
@@ -37,21 +37,21 @@ export default function CookieBanner() {
         </p>
 
         <div className="w-full flex justify-between items-center gap-2">
-          <a href="/legal" className="underline ml-1 hover:text-gray-300">
+          <a href="/legal" className="underline ml-1 hover:text-gray-300 text-[12px] md:text-[16px]">
             Know More
           </a>
 
           <div className="flex space-x-2 items-center">
             <button
               onClick={handleReject}
-              className="px-4 md:px-7 py-2 bg-[#EEE] rounded-[6px] text-[#232323] font-medium text-[14px] md:text-[16px]"
+              className="px-4 md:px-7 py-2 bg-[#EEE] rounded-[6px] text-[#232323] font-medium text-[12px] md:text-[16px]"
             >
               Reject All
             </button>
 
             <button
               onClick={handleAccept}
-              className="gradient-bg-btn md:!text-[16px] !text-[14px]"
+              className="gradient-bg-btn md:!text-[16px] !text-[12px]"
             >
               Accept All
             </button>

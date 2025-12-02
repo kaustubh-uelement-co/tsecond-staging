@@ -53,7 +53,7 @@ const grid = {
 const allLogos = Object.values(grid).flat();
 
 const baseCell =
-  "flex items-center justify-center bg-[var(--card-bg)] md:min-h-[90px] min-h-[45px] min-w-[45px]";
+  "flex items-center justify-center md:min-h-[90px] min-h-[45px] min-w-[45px]";
 const borderColor = " border-dotted border-[#808080]/18 ";
 
 const TrustedBy = () => {

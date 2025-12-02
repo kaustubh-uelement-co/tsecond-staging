@@ -262,7 +262,7 @@ const BryBlockV5 = () => {
                       </button>
 
                       {/* nav arrows - mobile */}
-                      <button
+                      {/* <button
                         ref={prevRef}
                         className="absolute left-2 top-1/2 -translate-y-1/2 flex md:hidden w-7 h-7 rounded-full bg-white dark:bg-[#ACACAC] dark:text-white text-gray-800 text-lg shadow-md items-center justify-center transition z-10"
                         onClick={() => swiperRef.current?.slidePrev()}
@@ -275,7 +275,7 @@ const BryBlockV5 = () => {
                         onClick={() => swiperRef.current?.slideNext()}
                       >
                         <FiChevronRight />
-                      </button>
+                      </button> */}
                     </div>
 
                     <h1 className="fl1 text-center md:text-left mb-0">
