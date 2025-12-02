@@ -27,7 +27,15 @@ export default function Partners() {
             alt="Tsecond and NVIDIA Partnership"
             width={300}
             height={48}
-            className="w-auto h-8 md:h-12"
+            className="block dark:hidden w-auto h-8 md:h-12"
+          />
+          <Image
+            loading="lazy"
+            src="/usecaseOPT/tsecond+nvidia-dark.webp"
+            alt="Tsecond and NVIDIA Partnership"
+            width={300}
+            height={48}
+            className="dark:block hidden w-auto h-8 md:h-12"
           />
         </div>
 
@@ -57,7 +65,7 @@ export default function Partners() {
             October 28, 2025 | by Raj Iyer, Ph.D.
           </h3>
 
-          <p className="mb-6">
+          <p className="mb-6 text-[#232323] dark:text-[#fff]">
             With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, Tsecond
             delivers accelerated ISR, enabling real-time intelligence and
             analytics at the edge.
@@ -73,7 +81,7 @@ export default function Partners() {
             className="w-full h-auto rounded-[10px] mb-8"
           />
 
-          <p className="mb-6">
+          <p className="mb-6 text-[#232323] dark:text-[#fff]">
             In today’s security and government operations, data is vital to
             intelligence. Modern ISR platforms can generate 10-20 terabytes of
             full-motion video per mission, while cyber monitoring systems may
@@ -118,7 +126,7 @@ export default function Partners() {
 
             {/* Right Side - Text Content */}
             <div className="flex-1 min-w-[300px] justify-items-end">
-              <p className="text-justify  mb-4 leading-relaxed md:w-[80%]">
+              <p className="text-justify  mb-4 leading-relaxed md:w-[80%] text-[#232323] dark:text-[#fff]">
                 Tsecond addresses these challenges with the BRYCK AI Mini.GPU, a
                 hyperconverged compact edge AI and storage solution designed for
                 challenging environments, particularly those with limited or
@@ -164,7 +172,7 @@ export default function Partners() {
               collection to central facilities without relying on continuous network connectivity.
 
             </p> */}
-            <p className="leading-relaxed">
+            <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
               Built from the ground-up for demanding operational environmental
               conditions, BRYCK AI Mini.GPU withstands shock, vibration, and
               temperature extremes, making it deployable across mobile,
@@ -207,7 +215,7 @@ export default function Partners() {
           />
 
           {/* Paragraph 1 */}
-          <p className=" mb-4 leading-relaxed">
+          <p className=" mb-4 leading-relaxed text-[#232323] dark:text-[#fff]">
             NVIDIA BlueField DPU is an accelerated infrastructure platform that
             revolutionizes secure and efficient data management in
             high-performance and mission-critical environments. By offloading
@@ -243,7 +251,7 @@ export default function Partners() {
                 AI-Driven Insights processed with NVIDIA RTX 4000 GPU
               </h3>
 
-              <p className="text-justify leading-relaxed md:w-[80%]">
+              <p className="text-justify leading-relaxed md:w-[80%] text-[#232323] dark:text-[#fff]">
                 The NVIDIA RTX 4000 GPU delivers powerful parallel computing and
                 AI acceleration engineered for edge and high-performance data
                 applications. With its advanced Tensor Cores and AI-optimized
@@ -313,7 +321,7 @@ export default function Partners() {
           />
 
           {/* Full-width Paragraph */}
-          <p className="leading-relaxed">
+          <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
             Tsecond supports mission-critical deployments for the public sector
             with cutting-edge technology that enables secure, high-performance
             data processing and analysis, including:
@@ -366,7 +374,7 @@ relentless throughput in disconnected or high-intensity conditions. */}
           </h3>
 
           {/* Paragraph 1 */}
-          <p className=" mb-6 leading-relaxed">
+          <p className=" mb-6 leading-relaxed text-[#232323] dark:text-[#fff]">
             As Tsecond continues to push the boundaries of edge intelligence
             with BRYCK AI Mini.GPU, the integration of NVIDIA's latest
             technology remains a key factor in ongoing innovation. With the
@@ -382,13 +390,13 @@ relentless throughput in disconnected or high-intensity conditions. */}
           </p>
 
           {/* Bold Heading for List */}
-          <h4 className="fl2 mb-4">
+          <h4 className="fl2 mb-4 text-[#232323] dark:text-[#fff]">
             We expect BRYCK AI Mini.GPU to build upon the successes of its
             predecessor by offering:
           </h4>
 
           {/* Bullet List */}
-          <ul className="list-disc list-inside mb-6 leading-relaxed space-y-2">
+          <ul className="list-disc list-inside mb-6 leading-relaxed space-y-2 text-[#232323] dark:text-[#fff]">
             <li>
               {" "}
               Enhanced performance capabilities for real-time data processing in
@@ -405,7 +413,7 @@ relentless throughput in disconnected or high-intensity conditions. */}
           </ul>
 
           {/* Paragraph 2 - Full Width */}
-          <p className="leading-relaxed">
+          <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
             The integration of BlueField-4 with BRYCK AI Mini.GPU will further
             accelerate the consolidation of intelligence, reduce latency, and
             enhance the overall security posture of mission-critical operations.
@@ -432,7 +440,7 @@ relentless throughput in disconnected or high-intensity conditions. */}
           >
             Conclusion
           </h2>
-          <p className="mb-6">
+          <p className="mb-6 text-[#232323] dark:text-[#fff]">
             Tsecond's BRYCK AI Mini.GPU, powered by NVIDIA BlueField DPU
             revolutionizes the way intelligence communities handle
             mission-critical data at the edge. By providing secure, rugged, and
