@@ -8,7 +8,7 @@ import "swiper/css/pagination";
 const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
   return (
     <section className="bg-[#ffffff] dark:bg-[#232323] section-block-padding container-padding transition-colors duration-300">
-      <h2 className="fl1 mb-8">{heading}</h2>
+      <h2 className="fl1 title-content-gap">{heading}</h2>
 
       <div className="flex justify-center w-full">
         <Swiper
@@ -34,21 +34,21 @@ const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
           {cases.map((item, index) => (
             <SwiperSlide
               key={index}
-              className="!h-auto p-4 pr-0 pb-6 "
+              className="!h-auto p-4 pt-0 pr-0 pb-6 "
               style={{ width: "min(420px, 90vw)" }}
             >
               <div
-                className="rounded-2xl p-6 shadow-md border border-[#e6e6e6] dark:border-[#2a2a2a] 
+                className="rounded-2xl p-6 shadow-global border border-[#e6e6e6] dark:border-[#2a2a2a] 
                        bg-[var(--card-bg)]
                        hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full"
               >
-                <h3 className="font-bold font-poppins-semibold text-[22px] mb-3 text-gray-900 dark:text-gray-100">
+                <h3 className="fl2-1 mb-3">
                   {item.title}
                 </h3>
-                <p className="text-[16px] mb-3 leading-relaxed text-gray-700 dark:text-gray-300">
+                <p className="fl3-1 mb-3 leading-relaxed !text-gray-700 dark:!text-gray-300">
                   {item.description}
                 </p>
-                <ul className="list-disc pl-5 text-[15px] space-y-1 text-gray-700 dark:text-gray-300">
+                <ul className="list-disc pl-5 fl4 space-y-1 !text-gray-700 dark:!text-gray-300">
                   {item.points.map((point, i) => (
                     <li key={i}>{point}</li>
                   ))}
