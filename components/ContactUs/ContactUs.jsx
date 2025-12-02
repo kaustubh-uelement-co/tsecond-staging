@@ -125,11 +125,11 @@ export default function ContactUs() {
 
   return (
     <div className="bg-[var(--background)] text-[var(--foreground)] transition-colors duration-300 ">
-      <div className="pt-10 mb-16">
+      <div className="md:pt-10 md:mb-16">
         <Breadcrumb breadObj={breadObj} />
       </div>
       <main className="">
-        <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-2 md:pb-6 3xl:pb-10 container-padding">
+        <div className=" w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-2 md:pb-6 3xl:pb-10 pt-8 md:pt-0 container-padding">
           <div className="title-content-gap">
             <h2 className="text-center fl1 mb-2">
               Connect with Us
@@ -143,7 +143,7 @@ export default function ContactUs() {
           </div>
         </div>
 
-        <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-2 md:pt-4 3xl:pt-6 container-padding bg-[#EEE] dark:bg-black ">
+        <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-6 md:10 container-padding bg-[#EEE] dark:bg-black ">
           <div className="text-center title-content-gap">
             <div className="flex items-center flex-col justify-center mb-2">
               <h2 className="fl1">Our Locations</h2>

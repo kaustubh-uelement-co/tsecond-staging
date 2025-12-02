@@ -31,13 +31,13 @@ export default function AboutUs() {
 
   return (
     <div className="w-full bg-[var(--background)] text-[var(--foreground)] transition-colors duration-300">
-      <div className=" pt-10 mb-16">
+      <div className="md:pt-10 md:mb-16">
         <Breadcrumb breadObj={breadObj} />
       </div>
 
       {/* Hero Section */}
 
-      <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-10 md:pb-16 3xl:pb-20  container-padding">
+      <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-10 md:pb-16 3xl:pb-20 pt-8 md:pt-0 container-padding">
         <div className="title-content-gap">
           <h2 className="text-center fl1 mb-4 ">
             About Tsecond
@@ -58,7 +58,7 @@ export default function AboutUs() {
       </div>
 
       <section
-        className="relative h-[400px] md:h-[600px] 3xl:h-[700px] flex items-center justify-center bg-cover bg-center"
+        className="relative h-[300px] md:h-[600px] 3xl:h-[700px] flex items-center justify-center bg-cover bg-center"
       // style={{ backgroundImage: `url('/aboutimages/optimise/tsec-team-main-web.webp')` }}
       >
         <Image
