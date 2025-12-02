@@ -89,7 +89,7 @@ export default function Testimonials() {
   return (
     <>
       <section
-        className="container-padding section-block-padding relative !bg-[var(--eee-gray)] !pb-8"
+        className="container-padding section-block-padding relative !bg-[var(--eee-gray)]"
         style={{
           backgroundColor: "var(--background)",
           color: "var(--foreground)",
@@ -143,7 +143,7 @@ export default function Testimonials() {
             {testimonials.map((t) => (
               <SwiperSlide
                 key={t.id}
-                className="!h-auto p-4 pr-0 pb-6 "
+                className="!h-auto p-4 pt-0 pr-0 pb-6"
                 style={{ width: "min(480px, 90vw)" }}
               >
                 <div className="bg-[var(--white-black)] rounded-[10px] p-6 flex flex-col gap-6 w-full h-full md:min-h-[300px] transition-all transform shadow-global">
@@ -209,9 +209,9 @@ export default function Testimonials() {
                 aria-label={isPlaying ? "Pause" : "Play"}
               >
                 {isPlaying ? (
-                  <IoPause className="w-4 h-4" />
+                  <IoPause className="md:w-4 w-3 h-3 md:h-4 text-[#c0c0c0] dark:text-[#555]" />
                 ) : (
-                  <IoPlay className="w-4 h-4" />
+                  <IoPlay className="md:w-4 w-3 h-3 md:h-4 text-[#c0c0c0] dark:text-[#555]" />
                 )}
               </button>
               <div className="h-6 items-center flex justify-center">

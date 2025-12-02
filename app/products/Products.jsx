@@ -376,9 +376,9 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
               aria-label={isPlaying ? "Pause" : "Play"}
             >
               {isPlaying ? (
-                <IoPause className="w-4 h-4 text-white" />
+                <IoPause className="md:w-4 w-3 h-3 md:h-4 text-[#fff] dark:text-[#555]" />
               ) : (
-                <IoPlay className="w-4 h-4 text-white" />
+                <IoPlay className="md:w-4 w-3 h-3 md:h-4 text-[#fff] dark:text-[#555]" />
               )}
             </button>
             <div className="h-6 items-center flex justify-center">

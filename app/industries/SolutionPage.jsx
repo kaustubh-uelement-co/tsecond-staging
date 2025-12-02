@@ -563,9 +563,7 @@ const SolutionPage = () => {
   const breadObj = {
     home: "/",
     industries: "/industries",
-   
   };
-
   
   return (
     <main

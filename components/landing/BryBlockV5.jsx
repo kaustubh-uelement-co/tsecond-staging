@@ -438,9 +438,9 @@ const BryBlockV5 = () => {
                 aria-label={isPlaying ? "Pause" : "Play"}
               >
                 {isPlaying ? (
-                  <IoPause className="w-4 h-4" />
+                  <IoPause className="md:w-4 w-3 h-3 md:h-4 text-[#c0c0c0] dark:text-[#555]" />
                 ) : (
-                  <IoPlay className="w-4 h-4" />
+                  <IoPlay className="md:w-4 w-3 h-3 md:h-4 text-[#c0c0c0] dark:text-[#555]" />
                 )}
               </button>
               <div className="h-6 items-center flex justify-center">
