@@ -56,7 +56,7 @@ const Devcom = () => {
               November 24, 2025 | by Raj Iyer, Ph.D.
             </h3>
 
-            <p className="mb-6">
+            <p className="mb-6 text-[#232323] dark:text-[#fff]">
               Tsecond Inc., a defense tech company specializing in
               mission-critical, low SWaP edge AI and storage infrastructure,
               today announced it has entered into a Cooperative Research &
@@ -79,7 +79,7 @@ const Devcom = () => {
               </figcaption>
             </figure>
 
-            <p className="mb-6">
+            <p className="mb-6 text-[#232323] dark:text-[#fff]">
               The CRADA establishes a collaborative framework for evaluating the
               performance of Tsecond's reduced-SWaP (size, weight, and power) AI
               computing system in support of U.S. Army-relevant missions. The
@@ -94,7 +94,7 @@ const Devcom = () => {
         <div className="md:py-10 py-4 content-threesixty">
           <div className="container-padding">
             <div className="border-l-4 border-purple-600 pl-6 mb-8">
-              <p className="!italic leading-relaxed">
+              <p className="!italic leading-relaxed text-[#232323] dark:text-[#fff]">
                 "This collaboration with the U.S. Army C5ISR Center represents a
                 significant milestone in advancing ruggedized, high-performance
                 AI computing for defense applications. By combining our
@@ -109,7 +109,7 @@ const Devcom = () => {
               </p>
             </div>
 
-            <p className="leading-relaxed">
+            <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
               The agreement, executed under the authority of the Federal
               Technology Transfer Act of 1986, will allow joint testing,
               demonstrations, and exploratory research between Tsecond and the
@@ -146,7 +146,7 @@ const Devcom = () => {
                   AI-Driven Insights with Devcom and Tsecond
                 </h3>
 
-                <p className="text-justify leading-relaxed md:w-[80%]">
+                <p className="text-justify leading-relaxed md:w-[80%] text-[#232323] dark:text-[#fff]">
                   Devcom and Tsecond work together to bring advanced AI and data
                   processing capabilities directly to the tactical edge,
                   enabling defense and government teams to act on critical
@@ -201,7 +201,7 @@ const Devcom = () => {
               Strategic Benefits and Future Development
             </h2>
 
-            <p className="mb-6 leading-relaxed">
+            <p className="mb-6 leading-relaxed text-[#232323] dark:text-[#fff]">
               For Tsecond, the CRADA represents an opportunity to incorporate
               direct field feedback into future iterations of its products,
               ensuring its edge AI infrastructure continues to meet the
@@ -209,7 +209,7 @@ const Devcom = () => {
               demanded by modern defense operations.
             </p>
 
-            <p className="mb-6 leading-relaxed">
+            <p className="mb-6 leading-relaxed text-[#232323] dark:text-[#fff]">
               The collaboration enables real-world validation of BRYCK's
               capabilities in mission-critical scenarios, providing valuable
               insights that will shape the next generation of edge AI solutions
@@ -220,7 +220,7 @@ const Devcom = () => {
               warfighter needs.
             </p>
 
-            <p className="leading-relaxed">
+            <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
               The CRADA has an initial duration of three years, with the
               potential for extension up to five years, allowing for
               comprehensive testing and iterative development cycles.
@@ -244,7 +244,7 @@ const Devcom = () => {
               About Tsecond
             </h2>
 
-            <p className="mb-6 leading-relaxed">
+            <p className="mb-6 leading-relaxed text-[#232323] dark:text-[#fff]">
               Tsecond is a defense tech company specializing in
               mission-critical, low SWaP edge AI and storage infrastructure. Its
               flagship product, BRYCK, is engineered for secure, high-speed, and
@@ -252,7 +252,7 @@ const Devcom = () => {
               efficiently in the most complex and mission-critical environments.
             </p>
 
-            <p className="leading-relaxed">
+            <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
               For more information about Tsecond and its BRYCK platform, please
               contact pr@tsecond.ai.
             </p>
