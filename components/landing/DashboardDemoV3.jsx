@@ -239,18 +239,19 @@ const DashboardDemoV3 = () => {
                     </div>
 
                     {/* Right: Dashboard image desktop*/}
-                    <div className="flex-1 hidden lg:flex items-center justify-center w-full lg:w-1/2 ">
-                      <div className="w-full ">
-                        <div className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60 bg-black/10 backdrop-blur-[1px] p-4 w-full ">
-                          <Image
-                            src={slide.image}
-                            alt={slide.subtitle}
-                            width={900}
-                            height={540}
-                            className="w-full h-auto object-cover rounded-[6px]"
-                            loading="lazy"
-                            quality={95}
-                          />
+                    <div className="flex-1 hidden lg:flex items-center justify-center w-full lg:w-1/2">
+                      <div className="w-full">
+                        <div className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60 bg-black/10 backdrop-blur-[1px] p-4 w-full">
+                          <div className="relative w-full aspect-[16/9]">
+                            <Image
+                              src={slide.image}
+                              alt={slide.subtitle}
+                              fill
+                              className="object-cover rounded-[6px]"
+                              loading="lazy"
+                              quality={95}
+                            />
+                          </div>
                         </div>
                       </div>
                     </div>
