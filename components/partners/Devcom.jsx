@@ -33,7 +33,7 @@ const Devcom = () => {
           {/* Partnership Title */}
           <div className="text-center w-full md:w-3/4 lg:w-2/3 px-4">
             <h2
-              className="text-[40px] leading-[1.15] md:text-[40px] font-mont-bold text-black dark:text-white"
+              className="fl1"
               style={{
                 background:
                   "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -52,11 +52,11 @@ const Devcom = () => {
         <div className="md:py-8 py-4 rounded-t-[10px] content-threesixty">
           <div className="container-padding">
             {/* Author and Date */}
-            <h3 className="font-mont-bold mb-4 text-black dark:text-white">
+            <h3 className="mb-4 fl2 !text-[18px]">
               November 24, 2025 | by Raj Iyer, Ph.D.
             </h3>
 
-            <p className="text-lg text-[#000000] dark:text-gray-400 mb-6">
+            <p className="mb-6">
               Tsecond Inc., a defense tech company specializing in
               mission-critical, low SWaP edge AI and storage infrastructure,
               today announced it has entered into a Cooperative Research &
@@ -79,7 +79,7 @@ const Devcom = () => {
               </figcaption>
             </figure>
 
-            <p className="text-lg text-[#000000] dark:text-gray-400 mb-6">
+            <p className="mb-6">
               The CRADA establishes a collaborative framework for evaluating the
               performance of Tsecond's reduced-SWaP (size, weight, and power) AI
               computing system in support of U.S. Army-relevant missions. The
@@ -94,7 +94,7 @@ const Devcom = () => {
         <div className="md:py-10 py-4 content-threesixty">
           <div className="container-padding">
             <div className="border-l-4 border-purple-600 pl-6 mb-8">
-              <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 italic leading-relaxed">
+              <p className="!italic leading-relaxed">
                 "This collaboration with the U.S. Army C5ISR Center represents a
                 significant milestone in advancing ruggedized, high-performance
                 AI computing for defense applications. By combining our
@@ -103,13 +103,13 @@ const Devcom = () => {
                 to accelerate the deployment of advanced solutions for the
                 tactical edge."
               </p>
-              <p className="text-base md:text-base text-[#000000] dark:text-gray-400 mt-4 font-semibold">
+              <p className="mt-4 fl2 !text-[18px]">
                 — Dr. Raj Iyer, President, Global Public Sector Markets at
                 Tsecond
               </p>
             </div>
 
-            <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 leading-relaxed">
+            <p className="leading-relaxed">
               The agreement, executed under the authority of the Federal
               Technology Transfer Act of 1986, will allow joint testing,
               demonstrations, and exploratory research between Tsecond and the
@@ -126,7 +126,7 @@ const Devcom = () => {
           <div className="container-padding">
             {/* Full-width Heading with Gradient */}
             <h2
-              className="text-[28px] leading-[1.15] md:text-[35px] w-full md:w-[100%] font-mont-bold mb-10 text-black dark:text-white text-center"
+              className="fl1 w-full md:w-[100%] mb-10 text-center"
               style={{
                 background:
                   "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -142,11 +142,11 @@ const Devcom = () => {
             <div className="flex flex-wrap items-start gap-8 mb-8">
               {/* Left Column - Text Content */}
               <div className="flex-1 min-w-[300px]">
-                <h3 className="text-[24px] md:text-[32px] font-mont-bold mb-4 dark:text-white text-black">
+                <h3 className="fl1 mb-4">
                   AI-Driven Insights with Devcom and Tsecond
                 </h3>
 
-                <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 text-justify leading-relaxed md:w-[80%]">
+                <p className="text-justify leading-relaxed md:w-[80%]">
                   Devcom and Tsecond work together to bring advanced AI and data
                   processing capabilities directly to the tactical edge,
                   enabling defense and government teams to act on critical
@@ -189,7 +189,7 @@ const Devcom = () => {
         <div className="md:py-10 py-4 content-threesixty">
           <div className="container-padding">
             <h2
-              className="text-[28px] leading-[1.15] md:text-[35px] font-mont-bold mb-10 text-black dark:text-white"
+              className="fl1 leading-[1.15] mb-10 "
               style={{
                 background:
                   "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -201,7 +201,7 @@ const Devcom = () => {
               Strategic Benefits and Future Development
             </h2>
 
-            <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 mb-6 leading-relaxed">
+            <p className="mb-6 leading-relaxed">
               For Tsecond, the CRADA represents an opportunity to incorporate
               direct field feedback into future iterations of its products,
               ensuring its edge AI infrastructure continues to meet the
@@ -209,7 +209,7 @@ const Devcom = () => {
               demanded by modern defense operations.
             </p>
 
-            <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 mb-6 leading-relaxed">
+            <p className="mb-6 leading-relaxed">
               The collaboration enables real-world validation of BRYCK's
               capabilities in mission-critical scenarios, providing valuable
               insights that will shape the next generation of edge AI solutions
@@ -220,7 +220,7 @@ const Devcom = () => {
               warfighter needs.
             </p>
 
-            <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 leading-relaxed">
+            <p className="leading-relaxed">
               The CRADA has an initial duration of three years, with the
               potential for extension up to five years, allowing for
               comprehensive testing and iterative development cycles.
@@ -232,7 +232,7 @@ const Devcom = () => {
         <div className="md:py-10 py-4 rounded-b-[10px] content-threesixty">
           <div className="container-padding">
             <h2
-              className="text-[28px] leading-[1.15] md:text-[35px] font-mont-bold mb-6 text-black dark:text-white"
+              className="fl1 mb-6"
               style={{
                 background:
                   "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -244,7 +244,7 @@ const Devcom = () => {
               About Tsecond
             </h2>
 
-            <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 mb-6 leading-relaxed">
+            <p className="mb-6 leading-relaxed">
               Tsecond is a defense tech company specializing in
               mission-critical, low SWaP edge AI and storage infrastructure. Its
               flagship product, BRYCK, is engineered for secure, high-speed, and
@@ -252,7 +252,7 @@ const Devcom = () => {
               efficiently in the most complex and mission-critical environments.
             </p>
 
-            <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 leading-relaxed">
+            <p className="leading-relaxed">
               For more information about Tsecond and its BRYCK platform, please
               contact pr@tsecond.ai.
             </p>
