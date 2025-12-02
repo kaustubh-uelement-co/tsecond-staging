@@ -193,9 +193,7 @@ const CertificatesAndAwards = () => {
     <section className="pt-10 md:pt-16 3xl:pt-20 container-padding !bg-[var(--eee-gray)] relative overflow-hidden">
       <div>
         {/* Header */}
-        <div className="flex items-center gap-4 mb-6">
-          <h2 className="fl1">Accolades & Media Coverage</h2>
-        </div>
+          <h2 className="fl1 title-content-gap">Accolades & Media Coverage</h2>
 
         <p className="fl3 text-[var(--muted)] mb-6 md:mb-12 md:w-[70%] w-full">
           Tsecond is proud to be recognized with industry-leading certifications
