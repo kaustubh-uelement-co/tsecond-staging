@@ -302,9 +302,7 @@ export default function Footer() {
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 md:mb-10 mb-14">
               <div>
                 <Link href={"/products"}>
-                  <h3 className="mb-3 fl3 !text-white">
-                    Products
-                  </h3>
+                  <h3 className="mb-3 fl3 !text-white">Products</h3>
                 </Link>
                 <ul className="!text-gray-400 space-y-2 fl4">
                   <li className="hover:text-white cursor-pointer">
@@ -332,9 +330,7 @@ export default function Footer() {
               </div>
 
               <div>
-                <h3 className="mb-3 fl3 !text-white">
-                  Industries
-                </h3>
+                <h3 className="mb-3 fl3 !text-white">Industries</h3>
                 <ul className="!text-gray-400 space-y-2 fl4">
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/industries/federal-defence"}>
@@ -362,9 +358,7 @@ export default function Footer() {
               </div>
 
               <div>
-                <h3 className="mb-3 fl3 !text-white">
-                  Support
-                </h3>
+                <h3 className="mb-3 fl3 !text-white">Support</h3>
                 <ul className="!text-gray-400 space-y-2 fl4">
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/contact"}>Help Center</Link>
@@ -390,9 +384,7 @@ export default function Footer() {
               </div>
 
               <div className="">
-                <h3 className="mb-3 fl3 !text-white">
-                  Partnerships
-                </h3>
+                <h3 className="mb-3 fl3 !text-white">Partnerships</h3>
                 <ul className="!text-gray-400 space-y-2 fl4">
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/solutions/partners"}>NVIDIA</Link>
@@ -444,7 +436,7 @@ export default function Footer() {
             </div>
           </div> */}
           <div className="absolute bottom-6">
-            <div className="flex gap-3 text-[20px] 3xl:text-[22px] md:mb-4">
+            <div className="flex gap-3 text-[20px] 3xl:text-[22px] md:mb-2">
               <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
                 <a
                   href="https://www.facebook.com/tsecond.inc/"
@@ -530,8 +522,9 @@ export default function Footer() {
                     value={formData.name}
                     onChange={handleChange}
                     className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 
-      px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.name ? "focus:ring-red-500" : "focus:ring-pink-500"
-                      }`}
+      px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+        errors.name ? "focus:ring-red-500" : "focus:ring-pink-500"
+      }`}
                     placeholder="Enter Name"
                   />
                   {isSubmitted && errors.phone && (
@@ -549,10 +542,11 @@ export default function Footer() {
                       type="text"
                       value={formData.company}
                       onChange={handleChange}
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.company
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+                        errors.company
                           ? "focus:ring-red-500"
                           : "focus:ring-pink-500"
-                        }`}
+                      }`}
                       placeholder="Company Name"
                     />
                     {isSubmitted && errors.phone && (
@@ -571,10 +565,11 @@ export default function Footer() {
                       type="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.email
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+                        errors.email
                           ? "focus:ring-red-500"
                           : "focus:ring-pink-500"
-                        }`}
+                      }`}
                       placeholder="Enter Email"
                     />
                     {isSubmitted && errors.phone && (
@@ -697,16 +692,32 @@ export default function Footer() {
                   />
                 </div>
 
-                <div className="flex flex-col sm:flex-row justify-center gap-4 pt-4">
+                <div className="flex flex-col items-center gap-3 pt-4">
                   <button type="submit" className="gradient-bg-btn">
                     Submit Now
                   </button>
 
-                  {/* <div className="gradient-btn-wrapper">
-                    <button className="gradient-btn w-full" onClick={() => navigate('/contact')}>
-                      Schedule a Demo
-                    </button>
-                  </div> */}
+                  <p className="text-gray-400 text-xs text-center px-4">
+                    This site is protected by reCAPTCHA and the Google{" "}
+                    <a
+                      href="https://policies.google.com/privacy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-pink-400 hover:text-pink-300 underline"
+                    >
+                      Privacy Policy
+                    </a>{" "}
+                    and{" "}
+                    <a
+                      href="https://policies.google.com/terms"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-pink-400 hover:text-pink-300 underline"
+                    >
+                      Terms of Service
+                    </a>{" "}
+                    apply.
+                  </p>
                 </div>
               </form>
             </div>
