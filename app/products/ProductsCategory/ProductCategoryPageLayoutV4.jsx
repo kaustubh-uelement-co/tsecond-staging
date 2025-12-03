@@ -350,9 +350,9 @@ const ProductsCategoryPageLayoutV4 = ({
             )}
 
             {tabContent[activeTab.label]?.datasheet && (
-              <div className="gradient-btn-wrapper min-w-[170px] mb-12 md:min-w-0">
+              <div className="gradient-btn-wrapper min-w-[170px] mx-auto mb-12 md:min-w-0">
                 <a
-                  className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
+                  className="gradient-btn flex items-center justify-center gap-2 w-fit min-w-[170px] md:min-w-0"
                   href={tabContent[activeTab.label]?.datasheet}
                   download
                 >
