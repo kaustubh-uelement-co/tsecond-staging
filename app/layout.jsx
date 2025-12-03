@@ -41,7 +41,7 @@ export const metadata = {
     siteName: "Tsecond",
     images: [
       {
-        url: withOrigin("/tsecond-logo.png"),
+        url: withOrigin("/landing/fnd2.jpeg"),
         width: 1200,
         height: 630,
         alt: "Tsecond — Compact AI and Storage Infrastructure",
@@ -56,7 +56,7 @@ export const metadata = {
       "Tsecond | World's First AI and Storage Infrastructure in a Compact Form Factor",
     description:
       "Experience Tsecond — the world's first AI and storage infrastructure delivering intelligence, storage, and compute in one compact device.",
-    images: [withOrigin("/tsecond-logo.png")],
+    images: [withOrigin("/landing/fnd2.jpeg")],
     creator: "@tsecondinc",
     site: "@tsecondinc",
   },
