@@ -465,7 +465,7 @@ const ProductsDataCenter = () => {
       logoimage: "/productsNewOPT/T2-FXR.webp",
       datasheet: "/Tsecond_T2-FXR_datasheet.pdf",
       description:
-        "T2-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments. It delivers exceptional performance, reliability, and security for demanding workflows across Media, Aerospace, and Defense sectors.",
+        "PETABYTE-SCALE STORAGE AND AI THAT MEETS TSA CABIN BAG SPECS",
      accordionData: [
   {
     title: "TRANSPORT CASE",
@@ -530,57 +530,51 @@ const ProductsDataCenter = () => {
 ],
       // sections: [
       //   {
-      //     image: "/productsOPT/subpage/t2fx-block1.webp",
-      //     heading: "Unified Storage Solution for the Modern Edge",
-      //     subDesc: `"T2-FX redefines edge-to-core data infrastructure with unified, self-healing storage that ensures data availability, consistency, and performance—anywhere you deploy."`,
+      //     image: "",
+      //     heading: "",
+      //     subDesc: `""`,
       //     texts: [
-      //       {
-      //         title: "High Throughput Architecture",
-      //         content:
-      //           "Parallel I/O architecture with optimized NVMe performance enables ultra-fast data ingestion, retrieval, and analysis.",
-      //       },
-      //       {
-      //         title: "Self-Healing Platform",
-      //         content:
-      //           "Built-in software stack ensures continuous data integrity, protection from hardware and software failures, and automated recovery.",
-      //       },
-      //       {
-      //         title: "Flexible Data Access",
-      //         content:
-      //           "Native support for NFS, SMB, and S3 protocols allows seamless integration into enterprise and cloud environments.",
-      //       },
+      //        {
+        //   title: "TSA Carry-On Compliant Flyaway Kit",
+        //   content: "MIL-STD rugged transport case with telescoping handle, wheels, and <30 lbs weight (including space for laptop); quick field setup and repairable components for rapid tactical deployment.",
+        // },
+        // {
+        //   title: "Petabyte-Scale All-Flash Storage",
+        //   content: "Up to 1 PB NVMe storage (128/256/512 TB options) with RAID 5/6, self-encrypting SSDs, tamper-resistant drives, and self-healing auto data corruption recovery.",
+        // },
+        // {
+        //   title: "Hyperconverged Edge AI Power",
+        //   content: "128 AMD EPYC cores, 2 TB 3200 MHz ECC RAM, and NVIDIA RTX 4000 GPU for local model training/inference, running 120+ pre-trained models and LLMs (LLaMA, Gemma, Mistral, Qwen) completely air-gapped.",
+        // },
+        // {
+        //   title: "100 Gbps Network Throughput",
+        //   content: "8 configurable Ethernet ports + 2x 10 GbE base; options for 100G QSFP28, 40G/25G SFP28, or 10G/1G SFP+ NICs—ideal for cyber analytics, forensics, and high-rate data ingest.",
+        // },
+        // {
+        //   title: "BRYCK OS with Full Ecosystem",
+        //   content: "Native support for Ubuntu/Red Hat/Windows, VMware vSphere, containers/VMs, AWS Systems Manager, S3/Azure Blob/GCP Object integration, and API-based air-gapped operation."
+        // },
       //     ],
       //   },
       //   {
-      //     image: "/productsOPT/subpage/t2fx-block2.webp",
-      //     heading: "Seamless Cloud and Edge Integration",
-      //     subDesc: `"Designed to bridge cloud and edge workloads effortlessly, T2-FX ensures consistent performance and management across distributed environments."`,
-      //     paragraphs: [
-      //       "With native support for AWS S3, Azure Blob, and Google Cloud Object Storage, T2-FX simplifies hybrid cloud deployment while maintaining control and security of mission-critical data.",
-      //       "The BRONTO STOR management interface offers comprehensive performance monitoring, system health tracking, and data access management through web and REST APIs.",
-      //       "Deployable anywhere—from enterprise data centers to tactical edge missions—T2-FX accelerates data capture, processing, and analysis while maintaining rugged reliability and operational flexibility.",
-      //     ],
+      //     image: "",
+      //     heading: "",
+      //     subDesc: `""`,
+      //     paragraphs: [ ""
+      //    ],
       //     items: [
       //       {
-      //         title: "Media & Entertainment",
-      //         content:
-      //           "Delivers ultra-fast, parallel data access for real-time editing, rendering, and post-production pipelines.",
-      //       },
-      //       {
-      //         title: "Aerospace & Defense",
-      //         content:
-      //           "Rugged, secure data storage designed for high-performance mission systems and intelligence applications.",
-      //       },
-      //       {
-      //         title: "Industrial Edge",
-      //         content:
-      //           "Supports AI-driven analytics, sensor data capture, and real-time edge computation with superior uptime.",
-      //       },
-      //       {
-      //         title: "Cloud-Connected Data Centers",
-      //         content:
-      //           "Integrates with leading cloud platforms for hybrid workflows and multi-site data replication.",
-      //       },
+        //   title: "Defense & Intelligence",
+        //   content: "ISR sensor fusion, real-time video/object analytics, air-gapped LLM decisioning",
+        // },
+        // {
+        //   title: "Government & Public Sector",
+        //   content: "Secure data collection/processing in disconnected areas",
+        // },
+        // {
+        //   title: "Enterprise Edge AI",
+        //   content: "Generative AI model training/inference without cloud dependency",
+        // },
       //     ],
       //   },
       // ],
