@@ -3,11 +3,7 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import PageLoader from "@components/global/PageLoder";
 import { jobsData } from "../../../data/jobsData";
-
-const CareerDetails = dynamic(
-  () => import("../../../components/CareersPage/CareerDetails"),
-  { ssr: false }
-);
+import CareerDetails from "@components/CareersPage/CareerDetails";
 
 const siteUrl = "https://tsecondtest.thedigitaldrift.in"; // change if different
 
@@ -22,7 +18,10 @@ function buildJsonLd(job, url) {
     "@context": "https://schema.org/",
     "@type": "JobPosting",
     title: job.title,
-    description: String(job.description || job.title || job.summary || "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim(),
+    description: String(job.description || job.title || job.summary || "")
+      .replace(/<[^>]*>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim(),
     datePosted: job.datePosted || new Date().toISOString(),
     employmentType: job.jobType || "FULL_TIME",
     hiringOrganization: {
@@ -95,8 +94,8 @@ export async function generateMetadata({ searchParams }) {
       index: true,
       follow: true,
     },
-  }
-};
+  };
+}
 
 export default function Page({ searchParams }) {
   const id = parseInt(searchParams?.id);

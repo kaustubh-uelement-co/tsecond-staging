@@ -975,10 +975,32 @@ const CareerDetails = () => {
                 </div>
 
                 {/* Submit Button */}
-                <div className="pt-2 text-center md:mt-8 mt-6">
+                <div className="flex flex-col items-center gap-3 pt-2 text-center md:mt-8 mt-6">
                   <button type="submit" className="gradient-bg-btn">
                     Submit Application
                   </button>
+
+                  <p className="text-gray-400 text-xs text-center">
+                    This site is protected by reCAPTCHA and the Google{" "}
+                    <a
+                      href="https://policies.google.com/privacy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-pink-400 hover:text-pink-300 underline"
+                    >
+                      Privacy Policy
+                    </a>{" "}
+                    and{" "}
+                    <a
+                      href="https://policies.google.com/terms"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-pink-400 hover:text-pink-300 underline"
+                    >
+                      Terms of Service
+                    </a>{" "}
+                    apply.
+                  </p>
                 </div>
               </form>
             </div>

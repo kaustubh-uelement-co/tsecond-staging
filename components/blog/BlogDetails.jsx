@@ -19,8 +19,23 @@ import "swiper/css/autoplay";
 export default function BlogDetail() {
   const [isPlaying, setIsPlaying] = useState(true);
   const [isMounted, setIsMounted] = useState(false);
+  const [showControls, setShowControls] = useState(true);
   const swiperRef = useRef(null);
   const paginationRef = useRef(null);
+
+  const checkIfPaginationNeeded = (swiper) => {
+    if (swiper && swiper.slides) {
+      const containerWidth = swiper.wrapperEl?.clientWidth || 0;
+      let totalSlidesWidth = 0;
+
+      swiper.slides.forEach((slide) => {
+        totalSlidesWidth += slide.offsetWidth;
+      });
+
+      const needsPagination = totalSlidesWidth > containerWidth;
+      setShowControls(needsPagination);
+    }
+  };
 
   const toggleAutoplay = () => {
     if (swiperRef.current && swiperRef.current.autoplay) {
@@ -189,6 +204,7 @@ export default function BlogDetail() {
               allowTouchMove={true}
               onSwiper={(swiper) => {
                 swiperRef.current = swiper;
+                checkIfPaginationNeeded(swiper);
                 if (paginationRef.current) {
                   swiper.params.pagination.el = paginationRef.current;
                   swiper.pagination.destroy();
@@ -198,6 +214,7 @@ export default function BlogDetail() {
                 }
               }}
               onInit={(swiper) => {
+                checkIfPaginationNeeded(swiper);
                 if (paginationRef.current && isMounted) {
                   swiper.params.pagination.el = paginationRef.current;
                   swiper.pagination.destroy();
@@ -206,6 +223,7 @@ export default function BlogDetail() {
                   swiper.pagination.update();
                 }
               }}
+              onResize={(swiper) => checkIfPaginationNeeded(swiper)}
               className="overflow-hidden hero-swiper has-custom-pagination "
             >
               {blog?.content?.keyAdvantages?.points.map((point, index) => (
@@ -225,24 +243,29 @@ export default function BlogDetail() {
             </Swiper>
 
             {/* Play/Pause + Pagination Controls */}
-            <div className="w-full flex justify-center items-center ">
-              <div className="flex justify-center items-center gap-0">
-                <button
-                  onClick={toggleAutoplay}
-                  className="play-pause-btn"
-                  aria-label={isPlaying ? "Pause" : "Play"}
-                >
-                  {isPlaying ? (
-                    <IoPause className="w-4 h-4" />
-                  ) : (
-                    <IoPlay className="w-4 h-4" />
-                  )}
-                </button>
-                <div className="h-6 items-center flex justify-center">
-                  <div ref={paginationRef} className="custom-pagination"></div>
+            {showControls && (
+              <div className="w-full flex justify-center items-center ">
+                <div className="flex justify-center items-center gap-0">
+                  <button
+                    onClick={toggleAutoplay}
+                    className="play-pause-btn"
+                    aria-label={isPlaying ? "Pause" : "Play"}
+                  >
+                    {isPlaying ? (
+                      <IoPause className="w-4 h-4" />
+                    ) : (
+                      <IoPlay className="w-4 h-4" />
+                    )}
+                  </button>
+                  <div className="h-6 items-center flex justify-center">
+                    <div
+                      ref={paginationRef}
+                      className="custom-pagination"
+                    ></div>
+                  </div>
                 </div>
               </div>
-            </div>
+            )}
           </div>
         </div>
       </div>

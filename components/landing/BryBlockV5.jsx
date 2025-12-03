@@ -355,7 +355,17 @@ const BryBlockV5 = () => {
                               src="/publicOPT/360Bryckbutton.svg"
                               alt="360 view"
                               fill
-                              className="w-full h-full"
+                              className="block dark:hidden w-full h-full"
+                              style={{ objectFit: "contain" }}
+                              sizes="40px"
+                              loading="lazy"
+                              quality={75}
+                            />
+                             <Image
+                              src="/publicOPT/360Bryckbutton-white.webp"
+                              alt="360 view"
+                              fill
+                              className="dark:block hidden w-full h-full"
                               style={{ objectFit: "contain" }}
                               sizes="40px"
                               loading="lazy"
