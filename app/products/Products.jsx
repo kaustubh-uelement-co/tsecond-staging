@@ -151,6 +151,17 @@ const allProducts = [
     logoImg: "/productsNewOPT/T2-FX.webp",
     link: "/products/data-center?tab=t2-fx",
   },
+   {
+    name: "t2-fxr",
+    displayName: "T2-FXR",
+    title: "RUGGEDIZED HIGH PERFORMANCE EDGE AI FLYAWAY KIT",
+    category: "Data Center",
+    description:
+      "PETABYTE-SCALE STORAGE AND AI THAT MEETS TSA CABIN BAG SPECS",
+    img: "/landingOPT/T2-FXR.webp",
+    logoImg: "/productsNewOPT/T2-FXR.webp",
+    link: "/products/data-center?tab=t2-fxr",
+  },
   {
     name: "t2-hx",
     displayName: "T2-HX",

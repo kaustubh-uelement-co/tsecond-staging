@@ -8,6 +8,7 @@ import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV4";
 const tabs = [
   { label: "AI Rack", value: "ai-rack" },
   { label: "BRONTO STOR", value: "bronto-stor" },
+  { label: "T2-FXR", value: "t2-fxr" },
   { label: "T2-FX", value: "t2-fx" },
   { label: "T2-HX", value: "t2-hx" },
 ];
@@ -456,6 +457,181 @@ const ProductsDataCenter = () => {
       ],
     },
 
+     "T2-FXR": {
+      category: "Data Center",
+      id: "t2-fxr",
+      to: "/products/data-center?tab=t2-fxr",
+      image: "/landingOPT/T2-FXR.webp",
+      logoimage: "/productsNewOPT/T2-FXR.webp",
+      datasheet: "/Tsecond_T2-FXR_datasheet.pdf",
+      description:
+        "T2-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments. It delivers exceptional performance, reliability, and security for demanding workflows across Media, Aerospace, and Defense sectors.",
+     accordionData: [
+  {
+    title: "TRANSPORT CASE",
+    content: "RACK MOUNTING INTO TSA CARRY-ON OPERATIONAL COMPLIANT CASE WITH TELESCOPING HANDLE AND WHEELS",
+  },
+  {
+    title: "CAPACITY",
+    content: "128 TB, 256 TB, 512 TB, 1 PB, RAID 5/6 SUPPORT",
+  },
+  {
+    title: "WEIGHT",
+    content: "30 lbs",
+  },
+  {
+    title: "DIMENSIONS (WxHxT)",
+    content: "9\" x 21.75\" x 13.875\" (Complete system including operational hard case)",
+  },
+  {
+    title: "MEMORY",
+    content: "2 TB 3200 MHZ ECC RAM",
+  },
+  {
+    title: "CPU",
+    content: "128 CORES AMD EPYC PROCESSOR",
+  },
+  {
+    title: "GPU",
+    content: "NVIDIA RTX4000",
+  },
+  {
+    title: "NETWORK",
+    content: "8 ETHERNET PORTS AVAILABLE FOR CONFIGURATION, 2x 100Gbps ETHERNET PORTS AND IPMI (REMOTE MANAGEMENT), 2x 100G INTEL ETHERNET ADAPTOR, OPTIONS FOR MULTIPLE 4x1G, 4x10G SFP+, 2x25G SF28, 2x40G QSFP28, 1x100G, 2x100G QSFP28 NIC CARDS",
+  },
+  {
+    title: "THROUGHPUT",
+    content: "100 Gbps NETWORK DATA ACCESS THROUGHPUT",
+  },
+  {
+    title: "POWER",
+    content: "1000 W MAX",
+  },
+  {
+    title: "OPERATING TEMPERATURE",
+    content: "0°C–40°C / 32°F–104°F",
+  },
+  {
+    title: "NON-OPERATING TEMPERATURE",
+    content: "-20°C–70°C / -4°F–158°F",
+  },
+  {
+    title: "OPERATING SYSTEMS",
+    content: "UBUNTU, RED HAT LINUX, WINDOWS SERVER",
+  },
+  {
+    title: "CLOUD INTEGRATION",
+    content: "AWS S3, AZURE BLOB, GOOGLE CLOUD OBJECT",
+  },
+  {
+    title: "SECURITY",
+    content: "AES-256 ENCRYPTION, KEY MANAGEMENT SYSTEM INTEGRATION, SELF-ENCRYPTED NVME SSD, TAMPER-RESISTANT STORAGE DRIVES, SELF-HEALING AUTO DATA CORRUPTION RECOVERY",
+  },
+],
+      // sections: [
+      //   {
+      //     image: "/productsOPT/subpage/t2fx-block1.webp",
+      //     heading: "Unified Storage Solution for the Modern Edge",
+      //     subDesc: `"T2-FX redefines edge-to-core data infrastructure with unified, self-healing storage that ensures data availability, consistency, and performance—anywhere you deploy."`,
+      //     texts: [
+      //       {
+      //         title: "High Throughput Architecture",
+      //         content:
+      //           "Parallel I/O architecture with optimized NVMe performance enables ultra-fast data ingestion, retrieval, and analysis.",
+      //       },
+      //       {
+      //         title: "Self-Healing Platform",
+      //         content:
+      //           "Built-in software stack ensures continuous data integrity, protection from hardware and software failures, and automated recovery.",
+      //       },
+      //       {
+      //         title: "Flexible Data Access",
+      //         content:
+      //           "Native support for NFS, SMB, and S3 protocols allows seamless integration into enterprise and cloud environments.",
+      //       },
+      //     ],
+      //   },
+      //   {
+      //     image: "/productsOPT/subpage/t2fx-block2.webp",
+      //     heading: "Seamless Cloud and Edge Integration",
+      //     subDesc: `"Designed to bridge cloud and edge workloads effortlessly, T2-FX ensures consistent performance and management across distributed environments."`,
+      //     paragraphs: [
+      //       "With native support for AWS S3, Azure Blob, and Google Cloud Object Storage, T2-FX simplifies hybrid cloud deployment while maintaining control and security of mission-critical data.",
+      //       "The BRONTO STOR management interface offers comprehensive performance monitoring, system health tracking, and data access management through web and REST APIs.",
+      //       "Deployable anywhere—from enterprise data centers to tactical edge missions—T2-FX accelerates data capture, processing, and analysis while maintaining rugged reliability and operational flexibility.",
+      //     ],
+      //     items: [
+      //       {
+      //         title: "Media & Entertainment",
+      //         content:
+      //           "Delivers ultra-fast, parallel data access for real-time editing, rendering, and post-production pipelines.",
+      //       },
+      //       {
+      //         title: "Aerospace & Defense",
+      //         content:
+      //           "Rugged, secure data storage designed for high-performance mission systems and intelligence applications.",
+      //       },
+      //       {
+      //         title: "Industrial Edge",
+      //         content:
+      //           "Supports AI-driven analytics, sensor data capture, and real-time edge computation with superior uptime.",
+      //       },
+      //       {
+      //         title: "Cloud-Connected Data Centers",
+      //         content:
+      //           "Integrates with leading cloud platforms for hybrid workflows and multi-site data replication.",
+      //       },
+      //     ],
+      //   },
+      // ],
+      hero: {
+        title: "RUGGEDIZED HIGH PERFORMANCE EDGE AI   FLYAWAY KIT",
+        desc: "PETABYTE-SCALE STORAGE AND AI THAT MEETS  TSA CABIN BAG SPECS",
+        desc2:
+          "The world’s most powerful edge compute, store and  AI Fly Away Kit.",
+        desc3:
+          "Tactical deployment Fly Away Kits (FAK) require not just high-performance  CPUs and memory, but also as much storage as possible to collect, process  and analyze sensor data at the edge. Tsecond’s T2FX-R is the only solution in  the market that brings this capability in a form factor that is TSA cabin  baggage compliant for easy transport by operators.",
+      },
+
+      sectionTwo: [
+        {
+          title: "TSA Carry-On Compliant Flyaway Kit",
+          desc: "MIL-STD rugged transport case with telescoping handle, wheels, and <30 lbs weight (including space for laptop); quick field setup and repairable components for rapid tactical deployment.",
+        },
+        {
+          title: "Petabyte-Scale All-Flash Storage",
+          desc: "Up to 1 PB NVMe storage (128/256/512 TB options) with RAID 5/6, self-encrypting SSDs, tamper-resistant drives, and self-healing auto data corruption recovery.",
+        },
+        {
+          title: "Hyperconverged Edge AI Power",
+          desc: "128 AMD EPYC cores, 2 TB 3200 MHz ECC RAM, and NVIDIA RTX 4000 GPU for local model training/inference, running 120+ pre-trained models and LLMs (LLaMA, Gemma, Mistral, Qwen) completely air-gapped.",
+        },
+        {
+          title: "100 Gbps Network Throughput",
+          desc: "8 configurable Ethernet ports + 2x 10 GbE base; options for 100G QSFP28, 40G/25G SFP28, or 10G/1G SFP+ NICs—ideal for cyber analytics, forensics, and high-rate data ingest.",
+        },
+        {
+          title: "BRYCK OS with Full Ecosystem",
+          desc: "Native support for Ubuntu/Red Hat/Windows, VMware vSphere, containers/VMs, AWS Systems Manager, S3/Azure Blob/GCP Object integration, and API-based air-gapped operation."
+        },
+      ],
+
+      keycapabilities: [
+        {
+          title: "Defense & Intelligence",
+          desc: "ISR sensor fusion, real-time video/object analytics, air-gapped LLM decisioning",
+        },
+        {
+          title: "Government & Public Sector",
+          desc: "Secure data collection/processing in disconnected areas",
+        },
+        {
+          title: "Enterprise Edge AI",
+          desc: "Generative AI model training/inference without cloud dependency",
+        },
+      ],
+    },
+
     "T2-HX": {
       category: "Data Center",
       id: "t2fx",
@@ -465,44 +641,68 @@ const ProductsDataCenter = () => {
       datasheet: "/Tsecond_T2-HX_datasheet.pdf",
       description:
         "T2-HX is a 2U rack-mountable, spinning media-based storage system engineered for cost-efficient performance. With up to 250TB raw capacity and advanced self-healing capabilities, it ensures reliable, secure, and high-throughput data storage for Media, Defense, and Enterprise applications.",
-      accordionData: [
-        {
-          title: "Model",
-          content: "T2HX-12",
-        },
-        {
-          title: "CPU",
-          content: "4th Generation AMD EPYC™ Processors",
-        },
-        {
-          title: "Processor core available",
-          content: "Up to 32, depending on processor",
-        },
-        {
-          title: "Capacity",
-          content: "Up to 264 TB",
-        },
-        {
-          title: "Power supply type",
-          content: "2 Flexible Slot power supplies maximum",
-        },
-        {
-          title: "Memory",
-          content: "64 GB",
-        },
-        {
-          title: "SAS SATA Drives",
-          content: "12",
-        },
-        {
-          title: "Network controller",
-          content: "10/1Gbe x2",
-        },
-        {
-          title: "Management",
-          content: "BRYCK OS",
-        },
-      ],
+    accordionData: [
+  {
+    title: "TRANSPORT CASE",
+    content: "RACK MOUNTING INTO TSA CARRY-ON OPERATIONAL COMPLIANT CASE WITH TELESCOPING HANDLE AND WHEELS",
+  },
+  {
+    title: "CAPACITY",
+    content: "128 TB, 256 TB, 512 TB, 1 PB, RAID 5/6 SUPPORT",
+  },
+  {
+    title: "WEIGHT",
+    content: "30 lbs",
+  },
+  {
+    title: "DIMENSIONS (WxHxT)",
+    content: "9\" x 21.75\" x 13.875\" (Complete system including operational hard case)",
+  },
+  {
+    title: "MEMORY",
+    content: "2 TB 3200 MHZ ECC RAM",
+  },
+  {
+    title: "CPU",
+    content: "128 CORES AMD EPYC PROCESSOR",
+  },
+  {
+    title: "GPU",
+    content: "NVIDIA RTX4000",
+  },
+  {
+    title: "NETWORK",
+    content: "8 ETHERNET PORTS AVAILABLE FOR CONFIGURATION, 2x 100Gbps ETHERNET PORTS AND IPMI (REMOTE MANAGEMENT), 2x 100G INTEL ETHERNET ADAPTOR, OPTIONS FOR MULTIPLE 4x1G, 4x10G SFP+, 2x25G SF28, 2x40G QSFP28, 1x100G, 2x100G QSFP28 NIC CARDS",
+  },
+  {
+    title: "THROUGHPUT",
+    content: "100 Gbps NETWORK DATA ACCESS THROUGHPUT",
+  },
+   {
+    title: "POWER",
+    content: "1000 W MAX",
+  },
+  {
+    title: "OPERATING TEMPERATURE",
+    content: "0°C–40°C / 32°F–104°F",
+  },
+  {
+    title: "NON-OPERATING TEMPERATURE",
+    content: "-20°C–70°C / -4°F–158°F",
+  },
+  {
+    title: "OPERATING SYSTEMS",
+    content: "UBUNTU, RED HAT LINUX, WINDOWS SERVER",
+  },
+  {
+    title: "CLOUD INTEGRATION",
+    content: "AWS S3, AZURE BLOB, GOOGLE CLOUD OBJECT",
+  },
+  {
+    title: "SECURITY",
+    content: "AES-256 ENCRYPTION, KEY MANAGEMENT SYSTEM INTEGRATION, SELF-ENCRYPTED NVME SSD, TAMPER-RESISTANT STORAGE DRIVES, SELF-HEALING AUTO DATA CORRUPTION RECOVERY",
+  },
+],
       sections: [
         {
           image: "/productsOPT/subpage/block-image.webp",
@@ -561,6 +761,8 @@ const ProductsDataCenter = () => {
           ],
         },
       ],
+
+      
       hero: {
         title: "Cost-Optimized, Universally Compatible File & Object Storage",
         desc: "Meet T2-HX 2U HDD-based system delivering up to 264 TB with AES-256 encryption, self-healing software, and NFS/SMB/S3 support for seamless datacenter and enterprise deployments.",

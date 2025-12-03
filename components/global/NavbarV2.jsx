@@ -163,6 +163,7 @@ const NavbarV2 = () => {
               desc: "Massive scale storage",
             },
             { id: "t2-fx", name: "T2-FX", desc: "Flexible compute node" },
+            { id: "t2-fxr", name: "T2-FXR", desc: "Ruggedized Edge AI Kit" },
             { id: "t2-hx", name: "T2-HX", desc: "High performance compute" },
           ],
         },

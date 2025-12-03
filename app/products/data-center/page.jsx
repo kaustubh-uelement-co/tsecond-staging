@@ -33,6 +33,14 @@ const productsData = {
     description:
       "High-density compute node optimized for performance, energy efficiency, and enterprise-grade reliability.",
     image:
+      "/landingOPT/bronto-stor11.webp",
+    url: "https://tsecondtest.thedigitaldrift.in/products/data-center?tab=t2-fxr",
+  },
+   "t2-fxr": {
+    title: "T2-FXR | Tsecond",
+    description:
+      "RUGGEDIZED HIGH PERFORMANCE EDGE AI   FLYAWAY KIT",
+    image:
       "https://tsecondtest.thedigitaldrift.in/landing/bronto-stor11.png",
     url: "https://tsecondtest.thedigitaldrift.in/products/data-center?tab=t2-fx",
   },
@@ -51,7 +59,7 @@ export async function generateMetadata({ searchParams }) {
   const product = productsData[tabKey];
 
   return {
-    title: product.title,
+    title: product?.title,
     description: product.description,
     alternates: {
       canonical: product.url,
