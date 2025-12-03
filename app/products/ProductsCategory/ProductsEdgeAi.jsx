@@ -655,7 +655,7 @@ const ProductsEdgeAi = () => {
       logoimage: "/productsNewOPT/Bryck-Ai-Cube.webp",
       isAi: true,
       iscube:true,
-      isCubeimage:"/landingOPT/cube-logos.webp",
+      isCubeimage:"/sosa.webp",
       datasheet: "/Tsecond_BRYCK-AI-CUBE_datasheet.pdf",
       description:
         "The Bryck AI Cube is an advanced edge AI computing and storage platform from Tsecond, designed to deliver high AI performance and large storage capacity in a rugged, portable form factor. It combines cutting-edge AI accelerators with massive NVMe SSD storage, enabling real-time inferencing and data management directly at the edge without latency or bandwidth issues associated with cloud dependencies.",

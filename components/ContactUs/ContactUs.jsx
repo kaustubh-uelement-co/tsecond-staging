@@ -129,7 +129,7 @@ export default function ContactUs() {
         <Breadcrumb breadObj={breadObj} />
       </div>
       <main className="">
-        <div className=" w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-2 md:pb-6 3xl:pb-10 pt-8 md:pt-0 container-padding">
+        <div className=" w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-2 md:pb-6 3xl:pb-10 pt-8 md:pt-4 container-padding">
           <div className="title-content-gap">
             <h2 className="text-center fl1 mb-2">
               Connect with Us
