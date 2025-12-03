@@ -469,15 +469,17 @@ const BryBlockV5 = () => {
               {/* 3D Model Canvas */}
               <div className="flex-1">
                 <Canvas
+                  key={popupModelUrl} 
                   className="w-full h-full"
                   camera={{
                     position: [3, 3, 3],
                     fov: window.innerWidth <= 768 ? 12 : 7,
                   }}
                 >
-                  <ambientLight intensity={0.6} />
-                  <directionalLight position={[5, 5, 5]} intensity={1} />
-                  <directionalLight position={[-5, -5, -5]} intensity={0.5} />
+                  <ambientLight intensity={1.5} />
+                  <directionalLight position={[5, 5, 5]} intensity={2} />
+                  <directionalLight position={[-5, -5, -5]} intensity={1.2} />
+                  <directionalLight position={[0, 5, -5]} intensity={1.5} />
 
                   <Suspense
                     fallback={

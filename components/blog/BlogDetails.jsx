@@ -264,8 +264,8 @@ export default function BlogDetail() {
             <div className="bg-[#EDEDED] dark:bg-[#1a1a1a] rounded-[10px] p-8 md:p-13 flex-1">
               <h2 className="fl2">
                 For more information about BRYCK Platform visit our{" "}
-                <a href="#" className="underline transition">
-                  Website
+                <a href="/products" className="underline transition">
+                  Product Page
                 </a>{" "}
                 or{" "}
                 <a href="#" className="underline transition">
