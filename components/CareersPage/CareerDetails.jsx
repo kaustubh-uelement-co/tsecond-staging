@@ -402,7 +402,7 @@ const CareerDetails = () => {
               {/* Location */}
               <div className="flex items-start gap-2">
                 <FaLocationDot className="w-5 h-5 text-gray-700 dark:text-gray-200" />
-                <div className="ml-2 w-full flex gap-3 items-start">
+                <div className="ml-2 w-full flex gap-3 items-center">
                   <div className="flex gap-1 items-center w-1/3 md:w-fit">
                     <span className="fl3-1 md:min-w-[110px]">Location</span>
                     <span className="mx-2">—</span>
@@ -416,7 +416,7 @@ const CareerDetails = () => {
               {/* Reporting To */}
               <div className="flex items-start gap-2">
                 <FaUser className="w-5 h-5 text-gray-700 dark:text-gray-200" />
-                <div className="ml-2 w-full flex gap-3 items-start">
+                <div className="ml-2 w-full flex gap-3 items-center">
                   <div className="flex gap-1 items-center md:w-auto">
                     <span className="flex-shrink-0 fl3-1 md:min-w-[110px]">
                       Reporting to
@@ -432,7 +432,7 @@ const CareerDetails = () => {
               {/* Job Type */}
               <div className="flex items-start gap-2">
                 <FaBriefcase className="w-5 h-5 text-gray-700 dark:text-gray-200" />
-                <div className="ml-2 w-full flex gap-3 items-start">
+                <div className="ml-2 w-full flex gap-3 items-center">
                   <div className="flex gap-1 items-center md:w-auto">
                     <span className="fl3-1 flex-shrink-0 md:min-w-[110px]">
                       Job Type
@@ -565,7 +565,7 @@ const CareerDetails = () => {
                 {/* Name */}
                 <div className="grid grid-cols-1 sm:grid-cols-1 gap-4">
                   <div>
-                    <label className="block career-lable mb-1.5">Name</label>
+                    <label className="block career-lable mb-1.5 fl3-1">Name</label>
                     <input
                       name="name"
                       type="text"
@@ -587,7 +587,7 @@ const CareerDetails = () => {
                 {/* Phone & Email */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block career-lable mb-1.5">Phone</label>
+                    <label className="block career-lable mb-1.5 fl3-1">Phone</label>
                     <div className="relative z-30 ">
                       <PhoneInput
                         country={(
@@ -653,7 +653,7 @@ const CareerDetails = () => {
                   </div>
 
                   <div>
-                    <label className="block career-lable mb-1.5">Email</label>
+                    <label className="block career-lable mb-1.5 fl3-1">Email</label>
                     <input
                       name="email"
                       type="email"
@@ -683,7 +683,7 @@ const CareerDetails = () => {
                 </div>
 
                 <div>
-                  <label className="block career-lable mb-1.5">Job Role</label>
+                  <label className="block career-lable mb-1.5 fl3-1">Job Role</label>
                   <input
                     name="jobRole"
                     type="text"
@@ -697,7 +697,7 @@ const CareerDetails = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block career-lable mb-1.5">City</label>
+                    <label className="block career-lable mb-1.5 fl3-1">City</label>
                     <input
                       name="city"
                       type="text"
@@ -716,7 +716,7 @@ const CareerDetails = () => {
                   </div>
 
                   <div>
-                    <label className="block career-lable mb-1.5">State</label>
+                    <label className="block career-lable mb-1.5 fl3-1">State</label>
                     <input
                       name="state"
                       type="text"
@@ -737,7 +737,7 @@ const CareerDetails = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block career-lable mb-1.5">Country</label>
+                    <label className="block career-lable mb-1.5 fl3-1">Country</label>
                     <input
                       name="country"
                       type="text"
@@ -758,7 +758,7 @@ const CareerDetails = () => {
                   </div>
 
                   <div>
-                    <label className="block career-lable mb-1.5">
+                    <label className="block career-lable mb-1.5 fl3-1">
                       LinkedIn Profile URL
                     </label>
                     <input
@@ -787,7 +787,7 @@ const CareerDetails = () => {
 
                 {/* How did you hear about Tsecond */}
                 <div>
-                  <label className="block career-lable mb-1.5">
+                  <label className="block career-lable mb-1.5 fl3-1">
                     How did you hear about Tsecond?
                   </label>
                   <Select
@@ -857,7 +857,7 @@ const CareerDetails = () => {
                 </div>
 
                 <div>
-                  <label className="block career-lable mb-1.5">
+                  <label className="block career-lable mb-1.5 fl3-1">
                     Do you have the legal right to work in the country for which
                     you are applying?
                   </label>
@@ -933,7 +933,7 @@ const CareerDetails = () => {
                 </div>
                 {/* Message */}
                 <div>
-                  <label className="block career-lable mb-1.5">Message</label>
+                  <label className="block career-lable mb-1.5 fl3-1">Message</label>
                   <textarea
                     name="message"
                     value={formData.message}
@@ -947,7 +947,7 @@ const CareerDetails = () => {
                 {/* CV Upload */}
                 <div className="flex md:flex-row flex-col items-center gap-3">
                   {/* Styled label */}
-                  <span className="career-lable">Attach File:</span>
+                  <span className="career-lable fl3-1">Attach File:</span>
 
                   {/* Custom file input and button */}
                   <label
@@ -980,7 +980,7 @@ const CareerDetails = () => {
                     Submit Application
                   </button>
 
-                  <p className="text-gray-400 text-xs text-center">
+                  <p className="fl4 text-center px-4 mt-2 md:mt-4">
                     This site is protected by reCAPTCHA and the Google{" "}
                     <a
                       href="https://policies.google.com/privacy"

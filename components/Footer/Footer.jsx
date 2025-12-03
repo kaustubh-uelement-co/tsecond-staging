@@ -697,7 +697,7 @@ export default function Footer() {
                     Submit Now
                   </button>
 
-                  <p className="text-gray-400 text-xs text-center px-4">
+                  <p className="!text-gray-400 fl4 text-center px-4 mt-2 md:mt-4">
                     This site is protected by reCAPTCHA and the Google{" "}
                     <a
                       href="https://policies.google.com/privacy"

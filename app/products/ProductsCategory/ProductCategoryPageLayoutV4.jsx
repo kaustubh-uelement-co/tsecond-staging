@@ -82,7 +82,7 @@ const ProductsCategoryPageLayoutV4 = ({
 
               <section className="w-full text-center flex md:flex-row items-center container-padding flex-col gap-10 md:gap-2 md:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60 glass-box">
                 <div className="text-left md:w-[60%] w-full">
-                  <div className="flex w-fit items-center justify-between mx-auto md:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 px-3">
+                  <div className="flex w-fit items-center justify-between mx-auto md:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 pl-6 pr-3">
                     <h1 className="fl3 !text-white">
                       {tabContent[activeTab?.label]?.category}
                     </h1>
@@ -92,13 +92,7 @@ const ProductsCategoryPageLayoutV4 = ({
                     <div className="relative">
                       <div
                         onClick={() => setOpenDropdown(!openDropdown)}
-                        className="cursor-pointer p-2 rounded-[4px] text-xl font-semibold
-      border-2 border-transparent
-      bg-clip-padding
-      hover:opacity-90
-      flex items-center gap-3
-      relative
-      "
+                        className="cursor-pointer p-2 rounded-[4px] border-2 border-transparent bg-clip-padding hover:opacity-90 flex items-center gap-3 relative"
                       >
                         <img
                           src={tabContent[activeTab?.label]?.logoimage}
@@ -285,7 +279,7 @@ const ProductsCategoryPageLayoutV4 = ({
                           width: "min(400px, 90vw)",
                         }}
                       >
-                        <div className="bg-[#f4f4f4] dark:bg-[#323232] shadow-global p-6 rounded-[12px] flex flex-col items-center h-full">
+                        <div className="bg-[var(--card-bg)] shadow-global p-6 rounded-[12px] flex flex-col items-center h-full">
                           <h1 className="fl3 text-center flex items-center justify-center">
                             {data.title}
                           </h1>
