@@ -65,7 +65,7 @@ const ProductsCategoryPageLayoutV4 = ({
 
       <div className="pb-8 sm:pb-10 ">
         <div className="">
-          <div className="flex flex-col items-center">
+          <div className="flex flex-col">
             <div
               className="flex flex-col w-full relative py-16 md:py-22 3xl:py-26 container-padding"
               style={{
