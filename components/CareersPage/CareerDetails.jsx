@@ -394,20 +394,20 @@ const CareerDetails = () => {
       <div className="container-padding section-block-padding bg-[#EEE] dark:bg-[var(--background)]">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
           <div className="order-2 lg:order-1 bg-white dark:bg-[#555] rounded-[10px] p-8 shadow-global">
-            <h1 className="text-[20px] md:text-[24px] lg:text-[28px] font-poppins-semibold mb-6 border-b pb-2 border-[#8a8a8a] dark:border-[#fff] inline-block">
+            <h1 className="fl1 mb-6 border-b pb-2 border-[#8a8a8a] dark:border-[#fff] inline-block">
               {jobData.title}
             </h1>
 
             <div className="flex flex-wrap md:flex-col gap-4 mb-8">
               {/* Location */}
               <div className="flex items-start gap-2">
-                <FaLocationDot className="w-5 h-5 text-gray-700 dark:text-gray-200 mt-[2px]" />
-                <div className="text-[16px] md:text-[18px] ml-2 w-full flex gap-3 items-start">
+                <FaLocationDot className="w-5 h-5 text-gray-700 dark:text-gray-200" />
+                <div className="ml-2 w-full flex gap-3 items-start">
                   <div className="flex gap-1 items-center w-1/3 md:w-fit">
-                    <span className="font-bold md:min-w-[110px]">Location</span>
+                    <span className="fl3-1 md:min-w-[110px]">Location</span>
                     <span className="mx-2">—</span>
                   </div>
-                  <div className="w-2/3 md:w-auto ml-2 md:ml-0">
+                  <div className="w-2/3 md:w-auto ml-2 md:ml-0 fl3-1">
                     {jobData.location}
                   </div>
                 </div>
@@ -415,15 +415,15 @@ const CareerDetails = () => {
 
               {/* Reporting To */}
               <div className="flex items-start gap-2">
-                <FaUser className="w-5 h-5 text-gray-700 dark:text-gray-200 mt-[2px]" />
-                <div className="text-[16px] md:text-[18px] ml-2 w-full flex gap-3 items-start">
+                <FaUser className="w-5 h-5 text-gray-700 dark:text-gray-200" />
+                <div className="ml-2 w-full flex gap-3 items-start">
                   <div className="flex gap-1 items-center md:w-auto">
-                    <span className="font-bold flex-shrink-0 md:min-w-[110px]">
+                    <span className="flex-shrink-0 fl3-1 md:min-w-[110px]">
                       Reporting to
                     </span>
                     <span className="mx-2">—</span>
                   </div>
-                  <div className="md:w-auto break-words ml-2 md:ml-0">
+                  <div className="md:w-auto break-words ml-2 md:ml-0 fl3-1">
                     {jobData.reporting}
                   </div>
                 </div>
@@ -431,15 +431,15 @@ const CareerDetails = () => {
 
               {/* Job Type */}
               <div className="flex items-start gap-2">
-                <FaBriefcase className="w-5 h-5 text-gray-700 dark:text-gray-200 mt-[2px]" />
-                <div className="text-[16px] md:text-[18px] ml-2 w-full flex gap-3 items-start">
+                <FaBriefcase className="w-5 h-5 text-gray-700 dark:text-gray-200" />
+                <div className="ml-2 w-full flex gap-3 items-start">
                   <div className="flex gap-1 items-center md:w-auto">
-                    <span className="font-bold flex-shrink-0 md:min-w-[110px]">
+                    <span className="fl3-1 flex-shrink-0 md:min-w-[110px]">
                       Job Type
                     </span>
                     <span className="mx-2">—</span>
                   </div>
-                  <div className="md:w-auto break-words ml-2 md:ml-0">
+                  <div className="md:w-auto break-words ml-2 md:ml-0 fl3-1">
                     {jobData.jobType}
                   </div>
                 </div>
@@ -447,17 +447,17 @@ const CareerDetails = () => {
             </div>
 
             <div className="mb-8">
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-semibold mb-2">
+              <h2 className="fl1 mb-4">
                 Role Overview
               </h2>
               <p
-                className="text-[15px] md:text-[16px] leading-relaxed text-[var(--foreground)]"
+                className="fl4 leading-relaxed"
                 dangerouslySetInnerHTML={{ __html: jobData.summary }}
               />
             </div>
 
             <div className="mb-8">
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-semibold mb-2">
+              <h2 className="fl1 mb-4">
                 Key Responsibilities
               </h2>
 
@@ -468,7 +468,7 @@ const CareerDetails = () => {
                   return (
                     <li
                       key={index}
-                      className={`text-[15px] md:text-[16px] leading-relaxed opacity-90 ${
+                      className={`fl4 leading-relaxed opacity-90 ${
                         hasNestedList ? "list-none pl-0" : "flex gap-3"
                       }`}
                     >
@@ -486,14 +486,14 @@ const CareerDetails = () => {
 
             {/* Required Skills */}
             <div className="mb-8">
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-semibold mb-2">
+              <h2 className="fl1 mb-4">
                 Required Qualifications
               </h2>
               <ul className="space-y-3">
                 {jobData.requiredSkills.map((item, index) => (
                   <li
                     key={index}
-                    className="flex gap-3 text-[15px] md:text-[16px] leading-relaxed"
+                    className="flex gap-3 fl4 leading-relaxed"
                   >
                     <span className="text-[var(--foreground)] flex-shrink-0">
                       •
@@ -509,14 +509,14 @@ const CareerDetails = () => {
 
             {jobData?.preferredSkills && (
               <div className="mb-8">
-                <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-semibold mb-2">
+                <h2 className="fl1 mb-4">
                   Preferred Qualifications
                 </h2>
                 <ul className="space-y-3">
                   {jobData.preferredSkills.map((item, index) => (
                     <li
                       key={index}
-                      className="flex gap-3 text-[15px] md:text-[16px] leading-relaxed"
+                      className="flex gap-3 fl4 leading-relaxed"
                     >
                       <span className="text-[var(--foreground)] flex-shrink-0">
                         •
@@ -532,14 +532,14 @@ const CareerDetails = () => {
             )}
 
             <div>
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-semibold mb-2">
+              <h2 className="fl1 mb-4">
                 Why Join Tsecond?
               </h2>
               <ul className="space-y-3">
                 {jobData.whyJoin.map((item, index) => (
                   <li
                     key={index}
-                    className="flex gap-3 text-[15px] md:text-[16px] leading-relaxed"
+                    className="flex gap-3 fl4 leading-relaxed"
                   >
                     <span className="text-[var(--foreground)] flex-shrink-0">
                       •
@@ -557,7 +557,7 @@ const CareerDetails = () => {
           {/* Right Section - Application Form */}
           <div className="order-2">
             <div className="bg-white dark:bg-[#555] backdrop-blur-[6px] shadow-global rounded-[10px] p-8 lg:sticky lg:top-24">
-              <h3 className="text-[22px] md:text-[28px] font-bold text-left mb-6 font-poppins-semibold">
+              <h3 className="fl1 text-left mb-6">
                 Apply for this Opportunity
               </h3>
 

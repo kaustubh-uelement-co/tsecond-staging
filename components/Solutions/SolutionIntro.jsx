@@ -58,9 +58,9 @@ const SolutionIntro = ({
                   <h3 className="fl2-1">{feature.title}</h3>
                   <div className="flex-shrink-0 ml-4">
                     {openIndex === index ? (
-                      <Minus className="md:w-7 md:h-7 h-5 w-5 text-[#008DFF] ml-2 text-gradient-primary" />
+                      <Minus className="md:w-7 md:h-7 h-5 w-5 ml-2" />
                     ) : (
-                      <Plus className="md:w-7 md:h-7 h-5 w-5 text-[#008DFF] ml-2" />
+                      <Plus className="md:w-7 md:h-7 h-5 w-5 ml-2" />
                     )}
                   </div>
                 </button>

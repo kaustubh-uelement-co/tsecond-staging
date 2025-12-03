@@ -4,62 +4,42 @@ import { homeIcon } from "../../app/utils/constants.jsx";
 import { IoChevronForward } from "react-icons/io5";
 
 const Breadcrumb = ({ breadObj }) => {
-  const nonClickableItems = ["industries","Solutions"];
+  const nonClickableItems = ["industries", "Solutions"];
+  const entries = Object.entries(breadObj);
 
   return (
     <div
       style={{ boxShadow: "var(--shadow-neomorphism--white-bg)" }}
       className="md:flex gap-[6px] w-fit px-5 py-2 rounded-full mx-auto bg-[var(--white-black)] hidden"
     >
-      {Object.entries(breadObj).map(([key, value], ind) => (
-        <div key={ind}>
-          {/* Check if this item should be clickable */}
-          {!nonClickableItems.includes(key) ? (
-            // Clickable Link
-            <Link
-              href={value}
-              className="flex items-center gap-1 text-gray-500 cursor-pointer transition-all ease-in-out duration-300 text-[14px] capitalize leading-[1.2]"
-            >
-              {key == "home" && (
-                <span className="hover:text-[var(--black-white)]">
-                  {homeIcon}
+      {entries.map(([key, value], ind) => {
+        const isLast = ind === entries.length - 1;
+        const isNonClickableName = nonClickableItems.includes(key);
+        const isClickable = !isLast && !isNonClickableName;
+
+        return (
+          <div key={ind}>
+            {isClickable ? (
+              <Link
+                href={value}
+                className="flex items-center gap-1 text-gray-500 cursor-pointer transition-all duration-300 text-[14px] capitalize leading-[1.2]"
+              >
+                {ind !== 0 && <IoChevronForward className="text-10" />}
+                <span className={`${isLast ? "font-medium !text-[var(--black-white)]" : "hover:text-[var(--gray-white)]"}`}>
+                  {key === "home" ? homeIcon : key}
                 </span>
-              )}
-              <p className="flex gap-1">
-                {ind !== 0 && (
-                  <span className="text-10">{<IoChevronForward />}</span>
-                )}
-                <span
-                  className={`${ind == Object.entries(breadObj).length - 1 &&
-                    "font-medium !text-[var(--black-white)]"
-                    } hover:text-[var(--gray-white)]`}
-                >
-                  {key !== "home" && key}
+              </Link>
+            ) : (
+              <div className="flex items-center gap-1 dark:text-[#bfbfbf] text-[#1a1a1a] text-[14px] capitalize leading-[1.2]">
+                {ind !== 0 && <IoChevronForward className="text-10" />}
+                <span className="font-medium !text-[var(--black-white)]">
+                  {key === "home" ? homeIcon : key}
                 </span>
-              </p>
-            </Link>
-          ) : (
-            // Non-clickable span
-            <div className="flex items-center gap-1 dark:text-[#bfbfbf] text-[#1a1a1a] text-[14px] capitalize leading-[1.2]">
-              {key == "home" && (
-                <span>{homeIcon}</span>
-              )}
-              <p className="flex gap-1">
-                {ind !== 0 && (
-                  <span className="text-10">{<IoChevronForward />}</span>
-                )}
-                <span
-                  className={`${ind == Object.entries(breadObj).length - 1 &&
-                    "font-medium !text-[var(--black-white)]"
-                    }`}
-                >
-                  {key !== "home" && key}
-                </span>
-              </p>
-            </div>
-          )}
-        </div>
-      ))}
+              </div>
+            )}
+          </div>
+        );
+      })}
     </div>
   );
 };

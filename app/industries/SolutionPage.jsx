@@ -563,6 +563,7 @@ const SolutionPage = () => {
   const breadObj = {
     home: "/",
     industries: "/industries",
+    [solution?.title]: `/industries/${solution?.id}`,
   };
   
   return (
@@ -579,7 +580,8 @@ const SolutionPage = () => {
         subtitle={solution?.subtitle}
         imageSrc={solution.heroImage}
         features={solution.features}
-        showBreadcrumb={true} breadObj={breadObj} 
+        showBreadcrumb={true} 
+        breadObj={breadObj} 
       />
 
       <SolutionIntro

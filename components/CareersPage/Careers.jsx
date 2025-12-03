@@ -309,7 +309,7 @@ export default function Careers() {
         >
           <div className="container-padding">
             <div className="mb-6">
-              <div className="inline-block bg-white dark:bg-[#555] dark:text-[var(--foreground)] rounded-[10px] p-4 w-[220px] text-[14px] md:text-[16px] text-gray-500">
+              <div className="inline-block bg-white dark:bg-[#555] dark:text-[var(--foreground)] rounded-[10px] p-4 w-[220px] fl3-1 text-gray-500">
                 {filteredJobs.length} JOBS FOUND
               </div>
             </div>
@@ -330,7 +330,7 @@ export default function Careers() {
                     }}
                   >
                     <div className="inline-block">
-                      <h3 className="font-mont-semibold md:text-[20px] text-[16px] text-[#000] dark:text-[var(--foreground)]">
+                      <h3 className="fl3">
                         {job.title}
                       </h3>
                       {/* Divider line same width as heading */}
@@ -343,11 +343,11 @@ export default function Careers() {
                       <div className="flex items-start gap-3">
                         <FaLocationDot className="md:size-5 size-4 text-gray-700 dark:text-gray-200 mt-[2px]" />
                         <div className="flex flex-wrap items-start text-[16px] w-full">
-                          <strong className="text-gray-500 text-[14px] md:text-[16px] lg:text-[18px] dark:text-[var(--foreground)] min-w-[70px] sm:min-w-[90px]">
+                          <strong className="!text-gray-500 fl3-1 min-w-[70px] sm:min-w-[90px]">
                             Location
                           </strong>
                           <span className="mx-2">-</span>
-                          <span className="font-medium flex-1 pl-2 text-[14px] md:text-[16px] lg:text-[18px]">
+                          <span className="fl3-1 flex-1 pl-2 ">
                             {job?.location}
                           </span>
                         </div>
@@ -357,11 +357,11 @@ export default function Careers() {
                       <div className="flex items-start gap-3 mb-10 md:mb-8">
                         <FaUser className="md:size-5 size-4 text-gray-700 dark:text-gray-200 mt-[2px]" />
                         <div className="flex flex-wrap items-start text-[16px] w-full">
-                          <strong className="text-gray-500 text-[14px] md:text-[16px] lg:text-[18px] dark:text-[var(--foreground)] min-w-[70px] sm:min-w-[90px]">
+                          <strong className="!text-gray-500 fl3-1 min-w-[70px] sm:min-w-[90px]">
                             Job Type
                           </strong>
                           <span className="mx-2">-</span>
-                          <span className="font-medium flex-1 pl-2 text-[14px] md:text-[16px] lg:text-[18px]">
+                          <span className="flex-1 pl-2 fl3-1">
                             {job?.jobType}
                           </span>
                         </div>
