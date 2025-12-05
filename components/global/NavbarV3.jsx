@@ -90,7 +90,7 @@ const NavbarV3 = () => {
           items: [
             {
               id: "ai-drive",
-              name: "AI Drive (U.2)",
+              name: "AI Drive",
               desc: "High performance AI device",
             },
             {
@@ -121,7 +121,7 @@ const NavbarV3 = () => {
           items: [
             {
               id: "bryck-block",
-              name: "BRYCK Block (U.2)",
+              name: "BRYCK Block",
               desc: "Modular storage block",
             },
             {
@@ -143,12 +143,12 @@ const NavbarV3 = () => {
           items: [
             {
               id: "drive-bryck-block",
-              name: "BRYCK Block (U.2)",
+              name: "BRYCK Block",
               desc: "Secure data transport",
             },
             {
               id: "drive-bryck-ai-block",
-              name: "AI Drive (U.2)",
+              name: "AI Drive",
               desc: "AI-powered drive unit",
             },
           ],

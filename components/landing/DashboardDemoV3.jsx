@@ -13,17 +13,17 @@ const slides = [
   {
     id: 1,
     title: "/productsNewOPT/DataDart.webp",
-    subtitle: "Data Migration Made Effortless",
+    subtitle: "The fastest, efficient and cost-effective last-mile solution",
     shortDescription:
-      "Move petabytes of data securely without network limitations using rugged hardware and end-to-end encryption.",
+      "Data Dart delivers the flexibility to transport any capacity between edges, clouds and data centers.",
     description:
-      "Tsecond DataDart is a unified, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption, and seamless integration for rapid, reliable, and physically secure transfers across enterprise, government, and defense operations.",
+      "Tsecond DataDart is a hyperconverged, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption, and seamless integration for rapid, reliable, and physically secure transfers across enterprise, government, and defense operations.",
     image: "/dashboarddemoOPT/datadart.webp",
     primaryBtn: "Know More",
     redirectlink: "https://datadart.services/",
     secondaryBtn: "Schedule a Demo",
     highlights: [
-      "Migrate Multiple PB's of data simultaneously",
+      "Migrate Multiple Petabytes of data simultaneously",
       "Cloud Agnostic",
       "Move 1PB daily",
     ],
@@ -31,11 +31,11 @@ const slides = [
   {
     id: 2,
     title: "/productsNewOPT/BRONTO_STORlogo.webp",
-    subtitle: "Scale Out Software-Defined Storage",
+    subtitle: "Made For Exabyte Capability",
     shortDescription:
-      "Exabyte-scale software-defined storage with self-healing protection, multi-protocol access, and cloud-native architecture for AI/ML workloads.",
+      "Scalable, software-defined data platform built for exabyte-level AI/ML, cloud, and enterprise workloads—offering unified storage, self-healing protection, and multi-protocol access with cloud-native flexibility.",
     description:
-      "BRONTO STOR is a scale-out software-defined storage platform designed for exabyte-level capacity and high-performance access at enterprise scale. It features unified storage architecture, self-healing data protection, multi-protocol access, and strong data security, making it ideal for modern AI/ML workloads, HPC, data analytics, and containerized deployments. Its cloud-native design, Kubernetes support, multi-site WAN replication, and simplified management enable robust and flexible solutions for demanding applications across various industries.",
+      "BRONTO STOR is a scale-out software-defined storage platform designed for exabyte-level capacity and high-performance access at enterprise scale. It features hyperconverged storage architecture, self-healing data protection, multi-protocol access, and strong data security, making it ideal for modern AI/ML workloads, HPC, data analytics, and containerized deployments. Its cloud-native design, Kubernetes support, multi-site WAN replication, and simplified management enable robust and flexible solutions for demanding applications across various industries.",
     image: "/dashboarddemoOPT/bronto-stor.webp",
     primaryBtn: "Know More",
     redirectlink: "/products/data-center?tab=bronto-stor",
@@ -49,9 +49,9 @@ const slides = [
   {
     id: 3,
     title: "/productsNewOPT/bryck-oslogo.webp",
-    subtitle: "Activating Data That Runs World",
+    subtitle: "Edge Computing Platform",
     shortDescription:
-      "Advanced edge computing OS that brings AI processing and storage to the edge, enabling real-time decisions without cloud dependency.",
+      "Hyperconverged edge computing platform that combines storage and AI to deliver real-time, autonomous intelligence at scale.",
     description:
       "BRYCK OS is an advanced edge computing platform from Tsecond, designed to bring large-scale data processing and AI inferencing directly to the edge. It integrates storage and AI processing into a single unit, enabling real-time decision-making without reliance on cloud infrastructure, thereby overcoming network limitations and the challenges of enormous data volumes. Empowering enterprises by transforming edge data into immediate, actionable intelligence, ensuring low latency, data privacy, and autonomy.",
     image: "/dashboarddemoOPT/bryck-os.webp",

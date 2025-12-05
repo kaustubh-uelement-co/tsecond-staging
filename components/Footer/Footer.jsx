@@ -60,14 +60,14 @@ export default function Footer() {
   });
   const productOptions = [
     // EDGE AI Category
-    { value: "AI Drive (U.2)", label: "AI Drive (U.2)" },
+    { value: "AI Drive (U.2)", label: "AI Drive" },
     { value: "BRYCK AI CUBE", label: "BRYCK AI CUBE" },
     { value: "BRYCK AI Mini", label: "BRYCK AI Mini" },
     { value: "BRYCK AI Mini GPU", label: "BRYCK AI Mini GPU" },
     { value: "BRYCK AI", label: "BRYCK AI" },
 
     // EDGE STORAGE Category
-    { value: "BRYCK Block (U.2)", label: "BRYCK Block (U.2)" },
+    { value: "BRYCK Block (U.2)", label: "BRYCK Block" },
     { value: "BRYCK CUBE", label: "BRYCK CUBE" },
     { value: "BRYCK Mini", label: "BRYCK Mini" },
     { value: "BRYCK", label: "BRYCK" },
@@ -76,6 +76,7 @@ export default function Footer() {
     { value: "AI Rack", label: "AI Rack" },
     { value: "BRONTO STOR", label: "BRONTO STOR" },
     { value: "T2-FX", label: "T2-FX" },
+    { value: "T2-FXR", label: "T2-FXR" },
     { value: "T2-HX", label: "T2-HX" },
 
     // DATA MOVEMENT Category
@@ -390,7 +391,7 @@ export default function Footer() {
                     <Link href={"/solutions/partners"}>NVIDIA</Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
-                    <Link href={"/partners/devcom"}>DEVCOM C5ISR</Link>
+                    <Link href={"/partners/devcom"}>US Army</Link>
                   </li>
 
                   {/* <li className="hover:text-white cursor-pointer">

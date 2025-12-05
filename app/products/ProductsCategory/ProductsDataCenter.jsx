@@ -167,11 +167,11 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Capacity (All Flash)",
-          content: "Minimum 64TB, Maximum 8 Exabytes",
+          content: "Minimum 64TB, Maximum 8 Exabyte",
         },
         {
           title: "Capacity (Spinning Media)",
-          content: "Minimum 64TB, Maximum 8 Exabytes. Optional JBOD up to 9 PB",
+          content: "Minimum 64TB, Maximum 8 Exabyte. Optional JBOD up to 9 PB",
         },
         {
           title: "Maximum Storage Nodes (All Flash)",
@@ -262,12 +262,12 @@ const ProductsDataCenter = () => {
       ],
       hero: {
         title:
-          "Scale Exabytes, Ignite AI: BRONTOSTOR – Unified Storage for the Edge Revolution",
-        desc: "Empower exabyte-scale AI and edge computing with unified, software-defined storage that delivers unmatched performance and flexibility.",
+          "Scale Exabyte, Ignite AI: BRONTOSTOR – Unified Storage for the Edge Revolution",
+        desc: "Empower exabyte-scale AI and edge computing with hyperconverged, software-defined storage that delivers unmatched performance and flexibility.",
         desc2:
-          "BRONTOSTOR powers AI/ML and edge computing with software-defined, unified storage scaling to 8 exabytes, low-latency access, and multi-protocol support on your hardware.",
+          "BRONTOSTOR powers AI/ML and edge computing with software-defined, hyperconverged storage scaling to 8 exabyte, low-latency access, and multi-protocol support on your hardware.",
         desc3:
-          "BRONTOSTOR is a high-performance, distributed data platform designed for AI/ML, cloud, and enterprise environments, scaling seamlessly from 64TB to 8 exabytes across up to 8,000 nodes. It supports file, block, and object storage under a single global namespace, ensuring low-latency access and high throughput for demanding workloads on customer-chosen hardware like NVMe SSDs or HDDs. Ideal for micro cloud datacenters and edge deployments, it integrates with Linux, Kubernetes, and NVIDIA GPU direct storage for real-time analytics in industries such as telecom, manufacturing, and defense.",
+          "BRONTOSTOR is a high-performance, distributed data platform designed for AI/ML, cloud, and enterprise environments, scaling seamlessly from 64TB to 8 exabyte across up to 8,000 nodes. It supports file, block, and object storage under a single global namespace, ensuring low-latency access and high throughput for demanding workloads on customer-chosen hardware like NVMe SSDs or HDDs. Ideal for micro cloud datacenters and edge deployments, it integrates with Linux, Kubernetes, and NVIDIA GPU direct storage for real-time analytics in industries such as telecom, manufacturing, and defense.",
       },
 
       sectionTwo: [
@@ -277,7 +277,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Scalable Hybrid Deployments",
-          desc: "For growing enterprises in manufacturing and hyperscalers, its software-defined architecture allows effortless expansion to exabytes while unifying storage protocols (NFS, SMB, S3) across hybrid clouds, reducing complexity in multi-site operations.",
+          desc: "For growing enterprises in manufacturing and hyperscalers, its software-defined architecture allows effortless expansion to exabyte while unifying storage protocols (NFS, SMB, S3) across hybrid clouds, reducing complexity in multi-site operations.",
         },
         {
           title: "Secure, Cost-Effective Storage",
@@ -288,7 +288,7 @@ const ProductsDataCenter = () => {
       keycapabilities: [
         {
           title: "Massive Exabyte Scalability",
-          desc: "Unlike traditional storage, BRONTOSTOR scales to 8 exabytes with a single namespace, supporting 8,000 nodes for seamless growth in AI-driven data lakes without silos.",
+          desc: "Unlike traditional storage, BRONTOSTOR scales to 8 exabyte with a single namespace, supporting 8,000 nodes for seamless growth in AI-driven data lakes without silos.",
         },
         {
           title: "Unified Multi-Protocol Support",
@@ -361,7 +361,7 @@ const ProductsDataCenter = () => {
         {
           image: "/productsOPT/subpage/t2fx-block1.webp",
           heading: "Unified Storage Solution for the Modern Edge",
-          subDesc: `"T2-FX redefines edge-to-core data infrastructure with unified, self-healing storage that ensures data availability, consistency, and performance—anywhere you deploy."`,
+          subDesc: `"T2-FX redefines edge-to-core data infrastructure with hyperconverged, self-healing storage that ensures data availability, consistency, and performance—anywhere you deploy."`,
           texts: [
             {
               title: "High Throughput Architecture",
@@ -419,7 +419,7 @@ const ProductsDataCenter = () => {
         desc2:
           "It delivers exceptional performance, reliability, and security for demanding workflows across Media, Aerospace, and Defense sectors.",
         desc3:
-          "T2-FX redefines edge-to-core data infrastructure with unified, self-healing storage that ensures data availability, consistency, and performance—anywhere you deploy.",
+          "T2-FX redefines edge-to-core data infrastructure with hyperconverged, self-healing storage that ensures data availability, consistency, and performance—anywhere you deploy.",
       },
 
       sectionTwo: [

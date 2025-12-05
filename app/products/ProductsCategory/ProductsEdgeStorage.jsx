@@ -6,7 +6,7 @@ import { useSearchParams, usePathname } from "next/navigation";
 import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV4";
 
 const tabs = [
-  { label: "BRYCK Block (U.2)", value: "bryck-block" },
+  { label: "BRYCK Block", value: "bryck-block" },
   { label: "BRYCK CUBE", value: "bryck-cube" },
   { label: "BRYCK Mini", value: "bryck-mini" },
   { label: "BRYCK", value: "bryck" },
@@ -25,7 +25,7 @@ const ProductsEdgeStorage = () => {
   };
 
   const tabContent = {
-    "BRYCK Block (U.2)": {
+    "BRYCK Block": {
       category: "Edge Storage",
       to: "/products/edge-storage?tab=bryck-block",
       image: "/publicOPT/block-image.webp",

@@ -65,18 +65,18 @@ const videos = [
       "Continued data ingestion even in networkdenied environment",
     ],
   },
-  {
-    id: 6,
-    src: "/usecaseOPT/usecase-6.webp",
-    title: "Digital Backbone",
-    text: `State of the Art National Security Digital Back Bone`,
-    bulletPoints: [
-      "State of the art nation security digital back bone",
-      "Advanced multi domain data fusion",
-      "Unified actionable operational picture",
-      "Enhanced situational awareness & decision-making agility",
-    ],
-  },
+  // {
+  //   id: 6,
+  //   src: "/usecaseOPT/usecase-6.webp",
+  //   title: "Digital Backbone",
+  //   text: `State of the Art National Security Digital Back Bone`,
+  //   bulletPoints: [
+  //     "State of the art nation security digital back bone",
+  //     "Advanced multi domain data fusion",
+  //     "Unified actionable operational picture",
+  //     "Enhanced situational awareness & decision-making agility",
+  //   ],
+  // },
 ];
 
 const VideoDemoSectionV2 = () => {

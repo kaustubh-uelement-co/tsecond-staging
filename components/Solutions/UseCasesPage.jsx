@@ -32,14 +32,14 @@ const applicationData = {
         imgTitle: "Safeguard National Security Data",
         img: "/applicationsOPT/safeguardnational.webp",
         title: "Joint Operations Command Integration",
-        text: "Coordinate complex multi-domain operations across land, sea, air, space, and cyber domains with unified command interfaces. Our system ensures seamless communication and synchronized execution between different military branches and allied forces.",
+        text: "Coordinate complex multi-domain operations across land, sea, air, space, and cyber domains with hyperconverged command interfaces. Our system ensures seamless communication and synchronized execution between different military branches and allied forces.",
         btn: "Book A Demo",
       },
       {
         imgTitle: "Critical Infrastructure Protection",
         img: "/applicationsOPT/criticalinfrastructure protection.webp",
         title: "Emergency Response & Crisis Coordination",
-        text: "Manage large-scale emergency responses and crisis situations with centralized command and control capabilities. Our platform coordinates multiple agencies, resources, and response teams while maintaining situational awareness and operational effectiveness.",
+        text: "Centralized coordination for large-scale emergency operations, ensuring real-time situational awareness and seamless multi-agency response.",
         btn: "Book A Demo",
       },
       {
@@ -47,7 +47,7 @@ const applicationData = {
           "Synthetic Simulation & Training in Multi-domain Environments",
         img: "/applicationsOPT/multidomainsensor.webp",
         title: "Real-time Autonomous Management of Unmanned Systems",
-        text: "We enable drones, ground vehicles, and robotic platforms with advanced AI navigation. Achieve obstacle avoidance, mission routing, and real-time autonomy even in GPS-denied or adversarial conditions. Designed for critical missions, our solutions deliver unmatched precision, adaptability, and operational safety.",
+        text: "AI-powered autonomy for drones and ground robots with obstacle avoidance, mission routing, and safe operation in GPS-denied environments",
         btn: "Book A Demo",
       },
       {
@@ -55,7 +55,7 @@ const applicationData = {
           "Multi-domain Sensor Data Collection, Analysis & Forecasting at the Edge",
         img: "/applicationsOPT/multidomain sensondata.webp",
         title: "Advanced Drone Swarm Coordination",
-        text: "Orchestrate multiple autonomous aerial vehicles with intelligent swarm algorithms that enable collective decision-making and mission execution. Our systems provide seamless coordination between drones, ensuring optimal coverage, collision avoidance, and mission success even in dynamic environments.",
+        text: "Intelligent multi-drone collaboration with coordinated mission execution, optimal coverage, and collision-free performance.",
         btn: "Book A Demo",
       },
       {
@@ -206,7 +206,7 @@ const IntroSection = () => {
       <div className="container-padding">
         <div className="flex flex-col-reverse lg:flex-row gap-12">
           <div className="flex-1 flex flex-col justify-between">
-            <p className="text-gray-700 dark:text-gray-300 fl3 mb-6 leading-relaxed text-center lg:text-left">
+            <p className="fl3 mb-6 leading-relaxed text-center lg:text-left">
               Our advanced Edge AI and storage platforms are engineered for the
               most demanding conditions disconnected, power-denied, and
               communication restricted.
@@ -218,7 +218,7 @@ const IntroSection = () => {
 
             <div className="flex flex-row items-center justify-center gap-2 md:gap-0 mb-8 overflow-hidden p-4 md:p-6 md:!pl-0">
               <div className="flex-1 lg:text-left">
-                <p className="text-gray-800 dark:text-gray-200 fl4">
+                <p className="fl3-1">
                   Onboard AI inferencing for instant insights
                 </p>
               </div>
@@ -226,7 +226,7 @@ const IntroSection = () => {
               <div className="w-px h-12 md:h-16 bg-gray-400 dark:bg-gray-600 mx-2 md:mx-4"></div>
 
               <div className="flex-1 text-center lg:text-left">
-                <p className="text-gray-800 dark:text-gray-200 fl4">
+                <p className="fl3-1">
                   Massive local storage for uninterrupted data capture
                 </p>
               </div>
@@ -234,7 +234,7 @@ const IntroSection = () => {
               <div className="w-px h-12 md:h-16 bg-gray-400 dark:bg-gray-600 mx-2 md:mx-4"></div>
 
               <div className="flex-1 text-center lg:text-left">
-                <p className="text-gray-800 dark:text-gray-200 fl4">
+                <p className="fl3-1">
                   Seamless data mobility across domains
                 </p>
               </div>

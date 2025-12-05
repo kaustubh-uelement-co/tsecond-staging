@@ -40,7 +40,7 @@ const DashboardDemo = () => {
       bottomSubtitle:
         "Data Dart delivers the flexibility to transport any capacity between edges, clouds and data centers.",
       highlights: [
-        "Migrate Multiple PB's of data simultaneously",
+        "Migrate Multiple Petabytes of data simultaneously",
         "Cloud Agnostic",
         "Move 1PB daily",
       ],

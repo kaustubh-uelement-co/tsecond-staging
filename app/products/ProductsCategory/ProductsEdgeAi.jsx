@@ -4,7 +4,7 @@ import { useSearchParams, usePathname } from "next/navigation";
 import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV4";
 
 const tabs = [
-  { label: "AI Drive (U.2)", value: "ai-drive" },
+  { label: "AI Drive", value: "ai-drive" },
   { label: "BRYCK AI CUBE", value: "bryck-ai-cube" },
   { label: "BRYCK AI Mini", value: "bryck-ai-mini" },
   { label: "BRYCK AI Mini GPU", value: "bryck-ai-mini-gpu" },
@@ -25,7 +25,7 @@ const ProductsEdgeAi = () => {
   };
 
   const tabContent = {
-    "AI Drive (U.2)": {
+    "AI Drive": {
       category: "Edge AI",
       to: "/products/edge-ai?tab=ai-drive",
       image: "/publicOPT/ai-drive-front.webp",

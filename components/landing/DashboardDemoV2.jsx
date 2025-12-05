@@ -54,7 +54,7 @@ const DashboardDemoV2 = () => {
       redirectlink: "https://datadart.services/",
       secondaryBtn: "Schedule a Demo",
       highlights: [
-        "Migrate Multiple PB's of data simultaneously",
+        "Migrate Multiple Petabytes of data simultaneously",
         "Cloud Agnostic",
         "Move 1PB daily",
       ],

@@ -132,7 +132,7 @@ const allProducts = [
     name: "bronto-stor",
     displayName: "BRONTO STOR",
     title:
-      "Scale Exabytes, Ignite AI: BRONTOSTOR – Unified Storage for the Edge Revolution",
+      "Scale Exabyte, Ignite AI: BRONTOSTOR – Unified Storage for the Edge Revolution",
     category: "Data Center",
     description:
       "Massive-capacity storage system engineered for enterprise data centers and petabyte-scale workloads",

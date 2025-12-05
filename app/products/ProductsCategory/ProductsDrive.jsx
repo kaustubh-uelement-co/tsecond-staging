@@ -5,8 +5,8 @@ import { useSearchParams, usePathname } from "next/navigation";
 import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV4";
 
 const tabs = [
-  { label: "BRYCK Block (U.2)", value: "drive-bryck-block" },
-  { label: "AI Drive (U.2)", value: "drive-bryck-ai-block" },
+  { label: "BRYCK Block", value: "drive-bryck-block" },
+  { label: "AI Drive", value: "drive-bryck-ai-block" },
 ];
 
 const ProductsDrive = () => {
@@ -23,7 +23,7 @@ const ProductsDrive = () => {
   };
 
   const tabContent = {
-    "BRYCK Block (U.2)": {
+    "BRYCK Block": {
        category: "Drive",
       to: "/products/drive?tab=drive-bryck-block",
       image: "/publicOPT/block-image.webp",
@@ -173,7 +173,7 @@ const ProductsDrive = () => {
       deploymentReadyPlatforms: [],
     },
 
-    "AI Drive (U.2)": {
+    "AI Drive": {
        category: "Drive",
       to: "/products/drive?tab=drive-bryck-ai-block",
       image: "/publicOPT/ai-drive-front.webp",
