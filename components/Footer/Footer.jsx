@@ -21,6 +21,7 @@ import {
 } from "utils/runtimeEnv";
 import PhoneInput from "react-phone-input-2";
 import useSafeGoogleReCaptcha from "utils/useSafeGoogleReCaptcha";
+import { defenceText } from "utils/localize";
 
 export default function Footer() {
   const router = useRouter();
@@ -290,7 +291,7 @@ export default function Footer() {
 
           <div className="ml-2">
             <p className="!text-gray-300 md:mb-10 mb-6 leading-relaxed fl4">
-              Tsecond is a defense-tech company specializing in
+              Tsecond is a {defenceText()}-tech company specializing in
               mission-critical, low-SWaP Edge AI and storage infrastructure for
               tactical operations. Its hyperconverged BRYCK platform integrates
               AI inferencing, petabyte-scale storage and high-performance

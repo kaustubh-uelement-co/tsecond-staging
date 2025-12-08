@@ -1,17 +1,14 @@
 "use client"
 
 import Breadcrumb from "@components/global/Breadcrumb";
-import React from "react";
-
+import React, { useEffect } from "react";
+import { defenceText } from "utils/localize";
 const Devcom = () => {
   const breadObj = {
     home: "/",
     Solutions: "/solutions",
     Partners: "/partners/devcom",
   };
-
-  const country = localStorage.getItem("selectedCountry");
-  const defenceText = country === "IN" ? "defence" : "defense";
 
   return (
     <>
@@ -62,7 +59,7 @@ const Devcom = () => {
             </h3>
 
             <p className="mb-6 text-[#232323] dark:text-[#fff]">
-              Tsecond Inc., a {defenceText} tech company specializing in
+              Tsecond Inc., a {defenceText()} tech company specializing in
               mission-critical, low SWaP edge AI and storage infrastructure,
               today announced it has entered into a Cooperative Research &
               Development Agreement (CRADA) with the U.S. Army Combat
@@ -80,7 +77,7 @@ const Devcom = () => {
               />
               <figcaption className="text-sm text-gray-500 mt-2 text-center">
                 Devcom and Tsecond delivering resilient edge intelligence for
-                {defenceText} and government operations
+                {defenceText()} and government operations
               </figcaption>
             </figure>
 
@@ -102,7 +99,7 @@ const Devcom = () => {
               <p className="!italic leading-relaxed text-[#232323] dark:text-[#fff]">
                 "This collaboration with the U.S. Army C5ISR Center represents a
                 significant milestone in advancing ruggedized, high-performance
-                AI computing for {defenceText} applications. By combining our
+                AI computing for {defenceText()} applications. By combining our
                 expertise in portable petabyte-scale storage and real-time AI
                 inferencing with the Army's mission-driven requirements, we aim
                 to accelerate the deployment of advanced solutions for the
@@ -154,7 +151,7 @@ const Devcom = () => {
                 <p className="text-justify leading-relaxed md:w-[80%] text-[#232323] dark:text-[#fff]">
                   Devcom and Tsecond work together to bring advanced AI and data
                   processing capabilities directly to the tactical edge,
-                  enabling {defenceText} and government teams to act on critical
+                  enabling {defenceText()} and government teams to act on critical
                   information in real time. By combining ruggedized storage,
                   secure data movement, and accelerated analytics, the solution
                   transforms raw sensor data into mission-ready intelligence,
@@ -211,14 +208,14 @@ const Devcom = () => {
               direct field feedback into future iterations of its products,
               ensuring its edge AI infrastructure continues to meet the
               stringent performance, security, and interoperability standards
-              demanded by modern {defenceText} operations.
+              demanded by modern {defenceText()} operations.
             </p>
 
             <p className="mb-6 leading-relaxed text-[#232323] dark:text-[#fff]">
               The collaboration enables real-world validation of BRYCK's
               capabilities in mission-critical scenarios, providing valuable
               insights that will shape the next generation of edge AI solutions
-              for {defenceText} applications. By working directly with the
+              for {defenceText()} applications. By working directly with the
               Army's premier research and development organization, Tsecond
               gains access to operational requirements and use cases that are
               essential for developing technology solutions that truly meet
@@ -250,7 +247,7 @@ const Devcom = () => {
             </h2>
 
             <p className="mb-6 leading-relaxed text-[#232323] dark:text-[#fff]">
-              Tsecond is a {defenceText} tech company specializing in
+              Tsecond is a {defenceText()} tech company specializing in
               mission-critical, low SWaP edge AI and storage infrastructure. Its
               flagship product, BRYCK, is engineered for secure, high-speed, and
               rugged edge AI processing, enabling customers to operate
