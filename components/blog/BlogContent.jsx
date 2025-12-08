@@ -220,34 +220,35 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-xl overflow-hidden flex flex-col bg-[#f3f3f3] dark:bg-[#555] transition-all duration-300 h-full px-[8px] md:px-0 ${
+                      className={`rounded-xl overflow-hidden flex flex-col h-full bg-[#f3f3f3] dark:bg-[#555] transition-all duration-300 px-[8px] md:px-0 ${
                         hoveredArticle === blog.id ? "scale-[1.01]" : ""
                       }`}
                     >
-                      <div className="px-[16px] pt-[24px] pb-[8px] sm:px-[24px] sm:pt-[32px] sm:pb-[12px] flex flex-col">
+                      {/* Title & Description */}
+                      <div className="px-[16px] pt-[24px] pb-[12px] sm:px-[24px] sm:pt-[32px]">
                         <h3 className="fl3 mb-[8px]">{blog.title}</h3>
-                        <p className="fl4 mb-4 flex-1">{blog.description}</p>
+                        <p className="fl4 mb-4">{blog.description}</p>
                       </div>
 
-                      {/* IMAGE */}
-                      <div className="px-[16px] sm:px-[24px] pb-[16px] flex-grow flex flex-col">
-                        <div className="relative h-full aspect-video overflow-hidden rounded-xl ">
+                      {/* IMAGE  */}
+                      <div className="px-[16px] sm:px-[24px] pb-[16px] flex-1 flex flex-col">
+                        <div className="relative w-full flex-1 min-h-[300px] overflow-hidden rounded-xl bg-gray-100 dark:bg-gray-800">
                           <Image
                             src={blog.image}
                             alt={blog.title}
                             fill
-                            className={`object-cover transition-transform duration-500 rounded-xl ${
+                            className={`object-contain transition-transform duration-500 ${
                               hoveredArticle === blog.id
-                                ? "scale-[1.01]"
+                                ? "scale-[1.02]"
                                 : "scale-100"
                             }`}
-                            quality={75}
+                            quality={85}
                           />
                         </div>
                       </div>
 
-                      {/* Author */}
-                      <div className="flex justify-between px-[16px] sm:px-[24px] pb-[16px] pt-[12px] md:pt-[16px] mt-auto">
+                      {/* Author  */}
+                      <div className="flex justify-between px-[16px] sm:px-[24px] pb-[20px]">
                         <div className="flex items-center gap-[12px]">
                           <div className="relative size-7 md:size-9 rounded-full bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0 overflow-hidden">
                             {blog.author?.avatar ? (
