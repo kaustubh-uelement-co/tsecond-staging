@@ -220,19 +220,19 @@ export default function BlogContent({ data }) {
                     onMouseLeave={() => setHoveredArticle(null)}
                   >
                     <div
-                      className={`rounded-xl overflow-hidden flex flex-col h-full bg-[#f3f3f3] dark:bg-[#555] transition-all duration-300 px-[8px] md:px-0 ${
+                      className={`rounded-[10px] overflow-hidden flex flex-col h-full bg-[#f3f3f3] dark:bg-[#555] transition-all duration-300 px-[8px] md:px-0 ${
                         hoveredArticle === blog.id ? "scale-[1.01]" : ""
                       }`}
                     >
                       {/* Title & Description */}
-                      <div className="px-[16px] pt-[24px] pb-[12px] sm:px-[24px] sm:pt-[32px]">
+                      <div className="px-4 py-4 sm:px-6 sm:pt-8">
                         <h3 className="fl3 mb-[8px]">{blog.title}</h3>
                         <p className="fl4 mb-4">{blog.description}</p>
                       </div>
 
                       {/* IMAGE  */}
-                      <div className="px-[16px] sm:px-[24px] pb-[16px] flex-1 flex flex-col">
-                        <div className="relative w-full flex-1 min-h-[300px] overflow-hidden rounded-xl bg-gray-100 dark:bg-gray-800">
+                      <div className="px-4 sm:px-6 pb-4 flex-1 flex flex-col">
+                        <div className="relative w-full flex-1 overflow-hidden rounded-[10px] bg-gray-100 dark:bg-gray-800">
                           <Image
                             src={blog.image}
                             alt={blog.title}
@@ -240,7 +240,7 @@ export default function BlogContent({ data }) {
                             className={`object-contain transition-transform duration-500 ${
                               hoveredArticle === blog.id
                                 ? "scale-[1.02]"
-                                : "scale-100"
+                                : ""
                             }`}
                             quality={85}
                           />
@@ -248,8 +248,8 @@ export default function BlogContent({ data }) {
                       </div>
 
                       {/* Author  */}
-                      <div className="flex justify-between px-[16px] sm:px-[24px] pb-[20px]">
-                        <div className="flex items-center gap-[12px]">
+                      <div className="flex justify-between px-4 sm:px-6 pb-5">
+                        <div className="flex items-center gap-3">
                           <div className="relative size-7 md:size-9 rounded-full bg-gradient-to-br from-purple-600 to-blue-600 flex-shrink-0 overflow-hidden">
                             {blog.author?.avatar ? (
                               <Image
