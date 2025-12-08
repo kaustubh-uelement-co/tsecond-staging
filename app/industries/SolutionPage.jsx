@@ -7,6 +7,7 @@ import SolutionIntro from "@components/Solutions/SolutionIntro";
 import UseCases from "@components/Solutions/UseCases";
 import RecommendedProducts from "@components/Solutions/RecommendedProducts";
 import SolutionHeroV2 from "@components/Solutions/SolutionHeroV2";
+import { defenceText } from "utils/localize";
 
 const SolutionPage = () => {
   const { id } = useParams();
@@ -193,7 +194,7 @@ const SolutionPage = () => {
     },
     {
       id: "federal-defence",
-      title: "Federal & Defense",
+      title: `Federal & ${defenceText()}`,
       subtitle: "Empowering National Security with Intelligent data solutions",
       heroImage: "/landingOPT/aircraft2.svg",
       features: [
@@ -204,17 +205,17 @@ const SolutionPage = () => {
       heading: "Secure, Reliable, Mission-Critical",
       iswhitepaper: false,
       content: {
-        title: "Defense-Grade Data Solutions",
+        title: `${defenceText()}-Grade Data Solutions`,
         description:
           "In high-stakes environments, data integrity and speed are paramount. Our Federal & Defence solutions provide military-grade security, reliable storage, and AI-powered decision support directly at the edge. Designed to withstand harsh environments, our platforms ensure uninterrupted mission success.",
         image: "/landingOPT/fnd3.webp",
       },
       intro: {
-        title: "Mission-Critical Edge AI for Defense Operations",
+        title: `Mission-Critical Edge AI for ${defenceText()} Operations`,
         subtitle:
           "Ensuring tactical superiority with real-time intelligence in contested environments",
         description:
-          "Deliver critical intelligence and operational data securely to the edge. Tsecond's defense-grade platforms ensure reliability, speed, and tactical AI support in the most demanding environments. Safeguard sensitive data, accelerate mission decision-making, and maintain operational superiority under extreme conditions.",
+          `Deliver critical intelligence and operational data securely to the edge. Tsecond's ${defenceText()}-grade platforms ensure reliability, speed, and tactical AI support in the most demanding environments. Safeguard sensitive data, accelerate mission decision-making, and maintain operational superiority under extreme conditions.`,
         image: "/landingOPT/fnd3.svg",
         features: [
           {

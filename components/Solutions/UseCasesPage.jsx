@@ -8,6 +8,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
+import { defenceText } from "utils/localize";
 
 const applicationData = {
   "distributed-command-control": {
@@ -69,7 +70,7 @@ const applicationData = {
         imgTitle: "Object Detection Using Computer Vision",
         img: "/applicationsOPT/objectdetection.webp",
         title: "Air-gapped Protection for Sensitive Information",
-        text: "Our AI-powered data protection ensures the security of classified and sensitive information through air-gapped systems. By combining real-time monitoring, advanced encryption, and anomaly detection, we defend against evolving cyber threats. This application safeguards mission-critical operations and reinforces national defense strategies with zero network connectivity.",
+        text: `Our AI-powered data protection ensures the security of classified and sensitive information through air-gapped systems. By combining real-time monitoring, advanced encryption, and anomaly detection, we defend against evolving cyber threats. This application safeguards mission-critical operations and reinforces national ${defenceText()} strategies with zero network connectivity.`,
         btn: "Book A Demo",
       },
       {
