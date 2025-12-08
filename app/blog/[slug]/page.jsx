@@ -13,7 +13,12 @@ const siteUrl = "https://tsecondtest.thedigitaldrift.in"; // change if different
 
 function getPostBySlug(slug) {
   // Search in main lists (articles, topBlogs, recommendations)
-  const sources = [blogData.articles, blogData.topBlogs, blogData.recommendations].filter(Boolean);
+  const sources = [
+    blogData.blogmain,
+    blogData.articles,
+    blogData.topBlogs,
+    blogData.recommendations,
+  ].filter(Boolean);
   for (const arr of sources) {
     const found = arr.find((p) => p.slug === slug);
     if (found) return found;
@@ -27,25 +32,29 @@ function buildJsonLd(post) {
     "@type": "BlogPosting",
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `${siteUrl}/blog/${post.slug}`
+      "@id": `${siteUrl}/blog/${post.slug}`,
     },
     headline: post.title,
     description: post.description,
-    image: post.image ? `${siteUrl}${post.image}` : `${siteUrl}/blogOPT/blog-image.webp`,
+    image: post.image
+      ? `${siteUrl}${post.image}`
+      : `${siteUrl}/blogOPT/blog-image.webp`,
     author: {
       "@type": "Person",
-      name: post.author?.name || "TSecond"
+      name: post.author?.name || "TSecond",
     },
     publisher: {
       "@type": "Organization",
       name: "TSecond",
       logo: {
         "@type": "ImageObject",
-        url: `${siteUrl}/contact/tsecond-office-1.jpg`
-      }
+        url: `${siteUrl}/contact/tsecond-office-1.jpg`,
+      },
     },
     datePublished: new Date(post.date).toISOString(),
-    dateModified: post.content?.updatedAt ? new Date(post.content.updatedAt).toISOString() : new Date(post.date).toISOString()
+    dateModified: post.content?.updatedAt
+      ? new Date(post.content.updatedAt).toISOString()
+      : new Date(post.date).toISOString(),
   };
 }
 
@@ -59,13 +68,16 @@ export async function generateMetadata({ params }) {
   if (!post) {
     return {
       title: "Not found | TSecond",
-      robots: { index: false, follow: false }
+      robots: { index: false, follow: false },
     };
   }
 
   const url = `${siteUrl}/blog/${post.slug}`;
-  const ogImage = post.image ? `${siteUrl}${post.image}` : `${siteUrl}/blogOPT/blog-image.webp`;
-  const description = post.description || (post.content?.introduction?.[0] || "").slice(0, 160);
+  const ogImage = post.image
+    ? `${siteUrl}${post.image}`
+    : `${siteUrl}/blogOPT/blog-image.webp`;
+  const description =
+    post.description || (post.content?.introduction?.[0] || "").slice(0, 160);
 
   return {
     title: `${post.title} | TSecond`,
@@ -81,8 +93,8 @@ export async function generateMetadata({ params }) {
           url: ogImage,
           width: 1200,
           height: 630,
-          alt: post.title
-        }
+          alt: post.title,
+        },
       ],
       locale: "en_US",
       type: "article",
@@ -92,19 +104,20 @@ export async function generateMetadata({ params }) {
           ? new Date(post.content.updatedAt).toISOString()
           : new Date(post.date).toISOString(),
         authors: [post.author?.name || "TSecond"],
-        tags: post.tags || []
-      }
+        tags: post.tags || [],
+      },
     },
     twitter: {
       card: "summary_large_image",
       title: `${post.title} | TSecond`,
       description,
-      images: [ogImage]
+      images: [ogImage],
     },
-    robots: post.draft ? { index: false, follow: false } : { index: true, follow: true }
+    robots: post.draft
+      ? { index: false, follow: false }
+      : { index: true, follow: true },
   };
 }
-
 
 export default function Page({ params }) {
   const { slug } = params;

@@ -46,6 +46,73 @@ export const blogData = {
   blogmain: [
     {
       id: 0,
+      BreadcrumbTitle: "Tsecond & NVIDIA",
+      title:
+        "Tsecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
+      slug: "tsecond-nvidia-collaboration-edge-ai",
+      description:
+        "With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, Tsecond delivers accelerated ISR through the BRYCK AI Mini.GPU, enabling real-time intelligence and analytics at the edge in the most demanding operational environments.",
+      image: "/usecaseOPT/partner1.webp",
+      tags: [
+        "NVIDIA",
+        "BlueField DPU",
+        "RTX 4000",
+        "Edge AI",
+        "ISR",
+        "BRYCK AI Mini",
+      ],
+      readTime: "12 min",
+      date: "Oct 28, 2025",
+      author: {
+        name: "Dr. Raj Iyer",
+        role: "President, Global Public Sector Markets",
+        avatar: "/aboutimages/optimise/tsec-team-4-raj.webp",
+      },
+      content: {
+        introduction: [
+          "In today's security and government operations, data is vital to intelligence. Modern ISR platforms can generate 10-20 terabytes of full-motion video per mission, while cyber monitoring systems may log multiple petabytes annually, and satellite imagery collections often exceed 50 terabytes in a single day. The challenge is not just capturing this data—it is securely storing, transporting, and analyzing it fast enough to drive actionable decisions, often in disconnected, bandwidth-constrained, or high-risk environments.",
+          "Tsecond addresses these challenges with the BRYCK AI Mini.GPU, a hyperconverged compact edge AI and storage solution designed for challenging environments, particularly those with limited or unreliable network connectivity. Designed specifically to operate in low Size Weight and Power (SwaP) environments, the BRYCK AI Mini.GPU offers petabyte-scale storage in the smallest form factor available in the market today.",
+          "The BRYCK AI Mini.GPU's key innovation lies in harnessing the combined acceleration capabilities of the NVIDIA BlueField-3 Data Processing Unit (DPU) and NVIDIA RTX 4000 GPU to deliver high-performance edge computing. This enables secure, high-volume data collection, transport, and processing from the point of collection to central facilities without relying on continuous network connectivity.",
+        ],
+        keyAdvantages: {
+          title: "Key Technology Integrations",
+          points: [
+            {
+              title:
+                "NVIDIA BlueField DPU: Accelerating Secure Data Management",
+              description:
+                "NVIDIA BlueField DPU is an accelerated infrastructure platform that revolutionizes secure and efficient data management in high-performance and mission-critical environments. By offloading core infrastructure and security workloads from traditional CPUs, BlueField enables line-rate data encryption, accelerated networking, and isolated access control within a dedicated hardware environment. Its hardware crypto acceleration facilitates real-time encryption and decryption with minimal latency, safeguarding sensitive datasets throughout their journey from edge collection to centralized processing.",
+            },
+            {
+              title: "NVIDIA RTX 4000 GPU: AI-Driven Insights",
+              description:
+                "The NVIDIA RTX 4000 GPU delivers powerful parallel computing and AI acceleration engineered for edge and high-performance data applications. With its advanced Tensor Cores and AI-optimized frameworks, it enables rapid analysis and processing of large datasets including satellite imagery, bathymetry, LiDAR, and other sensor data. RTX 4000 dramatically increases throughput for AI-driven analysis such as feature extraction, classification, segmentation, and anomaly detection, enabling faster and more accurate results in the field.",
+            },
+            {
+              title: "Rugged Design for Operational Environments",
+              description:
+                "Built from the ground-up for demanding operational environmental conditions, BRYCK AI Mini.GPU withstands shock, vibration, and temperature extremes, making it deployable across mobile, airborne, and maritime operation. By shifting security and data-movement tasks to BlueField, the BRYCK rapidly captures, transports, and consolidates intelligence, even where bandwidth is measured in kilobits per second or where connectivity is completely nonexistent.",
+            },
+            {
+              title: "Mission-Critical Applications",
+              description:
+                "Tsecond supports mission-critical deployments including: Secure ENC Processing for Government Agencies (accelerates and secures electronic navigational chart workflows), Geospatial Data Capture & Processing (enables efficient ingestion and analysis of vast satellite and GIS datasets), and Airborne Data Workflows (powers onboard data processing for UAV and aircraft sensor systems).",
+            },
+          ],
+        },
+        continuation: [
+          "With distinct, purpose-built hardware acceleration engines for infrastructure and security operations, BlueField enables independent offloading of these tasks from the host CPU. This improves efficiency for analytics workloads and provides secure, isolated processing to meet stringent government compliance standards. This powerful combination of high bandwidth, host isolation, and in-line security makes BlueField an ideal foundation for demanding applications in geospatial intelligence, secure maritime chart processing, and airborne data workflows.",
+          "By combining GPU acceleration with efficient energy use and compact design, with parallel computing capabilities and AI acceleration, the RTX 4000 enables rapid analysis and processing of large datasets, even in field environments with limited connectivity. The result is a seamless, high-speed bridge from data capture to actionable intelligence.",
+          "As Tsecond continues to push the boundaries of edge intelligence with BRYCK AI Mini.GPU, the integration of NVIDIA's latest technology remains a key factor in ongoing innovation. With the upcoming release of NVIDIA BlueField-4, we can anticipate even greater advancements in data processing and security at the edge, including enhanced performance capabilities for real-time data processing, improved security features to address evolving threats, and greater efficiency in handling increasingly large datasets.",
+          "Tsecond's BRYCK AI Mini.GPU, powered by NVIDIA BlueField DPU and RTX 4000 GPU, revolutionizes the way intelligence communities handle mission-critical data at the edge. By providing secure, rugged, and high-performance solutions, Tsecond enables faster decision-making and more effective operations.",
+        ],
+      },
+    },
+  ],
+
+  articles: [
+    {
+      id: 1,
       BreadcrumbTitle: "Tsecond & Picture Shop",
       title:
         "Picture Shop Accelerates Its Dailies Workflow With Tsecond's BRYCK Storage",
@@ -123,11 +190,65 @@ export const blogData = {
         },
       },
     },
-  ],
-
-  articles: [
     {
-      id: 1,
+      id: 2,
+      BreadcrumbTitle: "Tsecond & Carahsoft",
+      title:
+        "Tsecond and Carahsoft Partner to Bring Low SWaP, High-Performance Data Solutions for AI, Analytics and Data Management to the Public Sector",
+      slug: "tsecond-carahsoft-public-sector-partnership",
+      description:
+        "Tsecond, a growth stage portfolio company of AeroEquity HorizonX, and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced a partnership to make Tsecond’s flagship BRYCK® Platform available to the Public Sector.",
+      image: "/blogOPT/blog-image.webp",
+      tags: ["Government", "Defense", "Carahsoft", "BRYCK", "Public Sector"],
+      readTime: "10 min",
+      date: "Jun 25, 2024",
+      author: {
+        name: "Carahsoft Technology Corp.",
+        avatar: "/blogOPT/tsecond_fav.webp",
+      },
+      content: {
+        introduction: [
+          "Under the agreement, Carahsoft will serve as Tsecond’s Authorized Reseller to make the company’s flagship BRYCK® Platform available to the Public Sector through Carahsoft’s reseller partners and NASA Solutions for Enterprise-Wide Procurement (SEWP) V and Information Technology Enterprise Solutions – Software 2 (ITES-SW2) contracts.",
+          "“Tsecond’s low SWaP, high performance and secure petabyte scale data solution is very relevant to Federal, defense and intelligence customers,” said Sahil Chawla, CEO and Co-founder at Tsecond. “Our patented technology makes us the only company offering extremely compact, dense and ruggedized storage in the petabyte range. We are excited to partner with Carahsoft, given their reputation and commitment to bringing innovative solutions to Federal, State and Local agencies.”",
+          "Public Sector organizations have thousands of disparate data sets, typically collecting and processing large amounts of data for analytics, machine learning, AI or compliance with regulations. This strategic partnership makes it easier for Public Sector entities to access Tsecond's BRYCK® Platform and DataDart, a fully managed data migration service.",
+        ],
+        keyAdvantages: {
+          title: "Tsecond Products and Capabilities for Government Agencies:",
+          points: [
+            {
+              title: "BRYCK® Platform",
+              description:
+                "A portable and secure data solution that can capture, process, store and move data up to 1 Petabyte from the most remote locations to a desired destination. In the form factor of a construction brick (4”x4”x9.5”), the BRYCK weighs only 14lbs and has top-quality 40 GB/s I/O performance.",
+            },
+            {
+              title: "Security and Resilience",
+              description:
+                "The BRYCK® has a built-in framework to protect and recover data from ransomware when operating at the Edge, data center or during physical transport. The software features self-healing capabilities, distinctive secret keys, AES 256-bit encryption. It is waterproof, shock/vibration resistant, and tolerant to extreme temperatures.",
+            },
+            {
+              title: "DataDart Service",
+              description:
+                "Specializes in short-term large data transport project needs, or recurring data transport and migration. DataDart facilitates efficient, secure and network-independent data migration across edge, cloud and data centers. Its flexible rental and subscription models allow customers to select timing, destination and data volume while leaving the rest to Tsecond.",
+            },
+            {
+              title: "Comprehensive Use Cases",
+              description:
+                "The BRYCK® and DataDart are comprehensive solutions for Government agencies, supporting various use cases such as far-edge data capture and transport, flight data analytics, maritime on-site log analytics, data storage, AI model training and security and surveillance.",
+            },
+          ],
+        },
+        continuation: [
+          "With Tsecond solutions, agencies can streamline data management, enhance interoperability, optimize resources and make informed decisions right at the data source through a real-time, integrated view of their data. The BRYCK® Platform has a unique, robust combination of hardware and software with specific applications in Government, defense, intelligence and warfare.",
+          "“Carahsoft is pleased to partner with Tsecond to maximize the reach of its solutions through our contract vehicles and reseller ecosystem,” said Edward Walinsky, who manages AI and Machine Learning Solutions at Carahsoft. “Tsecond’s BRYCK Platform is a unique and valuable data solution. This partnership will bring true innovation in how Government agencies store, transport and analyze their data, enhancing data interoperability and accelerating AI and analytics in the Public Sector.”",
+          "Tsecond’s solutions are available through Carahsoft’s SEWP V contracts NNG15SC03B and NNG15SC27B and ITES-SW2 Contract W52P1J-20-D-0042. For more information, contact the Carahsoft team at (703) 871-8548 or TSecond@carahsoft.com; or Know More about Tsecond at https://tsecond.us/.",
+          "About Tsecond: Tsecond specializes in seamless data capture and migration between any location, regardless of data size. With the BRYCK Platform – world’s smallest and lightest All-Flash, 1PB mobile data solution, Tsecond serves the evolving data needs of a variety of industries, including media and entertainment, aerospace and aviation, autonomous vehicles, government and defense, and more. Its customers include Boeing, Picture Shop, Be4Post, Madison Square Garden Entertainment and other deployments in India and USA government and defense organizations. Tsecond is an AEI HorizonX portfolio company, the venture capital investment platform formed between AE Industrial and The Boeing Company. Visit us at https://tsecond.us/.",
+          "About Carahsoft’s AI Portfolio: Carahsoft’s Artificial Intelligence (AI) Portfolio includes leading and emerging technology vendors that are enabling government agencies and systems integrators to harness the power of AI and ultimately meet mission needs. Supported by dedicated AI product specialists and an extensive ecosystem of resellers, integrators and service providers, we help organizations identify the right technology for unique environments and provide access to technology solutions through our broad portfolio of contract vehicles. Our AI portfolio spans solutions for Data Center & Hardware, Generative AI, Synthetic Data & Labeling, Autonomous Systems & Robotics and more. Know More about Carahsoft’s AI Solutions for Government here.",
+          "About Carahsoft: Carahsoft Technology Corp. is The Trusted Government IT Solutions Provider, supporting Public Sector organizations across Federal, State and Local Government agencies and Education and Healthcare markets. As the Master Government Aggregator® for our vendor partners, we deliver solutions for Artificial Intelligence and Machine Learning, Cybersecurity, MultiCloud, DevSecOps, Customer Experience and Engagement, Open Source and more. Working with resellers, systems integrators and consultants, our sales and marketing teams provide industry leading IT products, services and training through hundreds of contract vehicles. Visit us at www.carahsoft.com.",
+        ],
+      },
+    },
+    {
+      id: 3,
       BreadcrumbTitle: "Tsecond & RED",
       title: "RED and Tsecond: Streamlining Multi-Camera Recording and Data",
       slug: "red-tsecond-multi-camera-workflow",
@@ -185,7 +306,7 @@ export const blogData = {
       },
     },
     {
-      id: 2,
+      id: 4,
       BreadcrumbTitle: "Tsecond",
       title:
         "Tsecond Launches BRYCK®, a Revolutionary Solution to Capture, Process, Move and Store Up to a Petabyte of Data from Any System, Anywhere",
@@ -266,7 +387,7 @@ export const blogData = {
       },
     },
     {
-      id: 3,
+      id: 5,
       BreadcrumbTitle: "Tsecond",
       title: "Envisioning a great future – India as a SuperPower",
       slug: "india-superpower-vision-sahil-chawla",
@@ -334,7 +455,7 @@ export const blogData = {
       },
     },
     {
-      id: 4,
+      id: 6,
       BreadcrumbTitle: "Tsecond",
       title:
         "Newfound flexibility for data migration to and from any cloud provider",
@@ -394,8 +515,8 @@ export const blogData = {
       },
     },
     {
-      id: 5,
-       BreadcrumbTitle: "Tsecond & SOSA Consortium",
+      id: 7,
+      BreadcrumbTitle: "Tsecond & SOSA Consortium",
       title:
         "Tsecond Joins the Open Group SOSA Consortium, Advancing Standards-based Edge Data Solutions for U.S. Defense",
       slug: "tsecond-joins-sosa-consortium-us-defense",
@@ -443,8 +564,8 @@ export const blogData = {
       },
     },
     {
-      id: 10,
-       BreadcrumbTitle: "Tsecond & CRN",
+      id: 8,
+      BreadcrumbTitle: "Tsecond & CRN",
       title: "The 10 Hottest Data Storage Startups Of 2021",
       slug: "crn-hottest-storage-startups-2021",
       description:
@@ -490,64 +611,75 @@ export const blogData = {
 
   topBlogs: [
     {
-      id: 6,
-       BreadcrumbTitle: "Tsecond & Carahsoft",
+      id: 9,
+      BreadcrumbTitle: "Tsecond & DEVCOM",
       title:
-        "Tsecond and Carahsoft Partner to Bring Low SWaP, High-Performance Data Solutions for AI, Analytics and Data Management to the Public Sector",
-      slug: "tsecond-carahsoft-public-sector-partnership",
+        "Tsecond Inc. Signs Cooperative Research & Development Agreement with U.S. Army DEVCOM C5ISR Center",
+      slug: "tsecond-devcom-crada-agreement",
       description:
-        "Tsecond, a growth stage portfolio company of AeroEquity HorizonX, and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced a partnership to make Tsecond’s flagship BRYCK® Platform available to the Public Sector.",
-      image: "/blogOPT/blog-image.webp",
-      tags: ["Government", "Defense", "Carahsoft", "BRYCK", "Public Sector"],
+        "Tsecond Inc. enters into a Cooperative Research & Development Agreement (CRADA) with the U.S. Army Combat Capabilities Development Command C5ISR Center to evaluate reduced-SWaP AI computing systems for Army-relevant missions.",
+      image: "/usecaseOPT/tsecond-press-release.jpg",
+      tags: ["DEVCOM", "Defense", "CRADA", "AI Computing", "C5ISR", "Edge AI"],
       readTime: "10 min",
-      date: "Jun 25, 2024",
+      date: "Nov 24, 2025",
       author: {
-        name: "Carahsoft Technology Corp.",
-        avatar: "/blogOPT/tsecond_fav.webp",
+        name: "Dr. Raj Iyer",
+        role: "President, Global Public Sector Markets",
+        avatar: "/aboutimages/optimise/tsec-team-4-raj.webp",
       },
       content: {
         introduction: [
-          "Under the agreement, Carahsoft will serve as Tsecond’s Authorized Reseller to make the company’s flagship BRYCK® Platform available to the Public Sector through Carahsoft’s reseller partners and NASA Solutions for Enterprise-Wide Procurement (SEWP) V and Information Technology Enterprise Solutions – Software 2 (ITES-SW2) contracts.",
-          "“Tsecond’s low SWaP, high performance and secure petabyte scale data solution is very relevant to Federal, defense and intelligence customers,” said Sahil Chawla, CEO and Co-founder at Tsecond. “Our patented technology makes us the only company offering extremely compact, dense and ruggedized storage in the petabyte range. We are excited to partner with Carahsoft, given their reputation and commitment to bringing innovative solutions to Federal, State and Local agencies.”",
-          "Public Sector organizations have thousands of disparate data sets, typically collecting and processing large amounts of data for analytics, machine learning, AI or compliance with regulations. This strategic partnership makes it easier for Public Sector entities to access Tsecond's BRYCK® Platform and DataDart, a fully managed data migration service.",
+          "Tsecond Inc., a defense tech company specializing in mission-critical, low SWaP edge AI and storage infrastructure, today announced it has entered into a Cooperative Research & Development Agreement (CRADA) with the U.S. Army Combat Capabilities Development Command (DEVCOM) Command, Control, Communications, Computers, Cyber, Intelligence, Surveillance, and Reconnaissance (C5ISR) Center.",
+          "The CRADA establishes a collaborative framework for evaluating the performance of Tsecond's reduced-SWaP (size, weight, and power) AI computing system in support of U.S. Army-relevant missions. The research effort will focus on assessing the execution of AI/ML-based Aided Target Detection and Recognition (AITDR) models under realistic operational workloads.",
+          "The agreement, executed under the authority of the Federal Technology Transfer Act of 1986, will allow joint testing, demonstrations, and exploratory research between Tsecond and the C5ISR Center. The collaboration aligns with the Army's mission to advance next-generation technologies for intelligence, surveillance, and reconnaissance, ensuring U.S. forces maintain a decisive edge in contested and data-intensive environments.",
         ],
         keyAdvantages: {
-          title: "Tsecond Products and Capabilities for Government Agencies:",
+          title: "Devcom-Enabled AI for Mission Intelligence",
           points: [
             {
-              title: "BRYCK® Platform",
+              title: "Real-Time Edge Intelligence",
               description:
-                "A portable and secure data solution that can capture, process, store and move data up to 1 Petabyte from the most remote locations to a desired destination. In the form factor of a construction brick (4”x4”x9.5”), the BRYCK weighs only 14lbs and has top-quality 40 GB/s I/O performance.",
+                "Devcom and Tsecond work together to bring advanced AI and data processing capabilities directly to the tactical edge, enabling defense and government teams to act on critical information in real time. By combining ruggedized storage, secure data movement, and accelerated analytics, the solution transforms raw sensor data into mission-ready intelligence, even in bandwidth-constrained or disconnected environments.",
             },
             {
-              title: "Security and Resilience",
+              title: "High-Rate Stream Processing",
               description:
-                "The BRYCK® has a built-in framework to protect and recover data from ransomware when operating at the Edge, data center or during physical transport. The software features self-healing capabilities, distinctive secret keys, AES 256-bit encryption. It is waterproof, shock/vibration resistant, and tolerant to extreme temperatures.",
+                "This integrated architecture supports high-rate streams from full-motion video, radar, and other ISR platforms, applying AI models for detection, classification, and alerting without needing constant connectivity to central data centers. The result is faster decisions, reduced analyst workload, and a more resilient intelligence pipeline that keeps pace with rapidly evolving mission demands.",
             },
             {
-              title: "DataDart Service",
+              title: "Field-Validated Technology",
               description:
-                "Specializes in short-term large data transport project needs, or recurring data transport and migration. DataDart facilitates efficient, secure and network-independent data migration across edge, cloud and data centers. Its flexible rental and subscription models allow customers to select timing, destination and data volume while leaving the rest to Tsecond.",
+                "For Tsecond, the CRADA represents an opportunity to incorporate direct field feedback into future iterations of its products, ensuring its edge AI infrastructure continues to meet the stringent performance, security, and interoperability standards demanded by modern defense operations.",
             },
             {
-              title: "Comprehensive Use Cases",
+              title: "Long-Term Development Commitment",
               description:
-                "The BRYCK® and DataDart are comprehensive solutions for Government agencies, supporting various use cases such as far-edge data capture and transport, flight data analytics, maritime on-site log analytics, data storage, AI model training and security and surveillance.",
+                "The collaboration enables real-world validation of BRYCK's capabilities in mission-critical scenarios, providing valuable insights that will shape the next generation of edge AI solutions for defense applications. The CRADA has an initial duration of three years, with the potential for extension up to five years, allowing for comprehensive testing and iterative development cycles.",
             },
           ],
         },
         continuation: [
-          "With Tsecond solutions, agencies can streamline data management, enhance interoperability, optimize resources and make informed decisions right at the data source through a real-time, integrated view of their data. The BRYCK® Platform has a unique, robust combination of hardware and software with specific applications in Government, defense, intelligence and warfare.",
-          "“Carahsoft is pleased to partner with Tsecond to maximize the reach of its solutions through our contract vehicles and reseller ecosystem,” said Edward Walinsky, who manages AI and Machine Learning Solutions at Carahsoft. “Tsecond’s BRYCK Platform is a unique and valuable data solution. This partnership will bring true innovation in how Government agencies store, transport and analyze their data, enhancing data interoperability and accelerating AI and analytics in the Public Sector.”",
-          "Tsecond’s solutions are available through Carahsoft’s SEWP V contracts NNG15SC03B and NNG15SC27B and ITES-SW2 Contract W52P1J-20-D-0042. For more information, contact the Carahsoft team at (703) 871-8548 or TSecond@carahsoft.com; or Know More about Tsecond at https://tsecond.us/.",
-          "About Tsecond: Tsecond specializes in seamless data capture and migration between any location, regardless of data size. With the BRYCK Platform – world’s smallest and lightest All-Flash, 1PB mobile data solution, Tsecond serves the evolving data needs of a variety of industries, including media and entertainment, aerospace and aviation, autonomous vehicles, government and defense, and more. Its customers include Boeing, Picture Shop, Be4Post, Madison Square Garden Entertainment and other deployments in India and USA government and defense organizations. Tsecond is an AEI HorizonX portfolio company, the venture capital investment platform formed between AE Industrial and The Boeing Company. Visit us at https://tsecond.us/.",
-          "About Carahsoft’s AI Portfolio: Carahsoft’s Artificial Intelligence (AI) Portfolio includes leading and emerging technology vendors that are enabling government agencies and systems integrators to harness the power of AI and ultimately meet mission needs. Supported by dedicated AI product specialists and an extensive ecosystem of resellers, integrators and service providers, we help organizations identify the right technology for unique environments and provide access to technology solutions through our broad portfolio of contract vehicles. Our AI portfolio spans solutions for Data Center & Hardware, Generative AI, Synthetic Data & Labeling, Autonomous Systems & Robotics and more. Know More about Carahsoft’s AI Solutions for Government here.",
-          "About Carahsoft: Carahsoft Technology Corp. is The Trusted Government IT Solutions Provider, supporting Public Sector organizations across Federal, State and Local Government agencies and Education and Healthcare markets. As the Master Government Aggregator® for our vendor partners, we deliver solutions for Artificial Intelligence and Machine Learning, Cybersecurity, MultiCloud, DevSecOps, Customer Experience and Engagement, Open Source and more. Working with resellers, systems integrators and consultants, our sales and marketing teams provide industry leading IT products, services and training through hundreds of contract vehicles. Visit us at www.carahsoft.com.",
+          '"This collaboration with the U.S. Army C5ISR Center represents a significant milestone in advancing ruggedized, high-performance AI computing for defense applications. By combining our expertise in portable petabyte-scale storage and real-time AI inferencing with the Army\'s mission-driven requirements, we aim to accelerate the deployment of advanced solutions for the tactical edge," said Dr. Raj Iyer, President, Global Public Sector Markets at Tsecond.',
+          "By working directly with the Army's premier research and development organization, Tsecond gains access to operational requirements and use cases that are essential for developing technology solutions that truly meet warfighter needs. This partnership ensures that BRYCK's edge AI infrastructure is tested and refined under real-world conditions.",
+          "Tsecond is a defense tech company specializing in mission-critical, low SWaP edge AI and storage infrastructure. Its flagship product, BRYCK, is engineered for secure, high-speed, and rugged edge AI processing, enabling customers to operate efficiently in the most complex and mission-critical environments.",
         ],
+        callToAction: {
+          text: "For more information about Tsecond and its BRYCK platform:",
+          links: [
+            {
+              text: "Contact Tsecond",
+              url: "mailto:pr@tsecond.ai",
+            },
+            {
+              text: "Learn About BRYCK",
+              url: "/products/bryck",
+            },
+          ],
+        },
       },
     },
     {
-      id: 7,
+      id: 10,
       BreadcrumbTitle: "Tsecond & BigBear.ai",
       title: "BigBear.ai Shares Rise After AI Partnership With Tsecond",
       slug: "bigbear-ai-tsecond-partnership-us-military",
@@ -586,7 +718,7 @@ export const blogData = {
       },
     },
     {
-      id: 8,
+      id: 11,
       BreadcrumbTitle: "Tsecond & Picture Shop",
       title:
         "Picture Shop Accelerates Its Dailies Workflow With Tsecond's BRYCK Storage",
@@ -652,7 +784,7 @@ export const blogData = {
       },
     },
     {
-      id: 9,
+      id: 12,
       BreadcrumbTitle: "Tsecond",
       title:
         "Tsecond Names Former U.S. Army CIO to Spearhead Public Sector Growth",
