@@ -31,7 +31,7 @@ const applicationData = {
       },
       {
         imgTitle: "Safeguard National Security Data",
-        img: "/applicationsOPT/safeguardnational.webp",
+        img: "/applicationsOPT/safeguardnational1.webp",
         title: "Joint Operations Command Integration",
         text: "Coordinate complex multi-domain operations across land, sea, air, space, and cyber domains with hyperconverged command interfaces. Our system ensures seamless communication and synchronized execution between different military branches and allied forces.",
         btn: "Book A Demo",
