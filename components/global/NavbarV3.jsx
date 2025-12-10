@@ -757,7 +757,7 @@ left-1/2 -translate-x-1/2 z-50`}
             </button>
 
             {showLangDesktop && (
-              <div className="absolute top-12 left-0 w-40 bg-black/60 backdrop-blur-md shadow-lg border border-white/30 rounded-md z-50 text-white">
+              <div className="absolute top-12 -right-8 w-40 bg-black/60 backdrop-blur-md shadow-lg border border-white/30 rounded-md z-50 text-white">
                 {languages.map((lang) => (
                   <button
                     key={lang.code}
