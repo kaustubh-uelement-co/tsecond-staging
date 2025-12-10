@@ -6,7 +6,7 @@ import Hero from "@components/landing/Hero";
 import OurMission from "@components/landing/OurMission";
 import PioneerAI from "@components/landing/PioneerAI";
 import Testimonials from "@components/landing/Testimonials";
-import TrustedBy from "@components/landing/TrustedBy";
+import TrustedBy from "@components/landing/TrustedByV2";
 import VideoDemoSection from "@components/landing/VideoDemoSectionV2";
 import BryBlockV4 from "@components/landing/BryBlockV5";
 
