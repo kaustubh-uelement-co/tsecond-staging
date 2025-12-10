@@ -7,7 +7,7 @@ const logos = [
   { src: "/logosOPT/aws (1).webp", alt: "AWS" },
   { src: "/logosOPT/bigbear.webp", alt: "BigBear.ai" },
   { src: "/logosOPT/boeing.webp", alt: "Boeing" },
-  { src: "/logosOPT/us_army.png", alt: "US Army" },
+  { src: "/logosOPT/us_army_badge.png", alt: "US Army" },
   { src: "/logosOPT/curtiss.webp", alt: "Curtiss-Wright" },
 ];
 
@@ -16,16 +16,16 @@ const TrustedBy = () => {
     <section className="w-full container-padding section-block-padding bg-[var(--background)] transition-colors duration-300">
       <div className="w-full ">
         {/* Heading */}
-        <h1 className="text-left title text-[var(--black-white)] title-content-gap ">
+        <h1 className="text-left title text-[var(--black-white)] mb-6 md:mb-8 3xl:mb-10">
           Partnerships & Associations
         </h1>
 
         {/* Logos Row */}
-        <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12 lg:gap-16">
+        <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12 3xl:gap-16 md:grid md:grid-cols-7">
           {logos.map((logo, index) => (
             <div
               key={index}
-              className="flex items-center justify-center min-w-[80px] md:min-w-[100px]"
+              className="flex items-center justify-center"
             >
               <Image
                 loading="lazy"
@@ -33,7 +33,7 @@ const TrustedBy = () => {
                 alt={logo.alt}
                 width={120}
                 height={70}
-                className="object-contain max-w-[80px] max-h-[50px] md:max-w-[120px] md:max-h-[70px]"
+                className="object-contain max-w-[130px] max-h-[50px] md:max-w-[120px] md:max-h-[110px]"
                 style={{ height: "auto", width: "auto" }}
                 sizes="(min-width: 768px) 120px, 80px"
               />

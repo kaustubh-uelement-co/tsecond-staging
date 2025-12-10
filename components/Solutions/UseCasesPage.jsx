@@ -36,13 +36,13 @@ const applicationData = {
         text: "Coordinate complex multi-domain operations across land, sea, air, space, and cyber domains with hyperconverged command interfaces. Our system ensures seamless communication and synchronized execution between different military branches and allied forces.",
         btn: "Book A Demo",
       },
-      {
-        imgTitle: "Critical Infrastructure Protection",
-        img: "/applicationsOPT/criticalInfrastructure1.webp",
-        title: "Emergency Response & Crisis Coordination",
-        text: "Centralized coordination for large-scale emergency operations, ensuring real-time situational awareness and seamless multi-agency response.",
-        btn: "Book A Demo",
-      },
+      // {
+      //   imgTitle: "Critical Infrastructure Protection",
+      //   img: "/applicationsOPT/criticalInfrastructure1.webp",
+      //   title: "Emergency Response & Crisis Coordination",
+      //   text: "Centralized coordination for large-scale emergency operations, ensuring real-time situational awareness and seamless multi-agency response.",
+      //   btn: "Book A Demo",
+      // },
       {
         imgTitle:
           "Synthetic Simulation & Training in Multi-domain Environments",
@@ -306,9 +306,9 @@ const UseCaseSection = ({ section, index, router }) => {
           </div>
 
           <div className="flex-1 text-center md:text-left justify-between flex flex-col">
-            <h2 className="fl1 mb-2">{section.imgTitle}</h2>
-            <div className="mb-4">
-              <h3 className="fl3 mb-2">{section.title}</h3>
+            <h2 className="fl1 mb-3 w-[90%] md:w-full mx-auto text-center md:text-left">{section.imgTitle}</h2>
+            <div className="mb-6">
+              <h3 className="fl3 mb-6">{section.title}</h3>
               <p className="!text-gray-600 fl4 dark:!text-gray-400 mb-6 leading-relaxed">
                 {section.text}
               </p>
@@ -399,7 +399,7 @@ const OtherUseCaseCard = ({ useCase, router }) => {
         <h3 className="fl2 text-center text-black dark:text-white mb-3">
           {useCase.imgTitle}
         </h3>
-        <h4 className="fl3 mb-3 text-center">{useCase.title}</h4>
+        <h4 className="fl3 mb-6 text-center">{useCase.title}</h4>
         <p className="text-gray-600 fl4 dark:text-gray-400 text-center mb-6 flex-1">
           {useCase.text}
         </p>
