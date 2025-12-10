@@ -13,7 +13,6 @@ import {
   FiX,
 } from "react-icons/fi";
 import DarkModeToggle from "./DarkModeToggle";
-import DarkModeToggleV2 from "./DarkModeToggleV2";
 import NavbarImageDropdown from "./NavbarImageDropdown";
 
 const NavbarV3 = () => {
@@ -22,7 +21,7 @@ const NavbarV3 = () => {
   const [mobileMenu, setMobileMenu] = useState(false);
   const [currentLang, setCurrentLang] = useState(null);
   const [hoveredItem, setHoveredItem] = useState(null);
-  const [expandedMobileItem, setExpandedMobileItem] = useState(null); // NEW: Track expanded mobile menu
+  const [expandedMobileItem, setExpandedMobileItem] = useState(null);
   const navRef = useRef(null);
 
   useEffect(() => {
@@ -782,7 +781,7 @@ left-1/2 -translate-x-1/2 z-50`}
               </div>
             )}
           </div>
-          <DarkModeToggle />
+          {/* <DarkModeToggle /> */}
           <button
             onClick={() => setMobileMenu(true)}
             className="text-2xl md:hidden"

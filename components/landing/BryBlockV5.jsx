@@ -243,7 +243,7 @@ const BryBlockV5 = () => {
                       </div>
 
                       {/* 360 icon - now clickable */}
-                      <button
+                      {/* <button
                         onClick={() => handleViewIn360(tab.modelSrc)}
                         className="absolute left-3 bottom-3 w-[40px] h-[40px] flex items-center justify-center hover:scale-110 transition-transform duration-200 cursor-pointer"
                       >
@@ -259,7 +259,7 @@ const BryBlockV5 = () => {
                             quality={75}
                           />
                         </div>
-                      </button>
+                      </button> */}
 
                       {/* nav arrows - mobile */}
                       {/* <button
@@ -346,7 +346,7 @@ const BryBlockV5 = () => {
                         </div>
 
                         {/* 360 icon - now clickable */}
-                        <button
+                        {/* <button
                           onClick={() => handleViewIn360(tab.modelSrc)}
                           className="absolute left-5 bottom-5 w-[44px] h-[44px] flex items-center justify-center hover:scale-110 transition-transform duration-200 cursor-pointer"
                         >
@@ -372,7 +372,7 @@ const BryBlockV5 = () => {
                               quality={75}
                             />
                           </div>
-                        </button>
+                        </button> */}
                       </div>
                     </div>
 
