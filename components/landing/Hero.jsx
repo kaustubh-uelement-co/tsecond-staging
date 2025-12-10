@@ -90,7 +90,7 @@ export default function Hero() {
       ],
       subtitle: [
         "Driving Open Standards & Powering Innovation at the Edge.",
-        "Real-time AI Inferencing to accelerate descicsion advantage.",
+        "Real-time AI Inferencing to accelerate desision advantage.",
         `Shaping the Future of ${defenceText()} Data.`,
         `Zero-trust security designed for ${defenceText()} operations.`,
       ],
@@ -111,7 +111,7 @@ export default function Hero() {
       ],
       subtitle: [
         "Driving Open Standards & Powering Innovation at the Edge.",
-        "Real-time AI Inferencing to accelerate descicsion advantage.",
+        "Real-time AI Inferencing to accelerate desision advantage.",
         `Shaping the Future of ${defenceText()} Data.`,
         `Zero-trust security designed for ${defenceText()} operations.`,
       ],

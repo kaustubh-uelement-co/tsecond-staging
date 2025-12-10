@@ -225,7 +225,7 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
-        <ThemeProvider>
+        {/* <ThemeProvider> */}
           <RecaptchaProvider>
             <ClientLayoutWrapper>
               <Suspense fallback={<div style={{ height: "64px" }}></div>}>
@@ -254,7 +254,7 @@ export default function RootLayout({ children }) {
               />
             </ClientLayoutWrapper>
           </RecaptchaProvider>
-        </ThemeProvider>
+        {/* </ThemeProvider> */}
         <Script
           id="runtime-env"
           strategy="beforeInteractive"
