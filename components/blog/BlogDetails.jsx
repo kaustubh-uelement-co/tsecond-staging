@@ -142,18 +142,23 @@ export default function BlogDetail() {
           </p>
         </div>
 
-        <div className="relative w-full aspect-video sm:aspect-[16/8] md:aspect-[16/7] rounded-[12px] overflow-hidden mb-3 sm:mb-4">
-          <Image
-            src={blog.image}
-            alt={blog.title}
-            fill
-            className="object-cover"
-            priority
-          />
+        <div className="relative w-full rounded-[12px] overflow-hidden mb-3 sm:mb-4">
+          <div
+            className="relative w-full"
+            style={{ paddingBottom: "56.25%", maxHeight: "700px" }}
+          >
+            <Image
+              src={blog.image}
+              alt={blog.title}
+              fill
+              className="object-contain rounded-[10px]"
+              priority
+            />
+          </div>
         </div>
 
         {/* Engagement Bar */}
-        <div className="flex flex-col items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0">
+        <div className="flex flex-col items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0 pr-20">
           <button
             className="flex flex-col items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors fl4"
             onClick={handleShare}
