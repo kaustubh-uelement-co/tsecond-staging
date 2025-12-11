@@ -342,7 +342,7 @@ export default function Careers() {
                       {/* Location */}
                       <div className="flex items-start gap-3">
                         <FaLocationDot className="md:size-5 size-4 text-gray-700 dark:text-gray-200 mt-[2px]" />
-                        <div className="flex flex-wrap items-start text-[16px] w-full">
+                        <div className="flex flex-wrap items-center text-[16px] w-full">
                           <strong className="!text-gray-500 dark:!text-gray-100 fl3-1 min-w-[70px] sm:min-w-[90px]">
                             Location
                           </strong>
@@ -356,7 +356,7 @@ export default function Careers() {
                       {/* Job Type */}
                       <div className="flex items-start gap-3 mb-10 md:mb-8">
                         <FaUser className="md:size-5 size-4 text-gray-700 dark:text-gray-200 mt-[2px]" />
-                        <div className="flex flex-wrap items-start w-full">
+                        <div className="flex flex-wrap items-center w-full">
                           <strong className="!text-gray-500 dark:!text-gray-100 fl3-1 min-w-[70px] sm:min-w-[90px]">
                             Job Type
                           </strong>

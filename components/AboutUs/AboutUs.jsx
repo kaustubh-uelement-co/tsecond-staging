@@ -58,14 +58,14 @@ export default function AboutUs() {
       </div>
 
       <section
-        className="relative h-[300px] md:h-[600px] 3xl:h-[700px] flex items-center justify-center bg-cover bg-center"
+        className="relative h-[225px] md:h-[600px] 3xl:h-[700px] flex items-center justify-center bg-cover bg-center"
       // style={{ backgroundImage: `url('/aboutimages/optimise/tsec-team-main-web.webp')` }}
       >
         <Image
           src="/aboutimages/optimise/tsec-team-main-web.webp"
           alt="Tsecond team working on edge AI infrastructure"
           fill
-          className="object-cover"
+          className="md:object-cover"
           loading="lazy"
           decoding="async"
           sizes="(max-width:640px) 100vw, (max-width:1024px) 100vw, 1200px"

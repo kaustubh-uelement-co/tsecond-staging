@@ -354,7 +354,7 @@ const CareerDetails = () => {
   };
 
   const breadObj = {
-    Home: "/",
+    home: "/",
     Careers: "/careers",
     [jobData.title]: `/careers?id=${jobData.title}&page=${fromPage + 1}`,
   };
@@ -404,10 +404,10 @@ const CareerDetails = () => {
                 <FaLocationDot className="w-5 h-5 text-gray-700 dark:text-gray-200" />
                 <div className="ml-2 w-full flex gap-3 items-center">
                   <div className="flex gap-1 items-center w-1/3 md:w-fit">
-                    <span className="fl3-1 md:min-w-[110px]">Location</span>
+                    <span className="fl3-1 md:min-w-[110px] min-w-[80px]">Location</span>
                     <span className="mx-2">—</span>
                   </div>
-                  <div className="w-2/3 md:w-auto ml-2 md:ml-0 fl3-1">
+                  <div className="w-2/3 md:w-auto ml-6 md:ml-0 fl3-1">
                     {jobData.location}
                   </div>
                 </div>
@@ -418,7 +418,7 @@ const CareerDetails = () => {
                 <FaUser className="w-5 h-5 text-gray-700 dark:text-gray-200" />
                 <div className="ml-2 w-full flex gap-3 items-center">
                   <div className="flex gap-1 items-center md:w-auto">
-                    <span className="flex-shrink-0 fl3-1 md:min-w-[110px]">
+                    <span className="flex-shrink-0 fl3-1 md:min-w-[110px] min-w-[80px]">
                       Reporting to
                     </span>
                     <span className="mx-2">—</span>
@@ -434,7 +434,7 @@ const CareerDetails = () => {
                 <FaBriefcase className="w-5 h-5 text-gray-700 dark:text-gray-200" />
                 <div className="ml-2 w-full flex gap-3 items-center">
                   <div className="flex gap-1 items-center md:w-auto">
-                    <span className="fl3-1 flex-shrink-0 md:min-w-[110px]">
+                    <span className="fl3-1 flex-shrink-0 md:min-w-[110px] min-w-[80px]">
                       Job Type
                     </span>
                     <span className="mx-2">—</span>

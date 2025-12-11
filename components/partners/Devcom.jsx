@@ -51,7 +51,7 @@ const Devcom = () => {
         </div>
 
         {/* Section 1 - Introduction */}
-        <div className="md:py-8 py-4 rounded-t-[10px] content-threesixty">
+        <div className="md:py-8 py-6 rounded-t-[10px] content-threesixty">
           <div className="container-padding">
             {/* Author and Date */}
             <h3 className="mb-4 fl2 !text-[18px]">
@@ -93,7 +93,7 @@ const Devcom = () => {
         </div>
 
         {/* Section 2 - Executive Quote */}
-        <div className="md:py-10 py-4 content-threesixty">
+        <div className="md:py-10 py-8 content-threesixty">
           <div className="container-padding">
             <div className="border-l-4 border-purple-600 pl-6 mb-8">
               <p className="!italic leading-relaxed text-[#232323] dark:text-[#fff]">
@@ -124,7 +124,7 @@ const Devcom = () => {
         </div>
 
         {/* Section 3 - Research Scope */}
-        <div className="md:py-10 py-4 content-threesixty">
+        <div className="md:py-10 py-8 content-threesixty">
           <div className="container-padding">
             {/* Full-width Heading with Gradient */}
             <h2
@@ -188,7 +188,7 @@ const Devcom = () => {
         </div>
 
         {/* Section 4 - Strategic Benefits */}
-        <div className="md:py-10 py-4 content-threesixty">
+        <div className="md:py-10 py-8 content-threesixty">
           <div className="container-padding">
             <h2
               className="fl1 leading-[1.15] mb-10 "
@@ -231,7 +231,7 @@ const Devcom = () => {
         </div>
 
         {/* Section 5 - About Tsecond */}
-        <div className="md:py-10 py-4 rounded-b-[10px] content-threesixty">
+        <div className="md:py-10 py-8 rounded-b-[10px] content-threesixty">
           <div className="container-padding">
             <h2
               className="fl1 mb-6"

@@ -91,7 +91,7 @@ export default function BlogDetail() {
     );
   }
   const breadObj = {
-    Home: "/",
+    home: "/",
     Blog: "/blog",
     [blog.BreadcrumbTitle]: `/blog/${blog.slug}`,
   };

@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 import Breadcrumb from "@components/global/Breadcrumb";
 import { Plus, Minus } from "lucide-react";
 import { useRouter } from "next/navigation";
@@ -23,27 +23,21 @@ const ProductsCategoryPageLayoutV4 = ({
   const [openIndex, setOpenIndex] = useState(null);
   const [openSectionTwo, setOpenSectionTwo] = useState(0);
   const [openDropdown, setOpenDropdown] = useState(false);
+  const dropdownRef = useRef(null);
 
-  const customDropdownOptions = tabs.map((t) => ({
-    ...t,
-    label: (
-      <div className="flex items-center gap-3">
-        <span
-          className={`text-base font-semibold ${
-            t.label === activeTab.label ? "text-black" : "text-gray-700"
-          }`}
-        >
-          {t.label}
-        </span>
-      </div>
-    ),
-  }));
+  useEffect(() => {
+  function handleClickOutside(e) {
+    if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
+      setOpenDropdown(false);
+    }
+  }
+
+  document.addEventListener("mousedown", handleClickOutside);
+  return () => document.removeEventListener("mousedown", handleClickOutside);
+}, []);
+
 
   const router = useRouter();
-
-  const toggleAccordion = (index) => {
-    setOpenIndex(openIndex === index ? null : index);
-  };
 
   const tabActiveHandler = (tab) => {
     setActiveTab(tab);
@@ -89,7 +83,7 @@ const ProductsCategoryPageLayoutV4 = ({
 
                     <div className="w-[2px] ml-6 mr-3 h-6 md:h-12 bg-white opacity-40 dark:opacity-90"></div>
 
-                    <div className="relative">
+                    <div className="relative" ref={dropdownRef}>
                       <div
                         onClick={() => setOpenDropdown(!openDropdown)}
                         className="cursor-pointer p-2 rounded-[4px] border-2 border-transparent bg-clip-padding hover:opacity-90 flex items-center gap-3 relative"
@@ -110,7 +104,7 @@ const ProductsCategoryPageLayoutV4 = ({
 
                       {/* DROPDOWN MENU */}
                       {openDropdown && (
-                        <div className="absolute right-0 mt-3 w-56 bg-white rounded-[10px] border border-gray-200 z-50">
+                        <div className="absolute right-0 mt-3 w-56 bg-white rounded-[8px] border border-gray-200 z-50">
                           {tabs.map((tab) => (
                             <div
                               key={tab.value}
@@ -118,7 +112,7 @@ const ProductsCategoryPageLayoutV4 = ({
                                 setOpenDropdown(false);
                                 tabActiveHandler(tab);
                               }}
-                              className="px-4 py-3 text-lg hover:bg-gray-100 cursor-pointer"
+                              className="px-4 py-3 text-lg hover:bg-gray-100 rounded-[8px] cursor-pointer"
                             >
                               {tab.label}
                             </div>

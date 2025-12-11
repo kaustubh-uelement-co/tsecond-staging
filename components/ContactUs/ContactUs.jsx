@@ -17,18 +17,23 @@ export default function ContactUs() {
       city: "San Jose, USA",
       address: "Suite# 110, 1735, N 1st St, San Jose, CA - 95112 (USA)",
       map: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3170.901588996827!2d-121.9179914!3d37.3685054!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fcb52df48cb45%3A0x646f16a6e6a90b88!2sTsecond%20Inc.!5e0!3m2!1sen!2sin!4v1758184772930!5m2!1sen!2sin",
+
       mapLink:
-        "https://www.google.com/maps/place/Tsecond+Inc/@37.3685054,-121.9179914,17z",
+        "https://www.google.com/maps/search/?api=1&query=37.3685054,-121.9179914&zoom=18",
+
       phone: "+1 6123 4567",
       email: "info@tsecond.ai",
     },
+
     {
       city: "Bangalore, India",
       address:
         "Tsecond · 3rd Floor, B, Wing 20, Salarpuria Sattva Knowledge Court, 21, 7th Cross Rd, Green Domain Layout, EPIP Zone, Brookefield, Bengaluru, Karnataka - 560048 (India)",
       map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9617024876807!2d77.70724007793858!3d12.974301354701662!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae11a0b649f9c7%3A0xba96fc48b712399f!2sTsecond!5e0!3m2!1sen!2sin!4v1758184911369!5m2!1sen!2sin",
+
       mapLink:
-        "https://www.google.com/maps/place/Tsecond/@12.9743013,77.7072400,17z",
+        "https://www.google.com/maps/search/?api=1&query=12.9743013,77.7072400&zoom=18",
+
       phone: "+91 11-2345-6789",
       email: "info@tsecond.ai",
     },
@@ -131,12 +136,8 @@ export default function ContactUs() {
       <main className="">
         <div className=" w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-2 md:pb-6 3xl:pb-10 pt-8 md:pt-4 container-padding">
           <div className="title-content-gap">
-            <h2 className="text-center fl1 mb-2">
-              Connect with Us
-            </h2>
-            <h2
-              className="text-center fl3"
-            >
+            <h2 className="text-center fl1 mb-2">Connect with Us</h2>
+            <h2 className="text-center fl3">
               Ready to accelerate your journey into hyperconverged, intelligent
               data ecosystems?
             </h2>
@@ -165,9 +166,7 @@ export default function ContactUs() {
                       <MapPin size={20} className="text-white" />
                     </div>
                     <div className="flex-1">
-                      <h3 className="fl3 mb-1">
-                        {loc.city}
-                      </h3>
+                      <h3 className="fl3 mb-1">{loc.city}</h3>
                     </div>
                   </div>
                 </div>
@@ -228,7 +227,9 @@ export default function ContactUs() {
 
         <section
           className="relative h-[400px] sm:h-[600px] flex items-center justify-center bg-cover bg-center"
-          style={{ backgroundImage: `url('/contactOPT/tsecond-office-1.webp')` }}
+          style={{
+            backgroundImage: `url('/contactOPT/tsecond-office-1.webp')`,
+          }}
         >
           <div className="absolute inset-0 bg-black/20"></div>
           <div className="relative z-10 text-center container-padding"></div>

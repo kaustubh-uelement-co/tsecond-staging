@@ -95,7 +95,7 @@ export default function Partners() {
       </div>
 
       {/* Section 2 - BRYCK AI Mini.GPU with side-by-side layout */}
-      <div className="md:py-10 py-4 content-threesixty ">
+      <div className="md:py-10 py-8 content-threesixty ">
         <div className="container-padding">
           {/* Full-width text at top */}
           {/* <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 mb-8 leading-relaxed">
@@ -187,7 +187,7 @@ export default function Partners() {
       </div>
 
       {/* Section 3 - BlueField DPU (Full Width Layout) */}
-      <div className="md:py-10 py-4 content-threesixty  ">
+      <div className="md:py-10 py-8 content-threesixty  ">
         <div className="container-padding">
           {/* Full-width Heading */}
           <h2
@@ -241,7 +241,7 @@ export default function Partners() {
       </div>
 
       {/* Section 4 - AI-Driven Insights (Text Left, Image Right) */}
-      <div className="md:py-10 py-4 content-threesixty  ">
+      <div className="md:py-10 py-8 content-threesixty  ">
         <div className="container-padding">
           {/* Two Column Layout */}
           <div className="flex flex-wrap items-start gap-8 mb-8">
@@ -294,7 +294,7 @@ export default function Partners() {
       </div>
 
       {/* Section 5 - Mission-Critical Applications (Full Width) */}
-      <div className="md:py-10 py-4 content-threesixty  ">
+      <div className="md:py-10 py-8 content-threesixty  ">
         <div className="container-padding">
           {/* Full-width Heading with Gradient */}
           <h2
@@ -366,7 +366,7 @@ relentless throughput in disconnected or high-intensity conditions. */}
       </div>
 
       {/* Section 6 - Futureproofing with Next-Generation Technology */}
-      <div className="md:py-10 py-4 content-threesixty  ">
+      <div className="md:py-10 py-8 content-threesixty  ">
         <div className="container-padding">
           {/* Heading */}
           <h3 className="fl2 mb-4">
@@ -426,7 +426,7 @@ relentless throughput in disconnected or high-intensity conditions. */}
       </div>
 
       {/* Conclusion Section */}
-      <div className="md:py-10 py-4 rounded-b-[10px] content-threesixty ">
+      <div className="md:py-10 py-8 rounded-b-[10px] content-threesixty ">
         <div className="container-padding">
           <h2
             className="fl1 mb-6"
