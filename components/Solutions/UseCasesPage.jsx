@@ -36,13 +36,13 @@ const applicationData = {
         text: "Coordinate complex multi-domain operations across land, sea, air, space, and cyber domains with hyperconverged command interfaces. Our system ensures seamless communication and synchronized execution between different military branches and allied forces.",
         btn: "Book A Demo",
       },
-      // {
-      //   imgTitle: "Critical Infrastructure Protection",
-      //   img: "/applicationsOPT/criticalInfrastructure1.webp",
-      //   title: "Emergency Response & Crisis Coordination",
-      //   text: "Centralized coordination for large-scale emergency operations, ensuring real-time situational awareness and seamless multi-agency response.",
-      //   btn: "Book A Demo",
-      // },
+      {
+        imgTitle: "Critical Infrastructure Protection",
+        img: "/applicationsOPT/criticalInfrastructure1.webp",
+        title: "Emergency Response & Crisis Coordination",
+        text: "Centralized coordination for large-scale emergency operations, ensuring real-time situational awareness and seamless multi-agency response.",
+        btn: "Book A Demo",
+      },
       {
         imgTitle:
           "Synthetic Simulation & Training in Multi-domain Environments",
@@ -118,21 +118,23 @@ const UseCasesPage = () => {
     .map((title) => data.sections.find((section) => section.imgTitle === title))
     .filter(Boolean);
 
+  // First 2 use cases (indices 0, 1)
   const sectionsBeforeOther = orderedSections.slice(0, 2);
-  const sectionsAfterOther = orderedSections.slice(2);
 
+  // Other use cases
   const featuredUseCases = [
     orderedSections[3],
     orderedSections[4],
     orderedSections[5],
   ].filter(Boolean);
 
+  const sectionsAfterOther = [
+    orderedSections[2],
+    ...orderedSections.slice(6), // This gets indices 6, 7, 8, 9
+  ].filter(Boolean);
+
   return (
     <div className="bg-white dark:bg-[#323232] min-h-screen">
-      {/* <div className="pt-10 mb-16">
-        <Breadcrumb breadObj={breadObj} />
-      </div> */}
-
       <HeroSection showBreadcrumb={true} breadObj={breadObj} />
       <IntroSection />
 
@@ -235,18 +237,13 @@ const IntroSection = () => {
               <div className="w-px h-12 md:h-16 bg-gray-400 dark:bg-gray-600 mx-2 md:mx-4"></div>
 
               <div className="flex-1 text-center lg:text-left">
-                <p className="fl3-1">
-                  Seamless data mobility across domains
-                </p>
+                <p className="fl3-1">Seamless data mobility across domains</p>
               </div>
             </div>
 
             <div className="flex justify-center lg:justify-start text-center">
               <div className="card-btn">
-                <button
-               
-                  onClick={() => router.push("/products")}
-                >
+                <button onClick={() => router.push("/products")}>
                   Know More
                 </button>
               </div>
@@ -306,7 +303,9 @@ const UseCaseSection = ({ section, index, router }) => {
           </div>
 
           <div className="flex-1 text-center md:text-left justify-between flex flex-col">
-            <h2 className="fl1 mb-3 w-[90%] md:w-full mx-auto text-center md:text-left">{section.imgTitle}</h2>
+            <h2 className="fl1 mb-3 w-[90%] md:w-full mx-auto text-center md:text-left">
+              {section.imgTitle}
+            </h2>
             <div className="mb-6">
               <h3 className="fl3 mb-6">{section.title}</h3>
               <p className="!text-gray-600 fl4 dark:!text-gray-400 mb-6 leading-relaxed">
