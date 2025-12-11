@@ -5,9 +5,9 @@ const logos = [
   { src: "/logosOPT/nvidia.webp", alt: "NVIDIA" },
   { src: "/logosOPT/dell.webp", alt: "Dell" },
   { src: "/logosOPT/aws (1).webp", alt: "AWS" },
+  { src: "/logosOPT/us_army_badge.png", alt: "US Army" },
   { src: "/logosOPT/bigbear.webp", alt: "BigBear.ai" },
   { src: "/logosOPT/boeing.webp", alt: "Boeing" },
-  { src: "/logosOPT/us_army_badge.png", alt: "US Army" },
   { src: "/logosOPT/curtiss.webp", alt: "Curtiss-Wright" },
 ];
 
