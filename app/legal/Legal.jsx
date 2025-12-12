@@ -16,7 +16,7 @@ const Legal = () => {
         {
             icon: <FiShield className="text-purple-500 text-2xl" />,
             title: "Privacy Policy",
-            desc: "Learn how we collect, use, and protect your personal information.",
+            desc: "Learn how we collect, use and protect your personal information.",
             type: "pdf",
             path: "/Tsecond-Privacy-Policy.pdf",
         },

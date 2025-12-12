@@ -70,9 +70,9 @@ export const blogData = {
       },
       content: {
         introduction: [
-          "In today's security and government operations, data is vital to intelligence. Modern ISR platforms can generate 10-20 terabytes of full-motion video per mission, while cyber monitoring systems may log multiple petabytes annually, and satellite imagery collections often exceed 50 terabytes in a single day. The challenge is not just capturing this data—it is securely storing, transporting, and analyzing it fast enough to drive actionable decisions, often in disconnected, bandwidth-constrained, or high-risk environments.",
+          "In today's security and government operations, data is vital to intelligence. Modern ISR platforms can generate 10-20 terabytes of full-motion video per mission, while cyber monitoring systems may log multiple petabytes annually and satellite imagery collections often exceed 50 terabytes in a single day. The challenge is not just capturing this data—it is securely storing, transporting and analyzing it fast enough to drive actionable decisions, often in disconnected, bandwidth-constrained, or high-risk environments.",
           "Tsecond addresses these challenges with the BRYCK AI Mini.GPU, a hyperconverged compact edge AI and storage solution designed for challenging environments, particularly those with limited or unreliable network connectivity. Designed specifically to operate in low Size Weight and Power (SwaP) environments, the BRYCK AI Mini.GPU offers petabyte-scale storage in the smallest form factor available in the market today.",
-          "The BRYCK AI Mini.GPU's key innovation lies in harnessing the combined acceleration capabilities of the NVIDIA BlueField-3 Data Processing Unit (DPU) and NVIDIA RTX 4000 GPU to deliver high-performance edge computing. This enables secure, high-volume data collection, transport, and processing from the point of collection to central facilities without relying on continuous network connectivity.",
+          "The BRYCK AI Mini.GPU's key innovation lies in harnessing the combined acceleration capabilities of the NVIDIA BlueField-3 Data Processing Unit (DPU) and NVIDIA RTX 4000 GPU to deliver high-performance edge computing. This enables secure, high-volume data collection, transport and processing from the point of collection to central facilities without relying on continuous network connectivity.",
         ],
         keyAdvantages: {
           title: "Key Technology Integrations",
@@ -81,30 +81,30 @@ export const blogData = {
               title:
                 "NVIDIA BlueField DPU: Accelerating Secure Data Management",
               description:
-                "NVIDIA BlueField DPU is an accelerated infrastructure platform that revolutionizes secure and efficient data management in high-performance and mission-critical environments. By offloading core infrastructure and security workloads from traditional CPUs, BlueField enables line-rate data encryption, accelerated networking, and isolated access control within a dedicated hardware environment. Its hardware crypto acceleration facilitates real-time encryption and decryption with minimal latency, safeguarding sensitive datasets throughout their journey from edge collection to centralized processing.",
+                "NVIDIA BlueField DPU is an accelerated infrastructure platform that revolutionizes secure and efficient data management in high-performance and mission-critical environments. By offloading core infrastructure and security workloads from traditional CPUs, BlueField enables line-rate data encryption, accelerated networking and isolated access control within a dedicated hardware environment. Its hardware crypto acceleration facilitates real-time encryption and decryption with minimal latency, safeguarding sensitive datasets throughout their journey from edge collection to centralized processing.",
             },
             {
               title: "NVIDIA RTX 4000 GPU: AI-Driven Insights",
               description:
-                "The NVIDIA RTX 4000 GPU delivers powerful parallel computing and AI acceleration engineered for edge and high-performance data applications. With its advanced Tensor Cores and AI-optimized frameworks, it enables rapid analysis and processing of large datasets including satellite imagery, bathymetry, LiDAR, and other sensor data. RTX 4000 dramatically increases throughput for AI-driven analysis such as feature extraction, classification, segmentation, and anomaly detection, enabling faster and more accurate results in the field.",
+                "The NVIDIA RTX 4000 GPU delivers powerful parallel computing and AI acceleration engineered for edge and high-performance data applications. With its advanced Tensor Cores and AI-optimized frameworks, it enables rapid analysis and processing of large datasets including satellite imagery, bathymetry, LiDAR and other sensor data. RTX 4000 dramatically increases throughput for AI-driven analysis such as feature extraction, classification, segmentation and anomaly detection, enabling faster and more accurate results in the field.",
             },
             {
               title: "Rugged Design for Operational Environments",
               description:
-                "Built from the ground-up for demanding operational environmental conditions, BRYCK AI Mini.GPU withstands shock, vibration, and temperature extremes, making it deployable across mobile, airborne, and maritime operation. By shifting security and data-movement tasks to BlueField, the BRYCK rapidly captures, transports, and consolidates intelligence, even where bandwidth is measured in kilobits per second or where connectivity is completely nonexistent.",
+                "Built from the ground-up for demanding operational environmental conditions, BRYCK AI Mini.GPU withstands shock, vibration and temperature extremes, making it deployable across mobile, airborne and maritime operation. By shifting security and data-movement tasks to BlueField, the BRYCK rapidly captures, transports and consolidates intelligence, even where bandwidth is measured in kilobits per second or where connectivity is completely nonexistent.",
             },
             {
               title: "Mission-Critical Applications",
               description:
-                "Tsecond supports mission-critical deployments including: Secure ENC Processing for Government Agencies (accelerates and secures electronic navigational chart workflows), Geospatial Data Capture & Processing (enables efficient ingestion and analysis of vast satellite and GIS datasets), and Airborne Data Workflows (powers onboard data processing for UAV and aircraft sensor systems).",
+                "Tsecond supports mission-critical deployments including: Secure ENC Processing for Government Agencies (accelerates and secures electronic navigational chart workflows), Geospatial Data Capture & Processing (enables efficient ingestion and analysis of vast satellite and GIS datasets) and Airborne Data Workflows (powers onboard data processing for UAV and aircraft sensor systems).",
             },
           ],
         },
         continuation: [
-          "With distinct, purpose-built hardware acceleration engines for infrastructure and security operations, BlueField enables independent offloading of these tasks from the host CPU. This improves efficiency for analytics workloads and provides secure, isolated processing to meet stringent government compliance standards. This powerful combination of high bandwidth, host isolation, and in-line security makes BlueField an ideal foundation for demanding applications in geospatial intelligence, secure maritime chart processing, and airborne data workflows.",
+          "With distinct, purpose-built hardware acceleration engines for infrastructure and security operations, BlueField enables independent offloading of these tasks from the host CPU. This improves efficiency for analytics workloads and provides secure, isolated processing to meet stringent government compliance standards. This powerful combination of high bandwidth, host isolation and in-line security makes BlueField an ideal foundation for demanding applications in geospatial intelligence, secure maritime chart processing and airborne data workflows.",
           "By combining GPU acceleration with efficient energy use and compact design, with parallel computing capabilities and AI acceleration, the RTX 4000 enables rapid analysis and processing of large datasets, even in field environments with limited connectivity. The result is a seamless, high-speed bridge from data capture to actionable intelligence.",
-          "As Tsecond continues to push the boundaries of edge intelligence with BRYCK AI Mini.GPU, the integration of NVIDIA's latest technology remains a key factor in ongoing innovation. With the upcoming release of NVIDIA BlueField-4, we can anticipate even greater advancements in data processing and security at the edge, including enhanced performance capabilities for real-time data processing, improved security features to address evolving threats, and greater efficiency in handling increasingly large datasets.",
-          "Tsecond's BRYCK AI Mini.GPU, powered by NVIDIA BlueField DPU and RTX 4000 GPU, revolutionizes the way intelligence communities handle mission-critical data at the edge. By providing secure, rugged, and high-performance solutions, Tsecond enables faster decision-making and more effective operations.",
+          "As Tsecond continues to push the boundaries of edge intelligence with BRYCK AI Mini.GPU, the integration of NVIDIA's latest technology remains a key factor in ongoing innovation. With the upcoming release of NVIDIA BlueField-4, we can anticipate even greater advancements in data processing and security at the edge, including enhanced performance capabilities for real-time data processing, improved security features to address evolving threats and greater efficiency in handling increasingly large datasets.",
+          "Tsecond's BRYCK AI Mini.GPU, powered by NVIDIA BlueField DPU and RTX 4000 GPU, revolutionizes the way intelligence communities handle mission-critical data at the edge. By providing secure, rugged and high-performance solutions, Tsecond enables faster decision-making and more effective operations.",
         ],
       },
     },
@@ -161,18 +161,18 @@ export const blogData = {
             {
               title: "Efficiency and Simplicity",
               description:
-                "These efficiencies achieved by accelerating processes and performing them in parallel add up — in all, Picture Shop estimates that leveraging BRYCK enables the team to get their night's work done in under eight hours, rather than the usual 12 to 14 hours. BRYCK's ability to sustain many concurrent streams also allows Graubard to simplify Picture Shop's storage topology. \"We're doing six shows a night on average [on a single 128TB BRYCK], and our calculation is that the BRYCK should be able to handle eight shows easily [with four operators working concurrently].\"",
+                "These efficiencies achieved by accelerating processes and performing them in parallel add up — in all, Picture Shop estimates that leveraging BRYCK enables the team to get their night's work done in under eight hours, rather than the usual 12 to 14 hours. BRYCK's ability to sustain many concurrent streams also allows Graubard to simplify Picture Shop's storage topology. \"We're doing six shows a night on average [on a single 128TB BRYCK] and our calculation is that the BRYCK should be able to handle eight shows easily [with four operators working concurrently].\"",
             },
           ],
         },
         continuation: [
-          "When Graubard learned about Tsecond's BRYCK storage platform, and its ultra-fast read and write performance, he saw an opportunity to shave hours off the turnaround time for dailies creation and delivery by parallelizing processes that previously had to be performed sequentially.",
+          "When Graubard learned about Tsecond's BRYCK storage platform and its ultra-fast read and write performance, he saw an opportunity to shave hours off the turnaround time for dailies creation and delivery by parallelizing processes that previously had to be performed sequentially.",
           "But it was BRYCK's performance that inspired Picture Shop to integrate the platform as the central storage volume for their dailies workflow, replacing several volumes of fiber-channel SAN storage with a single workspace that all their operators could work from simultaneously. The dailies colorists' Mac, Linux and Windows workstations — running Colorfront's OSD and ExD, as well as Baselight's Daylight — connected to BRYCK over 25 GbE network via StorNext.",
-          'Graubard worked with the Tsecond engineering team, which is led by CTO Manalavan Krishnan, to integrate BRYCK within their existing and familiar StorNext environment, rather than utilizing SMB or NFS. "It worked well for us, and it allowed us to continue to work in the way that our workflows were designed," notes Graubard.',
-          "Picture Shop counts Hollywood's leading studios, producers and streamers among its customers, who have come to expect high quality dailies delivered on time through workflows that adapt to the unique needs and circumstances of their projects. Every night, Picture Shop's colorists and their support team execute a slew of technical and creative processes to validate the footage they've received, and prepare it for editing and review the next day, including: Ingesting and verifying the video and audio files received from set. Performing technical quality control (QC) of the footage. Processing media by extracting, resizing and framing the image, adding metadata, balancing color, and syncing audio. Rendering and encoding deliverables. Backing-up the original footage to LTO tapes for safekeeping and future finishing.",
+          'Graubard worked with the Tsecond engineering team, which is led by CTO Manalavan Krishnan, to integrate BRYCK within their existing and familiar StorNext environment, rather than utilizing SMB or NFS. "It worked well for us and it allowed us to continue to work in the way that our workflows were designed," notes Graubard.',
+          "Picture Shop counts Hollywood's leading studios, producers and streamers among its customers, who have come to expect high quality dailies delivered on time through workflows that adapt to the unique needs and circumstances of their projects. Every night, Picture Shop's colorists and their support team execute a slew of technical and creative processes to validate the footage they've received and prepare it for editing and review the next day, including: Ingesting and verifying the video and audio files received from set. Performing technical quality control (QC) of the footage. Processing media by extracting, resizing and framing the image, adding metadata, balancing color and syncing audio. Rendering and encoding deliverables. Backing-up the original footage to LTO tapes for safekeeping and future finishing.",
           "BRYCK's performance and high throughput also allows the data back-up process to start earlier and to happen concurrently with other throughput-intensive operations such as color correction and rendering. The creation of deliverables can also begin earlier, as concurrent encoding operations do not degrade the playback performance that is crucial for the colorists to do their work. \"Anything that allows colorists to do multiple things at one time, without having to sit around and wait for a task to complete, improves their night,\" notes Graubard. \"They're under pressure. So, when they can complete their night in the time allotted to them, they're happy. They're elated.\"",
           "Moving to BRYCK also yields greater resiliency and stability, which are critical when dealing with precious original camera data. BRYCK's self-healing software provides automatic error detection and recovery, as well as data protection from hardware failure beyond typical RAID 5 and RAID 6 configurations.",
-          "At this point, Graubard feels the BRYCK has been thoroughly battle-tested. \"The important thing is that in the four or five months since the initial integration, I haven't had to jump in and fix anything,\" says Graubard, who feels his time and energy are better used resolving project specific challenges or innovating new efficiencies. \"What I'm looking for is not spending engineering time dealing with hardware. One of the great things about the BRYCK is that we're not seeing shifts in performance; whether it's 80% full, 40% full — the speeds that we need are there, and they're continuing to be there.\"",
+          "At this point, Graubard feels the BRYCK has been thoroughly battle-tested. \"The important thing is that in the four or five months since the initial integration, I haven't had to jump in and fix anything,\" says Graubard, who feels his time and energy are better used resolving project specific challenges or innovating new efficiencies. \"What I'm looking for is not spending engineering time dealing with hardware. One of the great things about the BRYCK is that we're not seeing shifts in performance; whether it's 80% full, 40% full — the speeds that we need are there and they're continuing to be there.\"",
           "Graubard and the Picture Shop team are now eager to leverage the BRYCK platform's capacity, performance and resiliency across other post production workflows. \"In everything that we're looking at right now — whether it's computers, infrastructure, storage, network — it's all about efficiency,\" notes Waters. \"How can we make this a more efficient place for both our talent and our clients to work?\" For Picture Shop, BRYCK is the answer.",
         ],
         callToAction: {
@@ -197,7 +197,7 @@ export const blogData = {
         "Tsecond and Carahsoft Partner to Bring Low SWaP, High-Performance Data Solutions for AI, Analytics and Data Management to the Public Sector",
       slug: "tsecond-carahsoft-public-sector-partnership",
       description:
-        "Tsecond, a growth stage portfolio company of AeroEquity HorizonX, and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced a partnership to make Tsecond’s flagship BRYCK® Platform available to the Public Sector.",
+        "Tsecond, a growth stage portfolio company of AeroEquity HorizonX and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced a partnership to make Tsecond’s flagship BRYCK® Platform available to the Public Sector.",
       image: "/blogOPT/blog-image.webp",
       tags: ["Government", "Defense", "Carahsoft", "BRYCK", "Public Sector"],
       readTime: "10 min",
@@ -223,7 +223,7 @@ export const blogData = {
             {
               title: "Security and Resilience",
               description:
-                "The BRYCK® has a built-in framework to protect and recover data from ransomware when operating at the Edge, data center or during physical transport. The software features self-healing capabilities, distinctive secret keys, AES 256-bit encryption. It is waterproof, shock/vibration resistant, and tolerant to extreme temperatures.",
+                "The BRYCK® has a built-in framework to protect and recover data from ransomware when operating at the Edge, data center or during physical transport. The software features self-healing capabilities, distinctive secret keys, AES 256-bit encryption. It is waterproof, shock/vibration resistant and tolerant to extreme temperatures.",
             },
             {
               title: "DataDart Service",
@@ -241,7 +241,7 @@ export const blogData = {
           "With Tsecond solutions, agencies can streamline data management, enhance interoperability, optimize resources and make informed decisions right at the data source through a real-time, integrated view of their data. The BRYCK® Platform has a unique, robust combination of hardware and software with specific applications in Government, defense, intelligence and warfare.",
           "“Carahsoft is pleased to partner with Tsecond to maximize the reach of its solutions through our contract vehicles and reseller ecosystem,” said Edward Walinsky, who manages AI and Machine Learning Solutions at Carahsoft. “Tsecond’s BRYCK Platform is a unique and valuable data solution. This partnership will bring true innovation in how Government agencies store, transport and analyze their data, enhancing data interoperability and accelerating AI and analytics in the Public Sector.”",
           "Tsecond’s solutions are available through Carahsoft’s SEWP V contracts NNG15SC03B and NNG15SC27B and ITES-SW2 Contract W52P1J-20-D-0042. For more information, contact the Carahsoft team at (703) 871-8548 or TSecond@carahsoft.com; or Know More about Tsecond at https://tsecond.us/.",
-          "About Tsecond: Tsecond specializes in seamless data capture and migration between any location, regardless of data size. With the BRYCK Platform – world’s smallest and lightest All-Flash, 1PB mobile data solution, Tsecond serves the evolving data needs of a variety of industries, including media and entertainment, aerospace and aviation, autonomous vehicles, government and defense, and more. Its customers include Boeing, Picture Shop, Be4Post, Madison Square Garden Entertainment and other deployments in India and USA government and defense organizations. Tsecond is an AEI HorizonX portfolio company, the venture capital investment platform formed between AE Industrial and The Boeing Company. Visit us at https://tsecond.us/.",
+          "About Tsecond: Tsecond specializes in seamless data capture and migration between any location, regardless of data size. With the BRYCK Platform – world’s smallest and lightest All-Flash, 1PB mobile data solution, Tsecond serves the evolving data needs of a variety of industries, including media and entertainment, aerospace and aviation, autonomous vehicles, government and defense and more. Its customers include Boeing, Picture Shop, Be4Post, Madison Square Garden Entertainment and other deployments in India and USA government and defense organizations. Tsecond is an AEI HorizonX portfolio company, the venture capital investment platform formed between AE Industrial and The Boeing Company. Visit us at https://tsecond.us/.",
           "About Carahsoft’s AI Portfolio: Carahsoft’s Artificial Intelligence (AI) Portfolio includes leading and emerging technology vendors that are enabling government agencies and systems integrators to harness the power of AI and ultimately meet mission needs. Supported by dedicated AI product specialists and an extensive ecosystem of resellers, integrators and service providers, we help organizations identify the right technology for unique environments and provide access to technology solutions through our broad portfolio of contract vehicles. Our AI portfolio spans solutions for Data Center & Hardware, Generative AI, Synthetic Data & Labeling, Autonomous Systems & Robotics and more. Know More about Carahsoft’s AI Solutions for Government here.",
           "About Carahsoft: Carahsoft Technology Corp. is The Trusted Government IT Solutions Provider, supporting Public Sector organizations across Federal, State and Local Government agencies and Education and Healthcare markets. As the Master Government Aggregator® for our vendor partners, we deliver solutions for Artificial Intelligence and Machine Learning, Cybersecurity, MultiCloud, DevSecOps, Customer Experience and Engagement, Open Source and more. Working with resellers, systems integrators and consultants, our sales and marketing teams provide industry leading IT products, services and training through hundreds of contract vehicles. Visit us at www.carahsoft.com.",
         ],
@@ -253,7 +253,7 @@ export const blogData = {
       title: "RED and Tsecond: Streamlining Multi-Camera Recording and Data",
       slug: "red-tsecond-multi-camera-workflow",
       description:
-        "RED Digital Cinema, a leading manufacturer of professional digital cameras and accessories, and Tsecond Inc., an AEI HorizonX growth stage portfolio storage system company, have developed an integrated workflow that allows producers to leverage the full creative and technical imaging benefits of utilizing RED digital cinema cameras for multi camera production, while eliminating burdensome media and data management.",
+        "RED Digital Cinema, a leading manufacturer of professional digital cameras and accessories and Tsecond Inc., an AEI HorizonX growth stage portfolio storage system company, have developed an integrated workflow that allows producers to leverage the full creative and technical imaging benefits of utilizing RED digital cinema cameras for multi camera production, while eliminating burdensome media and data management.",
       image: "/blogOPT/red+tsecond.jpg",
       tags: [
         "RED Digital Cinema",
@@ -297,10 +297,10 @@ export const blogData = {
         continuation: [
           'We only had a month to set up the project from scratch. We set up a high-speed fiber network system which, together with RED Connect, the BRYCK storage and RED Control app, ensured robust recording in the harsh conditions expected in Chile. The combination of the BRYCK, the RED Connect modules and our existing workstations streamlined our workflow, allowing instant access to R3D files and speeding up rendering and post-production tasks. It was great to see it all working perfectly from the first test," said Mathieu Leclercq, Be4Post workflow specialist.',
           "BRYCK was built for this kind of workflow: effortlessly enabling capture at the highest possible quality and ensuring immediate access to the resulting data so that productions don't get bottlenecked by limited performance, or bogged down by data and media management,\" says Manavalan Krishnan, Tsecond's CTO.",
-          "Jeff Goodman, VP of Product Management at RED, adds: \"BRYCK's integration with RED Connect opens the door to streamlined workflows and configurations for high-resolution and high-frame rate multi camera, live-to-tape, volumetric and immersive video projects in all types of environments. We're always looking to remove limitations that create complexity and compromises, and that's exactly what we've done here.\"",
+          "Jeff Goodman, VP of Product Management at RED, adds: \"BRYCK's integration with RED Connect opens the door to streamlined workflows and configurations for high-resolution and high-frame rate multi camera, live-to-tape, volumetric and immersive video projects in all types of environments. We're always looking to remove limitations that create complexity and compromises and that's exactly what we've done here.\"",
           "A white paper detailing the integrated workflow and its capabilities is available on the RED website at https://www.red.com/beyond-cinema-stories/tsecond-multi-cam-data.",
           'About RED: RED Digital Cinema is a leading manufacturer of professional digital cameras and accessories. In 2006, RED began a revolution with the 4K RED ONE digital cinema camera. By 2008, RED had released the DSMC (Digital Stills and Motion Camera) system that allowed the same camera to be used on award-winning features, television, commercials, music videos and magazine covers like "Vogue" and "Harper\'s Bazaar." Today, RED cameras are being used on some of the most lauded movies and episodics, including award winners "Mank," "Navalny," "Hacks," "100 Foot Wave," "The Last Dance," "The Queen\'s Gambit," and "Our Planet." RED\'s latest technology includes the highly advanced V-RAPTOR [X] and V-RAPTOR XL [X] systems, the flagship DSMC3 generation systems and the first available large format global shutter cinema cameras. The RED lineup also includes KOMODO-X and KOMODO, which features a global shutter sensor in a shockingly small and versatile form factor. Also available is RED Connect, a license-enabled feature that unlocks up to 8K 120FPS live cinematic streaming from the V-RAPTOR line of cameras. Find additional information at www.RED.com.',
-          "About Tsecond: Founded in 2020, Tsecond specializes in seamless data capture and migration between any location, regardless of data size. The BRYCKⓇ Platform is the world's smallest and lightest All-Flash, 1PB mobile storage solution, enabling data transportation from edge locations to data centers or the cloud. Tsecond serves the evolving data needs of a variety of industries, including media and entertainment, aerospace and aviation, autonomous vehicles, government and defense, and more. Its customers include Boeing, Picture Shop, Be4Post and more. With a robust global presence, Tsecond is at the forefront of revolutionizing data management for enterprises and organizations worldwide. Tsecond is an AEI Horizon X portfolio company, the venture capital investment platform formed between AE Industrial and The Boeing Company.",
+          "About Tsecond: Founded in 2020, Tsecond specializes in seamless data capture and migration between any location, regardless of data size. The BRYCKⓇ Platform is the world's smallest and lightest All-Flash, 1PB mobile storage solution, enabling data transportation from edge locations to data centers or the cloud. Tsecond serves the evolving data needs of a variety of industries, including media and entertainment, aerospace and aviation, autonomous vehicles, government and defense and more. Its customers include Boeing, Picture Shop, Be4Post and more. With a robust global presence, Tsecond is at the forefront of revolutionizing data management for enterprises and organizations worldwide. Tsecond is an AEI Horizon X portfolio company, the venture capital investment platform formed between AE Industrial and The Boeing Company.",
           "Media Contact: Karbo Communications for Tsecond, tsecond@karbocom.com",
         ],
       },
@@ -330,7 +330,7 @@ export const blogData = {
         ],
         keyAdvantages: {
           title:
-            "BRYCK is deployable for a wide range of use cases including air and space, autonomous vehicles, ships, defense, manufacturing, film production, data centers, and more. BRYCK provides:",
+            "BRYCK is deployable for a wide range of use cases including air and space, autonomous vehicles, ships, defense, manufacturing, film production, data centers and more. BRYCK provides:",
           points: [
             {
               title:
@@ -378,11 +378,11 @@ export const blogData = {
         continuation: [
           "BRYCK is a perfect solution for enterprises and organizations that need to collect and access large quantities of data quickly and more efficiently to support efforts such as data migration and cloud computing. The solution also removes the physical obstacles to data capture at edge environments. Until now, companies needing to transport up to 1PB of data have relied upon expensive and time-consuming processes to get their data to the desired physical location. For example, large data transfers from on-premises to data centers have historically required large semi-trucks full of servers to transfer the data, wasting days if not weeks.",
           'With BRYCK, customers will have access to all their data within a few hours. No trucks or heavy equipment is needed for transportation. BRYCK weighs about 12 pounds and is approximately 5" x 5" x 10" in size; it can be easily transported via its rugged and secure handheld case in person or preferred shipping practice. Additionally, BRYCK\'s user-friendly dashboard makes it simple to monitor performance and usage, as well as wipe clean to reuse again and again, saving customers valuable time and money.',
-          '"Data is obviously critical to how companies operate today, and we can differentiate several products by accelerating our access to data from edge environments," said Hayden Shea, senior manager of portfolio development at Boeing.',
+          '"Data is obviously critical to how companies operate today and we can differentiate several products by accelerating our access to data from edge environments," said Hayden Shea, senior manager of portfolio development at Boeing.',
           '"The BRYCK is revolutionary in its ability to quickly collect mass amounts of data from anywhere while also being as mobile as a USB drive," said Michael Lohnert, partner with AEI HorizonX. "The opportunities are truly mind blowing when you consider that previously stranded and unactionable data is now actionable. Companies will be able to act on data in real-time or easily upload raw data to the cloud for further analysis. The velocity at which BRYCK gets data into the hands of users will change industries; from advancing autonomous vehicle algorithms and sensor data analysis, to predictive maintenance algorithms and insights. I\'m excited that AEI HorizonX, working alongside Boeing, is a key partner to support Tsecond."',
           "To Know More, visit www.tsecond.us.",
-          "About Tsecond: Founded in 2020, Tsecond is a AEI HorizonX portfolio company working to accelerate the value of the global datasphere by addressing the complexities of mass data generation. Tsecond solutions focus on the speed, efficiency and security of data collection, enabling big data to be processed, analyzed, and actioned faster than ever before. Headquartered in San Jose, California, Tsecond is funded by AEI HorizonX, TSECINV Group, Dhanani Private Equity Group, KK&N Investors, and individual investors. To Know More about Tsecond, and any of its products please visit www.tsecond.us",
-          "About AEI HorizonX: HorizonX was formed as the corporate venture capital arm of Boeing in 2017, and is now managed by AE Industrial Partners, a private equity firm specializing in aerospace, defense & government services, space, power generation, and specialty industrial markets. AEI HorizonX has been an active participant in venture capital within its core strategic areas of focus, investing in more than 40 startups globally and building countless relationships and partnerships across the aerospace, technology and investing ecosystem. AE Industrial Partners invests in market-leading companies that can benefit from its deep industry knowledge, operating experience, and relationships throughout its target markets. AE Industrial Partners is a signatory to the United Nations Principles for Responsible Investment and the ILPA Diversity in Action initiative. Know More at www.aeroequity.com.",
+          "About Tsecond: Founded in 2020, Tsecond is a AEI HorizonX portfolio company working to accelerate the value of the global datasphere by addressing the complexities of mass data generation. Tsecond solutions focus on the speed, efficiency and security of data collection, enabling big data to be processed, analyzed and actioned faster than ever before. Headquartered in San Jose, California, Tsecond is funded by AEI HorizonX, TSECINV Group, Dhanani Private Equity Group, KK&N Investors and individual investors. To Know More about Tsecond and any of its products please visit www.tsecond.us",
+          "About AEI HorizonX: HorizonX was formed as the corporate venture capital arm of Boeing in 2017 and is now managed by AE Industrial Partners, a private equity firm specializing in aerospace, defense & government services, space, power generation and specialty industrial markets. AEI HorizonX has been an active participant in venture capital within its core strategic areas of focus, investing in more than 40 startups globally and building countless relationships and partnerships across the aerospace, technology and investing ecosystem. AE Industrial Partners invests in market-leading companies that can benefit from its deep industry knowledge, operating experience and relationships throughout its target markets. AE Industrial Partners is a signatory to the United Nations Principles for Responsible Investment and the ILPA Diversity in Action initiative. Know More at www.aeroequity.com.",
         ],
       },
     },
@@ -392,7 +392,7 @@ export const blogData = {
       title: "Envisioning a great future – India as a SuperPower",
       slug: "india-superpower-vision-sahil-chawla",
       description:
-        "India's journey to becoming a global superpower by 2047, focusing on deep tech, digitalization, and human capital.",
+        "India's journey to becoming a global superpower by 2047, focusing on deep tech, digitalization and human capital.",
       image: "/blogOPT/blog-image.webp",
       tags: [
         "India",
@@ -412,7 +412,7 @@ export const blogData = {
         introduction: [
           "By Sahil Chawla, Co-Founder & CEO, Tsecond",
           "India completed its 76 years of Independence this year. In retrospect, we have come a long way in being identified as a leading service-led growth engine across industries. A great testament is how India fared during the COVID pandemic when multiple large nations embraced extreme forms of protectionism as a defence mechanism, India supported the world with life saving medicines, vaccines and PPE kits.",
-          "Over the last 7 decades, India grew to become world’s 5th largest economy (GDP in USD). The future appears bright too, especially at a time when traditional advanced economies are undergoing structural downshifts. IMF recently estimated in another 5 years, India can displace Japan and Germany to become the third largest, behind USA and China. Not just economic growth, politically also, India stands tall in upholding the spirit of Democracy. Our ability to forge multilateral relationships, thrust for a cleaner and greener planet, and leadership in technology and medicines are receiving accolades across global platforms.",
+          "Over the last 7 decades, India grew to become world’s 5th largest economy (GDP in USD). The future appears bright too, especially at a time when traditional advanced economies are undergoing structural downshifts. IMF recently estimated in another 5 years, India can displace Japan and Germany to become the third largest, behind USA and China. Not just economic growth, politically also, India stands tall in upholding the spirit of Democracy. Our ability to forge multilateral relationships, thrust for a cleaner and greener planet and leadership in technology and medicines are receiving accolades across global platforms.",
           "It is natural for India to now aim at becoming a developed country and join the league of USA, UK or Japan, etc. In the next 25 years leading to 100 years of Independent India, it is my strong belief that we stand at the cusp of making a greater impact at a global stage. It will be in the way the country does business with the world or working towards becoming a powerhouse for technological innovations.",
         ],
         keyAdvantages: {
@@ -447,9 +447,9 @@ export const blogData = {
           ],
         },
         continuation: [
-          "Today, India is a force to be reckoned with in the domain of Information Technology without an iota of doubt. There is an anecdote that whenever Indian IT honchos used to go to the United States of America in the 90s, most of the time the investors would ask the question, “Where is India? Is it in Africa?”. A lot of water has flown under the bridge since then, and India is today firmly on the technology and IT map of the world. IT today is one of the biggest contributors to the Indian economy and things are getting more exciting, thanks to the vision of Prime Minister, Mr. Narendra Modi.",
+          "Today, India is a force to be reckoned with in the domain of Information Technology without an iota of doubt. There is an anecdote that whenever Indian IT honchos used to go to the United States of America in the 90s, most of the time the investors would ask the question, “Where is India? Is it in Africa?”. A lot of water has flown under the bridge since then and India is today firmly on the technology and IT map of the world. IT today is one of the biggest contributors to the Indian economy and things are getting more exciting, thanks to the vision of Prime Minister, Mr. Narendra Modi.",
           "Moving on, I think adequate availability of physical and human capital is India’s greatest asset. Regarding human capital, steps like focussed skill development programmes, expansion of specialised colleges like IITs, IIMs and AIIMS as well as India’s National Policy on Education aim at harnessing our demographic dividend to create a new age work force. For any nation, a strong workforce is paramount for progress. India has a very large young population, with its peak being between 20 and 24. This young population is the biggest strength of India, provided they are trained and employed. They are very creative and have a strong urge to improve their living conditions. One has to empower them and they can be as good as one can imagine.",
-          "India enjoys healthy bilateral relationships with most developed countries to achieve mutual goals of driving economic growth, job creation, innovation, inclusion, and entrepreneurship. Free trade agreements between countries can create pathways for service exchange between two countries in fields like telemedicine consultancy, software development, and IT services. Furthermore, India’s G20 presidency can be regarded as a historic moment, announcing its confirmation as a major global power, an event every bit as significant as China’s 2008 Olympics. India’s G20 presidency is the culmination of a year of milestones. The country has become the fourth to land on the moon, surpassed China as the world’s most populous country and overtaken the UK as the world’s fifth-largest economy.",
+          "India enjoys healthy bilateral relationships with most developed countries to achieve mutual goals of driving economic growth, job creation, innovation, inclusion and entrepreneurship. Free trade agreements between countries can create pathways for service exchange between two countries in fields like telemedicine consultancy, software development and IT services. Furthermore, India’s G20 presidency can be regarded as a historic moment, announcing its confirmation as a major global power, an event every bit as significant as China’s 2008 Olympics. India’s G20 presidency is the culmination of a year of milestones. The country has become the fourth to land on the moon, surpassed China as the world’s most populous country and overtaken the UK as the world’s fifth-largest economy.",
           "However, we have to overcome the mistakes of the past as we look forward to developing a new India that has more service-enabled offerings rather than just focusing on manufacturing expansion. We are at the crossroads. We do have choices to make. We should focus on how we distribute the gross across the people of the country and aim to make every Indian happy.",
         ],
       },
@@ -461,7 +461,7 @@ export const blogData = {
         "Newfound flexibility for data migration to and from any cloud provider",
       slug: "flexibility-data-migration-cloud-provider",
       description:
-        "Sahil Chawla addresses the core challenges of cloud migration—high costs, poor application design, and lack of strategy—and highlights the importance of physical data transport and fee-waivers for true data flexibility.",
+        "Sahil Chawla addresses the core challenges of cloud migration—high costs, poor application design and lack of strategy—and highlights the importance of physical data transport and fee-waivers for true data flexibility.",
       image: "/blogOPT/blog-image.webp",
       tags: [
         "Cloud Migration",
@@ -481,7 +481,7 @@ export const blogData = {
           // "News\nBy Sahil Chawla published 30 April 2024\nCommon data migration challenges faced by organizations",
           "Cloud migration is not a new concept. Over a decade ago, businesses realized the limitations of their aging legacy systems had their limitations leading to mounting pressure to modernize their IT infrastructure and adapt to the rapidly evolving technologies.",
           "Cloud migration emerged as a compelling solution to navigate the complexities of the digital age and the landscape of IT infrastructure, resulting in a drastic change for data management.. The idea promised businesses improved efficiency, scalability, flexibility and cost savings for those who needed to thrive in a rapidly changing environment. It was further compounded by the fervor surrounding Digital Transformation. With the unforeseen arrival of the COVID-19 pandemic, moving to the cloud became urgent! Thus, companies jumped into cloud adoption before they were truly ready.",
-          "Service providers portrayed cloud migration as ‘easy and simple’ only to realize later that the execution of cloud migrations was not as seamless as anticipated. Flexera 2023 State of the Cloud Report states that 66% of enterprise IT professionals list cloud migrations as a top challenge. The most common challenges of Cloud migrations were found to be: (1) high costs, (2) poorly designed applications for data migration from data centers to the cloud, and (3) lack of strategy. Egress fees and the absence of solutions to move data out of the cloud left enterprises trapped; battling with obstacles and challenges with no way of going back.",
+          "Service providers portrayed cloud migration as ‘easy and simple’ only to realize later that the execution of cloud migrations was not as seamless as anticipated. Flexera 2023 State of the Cloud Report states that 66% of enterprise IT professionals list cloud migrations as a top challenge. The most common challenges of Cloud migrations were found to be: (1) high costs, (2) poorly designed applications for data migration from data centers to the cloud and (3) lack of strategy. Egress fees and the absence of solutions to move data out of the cloud left enterprises trapped; battling with obstacles and challenges with no way of going back.",
         ],
         keyAdvantages: {
           title: "Common Data Migration Challenges:",
@@ -494,7 +494,7 @@ export const blogData = {
             {
               title: "Poorly designed cloud applications",
               description:
-                "Cloud providers utilize network-based data transfer for data migration, which presents multiple bottlenecks, including low throughput, inability to operate in remote conditions, vulnerability to data loss and security breaches, and extended transfer durations lasting weeks or even months. Additionally, the cloud applications that run the migration have inefficiencies that need to be optimized. Although the applications have functions defined, customers are paying extra to make them work efficiently, leading to technical debt.",
+                "Cloud providers utilize network-based data transfer for data migration, which presents multiple bottlenecks, including low throughput, inability to operate in remote conditions, vulnerability to data loss and security breaches and extended transfer durations lasting weeks or even months. Additionally, the cloud applications that run the migration have inefficiencies that need to be optimized. Although the applications have functions defined, customers are paying extra to make them work efficiently, leading to technical debt.",
             },
             {
               title: "Lack of strategy",
@@ -535,7 +535,7 @@ export const blogData = {
         introduction: [
           // "NEWS PROVIDED BY\nTsecond Inc\nSeptember 03, 2025, 06:50 GMT",
           "Tsecond, a defense tech company offering the world’s first petabyte-scale high-performance computing and edge AI solutions in a small form factor, is proud to announce its membership in The Open Group Sensor Open Systems Architecture™ (SOSA) Consortium. This milestone reflects Tsecond’s commitment to driving innovation in open standards for interoperability across the defense ecosystem.",
-          "The SOSA Consortium is a U.S.-based collaborative effort of government, industry, and academic organizations dedicated to developing modular, interoperable sensor systems aligned with the U.S. Department of Defense’s Modular Open Systems Approach (MOSA). By joining SOSA, Tsecond strengthens its role in shaping the future of open standards for mission-critical environments.",
+          "The SOSA Consortium is a U.S.-based collaborative effort of government, industry and academic organizations dedicated to developing modular, interoperable sensor systems aligned with the U.S. Department of Defense’s Modular Open Systems Approach (MOSA). By joining SOSA, Tsecond strengthens its role in shaping the future of open standards for mission-critical environments.",
         ],
         keyAdvantages: {
           title: "Quotes and Strategic Contributions:",
@@ -543,7 +543,7 @@ export const blogData = {
             {
               title: "Redefining the Tactical Edge",
               description:
-                '“We are excited to be part of the SOSA community, which is redefining the way the U.S. military and its partners approach modularity and interoperability of data at the tactical edge” — Raj Iyer - President, Global Public Sector Markets. "Our participation underscores Tsecond’s long-term vision of enabling trusted, scalable, and open solutions for defense and aerospace.”',
+                '“We are excited to be part of the SOSA community, which is redefining the way the U.S. military and its partners approach modularity and interoperability of data at the tactical edge” — Raj Iyer - President, Global Public Sector Markets. "Our participation underscores Tsecond’s long-term vision of enabling trusted, scalable and open solutions for defense and aerospace.”',
             },
             {
               title: "Accelerating Innovation",
@@ -553,13 +553,13 @@ export const blogData = {
             {
               title: "BRYCK® Platform Capabilities",
               description:
-                "At the center of Tsecond’s innovation is BRYCK®, a ruggedized, high-capacity data mobility platform designed specifically to operate in power and network denied tactical edge environments. The BRYCK® brings mission critical AI and Generative AI processing, high-density storage, and reliable computing power into a single, easily deployable form factor. Engineered for resilience, it supports rapid deployment in constrained and denied environments fully air-gapped, and through CMOSS standards can be quickly integrated into existing mounted and dismounted platforms, command centers to support Command and Control on the move.",
+                "At the center of Tsecond’s innovation is BRYCK®, a ruggedized, high-capacity data mobility platform designed specifically to operate in power and network denied tactical edge environments. The BRYCK® brings mission critical AI and Generative AI processing, high-density storage and reliable computing power into a single, easily deployable form factor. Engineered for resilience, it supports rapid deployment in constrained and denied environments fully air-gapped and through CMOSS standards can be quickly integrated into existing mounted and dismounted platforms, command centers to support Command and Control on the move.",
             },
           ],
         },
         continuation: [
-          "Tsecond’s membership in SOSA positions the company to work alongside leading U.S. defense contractors, government agencies, and technology partners to advance standards that enhance interoperability, reduce costs, and accelerate mission readiness.",
-          "About Tsecond: Tsecond, a defense technology startup, delivers breakthrough solutions in data mobility and edge AI, serving defense, aerospace, and industrial markets worldwide. Its flagship product, BRYCK®, is engineered for secure, high-speed, and rugged edge AI processing, enabling customers to operate efficiently in the most complex and mission-critical environments.",
+          "Tsecond’s membership in SOSA positions the company to work alongside leading U.S. defense contractors, government agencies and technology partners to advance standards that enhance interoperability, reduce costs and accelerate mission readiness.",
+          "About Tsecond: Tsecond, a defense technology startup, delivers breakthrough solutions in data mobility and edge AI, serving defense, aerospace and industrial markets worldwide. Its flagship product, BRYCK®, is engineered for secure, high-speed and rugged edge AI processing, enabling customers to operate efficiently in the most complex and mission-critical environments.",
         ],
       },
     },
@@ -581,7 +581,7 @@ export const blogData = {
       },
       content: {
         introduction: [
-          "CRN is highlighting 10 data storage startups that made headlines in the last year with the unveiling of their first storage products aimed at improving data storage, data protection, and/or data migration, whether on-premises, in the cloud, or some hybrid combination.",
+          "CRN is highlighting 10 data storage startups that made headlines in the last year with the unveiling of their first storage products aimed at improving data storage, data protection and/or data migration, whether on-premises, in the cloud, or some hybrid combination.",
         ],
         keyAdvantages: {
           title: "Tsecond: Featured Startup",
@@ -593,17 +593,17 @@ export const blogData = {
             {
               title: "Product Launch",
               description:
-                "Storage startup Tsecond develops technology for capturing, processing, moving, and storing up to a petabyte of data. The San Jose, Calif.-based company in October released its first product, called the BRYCK, a portable and rugged device which features high-speed storage and recovery of up to a full petabyte of data.",
+                "Storage startup Tsecond develops technology for capturing, processing, moving and storing up to a petabyte of data. The San Jose, Calif.-based company in October released its first product, called the BRYCK, a portable and rugged device which features high-speed storage and recovery of up to a full petabyte of data.",
             },
             {
               title: "Capacities and Future Versions",
               description:
-                "It is available with capacities of 128 TBs, 256 TBs, 512 TBs, and 1 petabyte. Future versions include models with smaller form factors, models with larger capacities, and optimization for specific services including machine learning and analytics.",
+                "It is available with capacities of 128 TBs, 256 TBs, 512 TBs and 1 petabyte. Future versions include models with smaller form factors, models with larger capacities and optimization for specific services including machine learning and analytics.",
             },
           ],
         },
         continuation: [
-          "JOSEPH F. KOVAR\nJoseph F. Kovar is a senior editor and reporter for the storage and the non-tech-focused channel beats for CRN. He keeps readers abreast of the latest issues related to such areas as data life-cycle, business continuity and disaster recovery, and data centers, along with related services and software, while highlighting some of the key trends that impact the IT channel overall. He can be reached at jkovar@thechannelcompany.com",
+          "JOSEPH F. KOVAR\nJoseph F. Kovar is a senior editor and reporter for the storage and the non-tech-focused channel beats for CRN. He keeps readers abreast of the latest issues related to such areas as data life-cycle, business continuity and disaster recovery and data centers, along with related services and software, while highlighting some of the key trends that impact the IT channel overall. He can be reached at jkovar@thechannelcompany.com",
         ],
       },
     },
@@ -629,9 +629,9 @@ export const blogData = {
       },
       content: {
         introduction: [
-          "Tsecond Inc., a defense tech company specializing in mission-critical, low SWaP edge AI and storage infrastructure, today announced it has entered into a Cooperative Research & Development Agreement (CRADA) with the U.S. Army Combat Capabilities Development Command (DEVCOM) Command, Control, Communications, Computers, Cyber, Intelligence, Surveillance, and Reconnaissance (C5ISR) Center.",
-          "The CRADA establishes a collaborative framework for evaluating the performance of Tsecond's reduced-SWaP (size, weight, and power) AI computing system in support of U.S. Army-relevant missions. The research effort will focus on assessing the execution of AI/ML-based Aided Target Detection and Recognition (AITDR) models under realistic operational workloads.",
-          "The agreement, executed under the authority of the Federal Technology Transfer Act of 1986, will allow joint testing, demonstrations, and exploratory research between Tsecond and the C5ISR Center. The collaboration aligns with the Army's mission to advance next-generation technologies for intelligence, surveillance, and reconnaissance, ensuring U.S. forces maintain a decisive edge in contested and data-intensive environments.",
+          "Tsecond Inc., a defense tech company specializing in mission-critical, low SWaP edge AI and storage infrastructure, today announced it has entered into a Cooperative Research & Development Agreement (CRADA) with the U.S. Army Combat Capabilities Development Command (DEVCOM) Command, Control, Communications, Computers, Cyber, Intelligence, Surveillance and Reconnaissance (C5ISR) Center.",
+          "The CRADA establishes a collaborative framework for evaluating the performance of Tsecond's reduced-SWaP (size, weight and power) AI computing system in support of U.S. Army-relevant missions. The research effort will focus on assessing the execution of AI/ML-based Aided Target Detection and Recognition (AITDR) models under realistic operational workloads.",
+          "The agreement, executed under the authority of the Federal Technology Transfer Act of 1986, will allow joint testing, demonstrations and exploratory research between Tsecond and the C5ISR Center. The collaboration aligns with the Army's mission to advance next-generation technologies for intelligence, surveillance and reconnaissance, ensuring U.S. forces maintain a decisive edge in contested and data-intensive environments.",
         ],
         keyAdvantages: {
           title: "Devcom-Enabled AI for Mission Intelligence",
@@ -639,17 +639,17 @@ export const blogData = {
             {
               title: "Real-Time Edge Intelligence",
               description:
-                "Devcom and Tsecond work together to bring advanced AI and data processing capabilities directly to the tactical edge, enabling defense and government teams to act on critical information in real time. By combining ruggedized storage, secure data movement, and accelerated analytics, the solution transforms raw sensor data into mission-ready intelligence, even in bandwidth-constrained or disconnected environments.",
+                "Devcom and Tsecond work together to bring advanced AI and data processing capabilities directly to the tactical edge, enabling defense and government teams to act on critical information in real time. By combining ruggedized storage, secure data movement and accelerated analytics, the solution transforms raw sensor data into mission-ready intelligence, even in bandwidth-constrained or disconnected environments.",
             },
             {
               title: "High-Rate Stream Processing",
               description:
-                "This integrated architecture supports high-rate streams from full-motion video, radar, and other ISR platforms, applying AI models for detection, classification, and alerting without needing constant connectivity to central data centers. The result is faster decisions, reduced analyst workload, and a more resilient intelligence pipeline that keeps pace with rapidly evolving mission demands.",
+                "This integrated architecture supports high-rate streams from full-motion video, radar and other ISR platforms, applying AI models for detection, classification and alerting without needing constant connectivity to central data centers. The result is faster decisions, reduced analyst workload and a more resilient intelligence pipeline that keeps pace with rapidly evolving mission demands.",
             },
             {
               title: "Field-Validated Technology",
               description:
-                "For Tsecond, the CRADA represents an opportunity to incorporate direct field feedback into future iterations of its products, ensuring its edge AI infrastructure continues to meet the stringent performance, security, and interoperability standards demanded by modern defense operations.",
+                "For Tsecond, the CRADA represents an opportunity to incorporate direct field feedback into future iterations of its products, ensuring its edge AI infrastructure continues to meet the stringent performance, security and interoperability standards demanded by modern defense operations.",
             },
             {
               title: "Long-Term Development Commitment",
@@ -661,7 +661,7 @@ export const blogData = {
         continuation: [
           '"This collaboration with the U.S. Army C5ISR Center represents a significant milestone in advancing ruggedized, high-performance AI computing for defense applications. By combining our expertise in portable petabyte-scale storage and real-time AI inferencing with the Army\'s mission-driven requirements, we aim to accelerate the deployment of advanced solutions for the tactical edge," said Dr. Raj Iyer, President, Global Public Sector Markets at Tsecond.',
           "By working directly with the Army's premier research and development organization, Tsecond gains access to operational requirements and use cases that are essential for developing technology solutions that truly meet warfighter needs. This partnership ensures that BRYCK's edge AI infrastructure is tested and refined under real-world conditions.",
-          "Tsecond is a defense tech company specializing in mission-critical, low SWaP edge AI and storage infrastructure. Its flagship product, BRYCK, is engineered for secure, high-speed, and rugged edge AI processing, enabling customers to operate efficiently in the most complex and mission-critical environments.",
+          "Tsecond is a defense tech company specializing in mission-critical, low SWaP edge AI and storage infrastructure. Its flagship product, BRYCK, is engineered for secure, high-speed and rugged edge AI processing, enabling customers to operate efficiently in the most complex and mission-critical environments.",
         ],
         callToAction: {
           text: "For more information about Tsecond and its BRYCK platform:",
@@ -706,7 +706,7 @@ export const blogData = {
             {
               title: "Enhanced Situational Awareness",
               description:
-                "The company said key benefits include quicker situational awareness through real-time, multidomain sensor data processing, and ",
+                "The company said key benefits include quicker situational awareness through real-time, multidomain sensor data processing and ",
             },
             {
               title: "Disconnected Operations",
@@ -768,17 +768,17 @@ export const blogData = {
             {
               title: "Efficiency and Simplicity",
               description:
-                "These efficiencies achieved by accelerating processes and performing them in parallel add up — in all, Picture Shop estimates that leveraging BRYCK enables the team to get their night's work done in under eight hours, rather than the usual 12 to 14 hours. BRYCK's ability to sustain many concurrent streams also allows Graubard to simplify Picture Shop's storage topology. \"We're doing six shows a night on average [on a single 128TB BRYCK], and our calculation is that the BRYCK should be able to handle eight shows easily [with four operators working concurrently].\"",
+                "These efficiencies achieved by accelerating processes and performing them in parallel add up — in all, Picture Shop estimates that leveraging BRYCK enables the team to get their night's work done in under eight hours, rather than the usual 12 to 14 hours. BRYCK's ability to sustain many concurrent streams also allows Graubard to simplify Picture Shop's storage topology. \"We're doing six shows a night on average [on a single 128TB BRYCK] and our calculation is that the BRYCK should be able to handle eight shows easily [with four operators working concurrently].\"",
             },
           ],
         },
         continuation: [
-          "When Graubard learned about Tsecond's BRYCK storage platform, and its ultra-fast read and write performance, he saw an opportunity to shave hours off the turnaround time for dailies creation and delivery by parallelizing processes that previously had to be performed sequentially. The dailies colorists' Mac, Linux and Windows workstations — running Colorfront's OSD and ExD, as well as Baselight's Daylight — connected to BRYCK over 25 GbE network via StorNex.",
-          'Graubard worked with the Tsecond engineering team, which is led by CTO Manalavan Krishnan, to integrate BRYCK within their existing and familiar StorNext environment, rather than utilizing SMB or NFS. "It worked well for us, and it allowed us to continue to work in the way that our workflows were designed," notes Graubard.',
-          "Picture Shop counts Hollywood's leading studios, producers and streamers among its customers, who have come to expect high quality dailies delivered on time through workflows that adapt to the unique needs and circumstances of their projects. Every night, Picture Shop's colorists and their support team execute a slew of technical and creative processes to validate the footage they've received, and prepare it for editing and review the next day, including: Ingesting and verifying the video and audio files received from set. Performing technical quality control (QC) of the footage. Processing media by extracting, resizing and framing the image, adding metadata, balancing color, and syncing audio. Rendering and encoding deliverables. Backing-up the original footage to LTO tapes for safekeeping and future finishing.",
+          "When Graubard learned about Tsecond's BRYCK storage platform and its ultra-fast read and write performance, he saw an opportunity to shave hours off the turnaround time for dailies creation and delivery by parallelizing processes that previously had to be performed sequentially. The dailies colorists' Mac, Linux and Windows workstations — running Colorfront's OSD and ExD, as well as Baselight's Daylight — connected to BRYCK over 25 GbE network via StorNex.",
+          'Graubard worked with the Tsecond engineering team, which is led by CTO Manalavan Krishnan, to integrate BRYCK within their existing and familiar StorNext environment, rather than utilizing SMB or NFS. "It worked well for us and it allowed us to continue to work in the way that our workflows were designed," notes Graubard.',
+          "Picture Shop counts Hollywood's leading studios, producers and streamers among its customers, who have come to expect high quality dailies delivered on time through workflows that adapt to the unique needs and circumstances of their projects. Every night, Picture Shop's colorists and their support team execute a slew of technical and creative processes to validate the footage they've received and prepare it for editing and review the next day, including: Ingesting and verifying the video and audio files received from set. Performing technical quality control (QC) of the footage. Processing media by extracting, resizing and framing the image, adding metadata, balancing color and syncing audio. Rendering and encoding deliverables. Backing-up the original footage to LTO tapes for safekeeping and future finishing.",
           "BRYCK's performance and high throughput also allows the data back-up process to start earlier and to happen concurrently with other throughput-intensive operations such as color correction and rendering. The creation of deliverables can also begin earlier, as concurrent encoding operations do not degrade the playback performance that is crucial for the colorists to do their work. \"Anything that allows colorists to do multiple things at one time, without having to sit around and wait for a task to complete, improves their night,\" notes Graubard. \"They're under pressure. So, when they can complete their night in the time allotted to them, they're happy. They're elated.\"",
           "Moving to BRYCK also yields greater resiliency and stability, which are critical when dealing with precious original camera data. BRYCK's self-healing software provides automatic error detection and recovery, as well as data protection from hardware failure beyond typical RAID 5 and RAID 6 configurations.",
-          "At this point, Graubard feels the BRYCK has been thoroughly battle-tested. \"The important thing is that in the four or five months since the initial integration, I haven't had to jump in and fix anything,\" says Graubard, who feels his time and energy are better used resolving project specific challenges or innovating new efficiencies. \"What I'm looking for is not spending engineering time dealing with hardware. One of the great things about the BRYCK is that we're not seeing shifts in performance; whether it's 80% full, 40% full — the speeds that we need are there, and they're continuing to be there.\"",
+          "At this point, Graubard feels the BRYCK has been thoroughly battle-tested. \"The important thing is that in the four or five months since the initial integration, I haven't had to jump in and fix anything,\" says Graubard, who feels his time and energy are better used resolving project specific challenges or innovating new efficiencies. \"What I'm looking for is not spending engineering time dealing with hardware. One of the great things about the BRYCK is that we're not seeing shifts in performance; whether it's 80% full, 40% full — the speeds that we need are there and they're continuing to be there.\"",
           "Graubard and the Picture Shop team are now eager to leverage the BRYCK platform's capacity, performance and resiliency across other post production workflows. \"In everything that we're looking at right now — whether it's computers, infrastructure, storage, network — it's all about efficiency,\" notes Waters. \"How can we make this a more efficient place for both our talent and our clients to work?\" For Picture Shop, BRYCK is the answer. © 2023 postPerspective. All Rights Reserved.",
         ],
       },
@@ -809,7 +809,7 @@ export const blogData = {
       content: {
         introduction: [
           "Tsecond, a global innovator in AI-powered edge infrastructure and creator of the BRYCK platform, a small form factor low power edge AI inferencing device, today announced the appointment of Raj Iyer as its new president, public sector markets. The news comes as defense agencies globally continue to accelerate the adoption of cutting-edge AI tools and technology to strengthen the speed and precision of decision-making in the military.",
-          "Tsecond has rapidly expanded across the media & entertainment (M&E), enterprise, and government sectors since 2020. Its solutions are already used by Boeing, MSG Sphere, Picture Shop, and the Ministry of Defense in India. In his new role, Iyer will lead the charge in growing the Tsecond engineering, marketing, and sales teams for the federal market. He will be key in architecting the company’s strategy for engaging with government partners—shaping how Tsecond collaborates with agencies to co-design, test, and scale solutions that meet the evolving demands of mission-critical environments.",
+          "Tsecond has rapidly expanded across the media & entertainment (M&E), enterprise and government sectors since 2020. Its solutions are already used by Boeing, MSG Sphere, Picture Shop and the Ministry of Defense in India. In his new role, Iyer will lead the charge in growing the Tsecond engineering, marketing and sales teams for the federal market. He will be key in architecting the company’s strategy for engaging with government partners—shaping how Tsecond collaborates with agencies to co-design, test and scale solutions that meet the evolving demands of mission-critical environments.",
           "“We're proud of our trajectory and the opportunities ahead for Tsecond. Raj’s extensive experience in strategy and technology will contribute greatly to driving the company’s next phase of growth,” said Sahil Chawla, co-founder and CEO at Tsecond. “His unique understanding of how to solve the biggest pain points faced by government and defense teams will be instrumental in driving meaningful outcomes for our public sector customers around the world.”",
         ],
         keyAdvantages: {
@@ -818,7 +818,7 @@ export const blogData = {
             {
               title: "U.S. Army CIO Leadership",
               description:
-                "Iyer brings over three decades of experience at the intersection of defense, consulting, and technology. During his time as the U.S. Army’s first chief information officer, he led one of the largest digital transformation efforts in the federal space. His leadership modernized IT infrastructure, advanced cyber readiness, and accelerated mission agility across the U.S. Army worldwide. He has also held partner-level roles at Big Four firms and led large-scale transformation initiatives for federal agencies.",
+                "Iyer brings over three decades of experience at the intersection of defense, consulting and technology. During his time as the U.S. Army’s first chief information officer, he led one of the largest digital transformation efforts in the federal space. His leadership modernized IT infrastructure, advanced cyber readiness and accelerated mission agility across the U.S. Army worldwide. He has also held partner-level roles at Big Four firms and led large-scale transformation initiatives for federal agencies.",
             },
             {
               title: "Addressing Edge Data Challenges",
@@ -828,12 +828,12 @@ export const blogData = {
             {
               title: "Vision for Mission-Centric Infrastructure",
               description:
-                "“Joining Tsecond presents an exciting opportunity to shape the future of mission-centric infrastructure for these customers, who need unmatched agility, expertise, and flexibility. I'm excited to build on the company’s strong foundation and drive our next phase of growth—one focused on helping governments around the world lay the infrastructure needed to harness the full potential of AI in serving citizens and protecting national interests.”",
+                "“Joining Tsecond presents an exciting opportunity to shape the future of mission-centric infrastructure for these customers, who need unmatched agility, expertise and flexibility. I'm excited to build on the company’s strong foundation and drive our next phase of growth—one focused on helping governments around the world lay the infrastructure needed to harness the full potential of AI in serving citizens and protecting national interests.”",
             },
           ],
         },
         continuation: [
-          "About Tsecond: Tsecond specializes in compact, lightweight, high-performance, high capacity and rugged edge infrastructure. Tsecond’s products enable AI inferencing, storage and data mobility in a single device in edge environments. From the depths of the oceans to the heights of space, on the move or in flight, Tsecond’s Edge Solutions enable rapid decision making when and where it matters the most. Trusted by industry leaders like Boeing, Picture Shop, Be4Post, and the government & defense sectors in India and the USA, Tsecond is writing the next chapter in its growth story. Media Contact: Tsecond@karbocom.com",
+          "About Tsecond: Tsecond specializes in compact, lightweight, high-performance, high capacity and rugged edge infrastructure. Tsecond’s products enable AI inferencing, storage and data mobility in a single device in edge environments. From the depths of the oceans to the heights of space, on the move or in flight, Tsecond’s Edge Solutions enable rapid decision making when and where it matters the most. Trusted by industry leaders like Boeing, Picture Shop, Be4Post and the government & defense sectors in India and the USA, Tsecond is writing the next chapter in its growth story. Media Contact: Tsecond@karbocom.com",
         ],
       },
     },
@@ -859,8 +859,8 @@ export const blogData = {
   //     content: {
   //       introduction: [
   //         "Scaling machine learning from research experiments to production deployments requires careful infrastructure planning. What works for a single data scientist training models on a laptop quickly breaks down when deploying at enterprise scale.",
-  //         "The challenges are multifaceted: managing massive training datasets, orchestrating distributed training across multiple GPUs or machines, tracking experiments and models, and deploying models to production with monitoring and retraining pipelines.",
-  //         "We've seen organizations struggle with these challenges. The key is understanding that ML infrastructure isn't just about compute—storage, networking, and data pipelines are equally critical to success."
+  //         "The challenges are multifaceted: managing massive training datasets, orchestrating distributed training across multiple GPUs or machines, tracking experiments and models and deploying models to production with monitoring and retraining pipelines.",
+  //         "We've seen organizations struggle with these challenges. The key is understanding that ML infrastructure isn't just about compute—storage, networking and data pipelines are equally critical to success."
   //       ],
   //       keyAdvantages: {
   //         title: "Successful ML infrastructure must address several key requirements:",
@@ -871,16 +871,16 @@ export const blogData = {
   //           },
   //           {
   //             title: "Experiment Management:",
-  //             description: "Tracking thousands of experiments requires infrastructure that can store and serve model checkpoints, metrics, and artifacts efficiently."
+  //             description: "Tracking thousands of experiments requires infrastructure that can store and serve model checkpoints, metrics and artifacts efficiently."
   //           },
   //           {
   //             title: "Production Deployment:",
-  //             description: "Moving models from training to production requires careful orchestration, versioning, and monitoring—all dependent on reliable storage infrastructure."
+  //             description: "Moving models from training to production requires careful orchestration, versioning and monitoring—all dependent on reliable storage infrastructure."
   //           }
   //         ]
   //       },
   //       continuation: [
-  //         "Organizations that treat ML infrastructure as a strategic investment rather than an afterthought see dramatically better outcomes. Faster iteration cycles, more experiments, and higher-quality models are all enabled by the right foundation.",
+  //         "Organizations that treat ML infrastructure as a strategic investment rather than an afterthought see dramatically better outcomes. Faster iteration cycles, more experiments and higher-quality models are all enabled by the right foundation.",
   //         "As ML models grow larger and more complex, infrastructure requirements will only intensify. Planning for scale from the beginning ensures you're ready for whatever comes next."
   //       ],
   //       callToAction: {
@@ -910,9 +910,9 @@ export const blogData = {
   //     },
   //     content: {
   //       introduction: [
-  //         "Autonomous vehicles are perhaps the most data-intensive application in existence. A single test vehicle can generate terabytes of sensor data per day from cameras, lidar, radar, and other sensors—all of which must be captured, stored, and analyzed.",
-  //         "Traditional approaches to handling this data quickly break down. Test vehicles need onboard storage that can handle sustained writes at hundreds of megabytes per second, in environments with extreme temperature variations, constant vibration, and shock.",
-  //         "Beyond capture, the real challenge is the data pipeline: getting massive datasets from vehicles to central storage, processing it through labeling and training pipelines, and managing the resulting models and their continuous improvement."
+  //         "Autonomous vehicles are perhaps the most data-intensive application in existence. A single test vehicle can generate terabytes of sensor data per day from cameras, lidar, radar and other sensors—all of which must be captured, stored and analyzed.",
+  //         "Traditional approaches to handling this data quickly break down. Test vehicles need onboard storage that can handle sustained writes at hundreds of megabytes per second, in environments with extreme temperature variations, constant vibration and shock.",
+  //         "Beyond capture, the real challenge is the data pipeline: getting massive datasets from vehicles to central storage, processing it through labeling and training pipelines and managing the resulting models and their continuous improvement."
   //       ],
   //       keyAdvantages: {
   //         title: "Autonomous vehicle data management requires specialized capabilities:",
@@ -927,13 +927,13 @@ export const blogData = {
   //           },
   //           {
   //             title: "Cloud Integration:",
-  //             description: "Seamless integration with cloud-based labeling, training, and simulation platforms ensures data flows efficiently through the entire development pipeline."
+  //             description: "Seamless integration with cloud-based labeling, training and simulation platforms ensures data flows efficiently through the entire development pipeline."
   //           }
   //         ]
   //       },
   //       continuation: [
-  //         "BRYCK devices have been deployed in autonomous vehicle programs worldwide. Their combination of ruggedness, performance, and capacity makes them uniquely suited to this demanding application.",
-  //         "As autonomous vehicle development accelerates, data management will become increasingly critical. Organizations that get this right will move faster, train better models, and reach deployment sooner."
+  //         "BRYCK devices have been deployed in autonomous vehicle programs worldwide. Their combination of ruggedness, performance and capacity makes them uniquely suited to this demanding application.",
+  //         "As autonomous vehicle development accelerates, data management will become increasingly critical. Organizations that get this right will move faster, train better models and reach deployment sooner."
   //       ],
   //       callToAction: {
   //         text: "Learn about automotive solutions",
@@ -962,9 +962,9 @@ export const blogData = {
   //     },
   //     content: {
   //       introduction: [
-  //         "Government and defense applications have security requirements that go far beyond what commercial enterprises typically need. Data must be protected at the highest levels, with complete audit trails, tamper evidence, and often physical security measures.",
-  //         "These requirements extend beyond just encryption. Government buyers need to know about supply chain security, manufacturing location, component sourcing, and the entire security posture of vendors they work with.",
-  //         "Tsecond has worked closely with defense and intelligence agencies to ensure our solutions meet their stringent requirements. This includes various certifications, security audits, and ongoing compliance validation."
+  //         "Government and defense applications have security requirements that go far beyond what commercial enterprises typically need. Data must be protected at the highest levels, with complete audit trails, tamper evidence and often physical security measures.",
+  //         "These requirements extend beyond just encryption. Government buyers need to know about supply chain security, manufacturing location, component sourcing and the entire security posture of vendors they work with.",
+  //         "Tsecond has worked closely with defense and intelligence agencies to ensure our solutions meet their stringent requirements. This includes various certifications, security audits and ongoing compliance validation."
   //       ],
   //       keyAdvantages: {
   //         title: "Our government and defense solutions provide multiple layers of security:",

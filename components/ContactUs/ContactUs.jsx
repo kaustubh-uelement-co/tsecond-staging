@@ -44,7 +44,7 @@ export default function ContactUs() {
       {
         question: "How to create an account?",
         answer:
-          "To create an account, find the 'Sign up' or 'Create account' button, fill out the registration form with your details, verify your email, and log in.",
+          "To create an account, find the 'Sign up' or 'Create account' button, fill out the registration form with your details, verify your email and log in.",
       },
       {
         question: "Have any trust issue?",
@@ -118,7 +118,7 @@ export default function ContactUs() {
       {
         question: "Do you provide training or tutorials?",
         answer:
-          "Yes, we provide user guides, tutorials, and demo videos to help you get started quickly.",
+          "Yes, we provide user guides, tutorials and demo videos to help you get started quickly.",
       },
     ],
   };

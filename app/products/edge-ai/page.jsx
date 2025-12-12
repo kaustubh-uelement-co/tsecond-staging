@@ -46,7 +46,7 @@ const productsData = {
 const defaultMeta = {
   title: "Edge AI Products | Tsecond",
   description:
-    "Rugged edge AI devices for real-time inferencing. Explore AI Drive, BRYCK AI Cube, BRYCK AI Mini, and more.",
+    "Rugged edge AI devices for real-time inferencing. Explore AI Drive, BRYCK AI Cube, BRYCK AI Mini and more.",
   image: "https://tsecondtest.thedigitaldrift.in/ai-drive-front.png",
   url: "https://tsecondtest.thedigitaldrift.in/products/edge-ai",
 };

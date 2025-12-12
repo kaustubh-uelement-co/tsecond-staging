@@ -34,7 +34,7 @@ const ProductsEdgeAi = () => {
       isCube:false,
       datasheet: "/Tsecond_AI_Drive_datasheet.pdf",
       datasheet: "/Tsecond_BRYCK-Block_datasheet.pdf",
-      description: `AI Drive combines 160 TOPS of AI inferencing with 64TB of fault-tolerant NVMe storage, enabling high-throughput data capture, processing, and analysis directly at the edge. Whether deployed in disconnected environments or integrated into enterprise workflows, it delivers unmatched performance without relying on cloud infrastructure.`,
+      description: `AI Drive combines 160 TOPS of AI inferencing with 64TB of fault-tolerant NVMe storage, enabling high-throughput data capture, processing and analysis directly at the edge. Whether deployed in disconnected environments or integrated into enterprise workflows, it delivers unmatched performance without relying on cloud infrastructure.`,
       accordionData: [
         {
           title: "Storage Capacity",
@@ -86,7 +86,7 @@ const ProductsEdgeAi = () => {
             },
             {
               title: "Built for the Edge",
-              content: "Rugged, fault-tolerant, and field-repairable.",
+              content: "Rugged, fault-tolerant and field-repairable.",
             },
           ],
         },
@@ -97,8 +97,8 @@ const ProductsEdgeAi = () => {
             '"From forward-operating bases to enterprise data centers, BRYCK Block integrates effortlessly wherever you need it."',
           paragraphs: [
             "In environments where latency is lethal and connectivity is a luxury; AI Drive device becomes the nerve center of intelligent operations. It doesn’t just store data - it understands it. With 160 TOPS of AI compute and 64TB of onboard NVMe storage, it transforms raw inputs into actionable insights in real time, without ever touching the cloud.",
-            "Whether embedded in a drone, mounted on a vehicle, or deployed in a remote outpost, this platform thrives where others falter. It’s built to endure shock, heat, vibration, and isolation delivering consistent performance in places where uptime isn’t optional, it’s mission critical.",
-            "From ultra-portable BRYCK Mini modules to VPX systems hardened for aerospace, and from edge serversdriving real-time analytics to data center deployments scaling AI workloads—this architecture adapts, scales, and integrates without friction. It’s not just a product line; it’s a continuum of capability.",
+            "Whether embedded in a drone, mounted on a vehicle, or deployed in a remote outpost, this platform thrives where others falter. It’s built to endure shock, heat, vibration and isolation delivering consistent performance in places where uptime isn’t optional, it’s mission critical.",
+            "From ultra-portable BRYCK Mini modules to VPX systems hardened for aerospace and from edge serversdriving real-time analytics to data center deployments scaling AI workloads—this architecture adapts, scales and integrates without friction. It’s not just a product line; it’s a continuum of capability.",
           ],
           items: [
             {
@@ -129,7 +129,7 @@ const ProductsEdgeAi = () => {
         desc2:
           "Unleash real-time intelligence with edge-grade AI & massive onboard storage all in a compact, U.2 form factor",
         desc3:
-          "AI Drive combines 160 TOPS of AI inferencing with 64TB of fault-tolerant NVMe storage, enabling high-throughput data capture, processing, and analysis directly at the edge. Whether deployed in disconnected environments or integrated into enterprise workflows, it delivers unmatched performance without relying on cloud infrastructure",
+          "AI Drive combines 160 TOPS of AI inferencing with 64TB of fault-tolerant NVMe storage, enabling high-throughput data capture, processing and analysis directly at the edge. Whether deployed in disconnected environments or integrated into enterprise workflows, it delivers unmatched performance without relying on cloud infrastructure",
       },
       sectionTwo: [
         {
@@ -148,7 +148,7 @@ const ProductsEdgeAi = () => {
       keycapabilities: [
         {
           title: "AI at the Edge",
-          desc: "160 TOPS of onboard compute for real-time analytics, object detection, and autonomous decision-making",
+          desc: "160 TOPS of onboard compute for real-time analytics, object detection and autonomous decision-making",
         },
         {
           title: "Massive Local Storage in U.2 form factor",
@@ -160,7 +160,7 @@ const ProductsEdgeAi = () => {
         },
         {
           title: " Rugged Reliability",
-          desc: " Operates in disconnected, power-denied, and communication-restricted environments",
+          desc: " Operates in disconnected, power-denied and communication-restricted environments",
         },
       ],
       deploymentReadyPlatforms: [
@@ -240,7 +240,7 @@ const ProductsEdgeAi = () => {
         {
           image: "/productsOPT/subpage/block-image.webp",
           heading: "BRYCK AI Mini — Compact AI + Storage for the Edge",
-          subDesc: `"Rugged, portable, and powerful: real-time AI inferencing with massive local storage in a small form factor."`,
+          subDesc: `"Rugged, portable and powerful: real-time AI inferencing with massive local storage in a small form factor."`,
           texts: [
             {
               title: "High-Performance AI",
@@ -267,7 +267,7 @@ const ProductsEdgeAi = () => {
           subDesc:
             '"Compact. Powerful. Secure. The ultimate platform for real-time edge inferencing and high-speed data storage."',
           paragraphs: [
-            "Bryck AI Mini is a compact, rugged edge AI inferencing platform with an integrated compute and high-speed storage solution designed for advanced edge and data center applications. It provides exceptional AI performance, scalability, and energy efficiency, making real-time on-site data processing possible without cloud or data center dependencies. Building on these strengths, Bryck AI Mini harnesses the latest AI accelerators and ARM cores, enabling lightning-fast inference times and superior performance per watt for edge workloads. The platform features up to 832 TOPS of AI performance, supports up to 128 TB high-speed NVMe SSD storage with throughput up to 20 GB/s, and employs advanced data de-duplication to maximize storage efficiency. With a rugged small form factor and shock-resistant design, Bryck AI Mini is suitable for deployment in space, power, and cooling-constrained environments, thriving even under extreme conditions ranging from 0°C to 85°C and at altitudes of up to 10,000 feet.",
+            "Bryck AI Mini is a compact, rugged edge AI inferencing platform with an integrated compute and high-speed storage solution designed for advanced edge and data center applications. It provides exceptional AI performance, scalability and energy efficiency, making real-time on-site data processing possible without cloud or data center dependencies. Building on these strengths, Bryck AI Mini harnesses the latest AI accelerators and ARM cores, enabling lightning-fast inference times and superior performance per watt for edge workloads. The platform features up to 832 TOPS of AI performance, supports up to 128 TB high-speed NVMe SSD storage with throughput up to 20 GB/s and employs advanced data de-duplication to maximize storage efficiency. With a rugged small form factor and shock-resistant design, Bryck AI Mini is suitable for deployment in space, power and cooling-constrained environments, thriving even under extreme conditions ranging from 0°C to 85°C and at altitudes of up to 10,000 feet.",
           ],
           items: [
             {
@@ -283,12 +283,12 @@ const ProductsEdgeAi = () => {
             {
               title: "",
               content:
-                "Designed for rugged environments, it is shock-resistant, compact, lightweight at 10 lbs, and operates efficiently within 0°C to 85°C with a maximum power consumption of 260W",
+                "Designed for rugged environments, it is shock-resistant, compact, lightweight at 10 lbs and operates efficiently within 0°C to 85°C with a maximum power consumption of 260W",
             },
             {
               title: "",
               content:
-                "Offers enterprise-grade security with AES 256-bit hardware encryption, tamper resistance, automated encryption key management, and a self-healing file system for reliable data protection.",
+                "Offers enterprise-grade security with AES 256-bit hardware encryption, tamper resistance, automated encryption key management and a self-healing file system for reliable data protection.",
             },
           ],
         },
@@ -299,20 +299,20 @@ const ProductsEdgeAi = () => {
         desc2:
           "Unleash real-time intelligence with edge-grade AI & massive onboard storage — all in a compact, low-SWaP form factor.",
         desc3:
-          "In a world where data is born in motion on drones, vehicles, and remote sensors, BRYCK AI Mini stands as a sentinel of real-time intelligence. It doesn’t wait for the cloud — it acts. With lightning-fast inferencing and vast local storage, it empowers frontline systems to think, decide, and respond instantly. Whether you’re mapping terrain, monitoring threats, or guiding autonomous platforms, BRYCK AI Mini delivers the compute muscle and data resilience needed to operate without compromise.",
+          "In a world where data is born in motion on drones, vehicles and remote sensors, BRYCK AI Mini stands as a sentinel of real-time intelligence. It doesn’t wait for the cloud — it acts. With lightning-fast inferencing and vast local storage, it empowers frontline systems to think, decide and respond instantly. Whether you’re mapping terrain, monitoring threats, or guiding autonomous platforms, BRYCK AI Mini delivers the compute muscle and data resilience needed to operate without compromise.",
       },
       sectionTwo: [
         {
           title: "Intelligence Without Boundaries",
-          desc: "The BRYCK AI Mini isn’t just a device — it’s a strategic enabler. In a world where data is generated faster than it can be moved, and decisions must be made in milliseconds, this platform delivers the compute and storage power to act immediately, locally, and securely. It’s the difference between waiting for insight and owning it.",
+          desc: "The BRYCK AI Mini isn’t just a device — it’s a strategic enabler. In a world where data is generated faster than it can be moved and decisions must be made in milliseconds, this platform delivers the compute and storage power to act immediately, locally and securely. It’s the difference between waiting for insight and owning it.",
         },
         {
           title: "Engineered for the Edge",
-          desc: "Every gram, watt, and millisecond matters at the edge. That’s why BRYCK AI Mini is built with precision — a compact, shock-resistant form factor that fits into tight spaces and harsh conditions yet delivers enterprise-grade performance. Whether mounted on a vehicle, embedded in a drone, or deployed in a field kit, it brings AI and storage to places traditional systems can’t reach.",
+          desc: "Every gram, watt and millisecond matters at the edge. That’s why BRYCK AI Mini is built with precision — a compact, shock-resistant form factor that fits into tight spaces and harsh conditions yet delivers enterprise-grade performance. Whether mounted on a vehicle, embedded in a drone, or deployed in a field kit, it brings AI and storage to places traditional systems can’t reach.",
         },
         {
           title: "Security You Can Trust",
-          desc: "In disconnected environments, data security isn’t optional — it’s mission-critical. BRYCK AI Mini safeguards data with AES 256-bit hardware encryption, tamper detection, and automated key management. Its self-healing file system ensures integrity even under duress, making it a trusted companion for defense, aerospace, and critical infrastructure deployments.",
+          desc: "In disconnected environments, data security isn’t optional — it’s mission-critical. BRYCK AI Mini safeguards data with AES 256-bit hardware encryption, tamper detection and automated key management. Its self-healing file system ensures integrity even under duress, making it a trusted companion for defense, aerospace and critical infrastructure deployments.",
         },
       ],
 
@@ -327,15 +327,15 @@ const ProductsEdgeAi = () => {
         },
         {
           title: "Ruggedized for Harsh Environments",
-          desc: "MIL-STD certified, shock-resistant, and thermally resilient from 0°C to 85°C, with altitude tolerance up to 10,000 feet.",
+          desc: "MIL-STD certified, shock-resistant and thermally resilient from 0°C to 85°C, with altitude tolerance up to 10,000 feet.",
         },
         {
           title: "Enterprise-Grade Security",
-          desc: "AES 256-bit hardware encryption, tamper resistance, automated key management, and a self-healing file system for uncompromised data protection.",
+          desc: "AES 256-bit hardware encryption, tamper resistance, automated key management and a self-healing file system for uncompromised data protection.",
         },
         {
           title: "Compact & Efficient",
-          desc: "Lightweight at 10 lbs, low-SWaP design with max power consumption of 260W — ideal for space, power, and cooling-constrained deployments.",
+          desc: "Lightweight at 10 lbs, low-SWaP design with max power consumption of 260W — ideal for space, power and cooling-constrained deployments.",
         },
         {
           title: "Seamless Connectivity",
@@ -423,7 +423,7 @@ const ProductsEdgeAi = () => {
           subDesc:
             '"Delivering Powerful AI Inference with Integrated High-Speed Storage for Edge Environments."',
           paragraphs: [
-            "The BRYCK AI Mini is an advanced, small form factor AI inferencing platform built for rugged edge and data center applications. It integrates powerful processors, storage, and AI capabilities in a compact device designed to deliver exceptional AI performance with up to 832 TOPS and a frame rate of up to 78,000 FPS, achieving ultra-low latency of under 4.7 ms. The embedded 16 ARM v8.2+ A78 Hercules cores work alongside highly efficient AI accelerators to provide lightning-fast AI inferencing while maintaining energy efficiency at 10.4 TOPS per watt. Storage is a major strength of BRYCK AI Mini, with up to 128 TB high-speed NVMe SSD storage capacity capable of delivering data access throughput up to 20 GB/s. Advanced data de-duplication can expand effective storage capacity by up to 8 times, optimizing data management for big data workloads. The device includes a comprehensive software stack compatible with popular AI frameworks such as TensorFlow, Keras, PyTorch, and ONNX, facilitating seamless integration of pretrained models and custom AI development.",
+            "The BRYCK AI Mini is an advanced, small form factor AI inferencing platform built for rugged edge and data center applications. It integrates powerful processors, storage and AI capabilities in a compact device designed to deliver exceptional AI performance with up to 832 TOPS and a frame rate of up to 78,000 FPS, achieving ultra-low latency of under 4.7 ms. The embedded 16 ARM v8.2+ A78 Hercules cores work alongside highly efficient AI accelerators to provide lightning-fast AI inferencing while maintaining energy efficiency at 10.4 TOPS per watt. Storage is a major strength of BRYCK AI Mini, with up to 128 TB high-speed NVMe SSD storage capacity capable of delivering data access throughput up to 20 GB/s. Advanced data de-duplication can expand effective storage capacity by up to 8 times, optimizing data management for big data workloads. The device includes a comprehensive software stack compatible with popular AI frameworks such as TensorFlow, Keras, PyTorch and ONNX, facilitating seamless integration of pretrained models and custom AI development.",
           ],
           items: [
             {
@@ -450,32 +450,32 @@ const ProductsEdgeAi = () => {
         desc2:
           "Deploy Intelligence at the Source: Hyperconverged AI + Storage for Air-Gapped, SWaP-Constrained Missions.",
         desc3:
-          "BRYCK AI Mini.GPU is a next-gen edge AI platform that fuses GPU acceleration, ARM-based compute, and petabyte-scale NVMe storage into a single, compact unit. Purpose-built for DDIL (Denied, Degraded, Intermittent, Limited) environments, it empowers real-time inferencing directly at the point of data generation—eliminating cloud latency and enabling autonomous operations in the field.",
+          "BRYCK AI Mini.GPU is a next-gen edge AI platform that fuses GPU acceleration, ARM-based compute and petabyte-scale NVMe storage into a single, compact unit. Purpose-built for DDIL (Denied, Degraded, Intermittent, Limited) environments, it empowers real-time inferencing directly at the point of data generation—eliminating cloud latency and enabling autonomous operations in the field.",
       },
 
       sectionTwo: [
         {
           title: "Unmatched Edge AI Performance",
-          desc: "BRYCK AI Mini.GPU brings AI inferencing directly to the source, eliminating reliance on cloud or data center infrastructure. Powered by cutting-edge GPUs and integrated ARM cores, it delivers exceptional performance-per-watt and ultra-low latency for mission-critical applications. Whether running object detection, LLMs, or predictive analytics, it captures, processes, and moves massive datasets via high-throughput NVMe SSDs.",
+          desc: "BRYCK AI Mini.GPU brings AI inferencing directly to the source, eliminating reliance on cloud or data center infrastructure. Powered by cutting-edge GPUs and integrated ARM cores, it delivers exceptional performance-per-watt and ultra-low latency for mission-critical applications. Whether running object detection, LLMs, or predictive analytics, it captures, processes and moves massive datasets via high-throughput NVMe SSDs.",
         },
         {
           title: "Composable AI",
-          desc: "BRYCK AI Mini.GPU features a modular, composable architecture that adapts to evolving mission needs. Compute, storage, or connectivity can scale effortlessly with no redesigns or downtime. Its plug-and-play design ensures seamless integration into existing edge deployments — ideal for tactical upgrades, mobile platforms, and embedded systems.",
+          desc: "BRYCK AI Mini.GPU features a modular, composable architecture that adapts to evolving mission needs. Compute, storage, or connectivity can scale effortlessly with no redesigns or downtime. Its plug-and-play design ensures seamless integration into existing edge deployments — ideal for tactical upgrades, mobile platforms and embedded systems.",
         },
         {
           title: "Comprehensive Software Stack",
-          desc: "Fully compatible with leading AI frameworks including CUDA, TensorFlow, PyTorch, and ONNX. BRYCK AI Mini.GPU comes preloaded with optimized models and algorithms tailored for edge performance. Developers can deploy FP32/16 and INT8/4 precision models instantly, accelerating time-to-insight across autonomous systems, surveillance, and industrial automation.",
+          desc: "Fully compatible with leading AI frameworks including CUDA, TensorFlow, PyTorch and ONNX. BRYCK AI Mini.GPU comes preloaded with optimized models and algorithms tailored for edge performance. Developers can deploy FP32/16 and INT8/4 precision models instantly, accelerating time-to-insight across autonomous systems, surveillance and industrial automation.",
         },
       ],
 
       keycapabilities: [
         {
           title: "Integrated Hyperconvergence",
-          desc: "GPU, ARM Hercules cores, and NVMe SSD storage share a PCIe bus for superior throughput up to 5 GB/s, accelerating edge AI without network traversal.",
+          desc: "GPU, ARM Hercules cores and NVMe SSD storage share a PCIe bus for superior throughput up to 5 GB/s, accelerating edge AI without network traversal.",
         },
         {
           title: "Air-Gapped Security and Resilience",
-          desc: "Features self-healing file system for automatic error correction, AES 256-bit encryption with automated AWS KMS key management, and tamper-resistant hardware to ensure data privacy in disconnected scenarios.",
+          desc: "Features self-healing file system for automatic error correction, AES 256-bit encryption with automated AWS KMS key management and tamper-resistant hardware to ensure data privacy in disconnected scenarios.",
         },
         {
           title: "Rugged Portability",
@@ -483,11 +483,11 @@ const ProductsEdgeAi = () => {
         },
         {
           title: "Scalable Efficiency",
-          desc: "Up to 256TB capacity with 8x data deduplication, composable modular design for easy scaling, and energy-efficient operation up to 400W, supporting protocols like NFS, SMB, S3, and integrations with TAK and Bigbear.AI ConductorOS.",
+          desc: "Up to 256TB capacity with 8x data deduplication, composable modular design for easy scaling and energy-efficient operation up to 400W, supporting protocols like NFS, SMB, S3 and integrations with TAK and Bigbear.AI ConductorOS.",
         },
         {
           title: "Advanced AI Software Stack",
-          desc: "Includes SDKs for CUDA, TensorFlow, PyTorch, and ONNX frameworks, with pre-trained models for FP32/16 and INT8/4 precision, enabling instant processing of edge data.",
+          desc: "Includes SDKs for CUDA, TensorFlow, PyTorch and ONNX frameworks, with pre-trained models for FP32/16 and INT8/4 precision, enabling instant processing of edge data.",
         },
       ],
       deploymentReadyPlatforms: [],
@@ -574,11 +574,11 @@ const ProductsEdgeAi = () => {
         {
           image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading:
-            "Leading the Future of Edge AI: High-Performance, Rugged, and Efficient",
+            "Leading the Future of Edge AI: High-Performance, Rugged and Efficient",
           subDesc:
-            '"Secure, Scalable, and Energy-Efficient Edge Solution for Diverse Applications."',
+            '"Secure, Scalable and Energy-Efficient Edge Solution for Diverse Applications."',
           paragraphs: [
-            "BRYCK AI is a high-performance edge AI platform developed by Tsecond that seamlessly integrates advanced AI compute with ultra-fast NVMe storage in a rugged, compact form factor optimized for demanding edge and data center applications. It empowers businesses to perform large-scale real-time AI inferencing at the edge where data is generated, drastically reducing the need for cloud or data center dependencies to overcome latency, bandwidth, and security concerns. The platform features up to 1,664 TOPS AI performance with lightning-fast inference times, supporting multiple workflows via frameworks such as TensorFlow, Keras, PyTorch, and ONNX. BRYCK AI offers modular scalability with storage capacities ranging from 128 TB to 512 TB, delivering data throughput up to 20 GB/s and supporting up to 8x data storage efficiency through advanced de-duplication.",
+            "BRYCK AI is a high-performance edge AI platform developed by Tsecond that seamlessly integrates advanced AI compute with ultra-fast NVMe storage in a rugged, compact form factor optimized for demanding edge and data center applications. It empowers businesses to perform large-scale real-time AI inferencing at the edge where data is generated, drastically reducing the need for cloud or data center dependencies to overcome latency, bandwidth and security concerns. The platform features up to 1,664 TOPS AI performance with lightning-fast inference times, supporting multiple workflows via frameworks such as TensorFlow, Keras, PyTorch and ONNX. BRYCK AI offers modular scalability with storage capacities ranging from 128 TB to 512 TB, delivering data throughput up to 20 GB/s and supporting up to 8x data storage efficiency through advanced de-duplication.",
           ],
           items: [
             {
@@ -594,18 +594,18 @@ const ProductsEdgeAi = () => {
             {
               title: "Connectivity",
               content:
-                "Supports SFP28/QSFP28 (2x100Gbe or 8x25Gbe), RJ45 1Gbe IPMI, and Micro USB management console.",
+                "Supports SFP28/QSFP28 (2x100Gbe or 8x25Gbe), RJ45 1Gbe IPMI and Micro USB management console.",
             },
           ],
         },
       ],
       hero: {
         title: "AI. Storage. Anywhere.",
-        desc: "Unmatched Performance, Seamless Integration, and Ironclad Security for the Toughest Environments.",
+        desc: "Unmatched Performance, Seamless Integration and Ironclad Security for the Toughest Environments.",
         desc2:
-          "Scalable Intelligence, Rugged Performance, and Secure Data Mobility Anywhere You Operate.",
+          "Scalable Intelligence, Rugged Performance and Secure Data Mobility Anywhere You Operate.",
         desc3:
-          "BRYCK AI is engineered to deliver up to 1,664 TOPS of compute and up to 512 TB of high-speed NVMe storage in a compact, shock-resistant form factor. Designed for real-time inferencing in disconnected, power-constrained environments, it eliminates cloud reliance while maximizing energy efficiency and data security. Ideal for defense, aerospace, and industrial deployments, BRYCK AI transforms raw edge data into actionable intelligence—instantly and securely.",
+          "BRYCK AI is engineered to deliver up to 1,664 TOPS of compute and up to 512 TB of high-speed NVMe storage in a compact, shock-resistant form factor. Designed for real-time inferencing in disconnected, power-constrained environments, it eliminates cloud reliance while maximizing energy efficiency and data security. Ideal for defense, aerospace and industrial deployments, BRYCK AI transforms raw edge data into actionable intelligence—instantly and securely.",
       },
 
       sectionTwo: [
@@ -615,7 +615,7 @@ const ProductsEdgeAi = () => {
         },
         {
           title: "Uncompromising Reliability and Durability",
-          desc: "Built for extremes, BRYCK AI operates up to 85°C, withstands altitudes up to 30,000 feet, and features a tamper-resistant, shock-hardened design. Its self-healing mechanisms ensure uninterrupted operations, while redundant power supplies and dynamic health monitoring make it a trusted solution for environments where failure is not an option.",
+          desc: "Built for extremes, BRYCK AI operates up to 85°C, withstands altitudes up to 30,000 feet and features a tamper-resistant, shock-hardened design. Its self-healing mechanisms ensure uninterrupted operations, while redundant power supplies and dynamic health monitoring make it a trusted solution for environments where failure is not an option.",
         },
         {
           title: "Sustainability and Efficiency",
@@ -633,15 +633,15 @@ const ProductsEdgeAi = () => {
         },
         {
           title: "Advanced Security",
-          desc: "AES 256-bit hardware encryption, automated AWS KMS key management, and tamper-resistant hardware ensure air-gapped data protection.",
+          desc: "AES 256-bit hardware encryption, automated AWS KMS key management and tamper-resistant hardware ensure air-gapped data protection.",
         },
         {
           title: "Protocol Versatility",
-          desc: "Supports NFS, SMB, SRT, and direct I/O for seamless integration across rugged and enterprise environments.",
+          desc: "Supports NFS, SMB, SRT and direct I/O for seamless integration across rugged and enterprise environments.",
         },
         {
           title: "Enterprise-Grade Management",
-          desc: "Optional IPMI monitoring, REST API orchestration, and the 4U Tray system enable scalable deployment in airborne, mobile, or vibration-heavy setups.",
+          desc: "Optional IPMI monitoring, REST API orchestration and the 4U Tray system enable scalable deployment in airborne, mobile, or vibration-heavy setups.",
         },
       ],
       deploymentReadyPlatforms: [],
@@ -706,7 +706,7 @@ const ProductsEdgeAi = () => {
         {
           image: "/productsOPT/subpage/block-image.webp",
           heading: "High-Performance Edge AI Computing and Storage",
-          subDesc: `"Delivering Rugged, Scalable, and Secure AI Solutions for Real-Time Edge Applications."`,
+          subDesc: `"Delivering Rugged, Scalable and Secure AI Solutions for Real-Time Edge Applications."`,
           texts: [
             {
               title: "AI Performance",
@@ -721,12 +721,12 @@ const ProductsEdgeAi = () => {
             {
               title: "Security Features",
               content:
-                "AES 256-bit encryption, tamper-resistant design, and automated key management ensure robust data protection.",
+                "AES 256-bit encryption, tamper-resistant design and automated key management ensure robust data protection.",
             },
             {
               title: "Rugged Design",
               content:
-                "Compact and lightweight at 14 lbs, shock-resistant, and operable in harsh environments from 0°C to 85°C.",
+                "Compact and lightweight at 14 lbs, shock-resistant and operable in harsh environments from 0°C to 85°C.",
             },
           ],
         },
@@ -773,15 +773,15 @@ const ProductsEdgeAi = () => {
       sectionTwo: [
         {
           title: "Unrivaled Compute + Storage at the Tactical Edge",
-          desc: "With configurations offering up to 256TB of NVMe storage or 416 TOPS of AI performance, the CUBE enables real-time sensor fusion, video analytics, and autonomous decision-making — all without relying on cloud connectivity. Hybrid options like 128TB + 208 TOPS strike the perfect balance for edge-heavy workloads.",
+          desc: "With configurations offering up to 256TB of NVMe storage or 416 TOPS of AI performance, the CUBE enables real-time sensor fusion, video analytics and autonomous decision-making — all without relying on cloud connectivity. Hybrid options like 128TB + 208 TOPS strike the perfect balance for edge-heavy workloads.",
         },
         {
           title: "Built for the Battlefield",
-          desc: "Designed to operate in 71°C, withstand 40g shocks, and comply with MIL-STD-810G, the CUBE is ready for the harshest operational theaters — from desert convoys to high-altitude reconnaissance.",
+          desc: "Designed to operate in 71°C, withstand 40g shocks and comply with MIL-STD-810G, the CUBE is ready for the harshest operational theaters — from desert convoys to high-altitude reconnaissance.",
         },
         {
-          title: "Secure, Autonomous, and Easy to Manage",
-          desc: "Featuring FIPS-140-3 256-bit encryption, self-healing RAID, and zero-trust architecture, it protects sensitive data even in disconnected or contested environments. Web-based dashboards and REST APIs simplify orchestration with tools like Ansible and TAK.",
+          title: "Secure, Autonomous and Easy to Manage",
+          desc: "Featuring FIPS-140-3 256-bit encryption, self-healing RAID and zero-trust architecture, it protects sensitive data even in disconnected or contested environments. Web-based dashboards and REST APIs simplify orchestration with tools like Ansible and TAK.",
         },
       ],
       keycapabilities: [
@@ -791,11 +791,11 @@ const ProductsEdgeAi = () => {
         },
         {
           title: "AI-Ready SDK",
-          desc: "Comes with an SDK featuring 100+ pre-trained models for computer vision, NLP, and generative AI — fully compatible with TensorFlow, PyTorch, and ONNX.",
+          desc: "Comes with an SDK featuring 100+ pre-trained models for computer vision, NLP and generative AI — fully compatible with TensorFlow, PyTorch and ONNX.",
         },
         {
           title: "Defense-Proven Lineage",
-          desc: "Trusted by allied defense forces, with tamper-resistant hardware, automated key rotation, and DDIL-compliant architecture for secure deployment across land, sea, and air.",
+          desc: "Trusted by allied defense forces, with tamper-resistant hardware, automated key rotation and DDIL-compliant architecture for secure deployment across land, sea and air.",
         },
       ],
       deploymentReadyPlatforms: [],

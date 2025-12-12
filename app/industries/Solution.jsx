@@ -83,8 +83,8 @@ export default function Solution() {
           </h1>
           <h5 className="desc !text-[20px] leading-tight md:mt-2">
             TSecond partners with diverse industries to drive innovation,
-            resilience, and growth. From finance and healthcare to manufacturing
-            and retail, we deliver secure, scalable, and future-ready technology
+            resilience and growth. From finance and healthcare to manufacturing
+            and retail, we deliver secure, scalable and future-ready technology
             solutions tailored to each sector. By combining deep domain
             expertise with advanced AI and robust infrastructure, we empower
             businesses across industries to achieve more with confidence and
@@ -95,12 +95,12 @@ export default function Solution() {
           <p className="text-gray-600">
             Tsecond delivers impactful solutions across diverse sectors,
             including Media &amp; Entertainment, Enterprise, Federal &amp;
-            Defence, Manufacturing, and Aerospace.
+            Defence, Manufacturing and Aerospace.
           </p>
           <p className="text-gray-600">
-            Focus on innovation, security, and scalability, our technology
+            Focus on innovation, security and scalability, our technology
             empowers organizations to manage critical data efficiently, enhance
-            performance, and drive digital transformation tailored to their
+            performance and drive digital transformation tailored to their
             industry needs.
           </p>
           <button className="gradient-bg-btn">
@@ -222,7 +222,7 @@ export default function Solution() {
           <div className="p-6 border border-purple-500 rounded-[10px] bg-black/50 backdrop-blur-md max-w-md">
             <p className="text-gray-200">
               Bridge the gap between legacy data and modern infrastructure by
-              enabling seamless integration, secure migration, and real-time
+              enabling seamless integration, secure migration and real-time
               accessibility.
             </p>
             <p className="text-gray-200 mt-4">

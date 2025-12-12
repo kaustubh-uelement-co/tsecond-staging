@@ -48,7 +48,7 @@ const DashboardDemoV2 = () => {
       shortDescription:
         "Move petabytes of data securely without network limitations using rugged hardware and end-to-end encryption.",
       description:
-        "Tsecond DataDart is a unified, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption, and seamless integration for rapid, reliable, and physically secure transfers across enterprise, government, and defense operations.",
+        "Tsecond DataDart is a unified, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption and seamless integration for rapid, reliable and physically secure transfers across enterprise, government and defense operations.",
       image: "/dashboarddemoOPT/datadart.webp",
       primaryBtn: "Know More",
       redirectlink: "https://datadart.services/",
@@ -64,9 +64,9 @@ const DashboardDemoV2 = () => {
       title: "/productsNewOPT/BRONTO_STORlogo.webp",
       subtitle: "Scale Out Software-Defined Storage",
       shortDescription:
-        "Exabyte-scale software-defined storage with self-healing protection, multi-protocol access, and cloud-native architecture for AI/ML workloads.",
+        "Exabyte-scale software-defined storage with self-healing protection, multi-protocol access and cloud-native architecture for AI/ML workloads.",
       description:
-        "BRONTO STOR is a scale-out software-defined storage platform designed for exabyte-level capacity and high-performance access at enterprise scale. It features unified storage architecture, self-healing data protection, multi-protocol access, and strong data security, making it ideal for modern AI/ML workloads, HPC, data analytics, and containerized deployments. Its cloud-native design, Kubernetes support, multi-site WAN replication, and simplified management enable robust and flexible solutions for demanding applications across various industries.",
+        "BRONTO STOR is a scale-out software-defined storage platform designed for exabyte-level capacity and high-performance access at enterprise scale. It features unified storage architecture, self-healing data protection, multi-protocol access and strong data security, making it ideal for modern AI/ML workloads, HPC, data analytics and containerized deployments. Its cloud-native design, Kubernetes support, multi-site WAN replication and simplified management enable robust and flexible solutions for demanding applications across various industries.",
       image: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
       primaryBtn: "Know More",
       redirectlink: "/products/data-center?tab=bronto-stor",
@@ -84,7 +84,7 @@ const DashboardDemoV2 = () => {
       shortDescription:
         "Advanced edge computing OS that brings AI processing and storage to the edge, enabling real-time decisions without cloud dependency.",
       description:
-        "BRYCK OS is an advanced edge computing platform from Tsecond, designed to bring large-scale data processing and AI inferencing directly to the edge. It integrates storage and AI processing into a single unit, enabling real-time decision-making without reliance on cloud infrastructure, thereby overcoming network limitations and the challenges of enormous data volumes.Empowering enterprises by transforming edge data into immediate, actionable intelligence, ensuring low latency, data privacy, and autonomy. It is built on an ontology and leverages industrial AI to enhance visibility and adaptability across the entire product lifecycle",
+        "BRYCK OS is an advanced edge computing platform from Tsecond, designed to bring large-scale data processing and AI inferencing directly to the edge. It integrates storage and AI processing into a single unit, enabling real-time decision-making without reliance on cloud infrastructure, thereby overcoming network limitations and the challenges of enormous data volumes.Empowering enterprises by transforming edge data into immediate, actionable intelligence, ensuring low latency, data privacy and autonomy. It is built on an ontology and leverages industrial AI to enhance visibility and adaptability across the entire product lifecycle",
       image: "/dashboarddemoOPT/bryck-os.webp",
       primaryBtn: "Know More",
       redirectlink: "/products/data-center?tab=bronto-stor",

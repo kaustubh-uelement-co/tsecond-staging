@@ -45,13 +45,13 @@ export default function AboutUs() {
           <h2
             className="text-center fl3"
           >
-            Empowering organizations to act faster, think smarter, and operate
+            Empowering organizations to act faster, think smarter and operate
             anywhere
           </h2>
         </div>
         <div className="text-center fl4 md:w-[80%] w-full">
           We believe the most powerful decisions happen at the edge—where speed,
-          resilience, and intelligence converge. Whether you’re defending
+          resilience and intelligence converge. Whether you’re defending
           nations, securing infrastructure, or driving innovation, Tsecond is
           your force multiplier at the tactical edge.
         </div>

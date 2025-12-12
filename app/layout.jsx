@@ -9,6 +9,7 @@ import Script from "next/script";
 import RecaptchaProvider from "./RecaptchaProvider";
 import CookieBanner from "@components/global/CookieBanner";
 import NavbarV3 from "@components/global/NavbarV3";
+import LayoutPaddingController from "@components/global/LayoutPaddingController";
 
 const DEFAULT_SITE_URL = "https://tsecondtest.thedigitaldrift.in";
 
@@ -26,7 +27,7 @@ export const metadata = {
   title:
     "Tsecond | World's First AI and Storage Infrastructure in a Compact Form Factor",
   description:
-    "Discover Tsecond — the world's first AI and storage infrastructure engineered in a compact, high-performance form factor. Combining compute, storage, and intelligence at the edge, Tsecond empowers real-time analytics, autonomous systems, and mission-critical applications anywhere.",
+    "Discover Tsecond — the world's first AI and storage infrastructure engineered in a compact, high-performance form factor. Combining compute, storage and intelligence at the edge, Tsecond empowers real-time analytics, autonomous systems and mission-critical applications anywhere.",
   keywords:
     "edge AI, compact AI infrastructure, AI storage, real-time analytics, edge computing, mission-critical intelligence, autonomous systems, defense technology, data storage innovation, Tsecond",
   authors: [{ name: "Tsecond Inc." }],
@@ -36,7 +37,7 @@ export const metadata = {
     title:
       "Tsecond | World's First AI and Storage Infrastructure in a Compact Form Factor",
     description:
-      "Discover Tsecond — the world's first AI and storage infrastructure built for performance, portability, and intelligence at the edge.",
+      "Discover Tsecond — the world's first AI and storage infrastructure built for performance, portability and intelligence at the edge.",
     url: withOrigin("/"),
     siteName: "Tsecond",
     images: [
@@ -55,7 +56,7 @@ export const metadata = {
     title:
       "Tsecond | World's First AI and Storage Infrastructure in a Compact Form Factor",
     description:
-      "Experience Tsecond — the world's first AI and storage infrastructure delivering intelligence, storage, and compute in one compact device.",
+      "Experience Tsecond — the world's first AI and storage infrastructure delivering intelligence, storage and compute in one compact device.",
     images: [withOrigin("/landing/fnd2.jpeg")],
     creator: "@tsecondinc",
     site: "@tsecondinc",
@@ -234,9 +235,9 @@ export default function RootLayout({ children }) {
               <Suspense fallback={null}>
                 <ScrollToTop />
               </Suspense>
-              <main style={{ paddingTop: "var(--navbar-height)" }}>
+              <LayoutPaddingController>
                 {children}
-              </main>
+              </LayoutPaddingController>
               <Suspense fallback={null}>
                 <Footer />
               </Suspense>

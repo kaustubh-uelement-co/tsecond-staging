@@ -29,7 +29,7 @@ const SolutionPage = () => {
       content: {
         title: "Transforming the Media Landscape",
         description:
-          "Our Media & Entertainment solutions enable studios, broadcasters, and streaming providers to move massive video libraries at lightning speed. With AI-powered analytics and cloud-ready infrastructure, we help reduce latency, optimize distribution, and deliver immersive experiences to audiences worldwide.",
+          "Our Media & Entertainment solutions enable studios, broadcasters and streaming providers to move massive video libraries at lightning speed. With AI-powered analytics and cloud-ready infrastructure, we help reduce latency, optimize distribution and deliver immersive experiences to audiences worldwide.",
         image: "/industriesOPT/media-image-1.webp",
       },
       intro: {
@@ -37,18 +37,18 @@ const SolutionPage = () => {
         subtitle:
           "Accelerating creativity with AI-powered workflows and real-time content processing",
         description:
-          "Unlock the full potential of your media content with lightning-fast ingestion, real-time AI-powered analytics, and intelligent delivery pipelines. Our platform ensures smooth collaboration across production, post-production, and distribution, enabling studios and broadcasters to reduce latency, optimize content delivery, and deliver immersive, personalized experiences to audiences worldwide. From automated metadata tagging to content-aware optimization, every stage of your media workflow becomes faster, smarter, and more efficient.",
+          "Unlock the full potential of your media content with lightning-fast ingestion, real-time AI-powered analytics and intelligent delivery pipelines. Our platform ensures smooth collaboration across production, post-production and distribution, enabling studios and broadcasters to reduce latency, optimize content delivery and deliver immersive, personalized experiences to audiences worldwide. From automated metadata tagging to content-aware optimization, every stage of your media workflow becomes faster, smarter and more efficient.",
         image: "/landingOPT/vegas-sphere.webp",
         features: [
           {
             title: "Ultra-High-Resolution Support",
             description:
-              "Process 8K, HDR, and high frame rate content with real-time performance",
+              "Process 8K, HDR and high frame rate content with real-time performance",
           },
           {
             title: "AI-Enhanced Workflows",
             description:
-              "Automated editing, color correction, and content analysis with GPU acceleration",
+              "Automated editing, color correction and content analysis with GPU acceleration",
           },
           {
             title: "Portable Production",
@@ -76,7 +76,7 @@ const SolutionPage = () => {
         {
           title: "Live Event Broadcast Optimization",
           description:
-            "Streamline live event production with real-time encoding, edge-level analytics, and faster content distribution.",
+            "Streamline live event production with real-time encoding, edge-level analytics and faster content distribution.",
           points: [
             "Low-latency encoding",
             "Edge CDN integration",
@@ -130,7 +130,7 @@ const SolutionPage = () => {
       content: {
         title: "Future-Ready Enterprise Solutions",
         description:
-          "Enterprises face the challenge of managing ever-growing datasets across on-premises, edge, and cloud. Our solutions provide secure, high-performance data movement and AI-driven insights that empower enterprises to stay competitive, compliant, and innovative in the digital-first era.",
+          "Enterprises face the challenge of managing ever-growing datasets across on-premises, edge and cloud. Our solutions provide secure, high-performance data movement and AI-driven insights that empower enterprises to stay competitive, compliant and innovative in the digital-first era.",
         image: "/industriesOPT/enterprise1.webp",
       },
       intro: {
@@ -138,7 +138,7 @@ const SolutionPage = () => {
         subtitle:
           "Driving innovation with scalable infrastructure and intelligent data operations",
         description:
-          "Streamline data operations and AI workflows across your enterprise. With hybrid cloud support and secure infrastructure, your teams can innovate faster while ensuring compliance and performance at scale. Enhance collaboration, accelerate insights, and drive competitive advantage with intelligent, data-driven solutions.",
+          "Streamline data operations and AI workflows across your enterprise. With hybrid cloud support and secure infrastructure, your teams can innovate faster while ensuring compliance and performance at scale. Enhance collaboration, accelerate insights and drive competitive advantage with intelligent, data-driven solutions.",
         image: "/landingOPT/enterprise.webp",
         features: [
           {
@@ -207,7 +207,7 @@ const SolutionPage = () => {
       content: {
         title: `${defenceText()}-Grade Data Solutions`,
         description:
-          "In high-stakes environments, data integrity and speed are paramount. Our Federal & Defence solutions provide military-grade security, reliable storage, and AI-powered decision support directly at the edge. Designed to withstand harsh environments, our platforms ensure uninterrupted mission success.",
+          "In high-stakes environments, data integrity and speed are paramount. Our Federal & Defence solutions provide military-grade security, reliable storage and AI-powered decision support directly at the edge. Designed to withstand harsh environments, our platforms ensure uninterrupted mission success.",
         image: "/landingOPT/fnd3.webp",
       },
       intro: {
@@ -215,7 +215,7 @@ const SolutionPage = () => {
         subtitle:
           "Ensuring tactical superiority with real-time intelligence in contested environments",
         description:
-          `Deliver critical intelligence and operational data securely to the edge. Tsecond's ${defenceText()}-grade platforms ensure reliability, speed, and tactical AI support in the most demanding environments. Safeguard sensitive data, accelerate mission decision-making, and maintain operational superiority under extreme conditions.`,
+          `Deliver critical intelligence and operational data securely to the edge. Tsecond's ${defenceText()}-grade platforms ensure reliability, speed and tactical AI support in the most demanding environments. Safeguard sensitive data, accelerate mission decision-making and maintain operational superiority under extreme conditions.`,
         image: "/landingOPT/fnd3.svg",
         features: [
           {
@@ -244,7 +244,7 @@ const SolutionPage = () => {
         {
           title: "Forward Operating Base Intelligence",
           description:
-            "Deploy BRYCK AI at remote bases to process surveillance data, identify threats, and generate actionable intelligence without relying on satellite connectivity.",
+            "Deploy BRYCK AI at remote bases to process surveillance data, identify threats and generate actionable intelligence without relying on satellite connectivity.",
           points: [
             "Zero network dependency",
             "Real-time threat detection",
@@ -254,7 +254,7 @@ const SolutionPage = () => {
         {
           title: "Naval Operations Command Center",
           description:
-            "Shipboard BRYCK AI Mini provides real-time maritime domain awareness, processing sonar, radar, and communication intercepts for tactical advantage.",
+            "Shipboard BRYCK AI Mini provides real-time maritime domain awareness, processing sonar, radar and communication intercepts for tactical advantage.",
           points: [
             "Maritime domain awareness",
             "Multi-sensor fusion",
@@ -264,7 +264,7 @@ const SolutionPage = () => {
         {
           title: "Airborne ISR Processing",
           description:
-            "BRYCK Cube integrated into aircraft for real-time image analysis, target recognition, and mission-critical data processing at altitude.",
+            "BRYCK Cube integrated into aircraft for real-time image analysis, target recognition and mission-critical data processing at altitude.",
           points: [
             "Real-time image analysis",
             "Target recognition",
@@ -288,7 +288,7 @@ const SolutionPage = () => {
       content: {
         title: "Industrial Transformation with Data",
         description:
-          "Manufacturers are leveraging AI and IoT to improve efficiency, safety, and sustainability. Our Manufacturing solutions provide high-performance edge data systems that enable predictive maintenance, real-time analytics, and seamless integration between factory floors and cloud systems.",
+          "Manufacturers are leveraging AI and IoT to improve efficiency, safety and sustainability. Our Manufacturing solutions provide high-performance edge data systems that enable predictive maintenance, real-time analytics and seamless integration between factory floors and cloud systems.",
         image: "/industriesOPT/pharma-manufacturing.webp",
       },
       intro: {
@@ -296,7 +296,7 @@ const SolutionPage = () => {
         subtitle:
           "Transforming Industry 4.0 with real-time insights and intelligent automation",
         description:
-          "Capture, process, and analyze production data in real-time. Our manufacturing solutions provide secure, low-latency insights for factory automation, quality control, and predictive maintenance. Enable real-time defect detection, optimize production throughput, and maintain operational security with robust, high-performance edge computing platforms.",
+          "Capture, process and analyze production data in real-time. Our manufacturing solutions provide secure, low-latency insights for factory automation, quality control and predictive maintenance. Enable real-time defect detection, optimize production throughput and maintain operational security with robust, high-performance edge computing platforms.",
         image: "/landingOPT/manufacturing.webp",
         features: [
           {
@@ -325,7 +325,7 @@ const SolutionPage = () => {
         {
           title: "Predictive Maintenance at the Edge",
           description:
-            "Leverage BRYCK AI to monitor machine health in real-time, detect anomalies, and predict equipment failures before they cause downtime.",
+            "Leverage BRYCK AI to monitor machine health in real-time, detect anomalies and predict equipment failures before they cause downtime.",
           points: [
             "Real-time vibration and temperature analytics",
             "Predictive failure alerts",
@@ -389,7 +389,7 @@ const SolutionPage = () => {
       content: {
         title: "Next-Gen Aerospace Data Systems",
         description:
-          "Our aerospace solutions leverage high-performance platforms to deliver real-time data processing, secure storage, and low-latency analytics onboard aircraft, satellites, and UAVs. Built for extreme conditions, these systems support mission-critical operations and accelerate decision-making at the edge.",
+          "Our aerospace solutions leverage high-performance platforms to deliver real-time data processing, secure storage and low-latency analytics onboard aircraft, satellites and UAVs. Built for extreme conditions, these systems support mission-critical operations and accelerate decision-making at the edge.",
         image: "/industriesOPT/aserospace-1.webp",
       },
       intro: {
@@ -397,7 +397,7 @@ const SolutionPage = () => {
         subtitle:
           "Powering autonomous flight and space operations with onboard intelligence",
         description:
-          "Capture, process, and analyze flight and satellite data in real-time. Our aerospace solutions provide secure, low-latency insights for UAVs, aircraft, and satellite operations. Enable predictive maintenance, enhance situational awareness, and streamline mission-critical workflows with robust, high-performance edge computing platforms.",
+          "Capture, process and analyze flight and satellite data in real-time. Our aerospace solutions provide secure, low-latency insights for UAVs, aircraft and satellite operations. Enable predictive maintenance, enhance situational awareness and streamline mission-critical workflows with robust, high-performance edge computing platforms.",
         image: "/industriesOPT/aero2.webp",
         features: [
           {
@@ -408,7 +408,7 @@ const SolutionPage = () => {
           {
             title: "Massive Data Capture",
             description:
-              "Petabyte-scale storage for flight test data, sensor telemetry, and mission recordings",
+              "Petabyte-scale storage for flight test data, sensor telemetry and mission recordings",
           },
           {
             title: "Real-Time Processing",
@@ -470,7 +470,7 @@ const SolutionPage = () => {
       content: {
         title: "Transforming Energy with Edge Intelligence",
         description:
-          "Our energy solutions provide rugged, high-performance EdgeAI platforms that enable predictive maintenance, grid optimization, and secure operations. By bringing intelligence directly to the source, energy providers can reduce downtime, improve efficiency, and ensure resilient infrastructure.",
+          "Our energy solutions provide rugged, high-performance EdgeAI platforms that enable predictive maintenance, grid optimization and secure operations. By bringing intelligence directly to the source, energy providers can reduce downtime, improve efficiency and ensure resilient infrastructure.",
         image: "/industriesOPT/energy3.webp",
       },
       intro: {
@@ -478,7 +478,7 @@ const SolutionPage = () => {
         subtitle:
           "Optimizing grid reliability and renewable integration with predictive analytics",
         description:
-          "Monitor and optimize your energy infrastructure in real-time. Our EdgeAI solutions provide predictive insights, secure data handling, and smarter operations for modern energy networks. Reduce operational costs, prevent unplanned outages, and ensure resilient grid performance with advanced analytics and AI-driven decision support.",
+          "Monitor and optimize your energy infrastructure in real-time. Our EdgeAI solutions provide predictive insights, secure data handling and smarter operations for modern energy networks. Reduce operational costs, prevent unplanned outages and ensure resilient grid performance with advanced analytics and AI-driven decision support.",
         image: "/industriesOPT/energy12.webp",
         features: [
           {
@@ -499,7 +499,7 @@ const SolutionPage = () => {
           {
             title: "Renewable Integration",
             description:
-              "AI optimization for solar, wind, and other renewable energy source management",
+              "AI optimization for solar, wind and other renewable energy source management",
           },
         ],
       },
@@ -507,7 +507,7 @@ const SolutionPage = () => {
         {
           title: "Smart Grid Edge Intelligence",
           description:
-            "Enable local AI-driven decision making for grid stability, load balancing, and fault detection even in disconnected environments.",
+            "Enable local AI-driven decision making for grid stability, load balancing and fault detection even in disconnected environments.",
           points: [
             "Edge AI for local decision-making",
             "Faster outage detection",
@@ -517,7 +517,7 @@ const SolutionPage = () => {
         {
           title: "Renewable Site Monitoring",
           description:
-            "Deploy BRYCK AI at solar and wind farms to analyze performance metrics, detect anomalies, and optimize energy yield.",
+            "Deploy BRYCK AI at solar and wind farms to analyze performance metrics, detect anomalies and optimize energy yield.",
           points: [
             "Predictive anomaly detection",
             "Remote site monitoring",
@@ -527,7 +527,7 @@ const SolutionPage = () => {
         {
           title: "Oil & Gas Infrastructure Safety",
           description:
-            "Process sensor and camera data at remote oil rigs or pipelines to detect leaks, monitor operations, and trigger emergency alerts.",
+            "Process sensor and camera data at remote oil rigs or pipelines to detect leaks, monitor operations and trigger emergency alerts.",
           points: [
             "Leak and hazard detection",
             "Real-time monitoring",

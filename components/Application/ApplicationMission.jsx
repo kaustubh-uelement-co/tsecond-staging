@@ -31,7 +31,7 @@ const ApplicationMission = () => {
           <div className="space-y-6">
             <p className="font-poppins-semibold">
               Our advanced Edge AI and storage platforms are engineered for the
-              most demanding conditions disconnected, power-denied, and
+              most demanding conditions disconnected, power-denied and
               communication restricted.
             </p>
             <p className="mt-2 font-poppins-semibold">

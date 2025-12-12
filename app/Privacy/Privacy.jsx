@@ -25,7 +25,7 @@ const Privacy = () => {
                         </h2>
                         <p>
                             Welcome to Tsecond. This Privacy Policy explains how we collect,
-                            use, and protect your information when you visit our website or
+                            use and protect your information when you visit our website or
                             interact with our products and services. By using our site, you
                             agree to the terms described in this policy.
                         </p>
@@ -37,9 +37,9 @@ const Privacy = () => {
                         </h2>
                         <p>
                             We may collect personal information such as your name, email
-                            address, phone number, company name, and any details submitted
+                            address, phone number, company name and any details submitted
                             through contact forms or service requests. We also collect
-                            non-personal data such as browser type, device information, and
+                            non-personal data such as browser type, device information and
                             IP address for analytics and security purposes.
                         </p>
                     </section>
@@ -114,7 +114,7 @@ const Privacy = () => {
                         </h2>
                         <p>
                             We may update this Privacy Policy periodically. The latest version
-                            will always be available on this page, and the effective date will
+                            will always be available on this page and the effective date will
                             be updated accordingly.
                         </p>
                     </section>

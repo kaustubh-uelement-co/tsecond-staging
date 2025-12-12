@@ -3,8 +3,6 @@ import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
 import ContactUs from "@components/ContactUs/ContactUs";
 
-
-
 export const metadata = {
   title: "Contact TSecond | Get in Touch with Our Team",
   description:

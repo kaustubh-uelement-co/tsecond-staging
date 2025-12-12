@@ -64,7 +64,7 @@ const Devcom = () => {
               today announced it has entered into a Cooperative Research &
               Development Agreement (CRADA) with the U.S. Army Combat
               Capabilities Development Command (DEVCOM) Command, Control,
-              Communications, Computers, Cyber, Intelligence, Surveillance, and
+              Communications, Computers, Cyber, Intelligence, Surveillance and
               Reconnaissance (C5ISR) Center.
             </p>
 
@@ -83,7 +83,7 @@ const Devcom = () => {
 
             <p className="mb-6 text-[#232323] dark:text-[#fff]">
               The CRADA establishes a collaborative framework for evaluating the
-              performance of Tsecond's reduced-SWaP (size, weight, and power) AI
+              performance of Tsecond's reduced-SWaP (size, weight and power) AI
               computing system in support of U.S. Army-relevant missions. The
               research effort will focus on assessing the execution of
               AI/ML-based Aided Target Detection and Recognition (AITDR) models
@@ -114,10 +114,10 @@ const Devcom = () => {
             <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
               The agreement, executed under the authority of the Federal
               Technology Transfer Act of 1986, will allow joint testing,
-              demonstrations, and exploratory research between Tsecond and the
+              demonstrations and exploratory research between Tsecond and the
               C5ISR Center. The collaboration aligns with the Army's mission to
               advance next-generation technologies for intelligence,
-              surveillance, and reconnaissance, ensuring U.S. forces maintain a
+              surveillance and reconnaissance, ensuring U.S. forces maintain a
               decisive edge in contested and data-intensive environments.
             </p>
           </div>
@@ -153,16 +153,16 @@ const Devcom = () => {
                   processing capabilities directly to the tactical edge,
                   enabling {defenceText()} and government teams to act on critical
                   information in real time. By combining ruggedized storage,
-                  secure data movement, and accelerated analytics, the solution
+                  secure data movement and accelerated analytics, the solution
                   transforms raw sensor data into mission-ready intelligence,
                   even in bandwidth-constrained or disconnected environments.
                   <br />
                   <br />
                   This integrated architecture supports high-rate streams from
-                  full-motion video, radar, and other ISR platforms, applying AI
-                  models for detection, classification, and alerting without
+                  full-motion video, radar and other ISR platforms, applying AI
+                  models for detection, classification and alerting without
                   needing constant connectivity to central data centers. The
-                  result is faster decisions, reduced analyst workload, and a
+                  result is faster decisions, reduced analyst workload and a
                   more resilient intelligence pipeline that keeps pace with
                   rapidly evolving mission demands.
                 </p>
@@ -207,7 +207,7 @@ const Devcom = () => {
               For Tsecond, the CRADA represents an opportunity to incorporate
               direct field feedback into future iterations of its products,
               ensuring its edge AI infrastructure continues to meet the
-              stringent performance, security, and interoperability standards
+              stringent performance, security and interoperability standards
               demanded by modern {defenceText()} operations.
             </p>
 
@@ -249,7 +249,7 @@ const Devcom = () => {
             <p className="mb-6 leading-relaxed text-[#232323] dark:text-[#fff]">
               Tsecond is a {defenceText()} tech company specializing in
               mission-critical, low SWaP edge AI and storage infrastructure. Its
-              flagship product, BRYCK, is engineered for secure, high-speed, and
+              flagship product, BRYCK, is engineered for secure, high-speed and
               rugged edge AI processing, enabling customers to operate
               efficiently in the most complex and mission-critical environments.
             </p>

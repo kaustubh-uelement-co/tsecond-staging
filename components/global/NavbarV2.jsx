@@ -251,7 +251,7 @@ const NavbarV2 = () => {
         {
           name: "Tsecond-NVIDIA",
           id: "partners",
-          desc: "Solutions built for Autonomy, Security, and Speed.",
+          desc: "Solutions built for Autonomy, Security and Speed.",
         },
       ],
     },
@@ -294,9 +294,9 @@ const NavbarV2 = () => {
 
   const solutionsImageData = {
     imageSrc: "/publicOPT/tsec-nvidia-v3.webp",
-    title: "SOLUTIONS BUILT FOR AUTONOMY, SECURITY, AND SPEED.",
+    title: "SOLUTIONS BUILT FOR AUTONOMY, SECURITY and SPEED.",
     description:
-      "Empowering defense, enterprise, and industrial missions through edge intelligence and real-time decision-making.",
+      "Empowering defense, enterprise and industrial missions through edge intelligence and real-time decision-making.",
   };
 
   const navItems = [

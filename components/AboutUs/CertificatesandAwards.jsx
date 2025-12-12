@@ -198,7 +198,7 @@ const CertificatesAndAwards = () => {
         <p className="fl3 text-[var(--muted)] mb-6 md:mb-12 md:w-[70%] w-full">
           Tsecond is proud to be recognized with industry-leading certifications
           and prestigious awards, reflecting our unwavering commitment to
-          technological excellence, innovation, and impact at the edge.
+          technological excellence, innovation and impact at the edge.
         </p>
 
         {/* Swiper Section */}

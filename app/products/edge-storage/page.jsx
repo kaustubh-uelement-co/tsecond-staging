@@ -49,7 +49,7 @@ const productsData = {
 const defaultMeta = {
   title: "Edge Storage Products | Tsecond",
   description:
-    "Mission-critical edge storage devices. BRYCK Block, BRYCK Cube, BRYCK Mini, and petabyte-scale storage for secure air-gapped environments.",
+    "Mission-critical edge storage devices. BRYCK Block, BRYCK Cube, BRYCK Mini and petabyte-scale storage for secure air-gapped environments.",
   image:
     "https://tsecondtest.thedigitaldrift.in/block-image.png",
   url: "https://tsecondtest.thedigitaldrift.in/products/edge-storage",

@@ -103,7 +103,7 @@ const ProductsDataCenter = () => {
         desc2:
           "Empower Edge AI with Unmatched Compute and Storage in a Single Rack Solution.",
         desc3:
-          "The AI Rack Solution combines Tsecond’s APU and BRYCK Block into configurable rack systems, optimized for defense, aerospace, enterprise, and data center environments. This modular setup transforms existing U.2 servers into high-density AI platforms, supporting generative AI, LLMs, and vision workloads with up to 3PB storage and 7680 TOPS compute per 2U server. In a full 42U rack with 21 x 2U servers (each with 24 U.2 slots), achieve 64.5 PB total storage using BRYCK Blocks or 161,280 TOPS compute using APUs, enabling petabyte-scale data handling and massive AI inferencing without PCIe modifications.",
+          "The AI Rack Solution combines Tsecond’s APU and BRYCK Block into configurable rack systems, optimized for defense, aerospace, enterprise and data center environments. This modular setup transforms existing U.2 servers into high-density AI platforms, supporting generative AI, LLMs and vision workloads with up to 3PB storage and 7680 TOPS compute per 2U server. In a full 42U rack with 21 x 2U servers (each with 24 U.2 slots), achieve 64.5 PB total storage using BRYCK Blocks or 161,280 TOPS compute using APUs, enabling petabyte-scale data handling and massive AI inferencing without PCIe modifications.",
       },
 
       sectionTwo: [
@@ -113,11 +113,11 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Petabyte Storage for Enterprise Data Lakes",
-          desc: "Provides 128TB per BRYCK Block with software-defined RAID and AES-256 encryption, yielding 64.5 PB in 42U for secure, high-utilization (99%) storage of vast datasets from sensors, surveillance, and AI platforms in critical infrastructure.",
+          desc: "Provides 128TB per BRYCK Block with software-defined RAID and AES-256 encryption, yielding 64.5 PB in 42U for secure, high-utilization (99%) storage of vast datasets from sensors, surveillance and AI platforms in critical infrastructure.",
         },
         {
           title: "Unified Edge-to-Core Scalability",
-          desc: "Operates from tactical edges (0°C to 60°C) to enterprise data centers, with field-repairable modularity ensuring 99.9% uptime, 3.5GB/s throughput, and seamless integration into VPX, edge servers, or hyperscale racks for continuous mission or business operations.",
+          desc: "Operates from tactical edges (0°C to 60°C) to enterprise data centers, with field-repairable modularity ensuring 99.9% uptime, 3.5GB/s throughput and seamless integration into VPX, edge servers, or hyperscale racks for continuous mission or business operations.",
         },
       ],
 
@@ -128,7 +128,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Fault-Tolerant Modularity",
-          desc: "Eight independent NVMe controllers per BRYCK Block and AI processors per APU eliminate single points of failure, supporting RAID 5/6, erasure coding, and hot-swappable repairs for enterprise reliability beyond traditional SSDs.",
+          desc: "Eight independent NVMe controllers per BRYCK Block and AI processors per APU eliminate single points of failure, supporting RAID 5/6, erasure coding and hot-swappable repairs for enterprise reliability beyond traditional SSDs.",
         },
         {
           title: "Extreme Density and Efficiency",
@@ -140,7 +140,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Framework-Agnostic Integration",
-          desc: "Supports TensorFlow, PyTorch, ONNX, and pre-trained models via AI SDK, facilitating rapid enterprise adoption for generative AI and analytics, trusted in sectors from Boeing to government data centers.",
+          desc: "Supports TensorFlow, PyTorch, ONNX and pre-trained models via AI SDK, facilitating rapid enterprise adoption for generative AI and analytics, trusted in sectors from Boeing to government data centers.",
         },
       ],
       deploymentReadyPlatforms: [],
@@ -153,7 +153,7 @@ const ProductsDataCenter = () => {
       logoimage: "/productsNewOPT/BRONTO_STORlogo.webp",
       datasheet: "/Tsecond_BRONTO-STOR_datasheet.pdf",
       description:
-        "BRYCK Bronto Stor is a rugged, compact, and high-performance AI inferencing platform integrated with high-speed data storage designed for edge environments such as drones, robotics, autonomous vehicles, and video cameras. It provides a small form factor solution delivering unmatched edge AI compute with integrated NVMe storage, enabling real-time inference at the edge where data is generated, reducing dependency on cloud connectivity and data centers.",
+        "BRYCK Bronto Stor is a rugged, compact and high-performance AI inferencing platform integrated with high-speed data storage designed for edge environments such as drones, robotics, autonomous vehicles and video cameras. It provides a small form factor solution delivering unmatched edge AI compute with integrated NVMe storage, enabling real-time inference at the edge where data is generated, reducing dependency on cloud connectivity and data centers.",
       accordionData: [
         {
           title: "Storage Node (All Flash)",
@@ -235,7 +235,7 @@ const ProductsDataCenter = () => {
           subDesc:
             '"Lightweight Edge AI Platform with Enterprise-Class Security and Reliability."',
           paragraphs: [
-            "The BRYCK Bronto Stor is a pioneering edge AI platform designed specifically for compact, high-speed inferencing and storage where size, power, and resilience are critical. Catering to use cases such as autonomous drones, smart cameras, industrial robots, and mobile AI devices, it delivers 104 TOPS of AI performance with INT8 precision in a rugged, MIL-STD certified enclosure. The integrated NVMe SSD storage provides up to 64 TB capacity with data throughput of 1 GB/s, enabling rapid data access and processing locally to reduce latency and dependence on cloud infrastructure. Equipped with six ARM A78 cores, the platform balances powerful AI computation with efficient energy use, consuming up to 64 watts of power.",
+            "The BRYCK Bronto Stor is a pioneering edge AI platform designed specifically for compact, high-speed inferencing and storage where size, power and resilience are critical. Catering to use cases such as autonomous drones, smart cameras, industrial robots and mobile AI devices, it delivers 104 TOPS of AI performance with INT8 precision in a rugged, MIL-STD certified enclosure. The integrated NVMe SSD storage provides up to 64 TB capacity with data throughput of 1 GB/s, enabling rapid data access and processing locally to reduce latency and dependence on cloud infrastructure. Equipped with six ARM A78 cores, the platform balances powerful AI computation with efficient energy use, consuming up to 64 watts of power.",
           ],
           items: [
             {
@@ -265,9 +265,9 @@ const ProductsDataCenter = () => {
           "Scale Exabyte, Ignite AI: BRONTOSTOR – Unified Storage for the Edge Revolution",
         desc: "Empower exabyte-scale AI and edge computing with hyperconverged, software-defined storage that delivers unmatched performance and flexibility.",
         desc2:
-          "BRONTOSTOR powers AI/ML and edge computing with software-defined, hyperconverged storage scaling to 8 exabyte, low-latency access, and multi-protocol support on your hardware.",
+          "BRONTOSTOR powers AI/ML and edge computing with software-defined, hyperconverged storage scaling to 8 exabyte, low-latency access and multi-protocol support on your hardware.",
         desc3:
-          "BRONTOSTOR is a high-performance, distributed data platform designed for AI/ML, cloud, and enterprise environments, scaling seamlessly from 64TB to 8 exabyte across up to 8,000 nodes. It supports file, block, and object storage under a single global namespace, ensuring low-latency access and high throughput for demanding workloads on customer-chosen hardware like NVMe SSDs or HDDs. Ideal for micro cloud datacenters and edge deployments, it integrates with Linux, Kubernetes, and NVIDIA GPU direct storage for real-time analytics in industries such as telecom, manufacturing, and defense.",
+          "BRONTOSTOR is a high-performance, distributed data platform designed for AI/ML, cloud and enterprise environments, scaling seamlessly from 64TB to 8 exabyte across up to 8,000 nodes. It supports file, block and object storage under a single global namespace, ensuring low-latency access and high throughput for demanding workloads on customer-chosen hardware like NVMe SSDs or HDDs. Ideal for micro cloud datacenters and edge deployments, it integrates with Linux, Kubernetes and NVIDIA GPU direct storage for real-time analytics in industries such as telecom, manufacturing and defense.",
       },
 
       sectionTwo: [
@@ -281,7 +281,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Secure, Cost-Effective Storage",
-          desc: "In high-security sectors like defense electronics, BRONTOSTOR offers AES-256 encryption, up to 8,000 snapshots, and erasure coding for data redundancy, running on affordable customer hardware to lower TCO while handling up to 10,000 containers.",
+          desc: "In high-security sectors like defense electronics, BRONTOSTOR offers AES-256 encryption, up to 8,000 snapshots and erasure coding for data redundancy, running on affordable customer hardware to lower TCO while handling up to 10,000 containers.",
         },
       ],
 
@@ -292,7 +292,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Unified Multi-Protocol Support",
-          desc: "It consolidates file, block, and object access (including RDMA and POSIX) in one platform, eliminating the need for separate systems and simplifying diverse workloads from containers to REST APIs.",
+          desc: "It consolidates file, block and object access (including RDMA and POSIX) in one platform, eliminating the need for separate systems and simplifying diverse workloads from containers to REST APIs.",
         },
         {
           title: "Software-Defined Flexibility",
@@ -304,7 +304,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Robust Data Protection",
-          desc: "Features advanced AES-256 encryption, replication, erasure coding, and async replication across sites, providing enterprise-grade security and up to 8,000 snapshots for mission-critical applications like defense storage.",
+          desc: "Features advanced AES-256 encryption, replication, erasure coding and async replication across sites, providing enterprise-grade security and up to 8,000 snapshots for mission-critical applications like defense storage.",
         },
       ],
       deploymentReadyPlatforms: [],
@@ -318,7 +318,7 @@ const ProductsDataCenter = () => {
       logoimage: "/productsNewOPT/T2-FX.webp",
       datasheet: "/Tsecond_T2-FX_datasheet.pdf",
       description:
-        "T2-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments. It delivers exceptional performance, reliability, and security for demanding workflows across Media, Aerospace, and Defense sectors.",
+        "T2-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments. It delivers exceptional performance, reliability and security for demanding workflows across Media, Aerospace and Defense sectors.",
       accordionData: [
         {
           title: "Model",
@@ -361,22 +361,22 @@ const ProductsDataCenter = () => {
         {
           image: "/productsOPT/subpage/t2fx-block1.webp",
           heading: "Unified Storage Solution for the Modern Edge",
-          subDesc: `"T2-FX redefines edge-to-core data infrastructure with hyperconverged, self-healing storage that ensures data availability, consistency, and performance—anywhere you deploy."`,
+          subDesc: `"T2-FX redefines edge-to-core data infrastructure with hyperconverged, self-healing storage that ensures data availability, consistency and performance—anywhere you deploy."`,
           texts: [
             {
               title: "High Throughput Architecture",
               content:
-                "Parallel I/O architecture with optimized NVMe performance enables ultra-fast data ingestion, retrieval, and analysis.",
+                "Parallel I/O architecture with optimized NVMe performance enables ultra-fast data ingestion, retrieval and analysis.",
             },
             {
               title: "Self-Healing Platform",
               content:
-                "Built-in software stack ensures continuous data integrity, protection from hardware and software failures, and automated recovery.",
+                "Built-in software stack ensures continuous data integrity, protection from hardware and software failures and automated recovery.",
             },
             {
               title: "Flexible Data Access",
               content:
-                "Native support for NFS, SMB, and S3 protocols allows seamless integration into enterprise and cloud environments.",
+                "Native support for NFS, SMB and S3 protocols allows seamless integration into enterprise and cloud environments.",
             },
           ],
         },
@@ -385,15 +385,15 @@ const ProductsDataCenter = () => {
           heading: "Seamless Cloud and Edge Integration",
           subDesc: `"Designed to bridge cloud and edge workloads effortlessly, T2-FX ensures consistent performance and management across distributed environments."`,
           paragraphs: [
-            "With native support for AWS S3, Azure Blob, and Google Cloud Object Storage, T2-FX simplifies hybrid cloud deployment while maintaining control and security of mission-critical data.",
-            "The BRONTO STOR management interface offers comprehensive performance monitoring, system health tracking, and data access management through web and REST APIs.",
-            "Deployable anywhere—from enterprise data centers to tactical edge missions—T2-FX accelerates data capture, processing, and analysis while maintaining rugged reliability and operational flexibility.",
+            "With native support for AWS S3, Azure Blob and Google Cloud Object Storage, T2-FX simplifies hybrid cloud deployment while maintaining control and security of mission-critical data.",
+            "The BRONTO STOR management interface offers comprehensive performance monitoring, system health tracking and data access management through web and REST APIs.",
+            "Deployable anywhere—from enterprise data centers to tactical edge missions—T2-FX accelerates data capture, processing and analysis while maintaining rugged reliability and operational flexibility.",
           ],
           items: [
             {
               title: "Media & Entertainment",
               content:
-                "Delivers ultra-fast, parallel data access for real-time editing, rendering, and post-production pipelines.",
+                "Delivers ultra-fast, parallel data access for real-time editing, rendering and post-production pipelines.",
             },
             {
               title: "Aerospace & Defense",
@@ -403,7 +403,7 @@ const ProductsDataCenter = () => {
             {
               title: "Industrial Edge",
               content:
-                "Supports AI-driven analytics, sensor data capture, and real-time edge computation with superior uptime.",
+                "Supports AI-driven analytics, sensor data capture and real-time edge computation with superior uptime.",
             },
             {
               title: "Cloud-Connected Data Centers",
@@ -417,34 +417,34 @@ const ProductsDataCenter = () => {
         title: "T2-FX: Unified NVMe Storage for Mission-Critical Environments",
         desc: "T2-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments.",
         desc2:
-          "It delivers exceptional performance, reliability, and security for demanding workflows across Media, Aerospace, and Defense sectors.",
+          "It delivers exceptional performance, reliability and security for demanding workflows across Media, Aerospace and Defense sectors.",
         desc3:
-          "T2-FX redefines edge-to-core data infrastructure with hyperconverged, self-healing storage that ensures data availability, consistency, and performance—anywhere you deploy.",
+          "T2-FX redefines edge-to-core data infrastructure with hyperconverged, self-healing storage that ensures data availability, consistency and performance—anywhere you deploy.",
       },
 
       sectionTwo: [
         {
           title: "High Throughput Architecture",
-          desc: "Parallel I/O architecture with optimized NVMe performance enables ultra-fast data ingestion, retrieval, and analysis.",
+          desc: "Parallel I/O architecture with optimized NVMe performance enables ultra-fast data ingestion, retrieval and analysis.",
         },
         {
           title: "Self-Healing Platform",
-          desc: "Built-in software stack ensures continuous data integrity, protection from hardware and software failures, and automated recovery.",
+          desc: "Built-in software stack ensures continuous data integrity, protection from hardware and software failures and automated recovery.",
         },
         {
           title: "Flexible Data Access",
-          desc: "Native support for NFS, SMB, and S3 protocols allows seamless integration into enterprise and cloud environments.",
+          desc: "Native support for NFS, SMB and S3 protocols allows seamless integration into enterprise and cloud environments.",
         },
         {
           title: "Seamless Cloud and Edge Integration",
-          desc: "Designed to bridge cloud and edge workloads effortlessly, T2-FX ensures consistent performance and management across distributed environments. Native support for AWS S3, Azure Blob, and Google Cloud Object Storage simplifies hybrid cloud deployment while maintaining control and security of mission-critical data.",
+          desc: "Designed to bridge cloud and edge workloads effortlessly, T2-FX ensures consistent performance and management across distributed environments. Native support for AWS S3, Azure Blob and Google Cloud Object Storage simplifies hybrid cloud deployment while maintaining control and security of mission-critical data.",
         },
       ],
 
       keycapabilities: [
         {
           title: "Media & Entertainment",
-          desc: "Delivers ultra-fast, parallel data access for real-time editing, rendering, and post-production pipelines.",
+          desc: "Delivers ultra-fast, parallel data access for real-time editing, rendering and post-production pipelines.",
         },
         {
           title: "Aerospace & Defense",
@@ -536,23 +536,23 @@ const ProductsDataCenter = () => {
       //     texts: [
       //        {
         //   title: "TSA Carry-On Compliant Flyaway Kit",
-        //   content: "MIL-STD rugged transport case with telescoping handle, wheels, and <30 lbs weight (including space for laptop); quick field setup and repairable components for rapid tactical deployment.",
+        //   content: "MIL-STD rugged transport case with telescoping handle, wheels and <30 lbs weight (including space for laptop); quick field setup and repairable components for rapid tactical deployment.",
         // },
         // {
         //   title: "Petabyte-Scale All-Flash Storage",
-        //   content: "Up to 1 PB NVMe storage (128/256/512 TB options) with RAID 5/6, self-encrypting SSDs, tamper-resistant drives, and self-healing auto data corruption recovery.",
+        //   content: "Up to 1 PB NVMe storage (128/256/512 TB options) with RAID 5/6, self-encrypting SSDs, tamper-resistant drives and self-healing auto data corruption recovery.",
         // },
         // {
         //   title: "Hyperconverged Edge AI Power",
-        //   content: "128 AMD EPYC cores, 2 TB 3200 MHz ECC RAM, and NVIDIA RTX 4000 GPU for local model training/inference, running 120+ pre-trained models and LLMs (LLaMA, Gemma, Mistral, Qwen) completely air-gapped.",
+        //   content: "128 AMD EPYC cores, 2 TB 3200 MHz ECC RAM and NVIDIA RTX 4000 GPU for local model training/inference, running 120+ pre-trained models and LLMs (LLaMA, Gemma, Mistral, Qwen) completely air-gapped.",
         // },
         // {
         //   title: "100 Gbps Network Throughput",
-        //   content: "8 configurable Ethernet ports + 2x 10 GbE base; options for 100G QSFP28, 40G/25G SFP28, or 10G/1G SFP+ NICs—ideal for cyber analytics, forensics, and high-rate data ingest.",
+        //   content: "8 configurable Ethernet ports + 2x 10 GbE base; options for 100G QSFP28, 40G/25G SFP28, or 10G/1G SFP+ NICs—ideal for cyber analytics, forensics and high-rate data ingest.",
         // },
         // {
         //   title: "BRYCK OS with Full Ecosystem",
-        //   content: "Native support for Ubuntu/Red Hat/Windows, VMware vSphere, containers/VMs, AWS Systems Manager, S3/Azure Blob/GCP Object integration, and API-based air-gapped operation."
+        //   content: "Native support for Ubuntu/Red Hat/Windows, VMware vSphere, containers/VMs, AWS Systems Manager, S3/Azure Blob/GCP Object integration and API-based air-gapped operation."
         // },
       //     ],
       //   },
@@ -590,23 +590,23 @@ const ProductsDataCenter = () => {
       sectionTwo: [
         {
           title: "TSA Carry-On Compliant Flyaway Kit",
-          desc: "MIL-STD rugged transport case with telescoping handle, wheels, and <30 lbs weight (including space for laptop); quick field setup and repairable components for rapid tactical deployment.",
+          desc: "MIL-STD rugged transport case with telescoping handle, wheels and <30 lbs weight (including space for laptop); quick field setup and repairable components for rapid tactical deployment.",
         },
         {
           title: "Petabyte-Scale All-Flash Storage",
-          desc: "Up to 1 PB NVMe storage (128/256/512 TB options) with RAID 5/6, self-encrypting SSDs, tamper-resistant drives, and self-healing auto data corruption recovery.",
+          desc: "Up to 1 PB NVMe storage (128/256/512 TB options) with RAID 5/6, self-encrypting SSDs, tamper-resistant drives and self-healing auto data corruption recovery.",
         },
         {
           title: "Hyperconverged Edge AI Power",
-          desc: "128 AMD EPYC cores, 2 TB 3200 MHz ECC RAM, and NVIDIA RTX 4000 GPU for local model training/inference, running 120+ pre-trained models and LLMs (LLaMA, Gemma, Mistral, Qwen) completely air-gapped.",
+          desc: "128 AMD EPYC cores, 2 TB 3200 MHz ECC RAM and NVIDIA RTX 4000 GPU for local model training/inference, running 120+ pre-trained models and LLMs (LLaMA, Gemma, Mistral, Qwen) completely air-gapped.",
         },
         {
           title: "100 Gbps Network Throughput",
-          desc: "8 configurable Ethernet ports + 2x 10 GbE base; options for 100G QSFP28, 40G/25G SFP28, or 10G/1G SFP+ NICs—ideal for cyber analytics, forensics, and high-rate data ingest.",
+          desc: "8 configurable Ethernet ports + 2x 10 GbE base; options for 100G QSFP28, 40G/25G SFP28, or 10G/1G SFP+ NICs—ideal for cyber analytics, forensics and high-rate data ingest.",
         },
         {
           title: "BRYCK OS with Full Ecosystem",
-          desc: "Native support for Ubuntu/Red Hat/Windows, VMware vSphere, containers/VMs, AWS Systems Manager, S3/Azure Blob/GCP Object integration, and API-based air-gapped operation."
+          desc: "Native support for Ubuntu/Red Hat/Windows, VMware vSphere, containers/VMs, AWS Systems Manager, S3/Azure Blob/GCP Object integration and API-based air-gapped operation."
         },
       ],
 
@@ -634,7 +634,7 @@ const ProductsDataCenter = () => {
       logoimage: "/productsNewOPT/T2-HX.webp",
       datasheet: "/Tsecond_T2-HX_datasheet.pdf",
       description:
-        "T2-HX is a 2U rack-mountable, spinning media-based storage system engineered for cost-efficient performance. With up to 250TB raw capacity and advanced self-healing capabilities, it ensures reliable, secure, and high-throughput data storage for Media, Defense, and Enterprise applications.",
+        "T2-HX is a 2U rack-mountable, spinning media-based storage system engineered for cost-efficient performance. With up to 250TB raw capacity and advanced self-healing capabilities, it ensures reliable, secure and high-throughput data storage for Media, Defense and Enterprise applications.",
     accordionData: [
   {
     title: "TRANSPORT CASE",
@@ -700,9 +700,9 @@ const ProductsDataCenter = () => {
       sections: [
         {
           image: "/productsOPT/subpage/block-image.webp",
-          heading: "Universally Compatible Data Capture, Process, and Store",
+          heading: "Universally Compatible Data Capture, Process and Store",
           subDesc:
-            "Deploy T2-HX anywhere — from enterprise data centers to mobile edges — for capturing, processing, and storing massive datasets efficiently.",
+            "Deploy T2-HX anywhere — from enterprise data centers to mobile edges — for capturing, processing and storing massive datasets efficiently.",
           texts: [
             {
               title: "Cost-Optimized File & Object Storage",
@@ -712,7 +712,7 @@ const ProductsDataCenter = () => {
             {
               title: "Enterprise-Grade Features",
               content:
-                "Supports RAID 5/6, snapshots, self-healing protection, and automated recovery against hardware or software failures.",
+                "Supports RAID 5/6, snapshots, self-healing protection and automated recovery against hardware or software failures.",
             },
             {
               title: "Unified Storage Solution",
@@ -725,7 +725,7 @@ const ProductsDataCenter = () => {
           image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading: "Seamless Integration with Cloud and Edge Ecosystems",
           subDesc:
-            "T2-HX bridges on-premise, edge, and multi-cloud environments, ensuring seamless data movement and analytics acceleration.",
+            "T2-HX bridges on-premise, edge and multi-cloud environments, ensuring seamless data movement and analytics acceleration.",
           paragraphs: [
             "T2-HX integrates easily into existing IT infrastructures using standard access interfaces — eliminating vendor lock-in and simplifying deployment across environments.",
             "Its high-throughput architecture enables parallel data processing, accelerating analysis and insights from edge to core.",
@@ -745,7 +745,7 @@ const ProductsDataCenter = () => {
             {
               title: "Cloud Integration",
               content:
-                "Native support for AWS S3, Azure Blob, Google Cloud Object Storage, and private cloud environments.",
+                "Native support for AWS S3, Azure Blob, Google Cloud Object Storage and private cloud environments.",
             },
             {
               title: "Built for Scale",
@@ -759,25 +759,25 @@ const ProductsDataCenter = () => {
       
       hero: {
         title: "Cost-Optimized, Universally Compatible File & Object Storage",
-        desc: "Meet T2-HX 2U HDD-based system delivering up to 264 TB with AES-256 encryption, self-healing software, and NFS/SMB/S3 support for seamless datacenter and enterprise deployments.",
+        desc: "Meet T2-HX 2U HDD-based system delivering up to 264 TB with AES-256 encryption, self-healing software and NFS/SMB/S3 support for seamless datacenter and enterprise deployments.",
         desc2:
           "Unlock Cost-Optimized, High-Capacity Storage for Datacenter Excellence",
         desc3:
-          "The T2-HX is a 2U rack-mountable HDD-based file and object storage system designed for enterprise datacenters, featuring 12 SAS/SATA drives with up to 264 TB raw capacity. Powered by 4th Generation AMD EPYC processors (up to 32 cores) and 64 GB memory, it integrates Bryck software for seamless NFS, SMB, and S3 access, enabling efficient data capture, processing, and storage in demanding environments like enterprise, defense, and media workflows. With dual M.1 GbE networking, RAID 5/6 protection, and a 3-year warranty, it ensures reliable, scalable performance for enterprise-scale operations.",
+          "The T2-HX is a 2U rack-mountable HDD-based file and object storage system designed for enterprise datacenters, featuring 12 SAS/SATA drives with up to 264 TB raw capacity. Powered by 4th Generation AMD EPYC processors (up to 32 cores) and 64 GB memory, it integrates Bryck software for seamless NFS, SMB and S3 access, enabling efficient data capture, processing and storage in demanding environments like enterprise, defense and media workflows. With dual M.1 GbE networking, RAID 5/6 protection and a 3-year warranty, it ensures reliable, scalable performance for enterprise-scale operations.",
       },
 
       sectionTwo: [
         {
           title: "Scalable High-Capacity Deployment",
-          desc: "T2-HX delivers up to 264 TB of raw storage in a compact 2U form factor, ideal for datacenters handling massive datasets from AI inferencing, edge computing, and federal data migrations, allowing seamless expansion without proprietary lock-ins.",
+          desc: "T2-HX delivers up to 264 TB of raw storage in a compact 2U form factor, ideal for datacenters handling massive datasets from AI inferencing, edge computing and federal data migrations, allowing seamless expansion without proprietary lock-ins.",
         },
         {
           title: "Enhanced Data Security and Resilience",
-          desc: "Built-in AES-256 hardware-accelerated encryption and self-healing software protect against hardware/software failures, snapshots, and corruption, making it a perfect fit for enterprise environments requiring compliant, secure storage for sensitive defense and aerospace applications.",
+          desc: "Built-in AES-256 hardware-accelerated encryption and self-healing software protect against hardware/software failures, snapshots and corruption, making it a perfect fit for enterprise environments requiring compliant, secure storage for sensitive defense and aerospace applications.",
         },
         {
           title: "Accelerated Insights and Integration",
-          desc: "Parallel I/O architecture combined with cloud-native S3, Azure BLOB, and Google Object support speeds up data processing and analytics at the edge or core datacenter, enabling enterprises to integrate with existing infrastructures for faster ROI on storage investments.",
+          desc: "Parallel I/O architecture combined with cloud-native S3, Azure BLOB and Google Object support speeds up data processing and analytics at the edge or core datacenter, enabling enterprises to integrate with existing infrastructures for faster ROI on storage investments.",
         },
       ],
 
@@ -792,7 +792,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Integrated Self-Healing Stack",
-          desc: "Advanced Bryck software provides automated RAID 5/6 snapshots, and failure recovery, differentiating it from basic storage by ensuring data consistency and uptime in mission-critical enterprise setups.",
+          desc: "Advanced Bryck software provides automated RAID 5/6 snapshots and failure recovery, differentiating it from basic storage by ensuring data consistency and uptime in mission-critical enterprise setups.",
         },
         {
           title: "Hardware-Accelerated Security",

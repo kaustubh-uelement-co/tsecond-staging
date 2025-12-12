@@ -31,7 +31,7 @@ const productsData = {
   "t2-fx": {
     title: "T2-FX | Tsecond",
     description:
-      "High-density compute node optimized for performance, energy efficiency, and enterprise-grade reliability.",
+      "High-density compute node optimized for performance, energy efficiency and enterprise-grade reliability.",
     image:
       "/landingOPT/bronto-stor11.webp",
     url: "https://tsecondtest.thedigitaldrift.in/products/data-center?tab=t2-fxr",

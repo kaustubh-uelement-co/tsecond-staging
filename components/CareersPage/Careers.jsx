@@ -205,12 +205,12 @@ export default function Careers() {
             {/* Text Section */}
             <div className="flex-1 flex flex-col justify-between bg-transparent p-2 pl-0 md:p-0">
               <h4 className="fl2 mb-4 lg:mb-10 md:-mt-2 text-justify md:!text-left">
-                Empowering organizations to act faster, think smarter, and
+                Empowering organizations to act faster, think smarter and
                 operate anywhere
               </h4>
               <p className=" leading-snug fl3 text-justify">
                 We believe the most powerful decisions happen at the edge—where
-                speed, resilience, and intelligence converge. Whether you're
+                speed, resilience and intelligence converge. Whether you're
                 defending nations, securing infrastructure, or driving
                 innovation, Tsecond is your force multiplier at the tactical
                 edge.

@@ -6,7 +6,7 @@ export const metadata = {
   title:
     "Tsecond Signs CRADA with U.S. Army C5ISR Center to Advance Edge AI for Defense Missions",
   description:
-    "Tsecond enters a Cooperative Research & Development Agreement with the U.S. Army DEVCOM C5ISR Center to evaluate BRYCK's low-SWaP edge AI capabilities for mission-critical AITDR, ISR, and tactical applications.",
+    "Tsecond enters a Cooperative Research & Development Agreement with the U.S. Army DEVCOM C5ISR Center to evaluate BRYCK's low-SWaP edge AI capabilities for mission-critical AITDR, ISR and tactical applications.",
   alternates: {
     canonical: "https://tsecondtest.thedigitaldrift.in/partners/devcom",
   },
@@ -14,7 +14,7 @@ export const metadata = {
     title:
       "Tsecond Signs CRADA with U.S. Army C5ISR Center to Advance Edge AI for Defense Missions",
     description:
-      "Tsecond enters a Cooperative Research & Development Agreement with the U.S. Army DEVCOM C5ISR Center to evaluate BRYCK's low-SWaP edge AI capabilities for mission-critical AITDR, ISR, and tactical applications.",
+      "Tsecond enters a Cooperative Research & Development Agreement with the U.S. Army DEVCOM C5ISR Center to evaluate BRYCK's low-SWaP edge AI capabilities for mission-critical AITDR, ISR and tactical applications.",
     url: "https://tsecondtest.thedigitaldrift.in/partners/devcom",
     siteName: "TSecond",
     images: [
@@ -33,7 +33,7 @@ export const metadata = {
     title:
       "Tsecond Signs CRADA with U.S. Army C5ISR Center to Advance Edge AI for Defense Missions",
     description:
-      "Tsecond enters a Cooperative Research & Development Agreement with the U.S. Army DEVCOM C5ISR Center to evaluate BRYCK's low-SWaP edge AI capabilities for mission-critical AITDR, ISR, and tactical applications.",
+      "Tsecond enters a Cooperative Research & Development Agreement with the U.S. Army DEVCOM C5ISR Center to evaluate BRYCK's low-SWaP edge AI capabilities for mission-critical AITDR, ISR and tactical applications.",
     images: [
       "https://tsecondtest.thedigitaldrift.in//usecaseOPT/tsecond-press-release.jpg",
     ],

@@ -12,7 +12,7 @@ const caseStudiesData = {
   Defense: [
     {
       title: "Operation Sentinel",
-      desc: `Highlights how modern defense operations leverage secure, upgraded communication systems and edge computing to deliver real-time intelligence, improved interoperability, and faster response in mission-critical environments.`,
+      desc: `Highlights how modern defense operations leverage secure, upgraded communication systems and edge computing to deliver real-time intelligence, improved interoperability and faster response in mission-critical environments.`,
       image: "/casestudyOPT/1-case-study.webp",
       labels: ["BRYCK AI", "Data Capture", "Edge Compute", "Backup"],
       images: [
@@ -26,7 +26,7 @@ const caseStudiesData = {
   Aerospace: [
     {
       title: "Space-Edge Computing",
-      desc: `Explores how aerospace missions benefit from localized data processing at the edge. Key highlights include reduced communication latency, AI-driven anomaly detection, and resilient onboard systems for space operations.`,
+      desc: `Explores how aerospace missions benefit from localized data processing at the edge. Key highlights include reduced communication latency, AI-driven anomaly detection and resilient onboard systems for space operations.`,
       image: "/casestudyOPT/2-case-study.webp",
       labels: ["Flight Data", "Navigation", "Telemetry", "AI Systems"],
       images: [
@@ -38,7 +38,7 @@ const caseStudiesData = {
     },
     {
       title: "Next-Gen Aviation Systems",
-      desc: `Predictive maintenance of aircraft using real-time data streams processed at the edge. reducing operational downtime, improved passenger safety, and enhanced fleet efficiency.`,
+      desc: `Predictive maintenance of aircraft using real-time data streams processed at the edge. reducing operational downtime, improved passenger safety and enhanced fleet efficiency.`,
       image: "/casestudyOPT/3-case-study.webp",
       labels: ["Flight Data", "Navigation", "Telemetry", "AI Systems"],
       images: [
@@ -52,7 +52,7 @@ const caseStudiesData = {
   Manufacturing: [
     {
       title: "Industry 4.0 Transformation",
-      desc: `smart factories leveraging edge intelligence to monitor production lines, predict equipment failures, and optimize workflows in real-time. highlighting automation, robotics integration, and scalable infrastructure designed to meet global manufacturing demands.`,
+      desc: `smart factories leveraging edge intelligence to monitor production lines, predict equipment failures and optimize workflows in real-time. highlighting automation, robotics integration and scalable infrastructure designed to meet global manufacturing demands.`,
       image: "/casestudyOPT/4a-case-study.webp",
       labels: ["Automation", "IoT", "Robotics", "Efficiency"],
       images: [
@@ -64,7 +64,7 @@ const caseStudiesData = {
     },
     {
       title: "Supply Chain Visibility",
-      desc: `Enhancing supply chain transparency with edge-based sensors and blockchain integration, resulting faster decision-making, reduced fraud risk, and improved logistics efficiency.`,
+      desc: `Enhancing supply chain transparency with edge-based sensors and blockchain integration, resulting faster decision-making, reduced fraud risk and improved logistics efficiency.`,
       image: "/casestudyOPT/4-case-study.webp",
       labels: ["Automation", "IoT", "Robotics", "Efficiency"],
       images: [
@@ -92,7 +92,7 @@ const caseStudiesData = {
   Energy: [
     {
       title: "Smart Grid Evolution",
-      desc: `Transforming traditional energy infrastructure into intelligent, data-driven systems that enhances renewable energy adoption, predictive maintenance of power assets, and real-time monitoring at the edge.`,
+      desc: `Transforming traditional energy infrastructure into intelligent, data-driven systems that enhances renewable energy adoption, predictive maintenance of power assets and real-time monitoring at the edge.`,
       image: "/casestudyOPT/6-case-study.webp",
       labels: ["Smart Grid", "Storage", "Sustainability", "Renewables"],
       images: [
@@ -106,7 +106,7 @@ const caseStudiesData = {
   Media: [
     {
       title: "Next-Gen Broadcast",
-      desc: `Live broadcasting by integrating ultra-low latency edge servers with advanced media compression techniques such as cloud-to-edge workflows, content security, and immersive viewer experiences for global audiences.`,
+      desc: `Live broadcasting by integrating ultra-low latency edge servers with advanced media compression techniques such as cloud-to-edge workflows, content security and immersive viewer experiences for global audiences.`,
       image: "/casestudyOPT/7-case-study.webp",
       labels: ["Content Flow", "Streaming", "Low Latency", "Analytics"],
       images: [

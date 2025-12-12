@@ -43,7 +43,7 @@ const Terms = () => {
                         <h2 className="sub-title text-[var(--foreground)] mb-3">3. Intellectual Property Rights</h2>
                         <p>
                             All content on this website, including but not limited to text,
-                            images, logos, graphics, and design elements, is the property of
+                            images, logos, graphics and design elements, is the property of
                             Tsecond or its licensors and is protected by copyright and
                             trademark laws. Unauthorized use, reproduction, or distribution is
                             strictly prohibited.

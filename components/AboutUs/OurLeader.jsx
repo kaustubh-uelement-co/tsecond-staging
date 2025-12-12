@@ -643,13 +643,13 @@ export default function OurLeaders() {
             Tsecond’s leadership team blends decades of industry expertise with
             a bold vision for AI-powered transformation. United by a passion for
             cutting-edge technology and strategic foresight, they lead
-            initiatives that push boundaries, ignite collaboration, and deliver
+            initiatives that push boundaries, ignite collaboration and deliver
             lasting impact. <br />
             <br />
-            With deep roots in engineering, business strategy, and research, our
+            With deep roots in engineering, business strategy and research, our
             leaders set new benchmarks in innovation guiding teams to build
             resilient, scalable solutions that redefine what’s possible at the
-            edge. Their commitment to excellence, mentorship, and
+            edge. Their commitment to excellence, mentorship and
             forward-thinking leadership fuels our mission to empower industries
             across the globe.
           </p>
@@ -670,7 +670,7 @@ export default function OurLeaders() {
       </div>
 
       <section className="w-full md:mt-20 mt-10">
-        {/* Grid: 3 columns for Leadership, Business, and Sales */}
+        {/* Grid: 3 columns for Leadership, Business and Sales */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {teams.map((team, colIdx) => (
             <div key={colIdx} className="space-y-4">

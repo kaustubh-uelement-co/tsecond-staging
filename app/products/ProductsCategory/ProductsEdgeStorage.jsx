@@ -33,7 +33,7 @@ const ProductsEdgeStorage = () => {
       isCube: false,
      datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
       description:
-        "BRYCK Block U.2 is a modular, high-capacity, and fault-tolerant NVMe SSD storage solution specifically designed for AI-driven workloads at the edge. It features a compact U.2 form factor that allows easy integration with existing edge deployments and seamless scalability to meet growing data and processing requirements. Equipped with eight independently managed modular NVMe controllers, BRYCK Block U.2 delivers flexible, high-performance storage optimized for demanding real-time AI applications.",
+        "BRYCK Block U.2 is a modular, high-capacity and fault-tolerant NVMe SSD storage solution specifically designed for AI-driven workloads at the edge. It features a compact U.2 form factor that allows easy integration with existing edge deployments and seamless scalability to meet growing data and processing requirements. Equipped with eight independently managed modular NVMe controllers, BRYCK Block U.2 delivers flexible, high-performance storage optimized for demanding real-time AI applications.",
       accordionData: [
         {
           title: "Capacity",
@@ -90,7 +90,7 @@ const ProductsEdgeStorage = () => {
             {
               title: "Fault Tolerance Options",
               content:
-                "Software-configurable RAID-5, RAID-6, and erasure coding for data resilience.",
+                "Software-configurable RAID-5, RAID-6 and erasure coding for data resilience.",
             },
             {
               title: "High Throughput",
@@ -106,7 +106,7 @@ const ProductsEdgeStorage = () => {
           subDesc:
             '"Tailored for Mission-Critical AI Workloads in Harsh Environments."',
           paragraphs: [
-            "The BRYCK Block U.2 represents a groundbreaking approach to AI-driven edge storage, offering unmatched modularity, resilience, and performance in a compact form factor. Designed specifically for the rigorous demands of real-time AI workloads in sectors such as defense, aerospace, industrial automation, and critical infrastructure, this solution provides 128 TB of raw NVMe SSD storage capacity. Its eight modular NVMe controllers operate independently, allowing customizable and fault-tolerant configurations through software-controlled RAID-5, RAID-6, or erasure coding. With a data throughput reaching up to 20 GB/s and advanced AES 256-bit encryption, the BRYCK Block U.2 ensures fast, secure data handling and makes it ideal for environments where data integrity and security are paramount.",
+            "The BRYCK Block U.2 represents a groundbreaking approach to AI-driven edge storage, offering unmatched modularity, resilience and performance in a compact form factor. Designed specifically for the rigorous demands of real-time AI workloads in sectors such as defense, aerospace, industrial automation and critical infrastructure, this solution provides 128 TB of raw NVMe SSD storage capacity. Its eight modular NVMe controllers operate independently, allowing customizable and fault-tolerant configurations through software-controlled RAID-5, RAID-6, or erasure coding. With a data throughput reaching up to 20 GB/s and advanced AES 256-bit encryption, the BRYCK Block U.2 ensures fast, secure data handling and makes it ideal for environments where data integrity and security are paramount.",
           ],
           items: [
             {
@@ -132,7 +132,7 @@ const ProductsEdgeStorage = () => {
         desc2:
           "World’s first fault-tolerant 128TB U.2 SSD — unbreakable storage for mission-critical edges.",
         desc3:
-          "BRYCK Block is a revolutionary modular NVMe SSD designed for tactical and rugged environments in defense, aerospace, industrial, and critical infrastructure sectors. Featuring eight independent NVMe modules within a single U.2 form factor, it delivers 128TB of high-throughput storage with built-in fault tolerance, enabling seamless integration into edge servers, VTX systems, and data centers with uninterrupted continuous data access and protection in bandwidth-constrained settings. It operates at just 25W while supporting AES-256 encryption and temperatures from 0°C to 60°C.",
+          "BRYCK Block is a revolutionary modular NVMe SSD designed for tactical and rugged environments in defense, aerospace, industrial and critical infrastructure sectors. Featuring eight independent NVMe modules within a single U.2 form factor, it delivers 128TB of high-throughput storage with built-in fault tolerance, enabling seamless integration into edge servers, VTX systems and data centers with uninterrupted continuous data access and protection in bandwidth-constrained settings. It operates at just 25W while supporting AES-256 encryption and temperatures from 0°C to 60°C.",
       },
 
       sectionTwo: [
@@ -169,7 +169,7 @@ const ProductsEdgeStorage = () => {
         },
         {
           title: "Plug-and-Play Versatility",
-          desc: "Seamlessly fits standard U.2 slots across BRYCK Mini, edge servers, VTX, and data centers, eliminating costly hardware changes while supporting TCG Opal 2.0 encryption for secure, compliant operations.",
+          desc: "Seamlessly fits standard U.2 slots across BRYCK Mini, edge servers, VTX and data centers, eliminating costly hardware changes while supporting TCG Opal 2.0 encryption for secure, compliant operations.",
         },
       ],
 
@@ -268,7 +268,7 @@ const ProductsEdgeStorage = () => {
             {
               title: "Connectivity",
               content:
-                "Supports SFP28/QSFP28 (2x 100Gbe or 8x 25Gbe), RJ45 1Gbe IPMI, and Micro USB management console.",
+                "Supports SFP28/QSFP28 (2x 100Gbe or 8x 25Gbe), RJ45 1Gbe IPMI and Micro USB management console.",
             },
             {
               title: "Portability",
@@ -289,7 +289,7 @@ const ProductsEdgeStorage = () => {
         desc2:
           "Its rugged design supports rapid deployment in mobile and edge scenarios, ensuring reliable storage for high-volume data capture without proprietary constraints.",
         desc3:
-          "BRYCK Mini delivers portable, rugged storage engineered for extreme environments, capturing and transporting data at the edge with low power efficiency and universal compatibility. This compact platform supports seamless integration via standard protocols like NFS, SMB, and S3, ensuring reliable access and self-healing protection for mission-critical operations in defense, aerospace, and autonomous systems. With automated encryption and RAID redundancy, it enables safe physical data movement without network dependencies, optimizing deployment in power-limited and denied settings.",
+          "BRYCK Mini delivers portable, rugged storage engineered for extreme environments, capturing and transporting data at the edge with low power efficiency and universal compatibility. This compact platform supports seamless integration via standard protocols like NFS, SMB and S3, ensuring reliable access and self-healing protection for mission-critical operations in defense, aerospace and autonomous systems. With automated encryption and RAID redundancy, it enables safe physical data movement without network dependencies, optimizing deployment in power-limited and denied settings.",
       },
 
       sectionTwo: [
@@ -322,7 +322,7 @@ const ProductsEdgeStorage = () => {
         },
         {
           title: "Universal Protocol Compatibility",
-          desc: "Integrates via NFS, SMB, S3, and more, avoiding lock-in and allowing plug-and-play in any IT setup for seamless data access and transfer.",
+          desc: "Integrates via NFS, SMB, S3 and more, avoiding lock-in and allowing plug-and-play in any IT setup for seamless data access and transfer.",
         },
         {
           title: "Efficient Power Management",
@@ -342,7 +342,7 @@ const ProductsEdgeStorage = () => {
       isCubeimage: "/sosa.webp",
        datasheet: "/Tsecond_BRYCK-CUBE_datasheet.pdf",
       description:
-        "The Bryck Cube is a high-performance edge AI storage and compute device integrating advanced NVMe SSD storage with AI processing capabilities. It offers ultra-fast data throughput of up to 20 GB/s, supporting up to 512 TB of high-speed NVMe SSD storage. Designed for rugged edge environments, it combines high capacity, low latency, and high-speed AI inferencing within a compact, portable design. The Bryck Cube’s advanced data de-duplication technology can multiply effective storage capacity by up to 8 times while ensuring high performance and reliability.",
+        "The Bryck Cube is a high-performance edge AI storage and compute device integrating advanced NVMe SSD storage with AI processing capabilities. It offers ultra-fast data throughput of up to 20 GB/s, supporting up to 512 TB of high-speed NVMe SSD storage. Designed for rugged edge environments, it combines high capacity, low latency and high-speed AI inferencing within a compact, portable design. The Bryck Cube’s advanced data de-duplication technology can multiply effective storage capacity by up to 8 times while ensuring high performance and reliability.",
       accordionData: [
         {
           title: "Storage",
@@ -410,11 +410,11 @@ const ProductsEdgeStorage = () => {
         {
           image: "/productsOPT/subpage/block-u.2-device-ad.webp",
           heading:
-            "High-Performance, Rugged, and Portable Solution for Real-Time AI Processing",
+            "High-Performance, Rugged and Portable Solution for Real-Time AI Processing",
           subDesc:
-            '"Secure, Scalable, and Energy-Efficient Edge AI Platform for Harsh Environments."',
+            '"Secure, Scalable and Energy-Efficient Edge AI Platform for Harsh Environments."',
           paragraphs: [
-            "The BRYCK Cube represents a revolution in edge AI computing by seamlessly combining high-performance AI processing with massive, ultra-fast NVMe storage in a rugged, portable form factor. Designed for environments where low latency, high throughput, and robust data security are critical, it delivers up to 1,664 TOPS of AI performance alongside storage capacities reaching 512 TB with data throughput peaking at 20 GB/s. This integration allows AI models to access and process data locally, reducing dependency on cloud processing and network bandwidth, thus enabling immediate, real-time insights. Its robust design withstands harsh environmental conditions, while advanced AES 256-bit encryption and tamper-resistant hardware secure sensitive data.",
+            "The BRYCK Cube represents a revolution in edge AI computing by seamlessly combining high-performance AI processing with massive, ultra-fast NVMe storage in a rugged, portable form factor. Designed for environments where low latency, high throughput and robust data security are critical, it delivers up to 1,664 TOPS of AI performance alongside storage capacities reaching 512 TB with data throughput peaking at 20 GB/s. This integration allows AI models to access and process data locally, reducing dependency on cloud processing and network bandwidth, thus enabling immediate, real-time insights. Its robust design withstands harsh environmental conditions, while advanced AES 256-bit encryption and tamper-resistant hardware secure sensitive data.",
           ],
           items: [
             {
@@ -437,10 +437,10 @@ const ProductsEdgeStorage = () => {
       ],
       hero: {
         title: "Rugged Edge Storage: 256 TB Unbreakable in the Heat of Battle",
-        desc: "Deploy BRYCK CUBE where data demands invincibility. A compact SWaP-4U powerhouse delivering self-healing, encrypted storage for defense and ground ops in extreme terrains. Bridging what was once fragile between explosive shocks and temperature shifts, it survives and thrives where low-SWaP workloads, mobility, and mission-critical agility collide.",
+        desc: "Deploy BRYCK CUBE where data demands invincibility. A compact SWaP-4U powerhouse delivering self-healing, encrypted storage for defense and ground ops in extreme terrains. Bridging what was once fragile between explosive shocks and temperature shifts, it survives and thrives where low-SWaP workloads, mobility and mission-critical agility collide.",
         desc2: "Compact Rugged Storage Powerhouse for Mission-Critical Edges",
         desc3:
-          "BRYCK CUBE is a small form factor (6.5” × 4” × 11”) unit built for defense applications, featuring conduction-cooled OpenVPX and CompactPCI compatibility with high native NVMe throughput at 40 GB/s. Ideal for either raw operational loads like ISR, SIGINT, and SATCOM or hybrid edge AI pipelines. It operates on variable 22–33 VDC inputs, sustaining operations at 200W at 28V power supply, and dimensions of 6.5” × 4” × 11” at 14.8 lbs. It performs from -40°C to 70°C and withstands 40g shocks.",
+          "BRYCK CUBE is a small form factor (6.5” × 4” × 11”) unit built for defense applications, featuring conduction-cooled OpenVPX and CompactPCI compatibility with high native NVMe throughput at 40 GB/s. Ideal for either raw operational loads like ISR, SIGINT and SATCOM or hybrid edge AI pipelines. It operates on variable 22–33 VDC inputs, sustaining operations at 200W at 28V power supply and dimensions of 6.5” × 4” × 11” at 14.8 lbs. It performs from -40°C to 70°C and withstands 40g shocks.",
       },
 
       sectionTwo: [
@@ -492,7 +492,7 @@ const ProductsEdgeStorage = () => {
       isCube: false,
      datasheet: "/Tsecond_BRYCK_datasheet.pdf",
       description:
-        "BRYCK is a high-performance edge AI platform developed by Tsecond. It combines powerful AI compute capabilities with ultra-fast NVMe SSD storage in a compact, rugged design optimized for real-time AI processing and data management at the edge. The platform enables low-latency, high-throughput inferencing and storage solutions tailored for mission-critical applications in industries such as smart cities, healthcare, defense, aerospace, and industrial automation.",
+        "BRYCK is a high-performance edge AI platform developed by Tsecond. It combines powerful AI compute capabilities with ultra-fast NVMe SSD storage in a compact, rugged design optimized for real-time AI processing and data management at the edge. The platform enables low-latency, high-throughput inferencing and storage solutions tailored for mission-critical applications in industries such as smart cities, healthcare, defense, aerospace and industrial automation.",
       accordionData: [
         {
           title: "Storage",
@@ -589,11 +589,11 @@ const ProductsEdgeStorage = () => {
       ],
       hero: {
         title: "PETABYTE-CLASS STORAGE, EDGE-READY",
-        desc: "Rugged, ultra-portable NVMe storage built for real-time data capture, AI processing, and secure mobility from battlefield to cloud.",
+        desc: "Rugged, ultra-portable NVMe storage built for real-time data capture, AI processing and secure mobility from battlefield to cloud.",
         desc2:
           "Up to 1PB capacity. 40 GB/s throughput. Speed big data from the edge to insights with petabyte capability in your palm.",
         desc3:
-          "The BRYCK® Platform is a rugged, portable NVMe storage solution designed for capturing, processing, moving, and storing massive datasets at edges, mobile environments, and data centers. Available in capacities from 128TB to 1PB, it features a compact form factor weighing just 14 lbs, with PCIe Gen4 support for up to 40 GB/s local throughput and 15 GB/s network access. It includes self-healing software for data protection, AES-256 encryption, and compatibility with protocols like NFS, SMB, and S3, making it ideal for high-stakes applications in defense and aerospace.",
+          "The BRYCK® Platform is a rugged, portable NVMe storage solution designed for capturing, processing, moving and storing massive datasets at edges, mobile environments and data centers. Available in capacities from 128TB to 1PB, it features a compact form factor weighing just 14 lbs, with PCIe Gen4 support for up to 40 GB/s local throughput and 15 GB/s network access. It includes self-healing software for data protection, AES-256 encryption and compatibility with protocols like NFS, SMB and S3, making it ideal for high-stakes applications in defense and aerospace.",
       },
       sectionTwo: [
         {
@@ -624,7 +624,7 @@ const ProductsEdgeStorage = () => {
         },
         {
           title: "Hot-Pluggable and Versatile Integration",
-          desc: "Supports plug-and-play insertion without power cycling and works with existing AMD/Intel servers via PCIe, offering seamless interoperability across UNIX, Windows, and Mac systems via multiple protocols.",
+          desc: "Supports plug-and-play insertion without power cycling and works with existing AMD/Intel servers via PCIe, offering seamless interoperability across UNIX, Windows and Mac systems via multiple protocols.",
         },
         {
           title: "Rugged Tray Systems for Scalable Racks",

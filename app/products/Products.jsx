@@ -146,7 +146,7 @@ const allProducts = [
     title: "T2-FX: Unified NVMe Storage for Mission-Critical Environments",
     category: "Data Center",
     description:
-      "High-density compute node optimized for performance, energy efficiency, and enterprise-grade reliability",
+      "High-density compute node optimized for performance, energy efficiency and enterprise-grade reliability",
     img: "/landingOPT/bronto-stor11.webp",
     logoImg: "/productsNewOPT/T2-FX.webp",
     link: "/products/data-center?tab=t2-fx",

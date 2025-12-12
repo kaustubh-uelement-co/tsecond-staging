@@ -85,9 +85,9 @@ export default function Partners() {
             In today’s security and government operations, data is vital to
             intelligence. Modern ISR platforms can generate 10-20 terabytes of
             full-motion video per mission, while cyber monitoring systems may
-            log multiple petabytes annually, and satellite imagery collections
+            log multiple petabytes annually and satellite imagery collections
             often exceed 50 terabytes in a single day. The challenge is not just
-            capturing this data—it is securely storing, transporting, and
+            capturing this data—it is securely storing, transporting and
             analyzing it fast enough to drive actionable decisions, often in
             disconnected, bandwidth-constrained, or high-risk environments.
           </p>
@@ -134,7 +134,7 @@ export default function Partners() {
                 operate in low Size Weight and Power (SwaP) environments, the
                 BRYCK AI Mini.GPU offers petabyte-scale storage in the smallest
                 form factor available in the market today. It tackles data
-                processing, security, and ingest speed at forward-deployed
+                processing, security and ingest speed at forward-deployed
                 sites. <br />
                 <br />
                 The BRYCK AI Mini.GPU's key innovation lies in harnessing the
@@ -153,7 +153,7 @@ export default function Partners() {
                   NVIDIA RTX 4000 GPU
                 </a>{" "}
                 to deliver high-performance edge computing. This enables secure,
-                high-volume data collection, transport, and processing from the
+                high-volume data collection, transport and processing from the
                 point of collection to central facilities without relying on
                 continuous network connectivity.
               </p>
@@ -164,21 +164,21 @@ export default function Partners() {
           <div className="w-full">
             {/* <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 mb-4 leading-relaxed">
               GPU offers petabyte-scale storage in the
-              smallest form factor available in the market today. It tackles data processing, security, and
+              smallest form factor available in the market today. It tackles data processing, security and
               ingest speed at forward-deployed sites. The BRYCKAI Mini.GPU's key innovation lies in
               harnessing the combined acceleration capabilities of the NVIDIA BlueField-3 Data Processing
               Unit (DPU) and NVIDIA RTX 4000 GPU to deliver high-performance edge computing. This
-              enables secure, high-volume data collection, transport, and processing from the point of
+              enables secure, high-volume data collection, transport and processing from the point of
               collection to central facilities without relying on continuous network connectivity.
 
             </p> */}
             <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
               Built from the ground-up for demanding operational environmental
-              conditions, BRYCK AI Mini.GPU withstands shock, vibration, and
+              conditions, BRYCK AI Mini.GPU withstands shock, vibration and
               temperature extremes, making it deployable across mobile,
-              airborne, and maritime operation. By shifting security and
+              airborne and maritime operation. By shifting security and
               data-movement tasks to BlueField, the BRYCK rapidly captures,
-              transports, and consolidates intelligence, even where bandwidth is
+              transports and consolidates intelligence, even where bandwidth is
               measured in kilobits per second or where connectivity is
               completely nonexistent.
             </p>
@@ -233,9 +233,9 @@ export default function Partners() {
             improves efficiency for analytics workloads and provides secure,
             isolated processing to meet stringent government compliance
             standards. This powerful combination of high bandwidth, host
-            isolation, and in-line security makes BlueField an ideal foundation
+            isolation and in-line security makes BlueField an ideal foundation
             for demanding applications in geospatial intelligence, secure
-            maritime chart processing, and airborne data workflows.
+            maritime chart processing and airborne data workflows.
           </p>
         </div>
       </div>
@@ -256,10 +256,10 @@ export default function Partners() {
                 AI acceleration engineered for edge and high-performance data
                 applications. With its advanced Tensor Cores and AI-optimized
                 frameworks, it enables rapid analysis and processing of large
-                datasets including satellite imagery, bathymetry, LiDAR, and
+                datasets including satellite imagery, bathymetry, LiDAR and
                 other sensor data. RTX 4000 dramatically increases throughput
                 for AI-driven analysis such as feature extraction,
-                classification, segmentation, and anomaly detection, enabling
+                classification, segmentation and anomaly detection, enabling
                 faster and more accurate results in the field.
                 <br />
                 <br />
@@ -415,7 +415,7 @@ relentless throughput in disconnected or high-intensity conditions. */}
           {/* Paragraph 2 - Full Width */}
           <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
             The integration of BlueField-4 with BRYCK AI Mini.GPU will further
-            accelerate the consolidation of intelligence, reduce latency, and
+            accelerate the consolidation of intelligence, reduce latency and
             enhance the overall security posture of mission-critical operations.
             As the defense and intelligence communities continue to rely on
             actionable intelligence at the edge, solutions like BRYCK AI
@@ -443,7 +443,7 @@ relentless throughput in disconnected or high-intensity conditions. */}
           <p className="mb-6 text-[#232323] dark:text-[#fff]">
             Tsecond's BRYCK AI Mini.GPU, powered by NVIDIA BlueField DPU
             revolutionizes the way intelligence communities handle
-            mission-critical data at the edge. By providing secure, rugged, and
+            mission-critical data at the edge. By providing secure, rugged and
             high-performance solutions, Tsecond enables faster decision-making
             and more effective operations. As DPU and GPU technology continue to
             evolve with advancements like BlueField-4 and NVIDIA RTX PRO 6000
