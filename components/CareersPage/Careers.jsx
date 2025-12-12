@@ -222,7 +222,7 @@ export default function Careers() {
         {/* SEARCH + FILTERS */}
         <div className="section-block-padding bg-white dark:bg-[#555]">
           <div className="container-padding">
-            {/* <div className="flex justify-center md:mb-8 mb-4">
+            <div className="flex justify-center md:mb-8 mb-4">
             <div className="flex flex-row md:flex-row gap-3">
               <div className="relative">
                 <span className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">
@@ -234,7 +234,7 @@ export default function Careers() {
                 </span>
                 <input
                   type="text"
-                  placeholder="Search for jobs or Keywords"
+                  placeholder="Search for jobs"
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
                   className="border border-gray-300 rounded-[4px] px-4 md:py-[13px] py-[10px] md:pl-11 md:w-[500px] w-[270px] text-sm placeholder-gray-400 placeholder:md:text-[18px] placeholder:text-[14px] bg-[#EEE] focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -251,7 +251,7 @@ export default function Careers() {
                 />
               </button>
             </div>
-          </div> */}
+          </div>
             <div className="grid grid-cols-2 gap-3 place-content-center place-items-center md:flex md:justify-center md:items-center">
               <div className="w-40">
                 <Select
