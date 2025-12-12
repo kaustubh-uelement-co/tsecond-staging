@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import Breadcrumb from "@components/global/Breadcrumb";
 import React, { useEffect } from "react";
@@ -34,16 +34,7 @@ const Devcom = () => {
 
           {/* Partnership Title */}
           <div className="text-center w-full md:w-3/4 lg:w-2/3 px-4">
-            <h2
-              className="fl1"
-              style={{
-                background:
-                  "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
-                WebkitBackgroundClip: "text",
-                WebkitTextFillColor: "transparent",
-                backgroundClip: "text",
-              }}
-            >
+            <h2 className="fl1 gradient-text">
               Tsecond Inc. Signs Cooperative Research & Development Agreement
               with U.S. Army DEVCOM C5ISR Center
             </h2>
@@ -127,16 +118,7 @@ const Devcom = () => {
         <div className="md:py-10 py-8 content-threesixty">
           <div className="container-padding">
             {/* Full-width Heading with Gradient */}
-            <h2
-              className="fl1 w-full md:w-[100%] mb-10 text-center"
-              style={{
-                background:
-                  "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
-                WebkitBackgroundClip: "text",
-                WebkitTextFillColor: "transparent",
-                backgroundClip: "text",
-              }}
-            >
+            <h2 className="fl1 w-full md:w-[100%] mb-10 text-center gradient-text">
               Devcom-Enabled AI for Mission Intelligence
             </h2>
 
@@ -151,11 +133,12 @@ const Devcom = () => {
                 <p className="text-justify leading-relaxed md:w-[80%] text-[#232323] dark:text-[#fff]">
                   Devcom and Tsecond work together to bring advanced AI and data
                   processing capabilities directly to the tactical edge,
-                  enabling {defenceText()} and government teams to act on critical
-                  information in real time. By combining ruggedized storage,
-                  secure data movement and accelerated analytics, the solution
-                  transforms raw sensor data into mission-ready intelligence,
-                  even in bandwidth-constrained or disconnected environments.
+                  enabling {defenceText()} and government teams to act on
+                  critical information in real time. By combining ruggedized
+                  storage, secure data movement and accelerated analytics, the
+                  solution transforms raw sensor data into mission-ready
+                  intelligence, even in bandwidth-constrained or disconnected
+                  environments.
                   <br />
                   <br />
                   This integrated architecture supports high-rate streams from
@@ -190,16 +173,7 @@ const Devcom = () => {
         {/* Section 4 - Strategic Benefits */}
         <div className="md:py-10 py-8 content-threesixty">
           <div className="container-padding">
-            <h2
-              className="fl1 leading-[1.15] mb-10 "
-              style={{
-                background:
-                  "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
-                WebkitBackgroundClip: "text",
-                WebkitTextFillColor: "transparent",
-                backgroundClip: "text",
-              }}
-            >
+            <h2 className="fl1 leading-[1.15] mb-10 gradient-text">
               Strategic Benefits and Future Development
             </h2>
 
@@ -233,18 +207,7 @@ const Devcom = () => {
         {/* Section 5 - About Tsecond */}
         <div className="md:py-10 py-8 rounded-b-[10px] content-threesixty">
           <div className="container-padding">
-            <h2
-              className="fl1 mb-6"
-              style={{
-                background:
-                  "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
-                WebkitBackgroundClip: "text",
-                WebkitTextFillColor: "transparent",
-                backgroundClip: "text",
-              }}
-            >
-              About Tsecond
-            </h2>
+            <h2 className="fl1 mb-6 gradient-text">About Tsecond</h2>
 
             <p className="mb-6 leading-relaxed text-[#232323] dark:text-[#fff]">
               Tsecond is a {defenceText()} tech company specializing in
