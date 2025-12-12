@@ -620,7 +620,6 @@ export default function OurLeaders() {
   // const handleEmailClick = (e) => {
   //   e.preventDefault();
   //   e.stopPropagation();
-  //   console.log("Email clicked");
   // };
 
   return (

@@ -8,7 +8,6 @@ import ProductCategory from "../ProductsCategory/ProductsCategory";
 
 export default function Page({ params }) {
   const { category } = params;
-  console.log(params);
   
   return (
     <Suspense fallback={<PageLoader />}>

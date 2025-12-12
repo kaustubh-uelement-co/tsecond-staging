@@ -65,7 +65,6 @@ export default function Careers() {
       setCurrentPage(location.state.page);
     }
   }, [location.state?.page]);
-  console.log("Current Page:", currentPage);
 
   const LocationOptions = [
     { label: "USA", value: "USA" },

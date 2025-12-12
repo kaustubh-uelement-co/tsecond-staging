@@ -75,8 +75,6 @@ const CareerDetails = () => {
     );
   }
 
-  // console.log("Form Data:", formData);
-
   const heardAboutOptions = [
     { value: "LinkedIn", label: "LinkedIn" },
     { value: "Company Website", label: "Company Website" },
@@ -214,7 +212,6 @@ const CareerDetails = () => {
     try {
       // Check if executeRecaptcha is available
       if (!executeRecaptcha) {
-        console.log("Execute recaptcha not yet available");
         toast.error("reCAPTCHA not loaded. Please try again.", {
           id: loadingToast,
         });

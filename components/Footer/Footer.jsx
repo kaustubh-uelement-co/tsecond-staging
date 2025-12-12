@@ -197,7 +197,6 @@ export default function Footer() {
     try {
       // Check if executeRecaptcha is available
       if (!executeRecaptcha) {
-        console.log("Execute recaptcha not yet available");
         toast.error("reCAPTCHA not loaded. Please try again.", {
           id: loadingToast,
         });

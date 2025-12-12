@@ -39,7 +39,6 @@ const NavbarV3 = () => {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  console.log({ hoveredItem });
 
   // Initialize currentLang from localStorage on mount
   useEffect(() => {
