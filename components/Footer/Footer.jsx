@@ -397,6 +397,9 @@ export default function Footer() {
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/partners/devcom"}>US Army</Link>
                   </li>
+                   <li className="hover:text-white cursor-pointer">
+                    <Link href={"/partners/bigbear-ai"}>BigBear.ai</Link>
+                  </li>
 
                   {/* <li className="hover:text-white cursor-pointer">
                     <Link href={"/resources/case-studies"}>Case Studies</Link>

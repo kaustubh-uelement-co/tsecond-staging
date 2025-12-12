@@ -154,7 +154,7 @@ const BryBlockV5 = () => {
   }, []);
 
   return (
-    <div className="bg-[#ffffff] dark:bg-[#323232] text-[var(--foreground)] section-block-padding container-padding overflow-hidden ">
+    <div className="bg-[#ffffff] dark:bg-[#323232] text-[var(--foreground)] section-block-padding container-padding overflow-hidden" id="product">
       <div className="">
         <div className="relative ">
           <Swiper

@@ -18,14 +18,14 @@ export const Sitemap = () => {
   }, []);
 
   const mainNav = [
-    { label: "Landing Page", redirect: "hero" },
-    { label: "Objective", redirect: "our-mission" },
-    { label: "Use Cases", redirect: "video-demo" },
-    { label: "Hardware Showcase", redirect: "bry-block" },
-    { label: "Software Showcase", redirect: "dashboard-demo" },
-    { label: "Case Studies", redirect: "case-studies" },
-    { label: "Partnerships", redirect: "partnerships" },
-    { label: "Testimonials", redirect: "testimonials" },
+    { label: "Landing Page", redirect: "/" },
+    { label: "Objective", redirect: "/#mission" },
+    { label: "Use Cases", redirect: "/#videodemo" },
+    { label: "Hardware Showcase", redirect: "/#product" },
+    { label: "Software Showcase", redirect: "/#dashboard" },
+    { label: "Case Studies", redirect: "/#case-study" },
+    { label: "Partnerships", redirect: "/#partners" },
+    { label: "Testimonials", redirect: "/#testimonials" },
   ];
 
   const products = {
@@ -160,7 +160,7 @@ export const Sitemap = () => {
               <div key={item.label} className="flex items-center gap-2">
                 <span className="text-black">●</span>
                 <Link
-                  href={`/`}
+                  href={item.redirect}
                   scroll={false}
                   className="fl4 text-left hover:text-purple-600 hover:underline transition-colors cursor-pointer"
                 >
@@ -245,7 +245,7 @@ export const Sitemap = () => {
                   </li>
 
                   {solution.subtitle && (
-                    <li className="flex items-start gap-2 ml-3">
+                    <li className="flex items-start gap-2">
                       <span className="text-black">●</span>
                       <span className="fl4">{solution.subtitle}</span>
                     </li>

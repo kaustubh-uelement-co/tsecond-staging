@@ -19,7 +19,7 @@ const OurMission = () => {
   const router = useRouter();
 
   return (
-    <section className="w-full bg-[var(--background)] text-black section-block-padding container-padding">
+    <section className="w-full bg-[var(--background)] text-black section-block-padding container-padding" id="mission">
       <div className=" mx-auto text-center">
         <h1
           className="fl2 leading-[1.7] text-center break-words mb-6 md:w-[80%] w-[90%] mx-auto"

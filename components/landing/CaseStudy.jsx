@@ -182,7 +182,7 @@ const CaseStudy = () => {
   }, []);
 
   return (
-    <div className="w-full bg-[var(--eee-gray)] text-[var(--foreground)] section-block-padding transition-colors duration-300 overflow-hidden">
+    <div className="w-full bg-[var(--eee-gray)] text-[var(--foreground)] section-block-padding transition-colors duration-300 overflow-hidden" id="case-study">
       {/* Header */}
       <div className="container-padding ">
         <h1 className="title title-content-gap">Case Studies</h1>

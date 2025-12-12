@@ -13,7 +13,7 @@ const logos = [
 
 const TrustedBy = () => {
   return (
-    <section className="w-full container-padding section-block-padding bg-[var(--background)] transition-colors duration-300">
+    <section className="w-full container-padding section-block-padding bg-[var(--background)] transition-colors duration-300" id="partners">
       <div className="w-full ">
         {/* Heading */}
         <h1 className="text-left title text-[var(--black-white)] mb-6 md:mb-8 3xl:mb-10">

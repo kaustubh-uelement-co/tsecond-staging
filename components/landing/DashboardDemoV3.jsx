@@ -104,6 +104,7 @@ const DashboardDemoV3 = () => {
   return (
     <section
       className="w-full relative pt-12 pb-2 px-4"
+      id="dashboard"
       style={{
         backgroundColor: "#050816",
         backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",

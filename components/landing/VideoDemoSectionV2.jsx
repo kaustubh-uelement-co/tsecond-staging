@@ -125,7 +125,7 @@ const VideoDemoSectionV2 = () => {
   };
 
   return (
-    <div className="w-full md:h-[calc(100vh-80px)] relative">
+    <div className="w-full md:h-[calc(100vh-80px)] relative" id="videodemo">
       {swiperReady && (
         <Swiper
           modules={[Navigation]}
