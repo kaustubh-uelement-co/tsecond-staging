@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useEffect } from "react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import Breadcrumb from "@components/global/Breadcrumb";
@@ -90,6 +90,11 @@ const applicationData = {
     ],
   },
 };
+const slugify = (str) =>
+  str
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
 
 const UseCasesPage = () => {
   const router = useRouter();
@@ -117,6 +122,19 @@ const UseCasesPage = () => {
   const orderedSections = mainUseCases
     .map((title) => data.sections.find((section) => section.imgTitle === title))
     .filter(Boolean);
+
+  useEffect(() => {
+    const hash = window.location.hash;
+    if (hash) {
+      const id = hash.replace("#", "");
+      setTimeout(() => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }, 200);
+    }
+  }, []);
 
   // First 2 use cases (indices 0, 1)
   const sectionsBeforeOther = orderedSections.slice(0, 2);
@@ -276,6 +294,7 @@ const UseCaseSection = ({ section, index, router }) => {
 
   return (
     <div
+      id={slugify(section.imgTitle)}
       className={`py-8 ${
         hasBackground
           ? "bg-[#eeeeee] dark:bg-[#3a3a3a]"
@@ -382,7 +401,10 @@ const OtherUseCasesSection = ({ useCases, router }) => {
 
 const OtherUseCaseCard = ({ useCase, router }) => {
   return (
-    <div className="bg-[var(--card-bg)] rounded-[10px] overflow-hidden shadow-global dark:shadow-black/50 p-4 md:p-6 flex flex-col h-full min-h-[400px] md:min-h-[630px]">
+    <div
+      id={slugify(useCase.imgTitle)}
+      className="bg-[var(--card-bg)] rounded-[10px] overflow-hidden shadow-global dark:shadow-black/50 p-4 md:p-6 flex flex-col h-full min-h-[400px] md:min-h-[630px]"
+    >
       <div className="relative h-64 w-full flex-shrink-0">
         <Image
           src={useCase.img}
