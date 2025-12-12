@@ -17,7 +17,7 @@ const slides = [
     shortDescription:
       "Data Dart delivers the flexibility to transport any capacity between edges, clouds and data centers.",
     description:
-      "Tsecond DataDart is a hyperconverged, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption and seamless integration for rapid, reliable and physically secure transfers across enterprise, government and defense operations.",
+      "Tsecond DataDart is a hyperconverged, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption, and seamless integration for rapid, reliable, and physically secure transfers across enterprise, government, and defense operations.",
     image: "/dashboarddemoOPT/datadart.webp",
     primaryBtn: "Know More",
     redirectlink: "https://datadart.services/",
@@ -33,9 +33,9 @@ const slides = [
     title: "/productsNewOPT/BRONTO_STORlogo.webp",
     subtitle: "Made For Exabyte Capability",
     shortDescription:
-      "Scalable, software-defined data platform built for exabyte-level AI/ML, cloud and enterprise workloads—offering unified storage, self-healing protection and multi-protocol access with cloud-native flexibility.",
+      "Scalable, software-defined data platform built for exabyte-level AI/ML, cloud, and enterprise workloads—offering unified storage, self-healing protection, and multi-protocol access with cloud-native flexibility.",
     description:
-      "BRONTO STOR is a scale-out software-defined storage platform designed for exabyte-level capacity and high-performance access at enterprise scale. It features hyperconverged storage architecture, self-healing data protection, multi-protocol access and strong data security, making it ideal for modern AI/ML workloads, HPC, data analytics and containerized deployments. Its cloud-native design, Kubernetes support, multi-site WAN replication and simplified management enable robust and flexible solutions for demanding applications across various industries.",
+      "BRONTO STOR is a scale-out software-defined storage platform designed for exabyte-level capacity and high-performance access at enterprise scale. It features hyperconverged storage architecture, self-healing data protection, multi-protocol access, and strong data security, making it ideal for modern AI/ML workloads, HPC, data analytics, and containerized deployments. Its cloud-native design, Kubernetes support, multi-site WAN replication, and simplified management enable robust and flexible solutions for demanding applications across various industries.",
     image: "/dashboarddemoOPT/bronto-stor.webp",
     primaryBtn: "Know More",
     redirectlink: "/products/data-center?tab=bronto-stor",
@@ -53,7 +53,7 @@ const slides = [
     shortDescription:
       "Hyperconverged edge computing platform that combines storage and AI to deliver real-time, autonomous intelligence at scale.",
     description:
-      "BRYCK OS is an advanced edge computing platform from Tsecond, designed to bring large-scale data processing and AI inferencing directly to the edge. It integrates storage and AI processing into a single unit, enabling real-time decision-making without reliance on cloud infrastructure, thereby overcoming network limitations and the challenges of enormous data volumes. Empowering enterprises by transforming edge data into immediate, actionable intelligence, ensuring low latency, data privacy and autonomy.",
+      "BRYCK OS is an advanced edge computing platform from Tsecond, designed to bring large-scale data processing and AI inferencing directly to the edge. It integrates storage and AI processing into a single unit, enabling real-time decision-making without reliance on cloud infrastructure, thereby overcoming network limitations and the challenges of enormous data volumes. Empowering enterprises by transforming edge data into immediate, actionable intelligence, ensuring low latency, data privacy, and autonomy.",
     image: "/dashboarddemoOPT/bryck-os.webp",
     primaryBtn: "Know More",
     redirectlink: "/products/data-center?tab=bronto-stor",
@@ -161,7 +161,6 @@ const DashboardDemoV3 = () => {
                 <div className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60  glass-box">
                   {/* Optional inner gradient sheen */}
                   <div className="absolute inset-0 pointer-events-none " />
-
                   <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-14 section-block-padding container-padding">
                     {/* Left: Text content */}
                     <div className="flex-1 flex flex-col justify-between gap-6 md:gap-8 lg:w-1/2">
@@ -241,16 +240,28 @@ const DashboardDemoV3 = () => {
                     {/* Right: Dashboard image desktop*/}
                     <div className="flex-1 hidden lg:flex items-center justify-center w-full lg:w-1/2">
                       <div className="w-full">
-                        <div className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60 bg-black/10 backdrop-blur-[1px] p-4 w-full">
-                          <div className="relative w-full aspect-[16/9]">
-                            <Image
-                              src={slide.image}
-                              alt={slide.subtitle}
-                              fill
-                              className="object-cover rounded-[6px]"
-                              loading="lazy"
-                              quality={95}
-                            />
+                        <div className="relative w-full">
+                          {/* Glow Layer */}
+                          <div
+                            className="absolute inset-0 rounded-[10px] blur-3xl opacity-60
+                      bg-gradient-to-l from-[#aa00f8] via-purple-500 to-[#008dff]"
+                          ></div>
+
+                          {/* Card */}
+                          <div
+                            className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60 
+                      bg-black/10 backdrop-blur-[1px] p-4 w-full"
+                          >
+                            <div className="relative w-full aspect-[16/9]">
+                              <Image
+                                src={slide.image}
+                                alt={slide.subtitle}
+                                fill
+                                className="object-cover rounded-[6px]"
+                                loading="lazy"
+                                quality={95}
+                              />
+                            </div>
                           </div>
                         </div>
                       </div>
