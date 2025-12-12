@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import PageLoader from "@components/global/PageLoder";
+import PageLoader from "@components/global/PageLoader2";
 import ErrorBoundary from "@components/ErrorBoundary";
 import UseCasesPage from "@components/Solutions/UseCasesPage";
 

@@ -1,4 +1,4 @@
-import PageLoader from "@components/global/PageLoder";
+import PageLoader from "@components/global/PageLoader2";
 import Devcom from "@components/partners/Devcom";
 import React, { Suspense } from "react";
 

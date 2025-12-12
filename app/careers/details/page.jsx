@@ -1,7 +1,7 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import PageLoader from "@components/global/PageLoder";
+import PageLoader from "@components/global/PageLoader2";
 import { jobsData } from "../../../data/jobsData";
 import CareerDetails from "@components/CareersPage/CareerDetails";
 

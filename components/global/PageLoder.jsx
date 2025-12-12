@@ -1,20 +1,21 @@
 "use client";
-
 import { useEffect, useState } from "react";
 
-export default function PageLoader() {
+export default function PageLoader({ isLanding = false }) {
   const text = "AI . Data . Unbounded";
   const [visibleCount, setVisibleCount] = useState(0);
   const [startTyping, setStartTyping] = useState(false);
   const [showLoadingText, setShowLoadingText] = useState(false);
 
   useEffect(() => {
+    if (!isLanding) return; // Skip entirely on non-landing
+
     const startTimeout = setTimeout(() => {
       setStartTyping(true);
-    }, 100); // landing page delay
+    }, 100);
 
     return () => clearTimeout(startTimeout);
-  }, []);
+  }, [isLanding]);
 
   useEffect(() => {
     if (!startTyping) return;
@@ -23,9 +24,7 @@ export default function PageLoader() {
       setVisibleCount((prev) => {
         if (prev === text.length) {
           clearInterval(interval);
-
-          // Show the loading text slightly after last letter
-          setTimeout(() => setShowLoadingText(true), 200); 
+          setTimeout(() => setShowLoadingText(true), 200);
           return prev;
         }
         return prev + 1;
@@ -34,6 +33,8 @@ export default function PageLoader() {
 
     return () => clearInterval(interval);
   }, [startTyping]);
+
+  if (!isLanding) return null; // Render nothing on other pages
 
   return (
     <div className="flex flex-col items-center justify-center h-screen bg-white text-black gap-4">
@@ -49,12 +50,6 @@ export default function PageLoader() {
           </span>
         ))}
       </h1>
-
-      {/* {showLoadingText && (
-        <p className="text-[12px] md:text-[16px] animate-pulse">
-          ...
-        </p>
-      )} */}
     </div>
   );
 }

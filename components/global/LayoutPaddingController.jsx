@@ -1,5 +1,5 @@
 "use client";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useTransition } from "react";
 import { usePathname } from "next/navigation";
 import PageLoader from "./PageLoder";
 import PageLoader2 from "./PageLoader2";
@@ -7,30 +7,57 @@ import PageLoader2 from "./PageLoader2";
 export default function LayoutPaddingController({ children }) {
   const pathname = usePathname();
   const isLanding = pathname === "/";
+  const [landingDone, setLandingDone] = useState(false);
+  const [showRouteLoader, setShowRouteLoader] = useState(false);
 
-  const [loaderDone, setLoaderDone] = useState(false);
+  // LANDING: 4s fixed animation
+  useEffect(() => {
+    if (!isLanding) return;
+    setLandingDone(false);
+    const timer = setTimeout(() => setLandingDone(true), 4000);
+    return () => clearTimeout(timer);
+  }, [isLanding]);
 
   useEffect(() => {
-    const timer = setTimeout(() => {
-      setLoaderDone(true);
-    }, 4000);
+    if (isLanding) return;
+    
+    setShowRouteLoader(true);
+    const hideLoader = () => setShowRouteLoader(false);
+    
+    const maxTimeout = setTimeout(hideLoader, 2000);
+    
+    return () => {
+      clearTimeout(maxTimeout);
+    };
+  }, [pathname, isLanding]);
 
-    return () => clearTimeout(timer);
-  }, [pathname]);
+  // LANDING
+  if (isLanding) {
+    return (
+      <>
+        {!landingDone && <PageLoader isLanding={true} />}
+        <main
+          style={{
+            paddingTop: landingDone ? "var(--navbar-height)" : "0px",
+            opacity: landingDone ? 1 : 0,
+            transition: "opacity 0.3s ease",
+          }}
+        >
+          {children}
+        </main>
+      </>
+    );
+  }
 
+  // OTHER PAGES
   return (
-    <>
-      {!loaderDone && (isLanding ? <PageLoader /> : <PageLoader2 />)}
-
-      <main
-        style={{
-          paddingTop: loaderDone ? "var(--navbar-height)" : "0px",
-          opacity: loaderDone ? 1 : 0,
-          transition: "opacity 0.3s ease",
-        }}
-      >
-        {children}
-      </main>
-    </>
+    <main style={{ paddingTop: "var(--navbar-height)", position: "relative" }}>
+      {(showRouteLoader) && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-white pointer-events-none">
+          <PageLoader2 />
+        </div>
+      )}
+      {children}
+    </main>
   );
 }

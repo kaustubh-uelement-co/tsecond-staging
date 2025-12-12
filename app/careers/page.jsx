@@ -1,8 +1,7 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
-import PageLoader from "@components/global/PageLoder";
+import PageLoader from "@components/global/PageLoader2";
 import Careers from "@components/CareersPage/Careers";
-
 
 export const metadata = {
   title: "Careers | TSecond",
