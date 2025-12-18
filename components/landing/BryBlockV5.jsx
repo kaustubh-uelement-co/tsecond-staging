@@ -154,7 +154,10 @@ const BryBlockV5 = () => {
   }, []);
 
   return (
-    <div className="bg-[#ffffff] dark:bg-[#323232] text-[var(--foreground)] section-block-padding container-padding overflow-hidden" id="product">
+    <div
+      className="bg-[#ffffff] dark:bg-[#323232] text-[var(--foreground)] section-block-padding container-padding overflow-hidden"
+      id="product"
+    >
       <div className="">
         <div className="relative ">
           <Swiper
@@ -240,6 +243,18 @@ const BryBlockV5 = () => {
                           sizes="(max-width: 600px) 100vw, 480px"
                           priority={index === 0}
                         />
+                        {tab.AI && (
+                          <div className="absolute -top-2 right-2 -translate-x-1/2">
+                            <Image
+                              loading="lazy"
+                              src="/landingOPT/Ailogo.webp"
+                              alt="AI Logo"
+                              width={40}
+                              height={40}
+                              className="w-6 z-10"
+                            />
+                          </div>
+                        )}
                       </div>
 
                       {/* 360 icon - now clickable */}
@@ -343,6 +358,18 @@ const BryBlockV5 = () => {
                             sizes="(max-width: 1200px) 50vw, 600px"
                             priority={index === 0}
                           />
+                          {tab.AI && (
+                            <div className="absolute -top-2 right-10 -translate-x-1/2">
+                              <Image
+                                loading="lazy"
+                                src="/landingOPT/Ailogo.webp"
+                                alt="AI Logo"
+                                width={40}
+                                height={40}
+                                className="w-10 z-10"
+                              />
+                            </div>
+                          )}
                         </div>
 
                         {/* 360 icon - now clickable */}
@@ -479,7 +506,7 @@ const BryBlockV5 = () => {
               {/* 3D Model Canvas */}
               <div className="flex-1">
                 <Canvas
-                  key={popupModelUrl} 
+                  key={popupModelUrl}
                   className="w-full h-full"
                   camera={{
                     position: [3, 3, 3],
