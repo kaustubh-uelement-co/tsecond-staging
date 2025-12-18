@@ -413,7 +413,7 @@ const NavbarV3 = () => {
         {/* Desktop Navigation */}
         <div
           ref={navRef}
-          className="hidden md:flex items-center space-x-10 h-full "
+          className="hidden xl:flex items-center space-x-10 h-full "
         >
           {navItems.map((item) => (
             <div
@@ -783,7 +783,7 @@ left-1/2 -translate-x-1/2 z-50`}
           {/* <DarkModeToggle /> */}
           <button
             onClick={() => setMobileMenu(true)}
-            className="text-2xl md:hidden"
+            className="text-2xl xl:hidden"
           >
             <FiMenu />
           </button>
@@ -792,7 +792,7 @@ left-1/2 -translate-x-1/2 z-50`}
 
       {/* Mobile Menu */}
       <div
-        className={`fixed inset-0 z-50 md:hidden transition-all duration-500 ease-in-out ${
+        className={`fixed inset-0 z-50 xl:hidden transition-all duration-500 ease-in-out ${
           mobileMenu ? "translate-x-0" : "translate-x-full"
         } `}
       >
