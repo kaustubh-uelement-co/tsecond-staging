@@ -1,27 +1,27 @@
 "use client";
-
 import { useEffect, useState } from "react";
-import { usePathname } from "next/navigation";
-import PageLoader from "./PageLoder";
+import { usePathname, useSearchParams } from "next/navigation";
+import PageLoader from "./PageLoader2";
 
 export default function ClientLayoutWrapper({ children }) {
-  const [loading, setLoading] = useState(true);
   const pathname = usePathname();
-
-  useEffect(() => {
-    const timer = setTimeout(() => setLoading(false), 800);
-    return () => clearTimeout(timer);
-  }, []);
+  const searchParams = useSearchParams();
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     setLoading(true);
-    const timer = setTimeout(() => setLoading(false), 600);
-    return () => clearTimeout(timer);
-  }, [pathname]);
 
-  if (loading) {
-    return <PageLoader />;
-  }
+    const startTimer = setTimeout(() => {
+      setLoading(false);
+    }, 100);
 
-  return <>{children}</>;
+    return () => clearTimeout(startTimer);
+  }, [pathname, searchParams]);
+
+  return (
+    <>
+      {loading && <PageLoader />}
+      {children}
+    </>
+  );
 }
