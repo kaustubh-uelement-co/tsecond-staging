@@ -157,9 +157,9 @@ const DashboardDemoV3 = () => {
         >
           {slides.map((slide) => (
             <SwiperSlide key={slide.id}>
-              <div className="pb-8 mx-auto">
+              <div className="pb-8 mx-auto ">
                 {/* Card container */}
-                <div className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60  glass-box">
+                <div className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60  glass-box bg-red-600 min-h-[820px] md:min-h-[1040px] lg:min-h-[600px] ">
                   {/* Optional inner gradient sheen */}
                   <div className="absolute inset-0 pointer-events-none " />
                   <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-14 section-block-padding container-padding">
