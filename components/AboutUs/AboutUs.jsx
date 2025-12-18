@@ -58,7 +58,7 @@ export default function AboutUs() {
       </div>
 
       <section
-        className="relative h-[225px] md:h-[600px] 3xl:h-[700px] flex items-center justify-center bg-cover bg-center"
+        className="relative h-[225px] sm:h-[400px] lg:h-[600px] 3xl:h-[700px] flex items-center justify-center bg-cover bg-center"
       // style={{ backgroundImage: `url('/aboutimages/optimise/tsec-team-main-web.webp')` }}
       >
         <Image
@@ -79,7 +79,7 @@ export default function AboutUs() {
       {/* Our Story */}
       <section className="section-block-padding container-padding">
         <div className="w-full flex flex-col">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
             {/* First image */}
             <div className="relative w-full h-44 md:h-88 overflow-hidden rounded-xl shadow-lg">
               <Image

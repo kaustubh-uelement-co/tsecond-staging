@@ -225,7 +225,7 @@ const IntroSection = () => {
   return (
     <div className="bg-white dark:bg-[#323232] section-block-padding">
       <div className="container-padding">
-        <div className="flex flex-col-reverse lg:flex-row gap-12">
+        <div className="flex flex-col-reverse xl:flex-row gap-12">
           <div className="flex-1 flex flex-col justify-between">
             <p className="fl3 mb-6 leading-relaxed text-center lg:text-left">
               Our advanced Edge AI and storage platforms are engineered for the
@@ -304,8 +304,8 @@ const UseCaseSection = ({ section, index, router }) => {
       <div className="container-padding py-6 md:py-8 3xl:py-10">
         <div
           className={`flex flex-col ${
-            isEven ? "md:flex-row" : "md:flex-row-reverse"
-          } gap-4 md:gap-12 items-stretch h-full`}
+            isEven ? "lg:flex-row" : "lg:flex-row-reverse"
+          } gap-4 lg:gap-12 items-stretch h-full`}
         >
           <div className="flex-1 w-full">
             <div className="relative w-full  h-full min-h-[300px] md:min-h-[400px]">
@@ -321,8 +321,8 @@ const UseCaseSection = ({ section, index, router }) => {
             </div>
           </div>
 
-          <div className="flex-1 text-center md:text-left justify-between flex flex-col">
-            <h2 className="fl1 mb-3 w-[90%] md:w-full mx-auto text-center md:text-left">
+          <div className="flex-1 text-center lg:text-left justify-between flex flex-col">
+            <h2 className="fl1 mb-3 w-[90%] lg:w-full mx-auto text-center lg:text-left">
               {section.imgTitle}
             </h2>
             <div className="mb-6">
@@ -331,7 +331,7 @@ const UseCaseSection = ({ section, index, router }) => {
                 {section.text}
               </p>
             </div>
-            <div className="flex justify-center md:justify-start md:mt-12">
+            <div className="flex justify-center lg:justify-start lg:mt-12">
               <div className="card-btn flex justify-center">
                 <button
                   className={`dark:text-white dark:bg-none`}

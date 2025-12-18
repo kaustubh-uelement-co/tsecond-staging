@@ -75,7 +75,7 @@ export const Sitemap = () => {
       { name: "T2-HX", redirect: "/products/data-center?tab=t2-hx" },
     ],
     "Data Movement": [
-      { name: "DATA DART", redirect: "/products/data-movement?tab=data-dart" },
+      { name: "DATA DART", redirect: "https://datadart.services/" },
     ],
   };
 

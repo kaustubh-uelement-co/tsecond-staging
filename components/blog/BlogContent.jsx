@@ -67,10 +67,10 @@ export default function BlogContent({ data }) {
             <Breadcrumb breadObj={breadObj} />
           </div>
           <Link href={`/blog/${mainhero.slug}`} className="block w-full">
-            <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8 p-10 rounded-[10px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
+            <div className="flex flex-col lg:flex-row items-center gap-4 md:gap-8 p-10 rounded-[10px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
               {/* Right - Image (First on mobile) */}
               <div className="flex-1 flex justify-center order-1 md:order-2 w-full ">
-                <div className="relative w-full sm:w-[560px] lg:w-[616px] rounded-[10px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center overflow-hidden">
+                <div className="relative w-full sm:w-[560px] xl:w-[616px] rounded-[10px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center overflow-hidden">
                   <div className="relative w-full aspect-[16/9] rounded-[8px] overflow-hidden">
                     <Image
                       src={mainhero.image}

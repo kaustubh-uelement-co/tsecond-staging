@@ -38,7 +38,7 @@ export default function PageLoader({ isLanding = false }) {
 
   return (
     <div className="flex flex-col items-center justify-center h-screen bg-white text-black gap-4">
-      <h1 className="font-mont-bold font-bold md:text-[70px] 3xl:text-[100px] gradient-text text-[25px] flex gap-2">
+      <h1 className="font-mont-bold font-bold sm:text-[50px] 3xl:text-[100px] gradient-text text-[18px] flex gap-2">
         {text.split("").map((char, index) => (
           <span
             key={index}

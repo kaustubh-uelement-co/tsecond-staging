@@ -22,12 +22,11 @@ const SolutionIntro = ({
         <div className="flex flex-col lg:flex-row gap-8 mb-12">
           {/* Image - 50% width */}
 
-          <div className="relative w-full md:w-1/2 h-[260px] md:h-auto shadow-lg rounded-[12px]">
-            <Image
-              fill
+          <div className="relative w-full lg:w-1/2 md:h-auto rounded-[12px]">
+            <img
               src={imageSrc}
               alt="Solution illustration"
-              className="object-cover rounded-[12px]"
+              className="object-cover rounded-[12px] h-auto w-full"
             />
           </div>
 
@@ -35,7 +34,7 @@ const SolutionIntro = ({
           <div className="w-full lg:w-1/2 flex flex-col justify-center">
             <div className="title-content-gap">
               <h1 className="fl1 mb-4 text-center lg:text-left">{title}</h1>
-              <h1 className="fl3 md:w-[80%] w-full text-center lg:text-left">
+              <h1 className="fl3 lg:w-[80%] w-full text-center lg:text-left">
                 {subtitle}
               </h1>
             </div>
@@ -50,7 +49,10 @@ const SolutionIntro = ({
           {features &&
             features.length > 0 &&
             features.map((feature, index) => (
-              <div key={index} className="border-b border-[#23232330] dark:border-[#ffffff30]">
+              <div
+                key={index}
+                className="border-b border-[#23232330] dark:border-[#ffffff30]"
+              >
                 <button
                   onClick={() => toggle(index)}
                   className="w-full flex justify-between items-center py-6 pb-3 text-left transition-colors duration-200"

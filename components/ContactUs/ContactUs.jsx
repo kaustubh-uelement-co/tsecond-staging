@@ -152,7 +152,7 @@ export default function ContactUs() {
           </div>
 
           {/* Enhanced Location Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6 lg:gap-8 ">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 ">
             {locationsData.map((loc, i) => (
               <div
                 key={i}

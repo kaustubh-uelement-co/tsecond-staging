@@ -74,14 +74,14 @@ const ProductsCategoryPageLayoutV4 = ({
                 <Breadcrumb breadObj={breadObj} />
               </div>
 
-              <section className="w-full text-center flex md:flex-row items-center container-padding flex-col gap-10 md:gap-2 md:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60 glass-box">
-                <div className="text-left md:w-[55%] w-full">
-                  <div className="flex w-fit items-center justify-between mx-auto md:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 pl-6 pr-3">
+              <section className="w-full text-center flex lg:flex-row items-center container-padding flex-col gap-10 lg:gap-2 lg:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60 glass-box">
+                <div className="text-left lg:w-[55%] w-full">
+                  <div className="flex w-fit items-center justify-between mx-auto lg:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 pl-6 pr-3">
                     <h1 className="fl3 !text-white">
                       {tabContent[activeTab?.label]?.category}
                     </h1>
 
-                    <div className="w-[2px] ml-6 mr-3 h-6 md:h-12 bg-white opacity-40 dark:opacity-90"></div>
+                    <div className="w-[2px] ml-6 mr-3 h-6 lg:h-12 bg-white opacity-40 dark:opacity-90"></div>
 
                     <div className="relative" ref={dropdownRef}>
                       <div
@@ -91,7 +91,7 @@ const ProductsCategoryPageLayoutV4 = ({
                         <img
                           src={tabContent[activeTab?.label]?.logoimage}
                           alt=""
-                          className="md:max-w-[200px] md:h-[50px] max-w-[100px] w-auto h-[30px] object-contain"
+                          className="lg:max-w-[200px] lg:h-[50px] max-w-[100px] w-auto h-[30px] object-contain"
                         />
 
                         {/* Arrow Icon */}
@@ -122,11 +122,11 @@ const ProductsCategoryPageLayoutV4 = ({
                     </div>
                   </div>
 
-                  <div className="md:mt-20">
-                    <h1 className="fl2 text-center md:text-left !text-white">
+                  <div className="lg:mt-20">
+                    <h1 className="fl2 text-center lg:text-left !text-white">
                       {tabContent[activeTab?.label]?.hero?.title}
                     </h1>
-                    <p className="mt-5 !text-white text-center md:text-left md:w-[85%] fl3 w-full">
+                    <p className="mt-5 !text-white text-center lg:text-left lg:w-[85%] fl3 w-full">
                       {tabContent[activeTab?.label]?.hero?.desc}
                     </p>
                   </div>
@@ -137,40 +137,40 @@ const ProductsCategoryPageLayoutV4 = ({
                       src={tabContent[activeTab.label]?.isCubeimage}
                       alt={activeTab.label}
                       className={`
-                      drop-shadow-md md:h-20 h-12 my-3 w-auto md:-ml-6 mx-auto md:mx-0
+                      drop-shadow-md lg:h-20 h-12 my-3 w-auto lg:-ml-6 mx-auto lg:mx-0
                       
                       `}
                     />
                   )}
                 </div>
-                <div className="flex items-center justify-center py-3 md:justify-center relative md:w-[45%] w-full">
+                <div className="flex items-center justify-center py-3 lg:justify-center relative lg:w-[45%] w-full">
                   <img
                     loading="lazy"
                     src={tabContent[activeTab.label]?.image}
                     alt={activeTab.label}
                     className={`
-                  drop-shadow-md h-auto
+                  drop-shadow-md
                   ${
                     tabContent[activeTab.label]?.iscube
-                      ? "md:h-16 h-8 w-auto"
+                      ? "lg:h-16 h-8 w-auto"
                       : tabContent[activeTab.label]?.id === "t2fx"
-                      ? "md:h-[200px] h-[100px] md:w-[600px] w-[200px]"
+                      ? "lg:h-[200px] h-[100px] lg:w-[600px] w-[200px]"
                       : tabContent[activeTab.label]?.id === "airack"
-                      ? "md:!h-[300px] 3xl:!h-[400px] !h-[250px]"
-                      : "md:h-[300px] 3xl:h-[350px] h-[125px]"
+                      ? "lg:!h-[300px] 3xl:!h-[400px] !h-[250px]"
+                      : "lg:h-[300px] 3xl:h-[350px] h-[150px] sm:h-[225px]"
                   }
                 `}
                   />
 
                   {tabContent[activeTab?.label]?.isAi && (
-                    <div className="absolute -top-2 right-10 -translate-x-1/2">
+                    <div className="absolute -top-2 right-6 md:right-10 -translate-x-1/2">
                       <Image
                         loading="lazy"
                         src="/landingOPT/Ailogo.webp"
                         alt="AI Logo"
                         width={40}
                         height={40}
-                        className="w-10 z-10"
+                        className="w-6 md:w-10 z-10"
                       />
                     </div>
                   )}

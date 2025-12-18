@@ -130,7 +130,7 @@ const Devcom = () => {
                   AI-Driven Insights with Devcom and Tsecond
                 </h3>
 
-                <p className="text-justify leading-relaxed md:w-[80%] text-[#232323] dark:text-[#fff]">
+                <p className="text-justify leading-relaxed lg:w-[80%] text-[#232323] dark:text-[#fff]">
                   Devcom and Tsecond work together to bring advanced AI and data
                   processing capabilities directly to the tactical edge,
                   enabling {defenceText()} and government teams to act on

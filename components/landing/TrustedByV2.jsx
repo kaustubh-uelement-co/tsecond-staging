@@ -21,7 +21,7 @@ const TrustedBy = () => {
         </h1>
 
         {/* Logos Row */}
-        <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12 3xl:gap-16 md:grid md:grid-cols-7">
+        <div className="flex flex-wrap items-center justify-center gap-10 lg:gap-12 3xl:gap-16 lg:grid lg:grid-cols-7">
           {logos.map((logo, index) => (
             <div
               key={index}
@@ -33,7 +33,7 @@ const TrustedBy = () => {
                 alt={logo.alt}
                 width={120}
                 height={70}
-                className="object-contain max-w-[130px] max-h-[50px] md:max-w-[120px] md:max-h-[110px]"
+                className="object-contain max-w-[130px] max-h-[50px] lg:max-w-[120px] lg:max-h-[110px]"
                 style={{ height: "auto", width: "auto" }}
                 sizes="(min-width: 768px) 120px, 80px"
               />

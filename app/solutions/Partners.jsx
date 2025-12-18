@@ -126,7 +126,7 @@ export default function Partners() {
 
             {/* Right Side - Text Content */}
             <div className="flex-1 min-w-[300px] justify-items-end">
-              <p className="text-justify  mb-4 leading-relaxed md:w-[80%] text-[#232323] dark:text-[#fff]">
+              <p className="text-justify  mb-4 leading-relaxed mlg:w-[80%] text-[#232323] dark:text-[#fff]">
                 Tsecond addresses these challenges with the BRYCK AI Mini.GPU, a
                 hyperconverged compact edge AI and storage solution designed for
                 challenging environments, particularly those with limited or
@@ -251,7 +251,7 @@ export default function Partners() {
                 AI-Driven Insights processed with NVIDIA RTX 4000 GPU
               </h3>
 
-              <p className="text-justify leading-relaxed md:w-[80%] text-[#232323] dark:text-[#fff]">
+              <p className="text-justify leading-relaxed lg:w-[80%] text-[#232323] dark:text-[#fff]">
                 The NVIDIA RTX 4000 GPU delivers powerful parallel computing and
                 AI acceleration engineered for edge and high-performance data
                 applications. With its advanced Tensor Cores and AI-optimized

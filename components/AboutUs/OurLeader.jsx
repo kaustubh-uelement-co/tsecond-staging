@@ -625,8 +625,8 @@ export default function OurLeaders() {
   return (
     <div className="w-full">
       {/* Section Header */}
-      <div className="flex flex-col lg:flex-row w-full 3xl:items-center lg:items-stretch gap-6">
-        <div className="flex flex-col justify-between lg:w-1/2 w-full">
+      <div className="flex flex-col xl:flex-row w-full 3xl:items-center lg:items-stretch gap-6">
+        <div className="flex flex-col justify-between xl:w-1/2 w-full">
         <div className="title-content-gap">
           <h2 className="fl1 mb-2">
             Tsecond Leadership
@@ -653,7 +653,7 @@ export default function OurLeaders() {
             across the globe.
           </p>
         </div>
-        <div className="relative group lg:w-1/2 w-full">
+        <div className="relative group xl:w-1/2 w-full">
           <div className="relative w-full aspect-video overflow-hidden rounded-[10px]">
             <Image
               src="/aboutimages/optimise/tsec-our-leaders-web.webp"
