@@ -103,7 +103,7 @@ const ProductsDataCenter = () => {
         desc2:
           "Empower Edge AI with Unmatched Compute and Storage in a Single Rack Solution.",
         desc3:
-          "The AI Rack Solution combines Tsecond’s APU and BRYCK Block into configurable rack systems, optimized for defense, aerospace, enterprise and data center environments. This modular setup transforms existing U.2 servers into high-density AI platforms, supporting generative AI, LLMs and vision workloads with up to 3PB storage and 7680 TOPS compute per 2U server. In a full 42U rack with 21 x 2U servers (each with 24 U.2 slots), achieve 64.5 PB total storage using BRYCK Blocks or 161,280 TOPS compute using APUs, enabling petabyte-scale data handling and massive AI inferencing without PCIe modifications.",
+          "The AI Rack Solution combines Tsecond’s APU and BRYCK Block into configurable rack systems, optimized for defense, aerospace, enterprise and data center environments. This modular setup transforms existing U.2 servers into high-density AI platforms, supporting generative AI, LLMs and vision workloads with up to 3PB storage and 7680 TOPS compute per 2U server. In a full 42U rack with 21 x 2U servers (each with 24 U.2 slots), achieve 64.5 petabytes total storage using BRYCK Blocks or 161,280 TOPS compute using APUs, enabling petabyte-scale data handling and massive AI inferencing without PCIe modifications.",
       },
 
       sectionTwo: [
@@ -113,7 +113,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Petabyte Storage for Enterprise Data Lakes",
-          desc: "Provides 128TB per BRYCK Block with software-defined RAID and AES-256 encryption, yielding 64.5 PB in 42U for secure, high-utilization (99%) storage of vast datasets from sensors, surveillance and AI platforms in critical infrastructure.",
+          desc: "Provides 128TB per BRYCK Block with software-defined RAID and AES-256 encryption, yielding 64.5 petabytes in 42U for secure, high-utilization (99%) storage of vast datasets from sensors, surveillance and AI platforms in critical infrastructure.",
         },
         {
           title: "Unified Edge-to-Core Scalability",
@@ -124,7 +124,7 @@ const ProductsDataCenter = () => {
       keycapabilities: [
         {
           title: "U.2-Native Architecture",
-          desc: "First AI processor and SSD in U.2 form factors, freeing PCIe resources for instant scaling in enterprise servers—up to 64.5 PB storage or 161,280 TOPS in 42U—without custom hardware or lane constraints.",
+          desc: "First AI processor and SSD in U.2 form factors, freeing PCIe resources for instant scaling in enterprise servers—up to 64.5 petabytes storage or 161,280 TOPS in 42U—without custom hardware or lane constraints.",
         },
         {
           title: "Fault-Tolerant Modularity",
@@ -158,7 +158,7 @@ const ProductsDataCenter = () => {
         {
           title: "Storage Node (All Flash)",
           content:
-            "2U 4 Node server with up to 1.5 PB NVMe storage per server, 2x 100 Gbe Ethernet ports, 256GB memory per node, AMD EPYC 64 core processor",
+            "2U 4 Node server with up to 1.5 petabytes NVMe storage per server, 2x 100 Gbe Ethernet ports, 256GB memory per node, AMD EPYC 64 core processor",
         },
         {
           title: "Storage Node (Spinning Media)",
@@ -171,7 +171,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Capacity (Spinning Media)",
-          content: "Minimum 64TB, Maximum 8 Exabyte. Optional JBOD up to 9 PB",
+          content: "Minimum 64TB, Maximum 8 Exabyte. Optional JBOD up to 9 petabytes",
         },
         {
           title: "Maximum Storage Nodes (All Flash)",
@@ -334,7 +334,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Capacity",
-          content: "Up to 3 PB",
+          content: "Up to 3 petabytes",
         },
         {
           title: "Power supply type",
@@ -473,7 +473,7 @@ const ProductsDataCenter = () => {
   },
   {
     title: "CAPACITY",
-    content: "128 TB, 256 TB, 512 TB, 1 PB, RAID 5/6 SUPPORT",
+    content: "128 TB, 256 TB, 512 TB, 1 petabytes, RAID 5/6 SUPPORT",
   },
   {
     title: "WEIGHT",
@@ -540,7 +540,7 @@ const ProductsDataCenter = () => {
         // },
         // {
         //   title: "Petabyte-Scale All-Flash Storage",
-        //   content: "Up to 1 PB NVMe storage (128/256/512 TB options) with RAID 5/6, self-encrypting SSDs, tamper-resistant drives and self-healing auto data corruption recovery.",
+        //   content: "Up to 1 petabytes NVMe storage (128/256/512 TB options) with RAID 5/6, self-encrypting SSDs, tamper-resistant drives and self-healing auto data corruption recovery.",
         // },
         // {
         //   title: "Hyperconverged Edge AI Power",
@@ -594,7 +594,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Petabyte-Scale All-Flash Storage",
-          desc: "Up to 1 PB NVMe storage (128/256/512 TB options) with RAID 5/6, self-encrypting SSDs, tamper-resistant drives and self-healing auto data corruption recovery.",
+          desc: "Up to 1 petabytes NVMe storage (128/256/512 TB options) with RAID 5/6, self-encrypting SSDs, tamper-resistant drives and self-healing auto data corruption recovery.",
         },
         {
           title: "Hyperconverged Edge AI Power",
@@ -642,7 +642,7 @@ const ProductsDataCenter = () => {
   },
   {
     title: "CAPACITY",
-    content: "128 TB, 256 TB, 512 TB, 1 PB, RAID 5/6 SUPPORT",
+    content: "128 TB, 256 TB, 512 TB, 1 petabytes, RAID 5/6 SUPPORT",
   },
   {
     title: "WEIGHT",
