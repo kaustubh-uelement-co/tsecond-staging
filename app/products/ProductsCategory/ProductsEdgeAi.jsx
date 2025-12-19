@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { useSearchParams, usePathname } from "next/navigation";
 import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV4";
+import { defenceText } from "utils/localize";
 
 const tabs = [
   { label: "AI Drive", value: "ai-drive" },
@@ -108,7 +109,7 @@ const ProductsEdgeAi = () => {
             },
             {
               title: "VPX Systems",
-              content: "Designed for rugged defense and aerospace platforms.",
+              content: `Designed for rugged ${defenceText()} and aerospace platforms.`,
             },
             {
               title: "Edge Servers",
@@ -170,7 +171,7 @@ const ProductsEdgeAi = () => {
         },
         {
           title: "VPX Systems",
-          desc: "Designed for rugged defense and aerospace platforms",
+          desc: `Designed for rugged ${defenceText()} and aerospace platforms`,
         },
         {
           title: "Edge Servers",
@@ -312,7 +313,7 @@ const ProductsEdgeAi = () => {
         },
         {
           title: "Security You Can Trust",
-          desc: "In disconnected environments, data security isn’t optional — it’s mission-critical. BRYCK AI Mini safeguards data with AES 256-bit hardware encryption, tamper detection and automated key management. Its self-healing file system ensures integrity even under duress, making it a trusted companion for defense, aerospace and critical infrastructure deployments.",
+          desc: `In disconnected environments, data security isn’t optional — it’s mission-critical. BRYCK AI Mini safeguards data with AES 256-bit hardware encryption, tamper detection and automated key management. Its self-healing file system ensures integrity even under duress, making it a trusted companion for ${defenceText()}, aerospace and critical infrastructure deployments.`,
         },
       ],
 
@@ -605,7 +606,7 @@ const ProductsEdgeAi = () => {
         desc2:
           "Scalable Intelligence, Rugged Performance and Secure Data Mobility Anywhere You Operate.",
         desc3:
-          "BRYCK AI is engineered to deliver up to 1,664 TOPS of compute and up to 512 TB of high-speed NVMe storage in a compact, shock-resistant form factor. Designed for real-time inferencing in disconnected, power-constrained environments, it eliminates cloud reliance while maximizing energy efficiency and data security. Ideal for defense, aerospace and industrial deployments, BRYCK AI transforms raw edge data into actionable intelligence—instantly and securely.",
+          `BRYCK AI is engineered to deliver up to 1,664 TOPS of compute and up to 512 TB of high-speed NVMe storage in a compact, shock-resistant form factor. Designed for real-time inferencing in disconnected, power-constrained environments, it eliminates cloud reliance while maximizing energy efficiency and data security. Ideal for ${defenceText()}, aerospace and industrial deployments, BRYCK AI transforms raw edge data into actionable intelligence—instantly and securely.`,
       },
 
       sectionTwo: [
@@ -736,7 +737,7 @@ const ProductsEdgeAi = () => {
           subDesc:
             '"Massive Storage with Lightning-Fast Data Access for Real-Time AI Processing."',
           paragraphs: [
-            "The Bryck AI Cube is engineered to handle extensive data workloads directly at the edge, providing up to 512 TB of ultra-fast NVMe SSD storage. Its data throughput reaches an impressive 20 GB/s, facilitating rapid data transfer and seamless AI processing without the need for cloud connectivity. Advanced data de-duplication technology further enhances storage efficiency, enabling users to effectively multiply their storage capacity by up to 8 times while maintaining high performance and reliability.This remarkable storage solution is designed to meet the stringent demands of modern edge applications, from defense and aerospace to smart manufacturing and critical infrastructure. By enabling data to be stored and processed locally, Bryck AI Cube significantly reduces latency and bandwidth costs associated with transmitting data to centralized data centers or clouds. The platform’s rugged, compact design ensures reliable operation in harsh environments, while its modular scalability allows businesses to tailor storage capacity and performance to evolving needs.",
+            `The Bryck AI Cube is engineered to handle extensive data workloads directly at the edge, providing up to 512 TB of ultra-fast NVMe SSD storage. Its data throughput reaches an impressive 20 GB/s, facilitating rapid data transfer and seamless AI processing without the need for cloud connectivity. Advanced data de-duplication technology further enhances storage efficiency, enabling users to effectively multiply their storage capacity by up to 8 times while maintaining high performance and reliability.This remarkable storage solution is designed to meet the stringent demands of modern edge applications, from ${defenceText()} and aerospace to smart manufacturing and critical infrastructure. By enabling data to be stored and processed locally, Bryck AI Cube significantly reduces latency and bandwidth costs associated with transmitting data to centralized data centers or clouds. The platform’s rugged, compact design ensures reliable operation in harsh environments, while its modular scalability allows businesses to tailor storage capacity and performance to evolving needs.`,
           ],
           items: [
             {
@@ -766,9 +767,9 @@ const ProductsEdgeAi = () => {
         title: "COMPACT. RUGGED. MISSION-READY.",
         desc: "Delivering unmatched AI compute and storage at the tactical edge.",
         desc2:
-          "Built for airborne and ground defense platforms, it thrives in extreme environments while integrating seamlessly into CMOSS and SOSA-aligned systems.",
+          `Built for airborne and ground ${defenceText()} platforms, it thrives in extreme environments while integrating seamlessly into CMOSS and SOSA-aligned systems.`,
         desc3:
-          "BRYCK AI CUBE: Tactical AI power, built to survive where others fail. The BRYCK AI CUBE is a next-generation Edge AI platform engineered for the most demanding defense environments — from airborne ISR missions to rugged ground vehicles. Compact yet powerful, it delivers petabyte-class storage and high-throughput AI inferencing in a ruggedized, SOSA-aligned form factor. Whether deployed in propeller aircraft or tactical ground units, the CUBE ensures mission-critical performance where traditional systems falter.",
+          `BRYCK AI CUBE: Tactical AI power, built to survive where others fail. The BRYCK AI CUBE is a next-generation Edge AI platform engineered for the most demanding ${defenceText()} environments — from airborne ISR missions to rugged ground vehicles. Compact yet powerful, it delivers petabyte-class storage and high-throughput AI inferencing in a ruggedized, SOSA-aligned form factor. Whether deployed in propeller aircraft or tactical ground units, the CUBE ensures mission-critical performance where traditional systems falter.`,
       },
       sectionTwo: [
         {
@@ -794,8 +795,8 @@ const ProductsEdgeAi = () => {
           desc: "Comes with an SDK featuring 100+ pre-trained models for computer vision, NLP and generative AI — fully compatible with TensorFlow, PyTorch and ONNX.",
         },
         {
-          title: "Defense-Proven Lineage",
-          desc: "Trusted by allied defense forces, with tamper-resistant hardware, automated key rotation and DDIL-compliant architecture for secure deployment across land, sea and air.",
+          title: `${defenceText()}-Proven Lineage`,
+          desc: `Trusted by allied ${defenceText()} forces, with tamper-resistant hardware, automated key rotation and DDIL-compliant architecture for secure deployment across land, sea and air.`,
         },
       ],
       deploymentReadyPlatforms: [],

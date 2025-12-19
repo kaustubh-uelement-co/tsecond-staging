@@ -14,6 +14,7 @@ import {
 } from "react-icons/fi";
 import DarkModeToggle from "./DarkModeToggle";
 import NavbarImageDropdown from "./NavbarImageDropdown";
+import { defenceText } from "utils/localize";
 
 const NavbarV3 = () => {
   const [showLangDesktop, setShowLangDesktop] = useState(false);
@@ -185,7 +186,7 @@ const NavbarV3 = () => {
       items: [
         {
           id: "federal-defence",
-          name: "Federal & Defence",
+          name: `Federal & ${defenceText()}`,
           desc: "Air-gapped security for tactical environments",
         },
         {
@@ -332,7 +333,7 @@ const NavbarV3 = () => {
     imageSrc: "/publicOPT/tsec-nvidia-v3.webp",
     title: "SOLUTIONS BUILT FOR AUTONOMY, SECURITY and SPEED.",
     description:
-      "Empowering defense, enterprise and industrial missions through edge intelligence and real-time decision-making.",
+      `Empowering ${defenceText()}, enterprise and industrial missions through edge intelligence and real-time decision-making.`,
   };
 
   const navItems = [

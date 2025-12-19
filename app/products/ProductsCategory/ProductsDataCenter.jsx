@@ -4,6 +4,7 @@ import Breadcrumb from "@components/global/Breadcrumb";
 import { Plus, Minus } from "lucide-react"; // icons
 import { useSearchParams, usePathname } from "next/navigation";
 import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV4";
+import { defenceText } from "utils/localize";
 
 const tabs = [
   { label: "AI Rack", value: "ai-rack" },
@@ -103,7 +104,7 @@ const ProductsDataCenter = () => {
         desc2:
           "Empower Edge AI with Unmatched Compute and Storage in a Single Rack Solution.",
         desc3:
-          "The AI Rack Solution combines Tsecond’s APU and BRYCK Block into configurable rack systems, optimized for defense, aerospace, enterprise and data center environments. This modular setup transforms existing U.2 servers into high-density AI platforms, supporting generative AI, LLMs and vision workloads with up to 3PB storage and 7680 TOPS compute per 2U server. In a full 42U rack with 21 x 2U servers (each with 24 U.2 slots), achieve 64.5 petabytes total storage using BRYCK Blocks or 161,280 TOPS compute using APUs, enabling petabyte-scale data handling and massive AI inferencing without PCIe modifications.",
+          `The AI Rack Solution combines Tsecond’s APU and BRYCK Block into configurable rack systems, optimized for ${defenceText()}, aerospace, enterprise and data center environments. This modular setup transforms existing U.2 servers into high-density AI platforms, supporting generative AI, LLMs and vision workloads with up to 3PB storage and 7680 TOPS compute per 2U server. In a full 42U rack with 21 x 2U servers (each with 24 U.2 slots), achieve 64.5 petabytes total storage using BRYCK Blocks or 161,280 TOPS compute using APUs, enabling petabyte-scale data handling and massive AI inferencing without PCIe modifications.`,
       },
 
       sectionTwo: [
@@ -267,13 +268,13 @@ const ProductsDataCenter = () => {
         desc2:
           "BRONTOSTOR powers AI/ML and edge computing with software-defined, hyperconverged storage scaling to 8 exabyte, low-latency access and multi-protocol support on your hardware.",
         desc3:
-          "BRONTOSTOR is a high-performance, distributed data platform designed for AI/ML, cloud and enterprise environments, scaling seamlessly from 64TB to 8 exabyte across up to 8,000 nodes. It supports file, block and object storage under a single global namespace, ensuring low-latency access and high throughput for demanding workloads on customer-chosen hardware like NVMe SSDs or HDDs. Ideal for micro cloud datacenters and edge deployments, it integrates with Linux, Kubernetes and NVIDIA GPU direct storage for real-time analytics in industries such as telecom, manufacturing and defense.",
+          `BRONTOSTOR is a high-performance, distributed data platform designed for AI/ML, cloud and enterprise environments, scaling seamlessly from 64TB to 8 exabyte across up to 8,000 nodes. It supports file, block and object storage under a single global namespace, ensuring low-latency access and high throughput for demanding workloads on customer-chosen hardware like NVMe SSDs or HDDs. Ideal for micro cloud datacenters and edge deployments, it integrates with Linux, Kubernetes and NVIDIA GPU direct storage for real-time analytics in industries such as telecom, manufacturing and ${defenceText()}.`,
       },
 
       sectionTwo: [
         {
           title: "Edge AI Optimization",
-          desc: "BRONTOSTOR excels in compact, low-latency environments like defense and remote operations, providing localized processing with GPU acceleration and up to 30 GB/sec throughput in all-flash setups to support real-time AI/ML inferencing without cloud dependency.",
+          desc: `BRONTOSTOR excels in compact, low-latency environments like ${defenceText()} and remote operations, providing localized processing with GPU acceleration and up to 30 GB/sec throughput in all-flash setups to support real-time AI/ML inferencing without cloud dependency.`,
         },
         {
           title: "Scalable Hybrid Deployments",
@@ -281,7 +282,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Secure, Cost-Effective Storage",
-          desc: "In high-security sectors like defense electronics, BRONTOSTOR offers AES-256 encryption, up to 8,000 snapshots and erasure coding for data redundancy, running on affordable customer hardware to lower TCO while handling up to 10,000 containers.",
+          desc: `In high-security sectors like ${defenceText()} electronics, BRONTOSTOR offers AES-256 encryption, up to 8,000 snapshots and erasure coding for data redundancy, running on affordable customer hardware to lower TCO while handling up to 10,000 containers.`,
         },
       ],
 
@@ -304,7 +305,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Robust Data Protection",
-          desc: "Features advanced AES-256 encryption, replication, erasure coding and async replication across sites, providing enterprise-grade security and up to 8,000 snapshots for mission-critical applications like defense storage.",
+          desc: `Features advanced AES-256 encryption, replication, erasure coding and async replication across sites, providing enterprise-grade security and up to 8,000 snapshots for mission-critical applications like ${defenceText()} storage.`,
         },
       ],
       deploymentReadyPlatforms: [],
@@ -318,7 +319,7 @@ const ProductsDataCenter = () => {
       logoimage: "/productsNewOPT/T2-FX.webp",
       datasheet: "/Tsecond_T2-FX_datasheet.pdf",
       description:
-        "T2-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments. It delivers exceptional performance, reliability and security for demanding workflows across Media, Aerospace and Defense sectors.",
+        `T2-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments. It delivers exceptional performance, reliability and security for demanding workflows across Media, Aerospace and ${defenceText()} sectors.`,
       accordionData: [
         {
           title: "Model",
@@ -396,7 +397,7 @@ const ProductsDataCenter = () => {
                 "Delivers ultra-fast, parallel data access for real-time editing, rendering and post-production pipelines.",
             },
             {
-              title: "Aerospace & Defense",
+              title: `Aerospace & ${defenceText()}`,
               content:
                 "Rugged, secure data storage designed for high-performance mission systems and intelligence applications.",
             },
@@ -417,7 +418,7 @@ const ProductsDataCenter = () => {
         title: "T2-FX: Unified NVMe Storage for Mission-Critical Environments",
         desc: "T2-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments.",
         desc2:
-          "It delivers exceptional performance, reliability and security for demanding workflows across Media, Aerospace and Defense sectors.",
+          `It delivers exceptional performance, reliability and security for demanding workflows across Media, Aerospace and ${defenceText()} sectors.`,
         desc3:
           "T2-FX redefines edge-to-core data infrastructure with hyperconverged, self-healing storage that ensures data availability, consistency and performance—anywhere you deploy.",
       },
@@ -447,7 +448,7 @@ const ProductsDataCenter = () => {
           desc: "Delivers ultra-fast, parallel data access for real-time editing, rendering and post-production pipelines.",
         },
         {
-          title: "Aerospace & Defense",
+          title: `Aerospace & ${defenceText()}`,
           desc: "Rugged, secure data storage designed for high-performance mission systems and intelligence applications.",
         },
         {
@@ -612,7 +613,7 @@ const ProductsDataCenter = () => {
 
       keycapabilities: [
         {
-          title: "Defense & Intelligence",
+          title: `${defenceText()} & Intelligence`,
           desc: "ISR sensor fusion, real-time video/object analytics, air-gapped LLM decisioning",
         },
         {
@@ -634,7 +635,7 @@ const ProductsDataCenter = () => {
       logoimage: "/productsNewOPT/T2-HX.webp",
       datasheet: "/Tsecond_T2-HX_datasheet.pdf",
       description:
-        "T2-HX is a 2U rack-mountable, spinning media-based storage system engineered for cost-efficient performance. With up to 250TB raw capacity and advanced self-healing capabilities, it ensures reliable, secure and high-throughput data storage for Media, Defense and Enterprise applications.",
+        `T2-HX is a 2U rack-mountable, spinning media-based storage system engineered for cost-efficient performance. With up to 250TB raw capacity and advanced self-healing capabilities, it ensures reliable, secure and high-throughput data storage for Media, ${defenceText()} and Enterprise applications.`,
     accordionData: [
   {
     title: "TRANSPORT CASE",
@@ -763,7 +764,7 @@ const ProductsDataCenter = () => {
         desc2:
           "Unlock Cost-Optimized, High-Capacity Storage for Datacenter Excellence",
         desc3:
-          "The T2-HX is a 2U rack-mountable HDD-based file and object storage system designed for enterprise datacenters, featuring 12 SAS/SATA drives with up to 264 TB raw capacity. Powered by 4th Generation AMD EPYC processors (up to 32 cores) and 64 GB memory, it integrates Bryck software for seamless NFS, SMB and S3 access, enabling efficient data capture, processing and storage in demanding environments like enterprise, defense and media workflows. With dual M.1 GbE networking, RAID 5/6 protection and a 3-year warranty, it ensures reliable, scalable performance for enterprise-scale operations.",
+          `The T2-HX is a 2U rack-mountable HDD-based file and object storage system designed for enterprise datacenters, featuring 12 SAS/SATA drives with up to 264 TB raw capacity. Powered by 4th Generation AMD EPYC processors (up to 32 cores) and 64 GB memory, it integrates Bryck software for seamless NFS, SMB and S3 access, enabling efficient data capture, processing and storage in demanding environments like enterprise, ${defenceText()} and media workflows. With dual M.1 GbE networking, RAID 5/6 protection and a 3-year warranty, it ensures reliable, scalable performance for enterprise-scale operations.`,
       },
 
       sectionTwo: [
@@ -773,7 +774,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Enhanced Data Security and Resilience",
-          desc: "Built-in AES-256 hardware-accelerated encryption and self-healing software protect against hardware/software failures, snapshots and corruption, making it a perfect fit for enterprise environments requiring compliant, secure storage for sensitive defense and aerospace applications.",
+          desc: `Built-in AES-256 hardware-accelerated encryption and self-healing software protect against hardware/software failures, snapshots and corruption, making it a perfect fit for enterprise environments requiring compliant, secure storage for sensitive ${defenceText()} and aerospace applications.`,
         },
         {
           title: "Accelerated Insights and Integration",
@@ -796,7 +797,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Hardware-Accelerated Security",
-          desc: "AES-256 encryption at the hardware level secures data in transit and at rest, setting it apart for regulated industries like defense where advanced protection from breaches are paramount.",
+          desc: `AES-256 encryption at the hardware level secures data in transit and at rest, setting it apart for regulated industries like ${defenceText()} where advanced protection from breaches are paramount.`,
         },
         {
           title: "Edge-to-Core Versatility",

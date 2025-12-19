@@ -8,6 +8,7 @@ import { useRouter } from "next/navigation";
 import "swiper/css";
 import "swiper/css/pagination";
 import { IoPause, IoPlay } from "react-icons/io5";
+import { defenceText } from "utils/localize";
 
 const slides = [
   {
@@ -17,7 +18,7 @@ const slides = [
     shortDescription:
       "Data Dart delivers the flexibility to transport any capacity between edges, clouds and data centers.",
     description:
-      "Tsecond DataDart is a hyperconverged, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption, and seamless integration for rapid, reliable, and physically secure transfers across enterprise, government, and defense operations.",
+      `Tsecond DataDart is a hyperconverged, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption, and seamless integration for rapid, reliable, and physically secure transfers across enterprise, government, and ${defenceText()} operations.`,
     image: "/dashboarddemoOPT/datadart.webp",
     primaryBtn: "Know More",
     redirectlink: "https://datadart.services/",

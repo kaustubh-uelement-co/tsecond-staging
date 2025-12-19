@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 // icons
 import { useSearchParams, usePathname } from "next/navigation";
 import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV4";
+import { defenceText } from "utils/localize";
 
 const tabs = [
   { label: "BRYCK Block", value: "drive-bryck-block" },
@@ -103,7 +104,7 @@ const ProductsDrive = () => {
           subDesc:
             '"Tailored for Mission-Critical AI Workloads in Harsh Environments."',
           paragraphs: [
-            "The BRYCK Block U.2 represents a groundbreaking approach to AI-driven edge storage, offering unmatched modularity, resilience and performance in a compact form factor. Designed specifically for the rigorous demands of real-time AI workloads in sectors such as defense, aerospace, industrial automation and critical infrastructure, this solution provides 128 TB of raw NVMe SSD storage capacity. Its eight modular NVMe controllers operate independently, allowing customizable and fault-tolerant configurations through software-controlled RAID-5, RAID-6, or erasure coding. With a data throughput reaching up to 20 GB/s and advanced AES 256-bit encryption, the BRYCK Block U.2 ensures fast, secure data handling and makes it ideal for environments where data integrity and security are paramount.",
+            `The BRYCK Block U.2 represents a groundbreaking approach to AI-driven edge storage, offering unmatched modularity, resilience and performance in a compact form factor. Designed specifically for the rigorous demands of real-time AI workloads in sectors such as ${defenceText()}, aerospace, industrial automation and critical infrastructure, this solution provides 128 TB of raw NVMe SSD storage capacity. Its eight modular NVMe controllers operate independently, allowing customizable and fault-tolerant configurations through software-controlled RAID-5, RAID-6, or erasure coding. With a data throughput reaching up to 20 GB/s and advanced AES 256-bit encryption, the BRYCK Block U.2 ensures fast, secure data handling and makes it ideal for environments where data integrity and security are paramount.`,
           ],
           items: [
             {
@@ -129,13 +130,13 @@ const ProductsDrive = () => {
         desc2:
           "World’s first fault-tolerant 128TB U.2 SSD — unbreakable storage for mission-critical edges.",
         desc3:
-          "BRYCK Block is a revolutionary modular NVMe SSD designed for tactical and rugged environments in defense, aerospace, industrial and critical infrastructure sectors. Featuring eight independent NVMe modules within a single U.2 form factor, it delivers 128TB of high-throughput storage with built-in fault tolerance, enabling seamless integration into edge servers, VTX systems and data centers with uninterrupted continuous data access and protection in bandwidth-constrained settings. It operates at just 25W while supporting AES-256 encryption and temperatures from 0°C to 60°C.",
+          `BRYCK Block is a revolutionary modular NVMe SSD designed for tactical and rugged environments in ${defenceText()}, aerospace, industrial and critical infrastructure sectors. Featuring eight independent NVMe modules within a single U.2 form factor, it delivers 128TB of high-throughput storage with built-in fault tolerance, enabling seamless integration into edge servers, VTX systems and data centers with uninterrupted continuous data access and protection in bandwidth-constrained settings. It operates at just 25W while supporting AES-256 encryption and temperatures from 0°C to 60°C.`,
       },
 
       sectionTwo: [
         {
           title: "Unmatched Reliability in Harsh Conditions",
-          desc: "Ideal for defense and aerospace deployments, BRYCK Block ensures uninterrupted data access and system survivability in contested environments, supporting real-time data processing from battlefield sensors to airborne platforms with no single point of failure.",
+          desc: `Ideal for ${defenceText()} and aerospace deployments, BRYCK Block ensures uninterrupted data access and system survivability in contested environments, supporting real-time data processing from battlefield sensors to airborne platforms with no single point of failure.`,
         },
         {
           title: "Scalable Edge Storage Infrastructure",
@@ -258,7 +259,7 @@ const ProductsDrive = () => {
             },
             {
               title: "VPX Systems",
-              content: "Designed for rugged defense and aerospace platforms.",
+              content: `Designed for rugged ${defenceText()} and aerospace platforms.`,
             },
             {
               title: "Edge Servers",

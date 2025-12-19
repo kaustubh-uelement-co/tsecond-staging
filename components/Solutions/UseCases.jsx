@@ -39,8 +39,7 @@ const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
             >
               <div
                 className="rounded-2xl p-6 shadow-global border border-[#e6e6e6] dark:border-[#2a2a2a] 
-                       bg-[var(--card-bg)]
-                       hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full"
+                       bg-[var(--card-bg)] transition-all duration-300 h-full"
               >
                 <h3 className="fl2-1 mb-3">
                   {item.title}

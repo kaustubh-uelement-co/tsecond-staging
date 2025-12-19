@@ -1,6 +1,7 @@
 "use client";
 
 import Breadcrumb from "@components/global/Breadcrumb";
+import { defenceText } from "utils/localize";
 
 const BigBearPress = () => {
   const breadObj = {
@@ -61,7 +62,7 @@ const BigBearPress = () => {
             <p className="mb-6 text-[#232323] dark:text-[#fff]">
               This partnership brings the strength of Tsecond s BRYCKTM
               hyperconverged edge platform together with BigBear.ai s
-              ConductorOS orchestration platform enabling defense and national
+              ConductorOS orchestration platform enabling ${defenceText()} and national
               security teams to run AI with unmatched speed, reliability, and
               resilience, even in disconnected or contested environments.
             </p>
@@ -89,7 +90,7 @@ const BigBearPress = () => {
               performance edge hardware, where ConductorOS delivers intelligent
               control over distributed sensors, data flows, and AI models while
               BRYCK brings petabyte scale rugged storage and massive AI compute
-              into a sub-15 lb deployable form factor. Key benefits for defense
+              into a sub-15 lb deployable form factor. Key benefits for ${defenceText()}
               and national security teams include real time multi domain sensor
               fusion and analytics to accelerate situational awareness and
               targeting, local execution of AI models in D DIL (denied,

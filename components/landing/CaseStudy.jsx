@@ -7,12 +7,13 @@ import { Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import { defenceText } from "utils/localize";
 
 const caseStudiesData = {
   Defense: [
     {
       title: "Operation Sentinel",
-      desc: `Highlights how modern defense operations leverage secure, upgraded communication systems and edge computing to deliver real-time intelligence, improved interoperability and faster response in mission-critical environments.`,
+      desc: `Highlights how modern ${defenceText()} operations leverage secure, upgraded communication systems and edge computing to deliver real-time intelligence, improved interoperability and faster response in mission-critical environments.`,
       image: "/casestudyOPT/1-case-study.webp",
       labels: ["BRYCK AI", "Data Capture", "Edge Compute", "Backup"],
       images: [

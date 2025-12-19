@@ -2,6 +2,7 @@
 import Breadcrumb from "@components/global/Breadcrumb";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
+import { defenceText } from "utils/localize";
 
 export default function Partners() {
   const router = useRouter();
@@ -417,7 +418,7 @@ relentless throughput in disconnected or high-intensity conditions. */}
             The integration of BlueField-4 with BRYCK AI Mini.GPU will further
             accelerate the consolidation of intelligence, reduce latency and
             enhance the overall security posture of mission-critical operations.
-            As the defense and intelligence communities continue to rely on
+            As the ${defenceText()} and intelligence communities continue to rely on
             actionable intelligence at the edge, solutions like BRYCK AI
             Mini.GPU, empowered by next-generation DPUs like BlueField-4, will
             be crucial in meeting these challenges head-on.

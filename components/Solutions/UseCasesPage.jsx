@@ -239,7 +239,7 @@ const IntroSection = () => {
 
             <div className="flex flex-row items-center justify-center gap-2 md:gap-0 mb-8 overflow-hidden p-4 md:p-6 md:!pl-0">
               <div className="flex-1 lg:text-left">
-                <p className="fl3-1">
+                <p className="fl3-1 !font-poppins-semibold">
                   Onboard AI inferencing for instant insights
                 </p>
               </div>
@@ -247,7 +247,7 @@ const IntroSection = () => {
               <div className="w-px h-12 md:h-16 bg-gray-400 dark:bg-gray-600 mx-2 md:mx-4"></div>
 
               <div className="flex-1 text-center lg:text-left">
-                <p className="fl3-1">
+                <p className="fl3-1 !font-poppins-semibold">
                   Massive local storage for uninterrupted data capture
                 </p>
               </div>
@@ -255,7 +255,7 @@ const IntroSection = () => {
               <div className="w-px h-12 md:h-16 bg-gray-400 dark:bg-gray-600 mx-2 md:mx-4"></div>
 
               <div className="flex-1 text-center lg:text-left">
-                <p className="fl3-1">Seamless data mobility across domains</p>
+                <p className="fl3-1 !font-poppins-semibold">Seamless data mobility across domains</p>
               </div>
             </div>
 
