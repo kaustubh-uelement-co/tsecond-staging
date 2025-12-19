@@ -200,7 +200,7 @@ export const Sitemap = () => {
 
         {/* Industries Section */}
         <section className="mb-16">
-          <h2 className="fl2 text-purple-600 mb-6 pb-4 border-b border-gray-300 gradient-text">
+          <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] mb-6 pb-4 border-b border-gray-300 gradient-text">
             Industries
           </h2>
           <div className="flex flex-wrap gap-x-8 gap-y-3">
