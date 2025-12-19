@@ -23,7 +23,7 @@ export const Sitemap = () => {
     { label: "Use Cases", redirect: "/#videodemo" },
     { label: "Hardware Showcase", redirect: "/#product" },
     { label: "Software Showcase", redirect: "/#dashboard" },
-    { label: "Case Studies", redirect: "/#case-study" },
+    // { label: "Case Studies", redirect: "/#case-study" },
     { label: "Partnerships", redirect: "/#partners" },
     { label: "Testimonials", redirect: "/#testimonials" },
   ];

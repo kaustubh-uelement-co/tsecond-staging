@@ -41,7 +41,7 @@ export default function HomePage() {
       <VideoDemoSection />
       <BryBlockV4 />
       <DashboardDemo />
-      <CaseStudy />
+      {/* <CaseStudy /> */}
       <TrustedBy />
       <Testimonials />
     </main>

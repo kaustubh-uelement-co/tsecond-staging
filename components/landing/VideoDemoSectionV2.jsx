@@ -11,7 +11,7 @@ const videos = [
   {
     id: 1,
     src: "/usecaseOPT/usecase-image-1 (1).webp",
-    title: "NGC2 CC",
+    title: "Distributed Command and Control",
     text: `NGC2 Command Center - AI & Data Platform for Tactical Edges`,
     bulletPoints: [
       "Deployable at any edge",
@@ -23,7 +23,7 @@ const videos = [
   {
     id: 2,
     src: "/usecaseOPT/usecase-image-2 (1).webp",
-    title: "UGV S&R",
+    title: "UxS Guidance and Navigation",
     text: `Surveillance and Reconnaissance using UGVs.`,
     bulletPoints: [
       "Real-time processing",
@@ -34,7 +34,7 @@ const videos = [
   {
     id: 3,
     src: "/usecaseOPT/usecase-image-3 (1).webp",
-    title: "AI Cybersecurity",
+    title: "Critical Infrastructure Protection",
     text: ` Tactical Edge AI Cybersecurity`,
     bulletPoints: [
       "Elastic software running locally and natively on the BRYCK Mini",
@@ -45,7 +45,7 @@ const videos = [
   {
     id: 4,
     src: "/usecaseOPT/usecase-image-4v2.webp",
-    title: "Offline LLM",
+    title: "Intelligent Logistics",
     text: `Offline Chatbot using Smart Manuals`,
     bulletPoints: [
       "LLM-based generative AI",
@@ -57,7 +57,7 @@ const videos = [
   {
     id: 5,
     src: "/usecaseOPT/usecase-5.webp",
-    title: "Maritime",
+    title: "Intelligent Maritime Domain Awareness",
     text: `Sovereign Maritime Intelligence Infrastructure`,
     bulletPoints: [
       "Sovereign hardware manufacturing & software stack",
@@ -175,7 +175,7 @@ const VideoDemoSectionV2 = () => {
                         }
                       >
                         <span
-                          className={`fl3 ${
+                          className={`fl3 sm:max-w-[200px] xl:max-w-[225px] sm:h-[90px] xl:h-[70px] w-auto ${
                             isActive ? "!text-white" : "!text-white/70"
                           }`}
                         >

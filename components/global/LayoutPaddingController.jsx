@@ -14,7 +14,7 @@ export default function LayoutPaddingController({ children }) {
   useEffect(() => {
     if (!isLanding) return;
     setLandingDone(false);
-    const timer = setTimeout(() => setLandingDone(true), 5000);
+    const timer = setTimeout(() => setLandingDone(true), 3000);
     return () => clearTimeout(timer);
   }, [isLanding]);
 

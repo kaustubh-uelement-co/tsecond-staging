@@ -36,7 +36,7 @@ const OurMission = () => {
           <span
             className="font-poppins-semibold"
             style={{
-              WebkitTextFillColor: theme === "light" ? "black" : "white",
+              WebkitTextFillColor: "black",
               background: "none",
             }}
           >

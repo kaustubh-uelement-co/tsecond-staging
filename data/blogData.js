@@ -791,7 +791,7 @@ export const blogData = {
       slug: "raj-iyer-president-public-sector",
       description:
         "Defense tech veteran joins Tsecond leadership as militaries modernize their infrastructure for decision dominance at the tactical edge. Tsecond appoints Raj Iyer, former U.S. Army CIO, as President of Public Sector Markets.",
-      image: "/blogOPT/us-and tsecond.png",
+      image: "/blogOPT/blog-image.webp",
       tags: [
         "Raj Iyer",
         "U.S. Army CIO",

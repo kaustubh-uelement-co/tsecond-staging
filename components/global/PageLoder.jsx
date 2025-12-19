@@ -29,7 +29,7 @@ export default function PageLoader({ isLanding = false }) {
         }
         return prev + 1;
       });
-    }, 150);
+    }, 100);
 
     return () => clearInterval(interval);
   }, [startTyping]);

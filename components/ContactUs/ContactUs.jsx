@@ -19,7 +19,7 @@ export default function ContactUs() {
       map: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3170.901588996827!2d-121.9179914!3d37.3685054!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fcb52df48cb45%3A0x646f16a6e6a90b88!2sTsecond%20Inc.!5e0!3m2!1sen!2sin!4v1758184772930!5m2!1sen!2sin",
 
       mapLink:
-        "https://www.google.com/maps/search/?api=1&query=37.3685054,-121.9179914&zoom=18",
+        "https://www.google.com/maps/search/?api=1&query=37.3685054,-121.9154165&zoom=17",
 
       phone: "+1 6123 4567",
       email: "info@tsecond.ai",
@@ -32,7 +32,7 @@ export default function ContactUs() {
       map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9617024876807!2d77.70724007793858!3d12.974301354701662!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae11a0b649f9c7%3A0xba96fc48b712399f!2sTsecond!5e0!3m2!1sen!2sin!4v1758184911369!5m2!1sen!2sin",
 
       mapLink:
-        "https://www.google.com/maps/search/?api=1&query=12.9743013,77.7072400&zoom=18",
+        "https://www.google.com/maps/search/?api=1&query=12.9743014,77.712111&zoom=17",
 
       phone: "+91 11-2345-6789",
       email: "info@tsecond.ai",

@@ -11,7 +11,7 @@ export default function CookieBanner() {
       if (!consent) {
         setShowBanner(true);
       }
-    }, 5000); // 5 seconds delay
+    }, 3000); // 5 seconds delay
 
     return () => clearTimeout(timer);
   }, []);
