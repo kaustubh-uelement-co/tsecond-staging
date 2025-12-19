@@ -206,7 +206,15 @@ const HeroSection = ({ showBreadcrumb = false, breadObj }) => {
           <Breadcrumb breadObj={breadObj} />
         </div>
       )}
-      <div className="relative z-10 text-center mt-6 w-fit mx-auto text-white px-6 glass-box md:p-20 p-10 rounded-[6px] border border-white/50">
+      <div
+        className="relative z-10 text-center mt-6 w-fit mx-auto text-white px-6 md:p-20 p-10 rounded-[6px] border border-white/50"
+        style={{
+          background: "rgba(255, 255, 255, 0.1)",
+          backdropFilter: "blur(12px)",
+          WebkitBackdropFilter: "blur(12px)",
+          boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+        }}
+      >
         <h1 className="fl1 !text-white mb-4">
           No Cloud Dependency. No Compromise.
         </h1>
@@ -255,7 +263,9 @@ const IntroSection = () => {
               <div className="w-px h-12 md:h-16 bg-gray-400 dark:bg-gray-600 mx-2 md:mx-4"></div>
 
               <div className="flex-1 text-center lg:text-left">
-                <p className="fl3-1 !font-poppins-semibold">Seamless data mobility across domains</p>
+                <p className="fl3-1 !font-poppins-semibold">
+                  Seamless data mobility across domains
+                </p>
               </div>
             </div>
 

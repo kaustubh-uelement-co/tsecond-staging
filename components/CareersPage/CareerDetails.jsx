@@ -377,7 +377,15 @@ const CareerDetails = () => {
         </div>
 
         <div className="absolute inset-0 bg-black/50"></div>
-        <div className="relative text-center px-6 glass-box md:p-20 p-10 w-fit mx-auto rounded-[6px] border border-white/50">
+        <div
+          className="relative text-center px-6 md:p-20 p-10 w-fit mx-auto rounded-[6px] border border-white/50"
+          style={{
+            background: "rgba(255, 255, 255, 0.1)",
+            backdropFilter: "blur(12px)",
+            WebkitBackdropFilter: "blur(12px)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+          }}
+        >
           <h1 className="fl2 !text-white">Your Next Career</h1>
           <h2 className="fl2-1 mb-6 !text-white">
             Where AI Meets Real-World Impact
@@ -401,7 +409,9 @@ const CareerDetails = () => {
                 <FaLocationDot className="w-5 h-5 text-gray-700 dark:text-gray-200" />
                 <div className="ml-2 w-full flex gap-3 items-center">
                   <div className="flex gap-1 items-center w-1/3 md:w-fit">
-                    <span className="fl3-1 md:min-w-[110px] min-w-[80px]">Location</span>
+                    <span className="fl3-1 md:min-w-[110px] min-w-[80px]">
+                      Location
+                    </span>
                     <span className="mx-2">—</span>
                   </div>
                   <div className="w-2/3 md:w-auto ml-6 md:ml-0 fl3-1">
@@ -444,9 +454,7 @@ const CareerDetails = () => {
             </div>
 
             <div className="mb-8">
-              <h2 className="fl1 mb-4">
-                Role Overview
-              </h2>
+              <h2 className="fl1 mb-4">Role Overview</h2>
               <p
                 className="fl4 leading-relaxed"
                 dangerouslySetInnerHTML={{ __html: jobData.summary }}
@@ -454,9 +462,7 @@ const CareerDetails = () => {
             </div>
 
             <div className="mb-8">
-              <h2 className="fl1 mb-4">
-                Key Responsibilities
-              </h2>
+              <h2 className="fl1 mb-4">Key Responsibilities</h2>
 
               <ul className="space-y-3">
                 {jobData.responsibilities.map((item, index) => {
@@ -483,15 +489,10 @@ const CareerDetails = () => {
 
             {/* Required Skills */}
             <div className="mb-8">
-              <h2 className="fl1 mb-4">
-                Required Qualifications
-              </h2>
+              <h2 className="fl1 mb-4">Required Qualifications</h2>
               <ul className="space-y-3">
                 {jobData.requiredSkills.map((item, index) => (
-                  <li
-                    key={index}
-                    className="flex gap-3 fl4 leading-relaxed"
-                  >
+                  <li key={index} className="flex gap-3 fl4 leading-relaxed">
                     <span className="text-[var(--foreground)] flex-shrink-0">
                       •
                     </span>
@@ -506,15 +507,10 @@ const CareerDetails = () => {
 
             {jobData?.preferredSkills && (
               <div className="mb-8">
-                <h2 className="fl1 mb-4">
-                  Preferred Qualifications
-                </h2>
+                <h2 className="fl1 mb-4">Preferred Qualifications</h2>
                 <ul className="space-y-3">
                   {jobData.preferredSkills.map((item, index) => (
-                    <li
-                      key={index}
-                      className="flex gap-3 fl4 leading-relaxed"
-                    >
+                    <li key={index} className="flex gap-3 fl4 leading-relaxed">
                       <span className="text-[var(--foreground)] flex-shrink-0">
                         •
                       </span>
@@ -529,15 +525,10 @@ const CareerDetails = () => {
             )}
 
             <div>
-              <h2 className="fl1 mb-4">
-                Why Join Tsecond?
-              </h2>
+              <h2 className="fl1 mb-4">Why Join Tsecond?</h2>
               <ul className="space-y-3">
                 {jobData.whyJoin.map((item, index) => (
-                  <li
-                    key={index}
-                    className="flex gap-3 fl4 leading-relaxed"
-                  >
+                  <li key={index} className="flex gap-3 fl4 leading-relaxed">
                     <span className="text-[var(--foreground)] flex-shrink-0">
                       •
                     </span>
@@ -554,15 +545,15 @@ const CareerDetails = () => {
           {/* Right Section - Application Form */}
           <div className="order-2">
             <div className="bg-white dark:bg-[#555] backdrop-blur-[6px] shadow-global rounded-[10px] p-8 lg:sticky lg:top-24">
-              <h3 className="fl1 text-left mb-6">
-                Apply for this Opportunity
-              </h3>
+              <h3 className="fl1 text-left mb-6">Apply for this Opportunity</h3>
 
               <form onSubmit={handleSubmit} className="space-y-4">
                 {/* Name */}
                 <div className="grid grid-cols-1 sm:grid-cols-1 gap-4">
                   <div>
-                    <label className="block career-lable mb-1.5 fl3-1">Name</label>
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      Name
+                    </label>
                     <input
                       name="name"
                       type="text"
@@ -584,7 +575,9 @@ const CareerDetails = () => {
                 {/* Phone & Email */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block career-lable mb-1.5 fl3-1">Phone</label>
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      Phone
+                    </label>
                     <div className="relative z-30 ">
                       <PhoneInput
                         country={(
@@ -650,7 +643,9 @@ const CareerDetails = () => {
                   </div>
 
                   <div>
-                    <label className="block career-lable mb-1.5 fl3-1">Email</label>
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      Email
+                    </label>
                     <input
                       name="email"
                       type="email"
@@ -680,7 +675,9 @@ const CareerDetails = () => {
                 </div>
 
                 <div>
-                  <label className="block career-lable mb-1.5 fl3-1">Job Role</label>
+                  <label className="block career-lable mb-1.5 fl3-1">
+                    Job Role
+                  </label>
                   <input
                     name="jobRole"
                     type="text"
@@ -694,7 +691,9 @@ const CareerDetails = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block career-lable mb-1.5 fl3-1">City</label>
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      City
+                    </label>
                     <input
                       name="city"
                       type="text"
@@ -713,7 +712,9 @@ const CareerDetails = () => {
                   </div>
 
                   <div>
-                    <label className="block career-lable mb-1.5 fl3-1">State</label>
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      State
+                    </label>
                     <input
                       name="state"
                       type="text"
@@ -734,7 +735,9 @@ const CareerDetails = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block career-lable mb-1.5 fl3-1">Country</label>
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      Country
+                    </label>
                     <input
                       name="country"
                       type="text"
@@ -930,7 +933,9 @@ const CareerDetails = () => {
                 </div>
                 {/* Message */}
                 <div>
-                  <label className="block career-lable mb-1.5 fl3-1">Message</label>
+                  <label className="block career-lable mb-1.5 fl3-1">
+                    Message
+                  </label>
                   <textarea
                     name="message"
                     value={formData.message}

@@ -160,24 +160,30 @@ export default function Careers() {
       <div className="bg-gray-100  min-h-screen">
         {/* HERO SECTION */}
         <div
-        className="w-full relative transition-colors section-block-breadcrumb container-padding !text-white"
-        style={{
-        backgroundColor: "#050816",
-        backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        backgroundRepeat: "no-repeat",
-      }}
-      >
-        <div className="absolute md:top-10 left-1/2 -translate-x-1/2 z-20">
-          <Breadcrumb breadObj={breadObj} />
-        </div>
-      
+          className="w-full relative transition-colors section-block-breadcrumb container-padding !text-white"
+          style={{
+            backgroundColor: "#050816",
+            backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
+          }}
+        >
+          <div className="absolute md:top-10 left-1/2 -translate-x-1/2 z-20">
+            <Breadcrumb breadObj={breadObj} />
+          </div>
+
           <div className="absolute inset-0 bg-black/50"></div>
-          <div className="relative text-center px-6 glass-box md:p-20 p-10 w-fit mx-auto rounded-[6px] border border-white/50">
-            <h1 className="fl2 !text-white">
-              Your Next Career
-            </h1>
+          <div
+            className="relative text-center px-6 md:p-20 p-10 w-fit mx-auto rounded-[6px] border border-white/50"
+            style={{
+              background: "rgba(255, 255, 255, 0.1)",
+              backdropFilter: "blur(12px)",
+              WebkitBackdropFilter: "blur(12px)",
+              boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+            }}
+          >
+            <h1 className="fl2 !text-white">Your Next Career</h1>
             <h2 className="fl2-1 mb-6 !text-white">
               Where AI Meets Real-World Impact
             </h2>
@@ -222,35 +228,35 @@ export default function Careers() {
         <div className="section-block-padding bg-white dark:bg-[#555]">
           <div className="container-padding">
             <div className="flex justify-center md:mb-8 mb-4">
-            <div className="flex flex-row md:flex-row gap-3">
-              <div className="relative">
-                <span className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">
-                  <img
-                    src="/careers/search.svg"
-                    alt=""
-                    className="w-5 h-auto hidden md:block"
+              <div className="flex flex-row md:flex-row gap-3">
+                <div className="relative">
+                  <span className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">
+                    <img
+                      src="/careers/search.svg"
+                      alt=""
+                      className="w-5 h-auto hidden md:block"
+                    />
+                  </span>
+                  <input
+                    type="text"
+                    placeholder="Search for jobs"
+                    value={searchTerm}
+                    onChange={(e) => setSearchTerm(e.target.value)}
+                    className="border border-gray-300 rounded-[4px] px-4 md:py-[13px] py-[10px] md:pl-11 md:w-[500px] w-[270px] text-sm placeholder-gray-400 placeholder:md:text-[18px] placeholder:text-[14px] bg-[#EEE] focus:outline-none focus:ring-2 focus:ring-blue-500"
                   />
-                </span>
-                <input
-                  type="text"
-                  placeholder="Search for jobs"
-                  value={searchTerm}
-                  onChange={(e) => setSearchTerm(e.target.value)}
-                  className="border border-gray-300 rounded-[4px] px-4 md:py-[13px] py-[10px] md:pl-11 md:w-[500px] w-[270px] text-sm placeholder-gray-400 placeholder:md:text-[18px] placeholder:text-[14px] bg-[#EEE] focus:outline-none focus:ring-2 focus:ring-blue-500"
-                />
+                </div>
+                <button className="hidden md:block gradient-bg-btn !rounded-[4px] md:py-[13px]">
+                  Search
+                </button>
+                <button className="md:hidden block gradient-bg-btn !rounded-[4px] !py-[10px]">
+                  <img
+                    src="/careers/searchwhite.svg"
+                    alt=""
+                    className="w-5 h-auto"
+                  />
+                </button>
               </div>
-              <button className="hidden md:block gradient-bg-btn !rounded-[4px] md:py-[13px]">
-                Search
-              </button>
-              <button className="md:hidden block gradient-bg-btn !rounded-[4px] !py-[10px]">
-                <img
-                  src="/careers/searchwhite.svg"
-                  alt=""
-                  className="w-5 h-auto"
-                />
-              </button>
             </div>
-          </div>
             <div className="grid grid-cols-2 gap-3 place-content-center place-items-center md:flex md:justify-center md:items-center">
               <div className="w-40">
                 <Select
@@ -329,9 +335,7 @@ export default function Careers() {
                     }}
                   >
                     <div className="inline-block">
-                      <h3 className="fl3">
-                        {job.title}
-                      </h3>
+                      <h3 className="fl3">{job.title}</h3>
                       {/* Divider line same width as heading */}
                       <div className="h-[1.5px] bg-[#232323] dark:bg-white w-full mb-5 mt-2 rounded-full"></div>
                     </div>

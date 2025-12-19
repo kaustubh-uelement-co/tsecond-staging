@@ -206,7 +206,15 @@ const VideoDemoSectionV2 = () => {
 
                 <div className="absolute inset-0 bg-gradient-to-b from-[#000000]/80 to-[#000000]/20"></div>
 
-                <div className="absolute md:bottom-[40px] 3xl:bottom-[60px] 3xl:right-[60px] md:right-[40px] bottom-4 right-2 z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-[#434956] md:p-6 p-4 border-[0.5px] glass-box border-white rounded-[6px] backdrop-blur-lg text-left">
+                <div
+                  className="absolute md:bottom-[40px] 3xl:bottom-[60px] 3xl:right-[60px] md:right-[40px] bottom-4 right-2 z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-[#434956] md:p-6 p-4 border-[0.5px] border-white rounded-[6px] backdrop-blur-lg text-left"
+                  style={{
+                    background: "rgba(255, 255, 255, 0.1)",
+                    backdropFilter: "blur(12px)",
+                    WebkitBackdropFilter: "blur(12px)",
+                    boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+                  }}
+                >
                   <div className="!text-white fl3 mb-6">{video.text}</div>
 
                   {video.bulletPoints.length > 0 && (

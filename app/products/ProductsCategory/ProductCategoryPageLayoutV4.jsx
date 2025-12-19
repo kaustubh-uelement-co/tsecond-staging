@@ -26,16 +26,15 @@ const ProductsCategoryPageLayoutV4 = ({
   const dropdownRef = useRef(null);
 
   useEffect(() => {
-  function handleClickOutside(e) {
-    if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
-      setOpenDropdown(false);
+    function handleClickOutside(e) {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
+        setOpenDropdown(false);
+      }
     }
-  }
 
-  document.addEventListener("mousedown", handleClickOutside);
-  return () => document.removeEventListener("mousedown", handleClickOutside);
-}, []);
-
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
 
   const router = useRouter();
 
@@ -74,7 +73,15 @@ const ProductsCategoryPageLayoutV4 = ({
                 <Breadcrumb breadObj={breadObj} />
               </div>
 
-              <section className="w-full text-center flex lg:flex-row items-center container-padding flex-col gap-10 lg:gap-2 lg:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60 glass-box">
+              <section
+                className="w-full text-center flex lg:flex-row items-center container-padding flex-col gap-10 lg:gap-2 lg:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60"
+                style={{
+                  background: "rgba(255, 255, 255, 0.1)",
+                  backdropFilter: "blur(12px)",
+                  WebkitBackdropFilter: "blur(12px)",
+                  boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+                }}
+              >
                 <div className="text-left lg:w-[55%] w-full">
                   <div className="flex w-fit items-center justify-between mx-auto lg:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 pl-6 pr-3">
                     <h1 className="fl3 !text-white">

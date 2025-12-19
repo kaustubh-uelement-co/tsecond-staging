@@ -6,7 +6,8 @@ function SolutionHeroV2({
   subtitle,
   imageSrc,
   features,
-  showBreadcrumb = false, breadObj
+  showBreadcrumb = false,
+  breadObj,
 }) {
   return (
     <div className="relative w-full h-[500px] lg:h-[600px] overflow-hidden">
@@ -35,17 +36,21 @@ function SolutionHeroV2({
       <div className="relative z-20 h-full px-6 md:px-16">
         {/* Desktop - Title & Subtitle (Bottom Left) */}
         <div className="hidden lg:block absolute left-16 bottom-16 max-w-2xl">
-          <h1 className="fl1 !text-white mb-4 capitalize">
-            {title}
-          </h1>
-          <p className="fl3 !text-white/90 max-w-xl">
-            {subtitle}
-          </p>
+          <h1 className="fl1 !text-white mb-4 capitalize">{title}</h1>
+          <p className="fl3 !text-white/90 max-w-xl">{subtitle}</p>
         </div>
 
         {/* Desktop - Glass Box (Top Right) */}
         <div className="hidden lg:block absolute right-16 top-20 w-auto max-w-md">
-          <div className="glass-box p-6 md:p-8 rounded-[6px] border border-white/30 bg-white/10 backdrop-blur-md shadow-2xl">
+          <div
+            className="p-6 md:p-8 rounded-[6px] border border-white/30 bg-white/10 backdrop-blur-md shadow-2xl"
+            style={{
+              background: "rgba(255, 255, 255, 0.1)",
+              backdropFilter: "blur(12px)",
+              WebkitBackdropFilter: "blur(12px)",
+              boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+            }}
+          >
             <div className="space-y-5">
               {features.map((feature, index) => (
                 <div
@@ -78,14 +83,20 @@ function SolutionHeroV2({
         <div className="lg:hidden absolute bottom-8 left-1/2 -translate-x-1/2 w-full max-w-md px-6 ">
           {/* Mobile - Title Above Box */}
           <div className="text-center mb-6">
-            <h1 className="fl1 !text-white mb-2 capitalize">
-              {title}
-            </h1>
+            <h1 className="fl1 !text-white mb-2 capitalize">{title}</h1>
             <p className="fl3 !text-white/90">{subtitle}</p>
           </div>
 
           {/*  Box */}
-          <div className="glass-box p-6 rounded-[6px] border border-white/30 bg-white/10 backdrop-blur-md shadow-2xl">
+          <div
+            className="p-6 rounded-[6px] border border-white/30 bg-white/10 backdrop-blur-md shadow-2xl"
+            style={{
+              background: "rgba(255, 255, 255, 0.1)",
+              backdropFilter: "blur(12px)",
+              WebkitBackdropFilter: "blur(12px)",
+              boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+            }}
+          >
             <div className="space-y-5">
               {features.map((feature, index) => (
                 <div

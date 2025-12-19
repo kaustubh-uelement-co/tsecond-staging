@@ -30,7 +30,15 @@ export default function CookieBanner() {
   if (!showBanner) return null;
 
   return (
-    <div className="fixed bottom-4 w-fit left-4 md:left-12 3xl:left-16 right-4 rounded-[6px] !bg-black/20 glass-box text-white p-3 md:p-4 z-50">
+    <div
+      className="fixed bottom-4 w-fit left-4 md:left-12 3xl:left-16 right-4 rounded-[6px] !bg-black/20 text-white p-3 md:p-4 z-50"
+      style={{
+        background: "rgba(255, 255, 255, 0.1)",
+        backdropFilter: "blur(12px)",
+        WebkitBackdropFilter: "blur(12px)",
+        boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+      }}
+    >
       <div className="mx-auto flex flex-col items-start gap-3 md:gap-4">
         <p className="flex-1 text-sm md:text-base leading-relaxed text-center md:text-left">
           We use cookies to improve your experience and analyze site traffic.

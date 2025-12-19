@@ -151,13 +151,12 @@ const allProducts = [
     logoImg: "/productsNewOPT/T2-FX.webp",
     link: "/products/data-center?tab=t2-fx",
   },
-   {
+  {
     name: "t2-fxr",
     displayName: "T2-FXR",
     title: "RUGGEDIZED HIGH PERFORMANCE EDGE AI FLYAWAY KIT",
     category: "Data Center",
-    description:
-      "PETABYTE-SCALE STORAGE AND AI THAT MEETS TSA CABIN BAG SPECS",
+    description: "PETABYTE-SCALE STORAGE AND AI THAT MEETS TSA CABIN BAG SPECS",
     img: "/landingOPT/T2-FXR.webp",
     logoImg: "/productsNewOPT/T2-FXR.webp",
     link: "/products/data-center?tab=t2-fxr",
@@ -323,10 +322,26 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
         >
           {products.map((product, index) => (
             <SwiperSlide key={index} className="">
-              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 p-10 mb-6 rounded-[6px] border-[0.5px] border-white/60 glass-box">
+              <div
+                className="flex flex-col md:flex-row items-center gap-8 md:gap-12 p-10 mb-6 rounded-[6px] border-[0.5px] border-white/60"
+                style={{
+                  background: "rgba(255, 255, 255, 0.1)",
+                  backdropFilter: "blur(12px)",
+                  WebkitBackdropFilter: "blur(12px)",
+                  boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+                }}
+              >
                 {/* Right - Image (First on mobile) */}
                 <div className="flex-1 flex justify-end order-1 md:order-2 w-full ">
-                  <div className="relative w-full max-w-md h-[280px] md:h-[300px] rounded-[6px] border-[0.5px] border-white/60 glass-box shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center">
+                  <div
+                    className="relative w-full max-w-md h-[280px] md:h-[300px] rounded-[6px] border-[0.5px] border-white/60 shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center"
+                    style={{
+                      background: "rgba(255, 255, 255, 0.1)",
+                      backdropFilter: "blur(12px)",
+                      WebkitBackdropFilter: "blur(12px)",
+                      boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+                    }}
+                  >
                     <div className="relative w-full h-full">
                       <Image
                         src={product?.img}

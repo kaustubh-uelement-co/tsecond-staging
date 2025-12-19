@@ -17,8 +17,7 @@ const slides = [
     subtitle: "The fastest, efficient and cost-effective last-mile solution",
     shortDescription:
       "Data Dart delivers the flexibility to transport any capacity between edges, clouds and data centers.",
-    description:
-      `Tsecond DataDart is a hyperconverged, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption, and seamless integration for rapid, reliable, and physically secure transfers across enterprise, government, and ${defenceText()} operations.`,
+    description: `Tsecond DataDart is a hyperconverged, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption, and seamless integration for rapid, reliable, and physically secure transfers across enterprise, government, and ${defenceText()} operations.`,
     image: "/dashboarddemoOPT/datadart.webp",
     primaryBtn: "Know More",
     redirectlink: "https://datadart.services/",
@@ -160,7 +159,15 @@ const DashboardDemoV3 = () => {
             <SwiperSlide key={slide.id}>
               <div className="pb-8 mx-auto ">
                 {/* Card container */}
-                <div className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60  glass-box bg-red-600 min-h-[820px] md:min-h-[1040px] lg:min-h-[600px] ">
+                <div
+                  className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60 bg-red-600 min-h-[820px] md:min-h-[1040px] lg:min-h-[600px] "
+                  style={{
+                    background: "rgba(255, 255, 255, 0.1)",
+                    backdropFilter: "blur(12px)",
+                    WebkitBackdropFilter: "blur(12px)",
+                    boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+                  }}
+                >
                   {/* Optional inner gradient sheen */}
                   <div className="absolute inset-0 pointer-events-none " />
                   <div className="relative z-10 flex flex-col md:flex-row items-stretch gap-8 md:gap-14 section-block-padding container-padding">
