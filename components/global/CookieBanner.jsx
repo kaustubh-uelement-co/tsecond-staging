@@ -24,6 +24,7 @@ export default function CookieBanner() {
   const handleReject = () => {
     localStorage.setItem("tsecond-cookie-consent", "rejected");
     setShowBanner(false);
+    // add gtag analytics here
   };
 
   if (!showBanner) return null;
