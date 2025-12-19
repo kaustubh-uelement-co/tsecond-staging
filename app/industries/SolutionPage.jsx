@@ -207,7 +207,7 @@ const SolutionPage = () => {
       content: {
         title: `${defenceText()}-Grade Data Solutions`,
         description:
-          "In high-stakes environments, data integrity and speed are paramount. Our Federal & Defence solutions provide military-grade security, reliable storage and AI-powered decision support directly at the edge. Designed to withstand harsh environments, our platforms ensure uninterrupted mission success.",
+          `In high-stakes environments, data integrity and speed are paramount. Our Federal & ${defenceText()} solutions provide military-grade security, reliable storage and AI-powered decision support directly at the edge. Designed to withstand harsh environments, our platforms ensure uninterrupted mission success.`,
         image: "/landingOPT/fnd3.webp",
       },
       intro: {

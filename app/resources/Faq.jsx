@@ -2,6 +2,7 @@
 import { useRouter } from "next/navigation";
 import Breadcrumb from "@components/global/Breadcrumb";
 import Image from "next/image";
+import { defenceText } from "utils/localize";
 
 const Faq = () => {
   const router = useRouter();
@@ -42,7 +43,7 @@ const Faq = () => {
           <p className="text-gray-600 dark:text-gray-400">
             Tsecond delivers impactful solutions across diverse sectors,
             including Media &amp; Entertainment, Enterprise, Federal &amp;
-            Defence, Manufacturing and Aerospace.
+            ${defenceText()}, Manufacturing and Aerospace.
           </p>
           <p className="text-gray-600 dark:text-gray-400">
             Focus on innovation, security and scalability, our technology
