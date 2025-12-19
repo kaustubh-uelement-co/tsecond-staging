@@ -152,7 +152,7 @@ export const Sitemap = () => {
         <h1 className="fl1 mb-12 text-center">Sitemap</h1>
 
         <section className="mb-16">
-          <h2 className="fl2 text-purple-600 mb-6 pb-4 border-b border-gray-300 gradient-text">
+          <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] mb-6 pb-4 border-b border-gray-300 gradient-text">
             Home
           </h2>
           <div className="flex flex-wrap gap-x-8 gap-y-3">
@@ -173,7 +173,7 @@ export const Sitemap = () => {
 
         {/* Products Section */}
         <section className="mb-16">
-          <h2 className="fl2 text-purple-600 mb-8 pb-4 border-b border-gray-300 gradient-text">
+          <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] mb-6 pb-4 border-b border-gray-300 gradient-text">
             Products
           </h2>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 md:gap-10">
@@ -220,7 +220,7 @@ export const Sitemap = () => {
 
         {/* Solutions Section */}
         <section className="mb-16">
-          <h2 className="fl2 text-purple-600 mb-8 pb-4 border-b border-gray-300 gradient-text">
+          <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] mb-6 pb-4 border-b border-gray-300 gradient-text">
             Solutions
           </h2>
 
@@ -258,7 +258,7 @@ export const Sitemap = () => {
 
         {/* Partners Section */}
         <section className="mb-16">
-          <h2 className="fl2 text-purple-600 mb-8 pb-4 border-b border-gray-300 gradient-text">
+          <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] mb-6 pb-4 border-b border-gray-300 gradient-text">
             Partners
           </h2>
 
@@ -285,7 +285,7 @@ export const Sitemap = () => {
 
         {/* Support & Legal Section */}
         <section className="mb-16">
-          <h2 className="fl2 text-purple-600 mb-8 pb-4 border-b border-gray-300 gradient-text">
+          <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] mb-6 pb-4 border-b border-gray-300 gradient-text">
             Support & Legal
           </h2>
 
