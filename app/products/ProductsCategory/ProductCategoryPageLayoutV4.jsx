@@ -74,7 +74,11 @@ const ProductsCategoryPageLayoutV4 = ({
               </div>
 
               <section
-                className="w-full text-center flex lg:flex-row items-center container-padding flex-col gap-10 lg:gap-2 lg:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60"
+                className={`w-full text-center flex lg:flex-row  ${
+                  tabContent[activeTab.label]?.iscube
+                    ? "items-center"
+                    : "items-start"
+                } container-padding flex-col gap-10 lg:gap-2 lg:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60`}
                 style={{
                   background: "rgba(255, 255, 255, 0.1)",
                   backdropFilter: "blur(12px)",
@@ -83,7 +87,7 @@ const ProductsCategoryPageLayoutV4 = ({
                 }}
               >
                 <div className="text-left lg:w-[55%] w-full">
-                  <div className="flex w-fit items-center justify-between mx-auto lg:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 pl-6 pr-3">
+                  <div className="flex w-fit items-center justify-between mx-auto lg:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 pl-6 pr-3 min-h-[64px]">
                     <h1 className="fl3 !text-white">
                       {tabContent[activeTab?.label]?.category}
                     </h1>
