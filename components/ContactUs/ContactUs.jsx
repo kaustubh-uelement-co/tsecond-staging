@@ -228,7 +228,7 @@ export default function ContactUs() {
         <section
           className="relative h-[400px] sm:h-[600px] flex items-center justify-center bg-cover bg-center"
           style={{
-            backgroundImage: `url('/contactOPT/tsecond-office-1.webp')`,
+            backgroundImage: `url('/careers/abouttsecond1.png')`,
           }}
         >
           <div className="absolute inset-0 bg-black/20"></div>

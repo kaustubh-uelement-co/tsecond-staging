@@ -201,7 +201,7 @@ export default function Careers() {
             {/* Image Section */}
             <div className="flex-1">
               <img
-                src="/contact/tsecond-office-1.jpg"
+                src="/careers/abouttsecond1.png"
                 alt="About"
                 className="rounded-md w-full h-full object-cover min-h-[200px] 3xl:h-[240px] xl:h-[330px] 2xl:h-[270px] lg:h-[370px]"
               />
