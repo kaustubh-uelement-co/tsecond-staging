@@ -64,7 +64,7 @@ export const blogData = {
       readTime: "12 min",
       date: "Oct 28, 2025",
       author: {
-        name: "Dr. Raj Iyer",
+        name: "Dr. Raj Iyer.",
         role: "President, Global Public Sector Markets",
         avatar: "/aboutimages/optimise/tsec-team-4-raj.webp",
       },
@@ -111,85 +111,85 @@ export const blogData = {
   ],
 
   articles: [
-    {
-      id: 1,
-      BreadcrumbTitle: "Tsecond & Picture Shop",
-      title:
-        "Picture Shop Accelerates Its Dailies Workflow With Tsecond's BRYCK Storage",
-      slug: "picture-shop-accelerates-dailies-workflow-with-bryck",
-      description:
-        "Picture Shop, one of Hollywood's top dailies operations, integrated Tsecond's BRYCK Platform to double ingest speeds and enable concurrent processes like color grading and MD5 calculations, cutting turnaround time from 14 hours to under 8.",
-      image: "/blogOPT/postperspective_bryck.png",
-      tags: [
-        "Picture Shop",
-        "Dailies Workflow",
-        "Media & Entertainment",
-        "BRYCK",
-        "Post Production",
-      ],
-      readTime: "15 min",
-      date: "Nov 21, 2023",
-      author: {
-        name: 'David "TekDave" Graubard',
-        role: "Industry Publication",
-        avatar: "/blogOPT/Dave TekDave Graubard.jpg",
-      },
-      content: {
-        introduction: [
-          "View this newsletter in a browser.Picture Shop Accelerates Its Dailies Workflow With Tsecond's BRYCK Storage Today's film and television productions generate massive amounts of data, including video footage, audio recordings, metadata, reference images and 3D scans. Transferring, managing and processing all this media, while keeping pace with the ultra-dynamic creative process, is a daunting technical and operational challenge. And sometimes just thinking about it keeps Dave \"TekDave\" Graubard up at night. That's because, as global senior systems engineer at Picture Shop, Graubard is responsible for keeping one of Hollywood's top dailies operations running smoothly night after night.",
-          '"Five terabytes per show per night is not uncommon anymore," Graubard says of the average amount of raw footage captured by the series and films Picture Shop supports. "Most shows will shoot somewhere between two and three, or even between three and four hours of footage a day. And the volume of data depends upon what camera they\'re using. So, if it\'s an ARRI 65 or ARRI 35, it\'s going to be a bigger load."',
-          "Picture Shop's Dave \"TekDave\" Graubard It's clear to Graubard that with cinema cameras continuing to evolve towards greater resolution and color precision, Picture Shop's dailies teams will need to manage greater volumes of footage every year. Faced with this ever-growing influx of data, Graubard is on a perpetual quest to accelerate Picture Shop's dailies processing workflow to make sure that the productions' editors, producers and directors always find the previous day's footage ready for review early the next morning. \"In dailies, we live from night to night,\" he remarks. The pressure to deliver consistently is enormous, as turnaround is of paramount concern. \"One of the major concerns for filmmakers is that their dailies will be delivered on time,\" notes David Waters, managing director of Picture Shop in Hollywood.",
-        ],
-        keyAdvantages: {
-          title: "BRYCK's Core Design and Performance Impact:",
-          points: [
-            {
-              title: "Modular Performance",
-              description:
-                'The NVMe-based BRYCK Platform is a secure, portable storage solution that offers up to 1PB of capacity and very high throughput (40 GB/s) in a rugged, compact and tamper-proof form factor. The NVMe drives are contained in a brick-shaped 4"x4"x9.5" enclosure that connects via a tray to a high-performance server through which the workstations can access the storage. This modular design enables rapid and safe physical transit of large volumes of data; the high-capacity portable BRYCK storage can move from tray to tray.',
-            },
-            {
-              title: "Ingest Speed Improvement",
-              description:
-                '"Looking at it super simply, with 16-gig fibre channel drives, we were pretty much topping out at around 800 to 900 megabytes per second at ingest. With the 25-gig NVMe drives in the BRYCK, we\'re able to copy at 1500 to1600 megabytes a second. So twice as fast, nearly. It gives us a 50% benefit in just the ingest," says Graubard.',
-            },
-            {
-              title: "Concurrent Workflows",
-              description:
-                '"What the BRYCK really allows us to do is carry out multiple concurrent processes at once. That\'s the big benefit. So, yes, we can ingest faster, but as we\'re ingesting, we can also do MD5 calculations, which then allows us to actually start color grading while we\'re still ingesting," he explains. "It was something that we were not able to do at the same time (with our previous storage topology) because it would drag down the speed of the drives."',
-            },
-            {
-              title: "Efficiency and Simplicity",
-              description:
-                "These efficiencies achieved by accelerating processes and performing them in parallel add up — in all, Picture Shop estimates that leveraging BRYCK enables the team to get their night's work done in under eight hours, rather than the usual 12 to 14 hours. BRYCK's ability to sustain many concurrent streams also allows Graubard to simplify Picture Shop's storage topology. \"We're doing six shows a night on average [on a single 128TB BRYCK] and our calculation is that the BRYCK should be able to handle eight shows easily [with four operators working concurrently].\"",
-            },
-          ],
-        },
-        continuation: [
-          "When Graubard learned about Tsecond's BRYCK storage platform and its ultra-fast read and write performance, he saw an opportunity to shave hours off the turnaround time for dailies creation and delivery by parallelizing processes that previously had to be performed sequentially.",
-          "But it was BRYCK's performance that inspired Picture Shop to integrate the platform as the central storage volume for their dailies workflow, replacing several volumes of fiber-channel SAN storage with a single workspace that all their operators could work from simultaneously. The dailies colorists' Mac, Linux and Windows workstations — running Colorfront's OSD and ExD, as well as Baselight's Daylight — connected to BRYCK over 25 GbE network via StorNext.",
-          'Graubard worked with the Tsecond engineering team, which is led by CTO Manalavan Krishnan, to integrate BRYCK within their existing and familiar StorNext environment, rather than utilizing SMB or NFS. "It worked well for us and it allowed us to continue to work in the way that our workflows were designed," notes Graubard.',
-          "Picture Shop counts Hollywood's leading studios, producers and streamers among its customers, who have come to expect high quality dailies delivered on time through workflows that adapt to the unique needs and circumstances of their projects. Every night, Picture Shop's colorists and their support team execute a slew of technical and creative processes to validate the footage they've received and prepare it for editing and review the next day, including: Ingesting and verifying the video and audio files received from set. Performing technical quality control (QC) of the footage. Processing media by extracting, resizing and framing the image, adding metadata, balancing color and syncing audio. Rendering and encoding deliverables. Backing-up the original footage to LTO tapes for safekeeping and future finishing.",
-          "BRYCK's performance and high throughput also allows the data back-up process to start earlier and to happen concurrently with other throughput-intensive operations such as color correction and rendering. The creation of deliverables can also begin earlier, as concurrent encoding operations do not degrade the playback performance that is crucial for the colorists to do their work. \"Anything that allows colorists to do multiple things at one time, without having to sit around and wait for a task to complete, improves their night,\" notes Graubard. \"They're under pressure. So, when they can complete their night in the time allotted to them, they're happy. They're elated.\"",
-          "Moving to BRYCK also yields greater resiliency and stability, which are critical when dealing with precious original camera data. BRYCK's self-healing software provides automatic error detection and recovery, as well as data protection from hardware failure beyond typical RAID 5 and RAID 6 configurations.",
-          "At this point, Graubard feels the BRYCK has been thoroughly battle-tested. \"The important thing is that in the four or five months since the initial integration, I haven't had to jump in and fix anything,\" says Graubard, who feels his time and energy are better used resolving project specific challenges or innovating new efficiencies. \"What I'm looking for is not spending engineering time dealing with hardware. One of the great things about the BRYCK is that we're not seeing shifts in performance; whether it's 80% full, 40% full — the speeds that we need are there and they're continuing to be there.\"",
-          "Graubard and the Picture Shop team are now eager to leverage the BRYCK platform's capacity, performance and resiliency across other post production workflows. \"In everything that we're looking at right now — whether it's computers, infrastructure, storage, network — it's all about efficiency,\" notes Waters. \"How can we make this a more efficient place for both our talent and our clients to work?\" For Picture Shop, BRYCK is the answer.",
-        ],
-        callToAction: {
-          text: "For Picture Shop, BRYCK is the answer to efficiency. Learn how to accelerate your post-production and dailies workflows:",
-          links: [
-            {
-              text: "Media & Entertainment Solutions",
-              url: "#",
-            },
-            {
-              text: "Contact Picture Shop Team",
-              url: "#",
-            },
-          ],
-        },
-      },
-    },
+    // {
+    //   id: 1,
+    //   BreadcrumbTitle: "Tsecond & Picture Shop",
+    //   title:
+    //     "Picture Shop Accelerates Its Dailies Workflow With Tsecond's BRYCK Storage",
+    //   slug: "picture-shop-accelerates-dailies-workflow-with-bryck",
+    //   description:
+    //     "Picture Shop, one of Hollywood's top dailies operations, integrated Tsecond's BRYCK Platform to double ingest speeds and enable concurrent processes like color grading and MD5 calculations, cutting turnaround time from 14 hours to under 8.",
+    //   image: "/blogOPT/postperspective_bryck.png",
+    //   tags: [
+    //     "Picture Shop",
+    //     "Dailies Workflow",
+    //     "Media & Entertainment",
+    //     "BRYCK",
+    //     "Post Production",
+    //   ],
+    //   readTime: "15 min",
+    //   date: "Nov 21, 2023",
+    //   author: {
+    //     name: 'Tsecond Inc.',
+    //     // role: "Industry Publication",
+    //     avatar: "/blogOPT/tsecond_fav.webp",
+    //   },
+    //   content: {
+    //     introduction: [
+    //       "View this newsletter in a browser.Picture Shop Accelerates Its Dailies Workflow With Tsecond's BRYCK Storage Today's film and television productions generate massive amounts of data, including video footage, audio recordings, metadata, reference images and 3D scans. Transferring, managing and processing all this media, while keeping pace with the ultra-dynamic creative process, is a daunting technical and operational challenge. And sometimes just thinking about it keeps Dave \"TekDave\" Graubard up at night. That's because, as global senior systems engineer at Picture Shop, Graubard is responsible for keeping one of Hollywood's top dailies operations running smoothly night after night.",
+    //       '"Five terabytes per show per night is not uncommon anymore," Graubard says of the average amount of raw footage captured by the series and films Picture Shop supports. "Most shows will shoot somewhere between two and three, or even between three and four hours of footage a day. And the volume of data depends upon what camera they\'re using. So, if it\'s an ARRI 65 or ARRI 35, it\'s going to be a bigger load."',
+    //       "Picture Shop's Dave \"TekDave\" Graubard It's clear to Graubard that with cinema cameras continuing to evolve towards greater resolution and color precision, Picture Shop's dailies teams will need to manage greater volumes of footage every year. Faced with this ever-growing influx of data, Graubard is on a perpetual quest to accelerate Picture Shop's dailies processing workflow to make sure that the productions' editors, producers and directors always find the previous day's footage ready for review early the next morning. \"In dailies, we live from night to night,\" he remarks. The pressure to deliver consistently is enormous, as turnaround is of paramount concern. \"One of the major concerns for filmmakers is that their dailies will be delivered on time,\" notes David Waters, managing director of Picture Shop in Hollywood.",
+    //     ],
+    //     keyAdvantages: {
+    //       title: "BRYCK's Core Design and Performance Impact:",
+    //       points: [
+    //         {
+    //           title: "Modular Performance",
+    //           description:
+    //             'The NVMe-based BRYCK Platform is a secure, portable storage solution that offers up to 1PB of capacity and very high throughput (40 GB/s) in a rugged, compact and tamper-proof form factor. The NVMe drives are contained in a brick-shaped 4"x4"x9.5" enclosure that connects via a tray to a high-performance server through which the workstations can access the storage. This modular design enables rapid and safe physical transit of large volumes of data; the high-capacity portable BRYCK storage can move from tray to tray.',
+    //         },
+    //         {
+    //           title: "Ingest Speed Improvement",
+    //           description:
+    //             '"Looking at it super simply, with 16-gig fibre channel drives, we were pretty much topping out at around 800 to 900 megabytes per second at ingest. With the 25-gig NVMe drives in the BRYCK, we\'re able to copy at 1500 to1600 megabytes a second. So twice as fast, nearly. It gives us a 50% benefit in just the ingest," says Graubard.',
+    //         },
+    //         {
+    //           title: "Concurrent Workflows",
+    //           description:
+    //             '"What the BRYCK really allows us to do is carry out multiple concurrent processes at once. That\'s the big benefit. So, yes, we can ingest faster, but as we\'re ingesting, we can also do MD5 calculations, which then allows us to actually start color grading while we\'re still ingesting," he explains. "It was something that we were not able to do at the same time (with our previous storage topology) because it would drag down the speed of the drives."',
+    //         },
+    //         {
+    //           title: "Efficiency and Simplicity",
+    //           description:
+    //             "These efficiencies achieved by accelerating processes and performing them in parallel add up — in all, Picture Shop estimates that leveraging BRYCK enables the team to get their night's work done in under eight hours, rather than the usual 12 to 14 hours. BRYCK's ability to sustain many concurrent streams also allows Graubard to simplify Picture Shop's storage topology. \"We're doing six shows a night on average [on a single 128TB BRYCK] and our calculation is that the BRYCK should be able to handle eight shows easily [with four operators working concurrently].\"",
+    //         },
+    //       ],
+    //     },
+    //     continuation: [
+    //       "When Graubard learned about Tsecond's BRYCK storage platform and its ultra-fast read and write performance, he saw an opportunity to shave hours off the turnaround time for dailies creation and delivery by parallelizing processes that previously had to be performed sequentially.",
+    //       "But it was BRYCK's performance that inspired Picture Shop to integrate the platform as the central storage volume for their dailies workflow, replacing several volumes of fiber-channel SAN storage with a single workspace that all their operators could work from simultaneously. The dailies colorists' Mac, Linux and Windows workstations — running Colorfront's OSD and ExD, as well as Baselight's Daylight — connected to BRYCK over 25 GbE network via StorNext.",
+    //       'Graubard worked with the Tsecond engineering team, which is led by CTO Manalavan Krishnan, to integrate BRYCK within their existing and familiar StorNext environment, rather than utilizing SMB or NFS. "It worked well for us and it allowed us to continue to work in the way that our workflows were designed," notes Graubard.',
+    //       "Picture Shop counts Hollywood's leading studios, producers and streamers among its customers, who have come to expect high quality dailies delivered on time through workflows that adapt to the unique needs and circumstances of their projects. Every night, Picture Shop's colorists and their support team execute a slew of technical and creative processes to validate the footage they've received and prepare it for editing and review the next day, including: Ingesting and verifying the video and audio files received from set. Performing technical quality control (QC) of the footage. Processing media by extracting, resizing and framing the image, adding metadata, balancing color and syncing audio. Rendering and encoding deliverables. Backing-up the original footage to LTO tapes for safekeeping and future finishing.",
+    //       "BRYCK's performance and high throughput also allows the data back-up process to start earlier and to happen concurrently with other throughput-intensive operations such as color correction and rendering. The creation of deliverables can also begin earlier, as concurrent encoding operations do not degrade the playback performance that is crucial for the colorists to do their work. \"Anything that allows colorists to do multiple things at one time, without having to sit around and wait for a task to complete, improves their night,\" notes Graubard. \"They're under pressure. So, when they can complete their night in the time allotted to them, they're happy. They're elated.\"",
+    //       "Moving to BRYCK also yields greater resiliency and stability, which are critical when dealing with precious original camera data. BRYCK's self-healing software provides automatic error detection and recovery, as well as data protection from hardware failure beyond typical RAID 5 and RAID 6 configurations.",
+    //       "At this point, Graubard feels the BRYCK has been thoroughly battle-tested. \"The important thing is that in the four or five months since the initial integration, I haven't had to jump in and fix anything,\" says Graubard, who feels his time and energy are better used resolving project specific challenges or innovating new efficiencies. \"What I'm looking for is not spending engineering time dealing with hardware. One of the great things about the BRYCK is that we're not seeing shifts in performance; whether it's 80% full, 40% full — the speeds that we need are there and they're continuing to be there.\"",
+    //       "Graubard and the Picture Shop team are now eager to leverage the BRYCK platform's capacity, performance and resiliency across other post production workflows. \"In everything that we're looking at right now — whether it's computers, infrastructure, storage, network — it's all about efficiency,\" notes Waters. \"How can we make this a more efficient place for both our talent and our clients to work?\" For Picture Shop, BRYCK is the answer.",
+    //     ],
+    //     callToAction: {
+    //       text: "For Picture Shop, BRYCK is the answer to efficiency. Learn how to accelerate your post-production and dailies workflows:",
+    //       links: [
+    //         {
+    //           text: "Media & Entertainment Solutions",
+    //           url: "#",
+    //         },
+    //         {
+    //           text: "Contact Picture Shop Team",
+    //           url: "#",
+    //         },
+    //       ],
+    //     },
+    //   },
+    // },
     {
       id: 2,
       BreadcrumbTitle: "Tsecond & Carahsoft",
@@ -203,7 +203,7 @@ export const blogData = {
       readTime: "10 min",
       date: "Jun 25, 2024",
       author: {
-        name: "Carahsoft Technology Corp.",
+        name: "Tsecond Inc.",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
       content: {
@@ -264,7 +264,7 @@ export const blogData = {
       readTime: "10 min",
       date: "Apr 27, 2024",
       author: {
-        name: "Tsecond",
+        name: "Tsecond Inc",
         role: "Company Update",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
@@ -318,7 +318,7 @@ export const blogData = {
       readTime: "12 min",
       date: "Oct 11, 2021",
       author: {
-        name: "Tsecond",
+        name: "Tsecond Inc.",
         role: "News Release",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
@@ -380,7 +380,7 @@ export const blogData = {
           'With BRYCK, customers will have access to all their data within a few hours. No trucks or heavy equipment is needed for transportation. BRYCK weighs about 12 pounds and is approximately 5" x 5" x 10" in size; it can be easily transported via its rugged and secure handheld case in person or preferred shipping practice. Additionally, BRYCK\'s user-friendly dashboard makes it simple to monitor performance and usage, as well as wipe clean to reuse again and again, saving customers valuable time and money.',
           '"Data is obviously critical to how companies operate today and we can differentiate several products by accelerating our access to data from edge environments," said Hayden Shea, senior manager of portfolio development at Boeing.',
           '"The BRYCK is revolutionary in its ability to quickly collect mass amounts of data from anywhere while also being as mobile as a USB drive," said Michael Lohnert, partner with AEI HorizonX. "The opportunities are truly mind blowing when you consider that previously stranded and unactionable data is now actionable. Companies will be able to act on data in real-time or easily upload raw data to the cloud for further analysis. The velocity at which BRYCK gets data into the hands of users will change industries; from advancing autonomous vehicle algorithms and sensor data analysis, to predictive maintenance algorithms and insights. I\'m excited that AEI HorizonX, working alongside Boeing, is a key partner to support Tsecond."',
-          "To Know More, visit www.tsecond.us.",
+          "To Know More, visit www.tsecond.ai.",
           "About Tsecond: Founded in 2020, Tsecond is a AEI HorizonX portfolio company working to accelerate the value of the global datasphere by addressing the complexities of mass data generation. Tsecond solutions focus on the speed, efficiency and security of data collection, enabling big data to be processed, analyzed and actioned faster than ever before. Headquartered in San Jose, California, Tsecond is funded by AEI HorizonX, TSECINV Group, Dhanani Private Equity Group, KK&N Investors and individual investors. To Know More about Tsecond and any of its products please visit www.tsecond.us",
           "About AEI HorizonX: HorizonX was formed as the corporate venture capital arm of Boeing in 2017 and is now managed by AE Industrial Partners, a private equity firm specializing in aerospace, defense & government services, space, power generation and specialty industrial markets. AEI HorizonX has been an active participant in venture capital within its core strategic areas of focus, investing in more than 40 startups globally and building countless relationships and partnerships across the aerospace, technology and investing ecosystem. AE Industrial Partners invests in market-leading companies that can benefit from its deep industry knowledge, operating experience and relationships throughout its target markets. AE Industrial Partners is a signatory to the United Nations Principles for Responsible Investment and the ILPA Diversity in Action initiative. Know More at www.aeroequity.com.",
         ],
@@ -393,7 +393,7 @@ export const blogData = {
       slug: "india-superpower-vision-sahil-chawla",
       description:
         "India's journey to becoming a global superpower by 2047, focusing on deep tech, digitalization and human capital.",
-      image: "/blogOPT/blog-image.webp",
+      image: "/blogOPT/india_superpower.jpg",
       tags: [
         "India",
         "Superpower",
@@ -404,13 +404,13 @@ export const blogData = {
       readTime: "14 min",
       date: "Jan 2, 2024",
       author: {
-        name: "Sahil Chawla",
-        role: "Co-Founder & CEO, Tsecond",
-        avatar: "/blogOPT/Sahil Chawla.webp",
+        name: "Tsecond Inc.",
+        // role: "Co-Founder & CEO, Tsecond",
+        avatar: "/blogOPT/tsecond_fav.webp",
       },
       content: {
         introduction: [
-          "By Sahil Chawla, Co-Founder & CEO, Tsecond",
+          "By Tsecond Inc.",
           "India completed its 76 years of Independence this year. In retrospect, we have come a long way in being identified as a leading service-led growth engine across industries. A great testament is how India fared during the COVID pandemic when multiple large nations embraced extreme forms of protectionism as a defence mechanism, India supported the world with life saving medicines, vaccines and PPE kits.",
           "Over the last 7 decades, India grew to become world’s 5th largest economy (GDP in USD). The future appears bright too, especially at a time when traditional advanced economies are undergoing structural downshifts. IMF recently estimated in another 5 years, India can displace Japan and Germany to become the third largest, behind USA and China. Not just economic growth, politically also, India stands tall in upholding the spirit of Democracy. Our ability to forge multilateral relationships, thrust for a cleaner and greener planet and leadership in technology and medicines are receiving accolades across global platforms.",
           "It is natural for India to now aim at becoming a developed country and join the league of USA, UK or Japan, etc. In the next 25 years leading to 100 years of Independent India, it is my strong belief that we stand at the cusp of making a greater impact at a global stage. It will be in the way the country does business with the world or working towards becoming a powerhouse for technological innovations.",
@@ -461,8 +461,8 @@ export const blogData = {
         "Newfound flexibility for data migration to and from any cloud provider",
       slug: "flexibility-data-migration-cloud-provider",
       description:
-        "Sahil Chawla addresses the core challenges of cloud migration—high costs, poor application design and lack of strategy—and highlights the importance of physical data transport and fee-waivers for true data flexibility.",
-      image: "/blogOPT/blog-image.webp",
+        "Tsecond Inc. addresses the core challenges of cloud migration—high costs, poor application design and lack of strategy—and highlights the importance of physical data transport and fee-waivers for true data flexibility.",
+      image: "/blogOPT/newfound.webp",
       tags: [
         "Cloud Migration",
         "Data Sovereignty",
@@ -472,9 +472,9 @@ export const blogData = {
       readTime: "11 min",
       date: "Apr 30, 2024",
       author: {
-        name: "Sahil Chawla",
+        name: "Tsecond Inc.",
         role: "Co-founder & CEO, Tsecond",
-        avatar: "/blogOPT/Sahil Chawla.webp",
+        avatar: "/blogOPT/tsecond_fav.webp",
       },
       content: {
         introduction: [
@@ -570,14 +570,14 @@ export const blogData = {
       slug: "crn-hottest-storage-startups-2021",
       description:
         "CRN highlights Tsecond as one of the 10 hottest data storage startups of 2021 for the launch of its BRYCK portable and rugged petabyte-scale data migration and storage device.",
-      image: "/blogOPT/blog-image.webp",
+      image: "/blogOPT/top_10.webp",
       tags: ["CRN", "Startup", "BRYCK", "Data Storage", "2021"],
       readTime: "3 min",
       date: "Nov 17, 2021",
       author: {
-        name: "Joseph F. Kovar",
-        role: "Senior Editor, CRN",
-        avatar: "/blogOPT/Joseph F. Kovar.webp",
+        name: "Tsecond Inc.",
+        // role: "Senior Editor, CRN",
+        avatar: "/blogOPT/tsecond_fav.webp",
       },
       content: {
         introduction: [
@@ -604,6 +604,231 @@ export const blogData = {
         },
         continuation: [
           "JOSEPH F. KOVAR\nJoseph F. Kovar is a senior editor and reporter for the storage and the non-tech-focused channel beats for CRN. He keeps readers abreast of the latest issues related to such areas as data life-cycle, business continuity and disaster recovery and data centers, along with related services and software, while highlighting some of the key trends that impact the IT channel overall. He can be reached at jkovar@thechannelcompany.com",
+        ],
+      },
+    },
+    {
+      id: 13,
+      BreadcrumbTitle: "Tsecond & Blog",
+      title: "Top 3 Challenges of Moving Big Data at the Edge",
+      slug: "top-3-challenges-moving-big-data-edge",
+      description:
+        "Learn about the three critical challenges companies face when moving big data at the edge: cost, speed, and security, and how BRYCK® provides solutions.",
+      image: "/blogOPT/moving_bigdata.webp",
+      tags: [
+        "Big Data",
+        "Edge Computing",
+        "Data Migration",
+        "BRYCK",
+        "Data Storage",
+      ],
+      readTime: "8 min",
+      date: "2021",
+      author: {
+        name: "Tsecond Inc.",
+        avatar: "/blogOPT/tsecond_fav.webp",
+      },
+      content: {
+        introduction: [
+          "Moving big data creates challenges for companies across the board. In this third decade of the 21st century, the way we use data has fundamentally changed how we do business, how we communicate, and how we use information for decision-making purposes. This rate of change is accelerating faster than ever before due to the use of emerging technologies such as the Internet of Things (IoT), connected devices, machine learning, and the rise in data processing and storage. Increasingly, companies are capturing and processing data closer to the edge where it's generated. These edge environments can be static, such as media, entertainment, and healthcare industries, or they can be moving sources such as autonomous vehicles and airborne systems. Managing data at the edge reduces delays that often occur during transportation across distances and prevents losses caused by corrupted files, unexpected shutdowns, or equipment failures. However, transporting massive amounts of data creates three common significant challenges.",
+        ],
+        keyAdvantages: {
+          title: "The Three Critical Challenges",
+          points: [
+            {
+              title: "Challenge #1: Cost",
+              description:
+                "Moving big data can incur huge costs for companies. Data transfers require dedicated high-speed networks between endpoints, and when networks cannot be setup, customized solutions become expensive and error-prone. These issues impact data usage with delays in implementing real-time insights, reduced revenue from bottlenecks, and security breaches during migration.",
+            },
+            {
+              title: "Challenge #2: Speed",
+              description:
+                "Moving data fast and accurately becomes mission-critical as datasets grow. Most tools cannot transfer large volumes at high speeds across global distances due to internet transfer limitations from the 1970s. Slow big data transfers delay critical insights in industries like aviation where every flight generates massive data that needs rapid processing.",
+            },
+            {
+              title: "Challenge #3: Security",
+              description:
+                "Cybersecurity is critical during data transfer. When data moves over networks, it becomes vulnerable to breaches and corruption. Global challenges include network interruptions, increasing regulations, ransomware risks, and email compromise. Physical transportation methods eliminate network-based dangers like hacking and bandwidth constraints.",
+            },
+          ],
+        },
+        continuation: [
+          "BRYCK® addresses cost challenges by providing a fast, easy-to-use method of moving big data between two endpoints. The powerful, high-density solution packs up to a petabyte of data into a portable device. Small and lightweight, BRYCK® takes a single physical trip to move data from the edge to a data center or the cloud, bypassing expensive costs and time restraints. Organizations can carry out big data transfers without maintaining a hefty budget each month.",
+          "BRYCK® solves the problem of slow data transfer time by eliminating physical obstacles impacting data capture at the edge. The portable mass storage device has a super-fast I/O architecture, high-speed encryption capabilities, and uses multithreaded parallel processing to move datasets simultaneously. Where previously organizations needed days or weeks to move data, BRYCK® transports data easily and provides access in less than a day. For companies looking to differentiate their offering through accelerated access to data at the edge, faster transfer times reduce costs, enhance customer service, and increase profitability.",
+          "BRYCK® addresses many security threats by enabling secure big data transfer. High-speed, AES 256-bit data encryption ensures security against social engineering hazards. The use of physical transportation methods eliminates network-based dangers such as delays or interruptions resulting from bandwidth constraints, hacking, time delays, and data losses. The product is tamper-resistant and easily transported in a tough, secure, handheld case. BRYCK®'s focus on security benefits users by reducing the risk of damaged data and security breaches. Organizations can save money spent on compliance fines and damage repair. By protecting privacy, companies enhance trust with customers and maintain their organization's integrity, values, and ethics.",
+          "BRYCK® offers a solution that addresses three common challenges of big data transfer: cost, speed, and security. This product delivers added benefits that make moving big data simpler and more reliable, such as a user-friendly dashboard that allows easy performance monitoring and usage. Additionally, the device can be wiped clean and reused repeatedly, reducing the expense associated with managing and transporting data. Eliminate the need for costly long-distance network connections, avoid data transfer delays, and completely bypass network-based security threats with BRYCK®.",
+        ],
+      },
+    },
+    {
+      id: 14,
+      BreadcrumbTitle: "Tsecond & Blog",
+      title:
+        "How Big Data Users Can Capture, Process, and Transfer Edge Data at Scale",
+      slug: "how-big-data-users-capture-process-transfer-edge-data-scale",
+      description:
+        "Discover how to capture, process, and transfer big data at scale at the edge, from the history of data storage to modern solutions like BRYCK®.",
+      image: "/blogOPT/bigdatausers.webp",
+      tags: [
+        "Big Data",
+        "Data Storage",
+        "Edge Computing",
+        "Data Transfer",
+        "BRYCK",
+      ],
+      readTime: "10 min",
+      date: "2021",
+      author: {
+        name: "Tsecond Inc.",
+        avatar: "/blogOPT/tsecond_fav.webp",
+      },
+      content: {
+        introduction: [
+          "The urge to record things and pass them along is inherent in our nature, and humans have followed this instinct for thousands of years. However, since the start of the 20th century, our ability to capture, store, and transfer data has expanded to the point where we now need sophisticated technology to manage it. As big data continues to increase, we must find new ways to manage it at scale. It's vital for business success to understand how much data exists, how we can expect it to increase in the future, and to identify ways to manage and optimize its value.",
+        ],
+        keyAdvantages: {
+          title: "Data Evolution, Growth, and Industry Solutions",
+          points: [
+            {
+              title: "The Origins of Data Collection",
+              description:
+                "Data storage evolved from tablets and scrolls to magnetic drums in 1932, then RAM devices in 1947, magnetic tape drives in 1951, hard disk drives in 1956, floppy disks in 1967, CDs in 1982, and later DVDs, USB flash drives, and cloud storage in 2006. This rapid evolution directly reflects humanity's increasing need to store and manage growing quantities of data.",
+            },
+            {
+              title: "How Much Is Data Growing?",
+              description:
+                "In 1997, there were a few thousand petabytes of information. By 2008, servers processed 9.57 zettabytes. By 2021, the world generated 79 zettabytes, projected to reach 181 zettabytes by 2025. Currently, 5.15 billion are mobile users, 30 billion IoT devices interact daily, and 2.5 quintillion bytes are generated daily. Aircraft now create 30 times more data than previous generations, with predictions of 5-8 terabytes per flight by 2026.",
+            },
+            {
+              title: "Prime Data Generators",
+              description:
+                "Civil Aviation generates 252.8 million TB annually from 38.9 million flights. Media and Entertainment generates massive data from streaming, content delivery, and audience analytics. Autonomous Vehicles collect continuous data for design improvement. Data Centers face synchronization delays with dedicated WANs costing $1.2 million yearly. Government and Defense agencies handle sensitive data requiring highest security standards. Content Exchanges in healthcare, aviation, and finance transfer over 100TB weekly at significant costs and delays.",
+            },
+          ],
+        },
+        continuation: [
+          "BRYCK®'s data management solution makes it possible to download and process airline data at the edge in seconds, or transport it quickly and cost-effectively to a data center. With BRYCK®, media and entertainment users can upload data rapidly from on-set locations and transport it to post-production facilities within a day, eliminating storage overheads and dedicated network costs.",
+          "BRYCK® integrates directly with vehicle data acquisition units to capture autonomous vehicle data at the edge. The solution can process the data immediately or transport it quickly to the data center for long-term management. For data centers, BRYCK® eliminates interconnectivity costs and reduces synchronization time from days to hours.",
+          "For government and defense organizations, BRYCK® enables rapid data capture and transport using secure couriers with proper clearance. For content exchanges in healthcare, aviation, and financial services, BRYCK® enables fast transport between sites in less than one day while eliminating the cost of dedicated high-speed networks.",
+          "The circumstances surrounding how much data exists in the world have raised concerns among business leaders and scientists for several years. Without viable ways to process and move large quantities of big data, humanity can't reap the benefits of available information. Tsecond's BRYCK® is the solution to current and future challenges posed by big data. This rugged, hand-held solution offers high-quality data capture at moving or remote edges, blazing fast data uploads, and analytics and machine learning to process data rapidly. Secure, cost-effective, and fast physical transport reduces the risk of data compromise and ransomware costs. It's a new day and a new way. It's time to explore BRYCK®.",
+        ],
+      },
+    },
+    {
+      id: 15,
+      BreadcrumbTitle: "Tsecond & Blog",
+      title: "The True Costs of Big Data Migration, and How to Combat Them",
+      slug: "true-costs-big-data-migration-combat",
+      description:
+        "Understand the financial, time, and productivity costs of big data migration and how BRYCK® provides solutions to combat these challenges.",
+      image: "/blogOPT/big_data_migration.webp",
+      tags: ["Big Data", "Data Migration", "Costs", "BRYCK", "Data Transfer"],
+      readTime: "9 min",
+      date: "2021",
+      author: {
+        name: "Tsecond Inc.",
+        avatar: "/blogOPT/tsecond_fav.webp",
+      },
+      content: {
+        introduction: [
+          "The process of moving big data is expensive, time-consuming, and requires a substantial investment in equipment and resources. Identifying the true cost of this process enables organizations to evaluate the benefit of alternative solutions. Updated statistics show by the end of 2021, the world will have produced 79 zettabytes of data, much of it generated in edge environments. At present, the fastest way to transfer large quantities of data is not via digital methods, but by copying the data to a disk drive. The disks often consist of full-sized truck-mounted storage. The truck then transports the data to its destination, where it is uploaded to the data center. After this, the disk is wiped clean and ready for reuse. Most data transport vehicles can carry a maximum of around ten petabytes of data, so moving the data generated in 2021 will take more than 7 million trips.",
+        ],
+        keyAdvantages: {
+          title: "Understanding and Combating Big Data Migration Costs",
+          points: [
+            {
+              title: "Financial Cost",
+              description:
+                "Direct costs include hardware, infrastructure, computing equipment, overhead for premises and staffing, software licensing, and moving costs. A 40TB data warehouse costs around $880,000 annually. Indirect costs include hiring qualified staff for data conversion and transport, data scrubbing by data scientists, security maintenance, and ransomware penalties. Delays cause data obsolescence, losing insights that could boost profitability.",
+            },
+            {
+              title: "The Cost in Wasted Time",
+              description:
+                "The longer it takes to access data and apply insights, the higher the cost in lost productivity and revenue for organizations in data-driven markets. Flight data captured at the moving edge can have significant safety implications if processed fast enough. Time delays impact both financial metrics and critical safety decisions.",
+            },
+            {
+              title: "The Price of Slow Transfer Speeds",
+              description:
+                "Migrating large amounts of data can take hours, days, or weeks. Even 5G can take up to two years to upload a petabyte. Traditional methods face processing, queueing, transmission, packet-switching, and propagation delays. At 40 GB per second, BRYCK® offers faster throughput than most alternatives with advanced algorithms for efficient storage utilization.",
+            },
+            {
+              title: "The Cost in Lost Productivity",
+              description:
+                "Data analysis is critical in modern workplaces. Organizations with advanced analytics are twice as likely to be top performers and five times more likely to make crucial decisions faster. Low productivity costs organizations around $1.8 billion annually. Better data access enables faster decision-making, critical changes, improved performance, and enhanced quality control.",
+            },
+            {
+              title: "Resource Repercussions",
+              description:
+                "Tying up human, financial, and digital resources for extended data migration periods has major implications. More human resources mean higher staffing costs and lower profit margins. Increased digital resource usage lowers communication speed while pushing costs up. Consequences include environmental pressure, low shareholder satisfaction, and funding challenges.",
+            },
+          ],
+        },
+        continuation: [
+          "BRYCK® reduces financial costs by minimizing capture, transport, and access time. The lightweight device and sophisticated software eliminate high long-distance WAN costs, reducing ongoing financial expenses significantly.",
+          "By eliminating traditional data transfer methods, BRYCK® overcomes time delay issues. Fast, simple edge data capture and rapid transport to data centers saves time and enables immediate processing. Added benefits include resource savings and urgent access to productivity and profitability insights while reducing security risk exposure.",
+          "BRYCK®'s multi-threaded parallel data transfer and advanced data placement algorithms enable faster analysis preparation. Organizations gather and apply findings sooner while reducing resource quantity and costs. Moving big data faster is critical for informed decision-making and competitive advantage.",
+          "With improved data access and insights BRYCK® provides, companies make better decisions faster, implement critical changes, boost employee performance, and enhance quality control. These actions lead to increased productivity with higher profitability, amplified staff morale, better talent retention, and competitive advantage.",
+          "By deploying BRYCK®'s data management solution, organizations capture and transport data from any environment, including remote and moving edges. Companies free up resources for other uses while experiencing rapid data access benefits. The costs associated with big data migration don't have to be this pervasive. As data usage grows and its value intensifies, companies need new transportation ways. BRYCK® is rugged, portable, blazing fast, and secure, promising to revolutionize big data migration in the near future.",
+        ],
+      },
+    },
+    {
+      id: 16,
+      BreadcrumbTitle: "Tsecond & Blog",
+      title:
+        "The Indo–US Strategic Partnership and Thrust on Technology: A Win-Win for Both Nations",
+      slug: "indo-us-strategic-partnership-technology-win-win",
+      description:
+        "Explore how the Indo-US strategic partnership, strengthened through technology initiatives like iCET and INDUS X Summit, creates mutual benefits for both nations.",
+      image: "/blogOPT/indo_us.webp",
+      tags: [
+        "Indo-US Partnership",
+        "Technology",
+        "Strategic Alliance",
+        "Digital Innovation",
+        "Emerging Technology",
+      ],
+      readTime: "7 min",
+      date: "2023",
+      author: {
+        name: "Tsecond Inc.",
+        avatar: "/blogOPT/tsecond_fav.webp",
+      },
+      content: {
+        introduction: [
+          "Over the years, India's bilateral relationship with the United States has developed into a strategic partnership based on shared democratic values and common interests in global, bilateral and regional issues. Currently, India and the United States enjoy close relations as they work closely together with business and government leaders to achieve mutual goals of driving economic growth, job creation, innovation, inclusion, and entrepreneurship. US President Joe Biden's presence at the G20 Summit held in Delhi, India along with other world leaders further reinforced the strong partnership both the countries enjoy. It only deepens co-operation between the US and India to fight global challenges.",
+        ],
+        keyAdvantages: {
+          title: "Pillars of Indo-US Partnership",
+          points: [
+            {
+              title: "Bilateral Cooperation Across Multiple Sectors",
+              description:
+                "The India-U.S. partnership encompasses trade and investment, defense and security, education, science and technology, cyber security, civil nuclear energy, space technology, clean energy, climate change, agriculture and health. Regular state visits and panel discussions by prominent leaders strengthen cooperation.",
+            },
+            {
+              title: "Landmark Initiatives and Summits",
+              description:
+                "PM Modi's recent state visit resulted in the inaugural INDUS X Summit to accelerate U.S.-India defense co-development and co-production. The Initiative on Critical and Emerging Technology (iCET) was hailed as a major milestone in January 2023, establishing frameworks for strategic cooperation.",
+            },
+            {
+              title: "Technology as the Defining Partnership Force",
+              description:
+                "President Biden and PM Modi affirmed that technology will play a defining role in deepening the partnership. Both leaders recommitted to fostering an open, accessible, and secure technology ecosystem based on mutual confidence, reinforcing shared democratic values.",
+            },
+            {
+              title: "Emerging Tech and Digital Innovation",
+              description:
+                "The successful partnership is underpinned by emerging technology such as Data Analytics and Generative AI. Under India's Digital Innovation Alliance 2023, Tsecond was selected to represent India and won the 'Audience Best Choice Award' for innovation in Secured Digital Infrastructure.",
+            },
+          ],
+        },
+        continuation: [
+          "Indian Prime Minister Narendra Modi's recent state visit to the United States helped in nurturing the Indo-US bilateral relations. It was deemed a successful visit as it resulted in strengthening self-esteem of Indian Americans and increasing India's soft power through multiple collaborative initiatives.",
+          "The INDUS X Summit explored opportunities that can benefit both countries' border security, maritime domain awareness, and space situational awareness, thereby contributing to a more stable and secure Indo-Pacific region. The leaders welcomed the decision of NASA and ISRO to develop a strategic framework for human spaceflight cooperation by the end of 2023.",
+          "Under India's G20 Presidency, renewed focus has been placed on strengthening multilateral institutions and international cooperation to tackle global challenges. The Strategic Trade Dialogue was launched in June 2023, directing both sides to undertake regular efforts to address export controls and enhance high-technology commerce.",
+          "The dialogues and outcomes from recent gatherings including the INDUS X Summit, Investors roundtable in Palo Alto, India Delegation Dinner, SelectUSA Investment Summit, and Aerospace & Defense Committee Roundtable have all been in resonance with the vision of both nations' leaders.",
+          "Nurturing the Indo-US relationship will go a long way in enhancing the strategic partnership by promoting policies and adapting regulations that facilitate greater technology sharing, co-development, and co-production opportunities between U.S. and Indian industry, government, and academic institutions. The Leader's state visits and forums provide sustained momentum to bilateral cooperation, while the wide-ranging dialogue architecture establishes a long-term framework for engagement. Vibrant people-to-people interaction and support across the political spectrum in both countries will continue to nurture this vital bilateral relationship.",
         ],
       },
     },
@@ -690,8 +915,8 @@ export const blogData = {
       readTime: "5 min",
       date: "Oct 13, 2025",
       author: {
-        name: "Chris Wack",
-        role: "Wall Street Journal Reporter",
+        name: "Tsecond Inc.",
+        // role: "Wall Street Journal Reporter",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
       content: {
@@ -736,9 +961,9 @@ export const blogData = {
       readTime: "15 min",
       date: "Nov 21, 2023",
       author: {
-        name: 'David "TekDave" Graubard',
-        role: "Industry Publication",
-        avatar: "/blogOPT/Dave TekDave Graubard.jpg",
+        name: "Tsecond Inc.",
+        // role: "Industry Publication",
+        avatar: "/blogOPT/tsecond_fav.webp",
       },
       content: {
         introduction: [
@@ -802,7 +1027,7 @@ export const blogData = {
       readTime: "7 min",
       date: "Jul 08, 2025",
       author: {
-        name: "Tsecond",
+        name: "Tsecond Inc.",
         role: "News Release",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
