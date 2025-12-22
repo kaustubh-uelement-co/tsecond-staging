@@ -931,7 +931,7 @@ export const blogData = {
        author: {
         name: "Chris Wack",
         role: "Wall Street Journal Reporter",
-        avatar: "/blogOPT/tsecond_fav.webp",
+        avatar: "/aboutimages/shadowman.jpeg",
       },
       content: {
         introduction: [
