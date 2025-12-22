@@ -206,7 +206,7 @@ export const blogData = {
       date: "Jun 25, 2024",
       author: {
         name: "Carahsoft Technology Corp.",
-        avatar: "/blogOPT/carahsoft2.png",
+        avatar: "/blogOPT/carahsoft3.png",
       },
       content: {
         introduction: [
