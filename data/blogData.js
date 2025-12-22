@@ -47,6 +47,7 @@ export const blogData = {
     {
       id: 0,
       BreadcrumbTitle: "Tsecond & NVIDIA",
+      issource: false,
       title:
         "Tsecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
       slug: "tsecond-nvidia-collaboration-edge-ai",
@@ -193,6 +194,7 @@ export const blogData = {
     {
       id: 2,
       BreadcrumbTitle: "Tsecond & Carahsoft",
+      issource: true,
       title:
         "Tsecond and Carahsoft Partner to Bring Low SWaP, High-Performance Data Solutions for AI, Analytics and Data Management to the Public Sector",
       slug: "tsecond-carahsoft-public-sector-partnership",
@@ -250,6 +252,7 @@ export const blogData = {
     {
       id: 3,
       BreadcrumbTitle: "Tsecond & RED",
+      issource: true,
       title: "RED and Tsecond: Streamlining Multi-Camera Recording and Data",
       slug: "red-tsecond-multi-camera-workflow",
       description:
@@ -308,6 +311,7 @@ export const blogData = {
     {
       id: 4,
       BreadcrumbTitle: "Tsecond",
+      issource: true,
       title:
         "Tsecond Launches BRYCK®, a Revolutionary Solution to Capture, Process, Move and Store Up to a Petabyte of Data from Any System, Anywhere",
       slug: "bryck-launch-petabyte-portable-storage",
@@ -389,6 +393,7 @@ export const blogData = {
     {
       id: 5,
       BreadcrumbTitle: "Tsecond",
+      issource: true,
       title: "Envisioning a great future – India as a SuperPower",
       slug: "india-superpower-vision-sahil-chawla",
       description:
@@ -457,6 +462,7 @@ export const blogData = {
     {
       id: 6,
       BreadcrumbTitle: "Tsecond",
+      issource: true,
       title:
         "Newfound flexibility for data migration to and from any cloud provider",
       slug: "flexibility-data-migration-cloud-provider",
@@ -473,7 +479,7 @@ export const blogData = {
       date: "Apr 30, 2024",
       author: {
         name: "Tsecond Inc.",
-        role: "Co-founder & CEO, Tsecond",
+        // role: "Co-founder & CEO, Tsecond",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
       content: {
@@ -517,6 +523,7 @@ export const blogData = {
     {
       id: 7,
       BreadcrumbTitle: "Tsecond & SOSA Consortium",
+      issource: true,
       title:
         "Tsecond Joins the Open Group SOSA Consortium, Advancing Standards-based Edge Data Solutions for U.S. Defense",
       slug: "tsecond-joins-sosa-consortium-us-defense",
@@ -566,6 +573,7 @@ export const blogData = {
     {
       id: 8,
       BreadcrumbTitle: "Tsecond & CRN",
+      issource: false,
       title: "The 10 Hottest Data Storage Startups Of 2021",
       slug: "crn-hottest-storage-startups-2021",
       description:
@@ -610,6 +618,7 @@ export const blogData = {
     {
       id: 13,
       BreadcrumbTitle: "Tsecond & Blog",
+      issource: true,
       title: "Top 3 Challenges of Moving Big Data at the Edge",
       slug: "top-3-challenges-moving-big-data-edge",
       description:
@@ -663,6 +672,7 @@ export const blogData = {
     {
       id: 14,
       BreadcrumbTitle: "Tsecond & Blog",
+      issource: true,
       title:
         "How Big Data Users Can Capture, Process, and Transfer Edge Data at Scale",
       slug: "how-big-data-users-capture-process-transfer-edge-data-scale",
@@ -717,6 +727,7 @@ export const blogData = {
     {
       id: 15,
       BreadcrumbTitle: "Tsecond & Blog",
+      issource: true,
       title: "The True Costs of Big Data Migration, and How to Combat Them",
       slug: "true-costs-big-data-migration-combat",
       description:
@@ -775,6 +786,7 @@ export const blogData = {
     {
       id: 16,
       BreadcrumbTitle: "Tsecond & Blog",
+      issource: true,
       title:
         "The Indo–US Strategic Partnership and Thrust on Technology: A Win-Win for Both Nations",
       slug: "indo-us-strategic-partnership-technology-win-win",
@@ -838,6 +850,7 @@ export const blogData = {
     {
       id: 9,
       BreadcrumbTitle: "Tsecond & DEVCOM",
+      issource: false,
       title:
         "Tsecond Inc. Signs Cooperative Research & Development Agreement with U.S. Army DEVCOM C5ISR Center",
       slug: "tsecond-devcom-crada-agreement",
@@ -906,6 +919,7 @@ export const blogData = {
     {
       id: 10,
       BreadcrumbTitle: "Tsecond & BigBear.ai",
+      issource: false,
       title: "BigBear.ai Shares Rise After AI Partnership With Tsecond",
       slug: "bigbear-ai-tsecond-partnership-us-military",
       description:
@@ -945,6 +959,7 @@ export const blogData = {
     {
       id: 11,
       BreadcrumbTitle: "Tsecond & Picture Shop",
+      issource: false,
       title:
         "Picture Shop Accelerates Its Dailies Workflow With Tsecond's BRYCK Storage",
       slug: "picture-shop-accelerates-dailies-workflow-with-bryck",
@@ -1011,6 +1026,7 @@ export const blogData = {
     {
       id: 12,
       BreadcrumbTitle: "Tsecond",
+      issource: true,
       title:
         "Tsecond Names Former U.S. Army CIO to Spearhead Public Sector Growth",
       slug: "raj-iyer-president-public-sector",
