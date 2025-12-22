@@ -10,7 +10,7 @@ export const metadata = {
     canonical: "https://tsecondtest.thedigitaldrift.in/products",
   },
   openGraph: {
-    title: "About Us | TSecond",
+    title: "Products | TSecond",
     description:
       "Powerful edge hardware and data systems built for fast, reliable AI performance.",
     url: "https://tsecondtest.thedigitaldrift.in/products",

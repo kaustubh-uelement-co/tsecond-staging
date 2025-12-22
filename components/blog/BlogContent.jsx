@@ -66,7 +66,7 @@ export default function BlogContent({ data }) {
           <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
             <Breadcrumb breadObj={breadObj} />
           </div>
-          <Link href={`/blog/${mainhero.slug}`} className="block w-full">
+          <Link  href={mainhero?.redirectUrl ?? `/blog/${mainhero.slug}`} className="block w-full">
             <div className="flex flex-col lg:flex-row items-center gap-4 md:gap-8 p-10 rounded-[10px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
               {/* Right - Image (First on mobile) */}
               <div className="flex-1 flex justify-center order-1 md:order-2 w-full ">
@@ -214,7 +214,7 @@ export default function BlogContent({ data }) {
                 idx === 0 && (
                   <Link
                     key={blog.id}
-                    href={`/blog/${blog.slug}`}
+                    href={blog?.redirectUrl ?? `/blog/${blog.slug}`}
                     className="block h-full"
                     onMouseEnter={() => setHoveredArticle(blog.id)}
                     onMouseLeave={() => setHoveredArticle(null)}
@@ -284,7 +284,7 @@ export default function BlogContent({ data }) {
                 return (
                   <Link
                     key={blog.id}
-                    href={`/blog/${blog.slug}`}
+                    href={blog?.redirectUrl ?? `/blog/${blog.slug}`}
                     className="block flex-1"
                     onMouseEnter={() => setHoveredArticle(`side-${blog.id}`)}
                     onMouseLeave={() => setHoveredArticle(null)}
@@ -622,7 +622,7 @@ export default function BlogContent({ data }) {
                     {/* Image Section */}
                     <div className="p-4 bg-[#EFEFEF] dark:bg-[#2a2a2a]">
                       <div className="h-48 bg-white dark:bg-[#3b3b3b] flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
-                        <div className="relative w-full h-full overflow-hidden rounded-[4px]">
+                        <div className="relative w-full md:h-full h-[125px] overflow-hidden rounded-[4px]">
                           {article.image ? (
                             <Image
                               src={article.image}

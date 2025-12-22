@@ -209,7 +209,7 @@ export default function Careers() {
 
             {/* Text Section */}
             <div className="flex-1 flex flex-col justify-between bg-transparent p-2 pl-0 md:p-0">
-              <h4 className="fl2 mb-4 lg:mb-10 md:-mt-2 text-justify md:!text-left">
+              <h4 className="fl2 mb-4 lg:mb-10 md:-mt-2 text-left md:!text-left">
                 Empowering organizations to act faster, think smarter and
                 operate anywhere
               </h4>

@@ -160,7 +160,7 @@ const DashboardDemoV3 = () => {
               <div className="pb-8 mx-auto ">
                 {/* Card container */}
                 <div
-                  className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60 bg-red-600 min-h-[820px] md:min-h-[1040px] lg:min-h-[600px] "
+                  className="relative overflow-hidden rounded-[6px] border-[0.5px] border-white/60 bg-red-600 min-h-[720px] md:min-h-[1040px] lg:min-h-[600px] "
                   style={{
                     background: "rgba(255, 255, 255, 0.1)",
                     backdropFilter: "blur(12px)",

@@ -48,6 +48,7 @@ export const blogData = {
       id: 0,
       BreadcrumbTitle: "Tsecond & NVIDIA",
       issource: false,
+      redirectUrl: "/solutions/partners",
       title:
         "Tsecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
       slug: "tsecond-nvidia-collaboration-edge-ai",
@@ -851,6 +852,7 @@ export const blogData = {
       id: 9,
       BreadcrumbTitle: "Tsecond & DEVCOM",
       issource: false,
+       redirectUrl: "/partners/devcom",
       title:
         "Tsecond Inc. Signs Cooperative Research & Development Agreement with U.S. Army DEVCOM C5ISR Center",
       slug: "tsecond-devcom-crada-agreement",
@@ -920,6 +922,7 @@ export const blogData = {
       id: 10,
       BreadcrumbTitle: "Tsecond & BigBear.ai",
       issource: false,
+        redirectUrl: "/partners/bigbear-ai",
       title: "BigBear.ai Shares Rise After AI Partnership With Tsecond",
       slug: "bigbear-ai-tsecond-partnership-us-military",
       description:
