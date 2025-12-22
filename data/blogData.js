@@ -203,8 +203,8 @@ export const blogData = {
       readTime: "10 min",
       date: "Jun 25, 2024",
       author: {
-        name: "Tsecond Inc.",
-        avatar: "/blogOPT/tsecond_fav.webp",
+        name: "Carahsoft Technology Corp.",
+        avatar: "/blogOPT/carahsoft2.png",
       },
       content: {
         introduction: [
@@ -574,10 +574,10 @@ export const blogData = {
       tags: ["CRN", "Startup", "BRYCK", "Data Storage", "2021"],
       readTime: "3 min",
       date: "Nov 17, 2021",
-      author: {
-        name: "Tsecond Inc.",
-        // role: "Senior Editor, CRN",
-        avatar: "/blogOPT/tsecond_fav.webp",
+     author: {
+        name: "Joseph F. Kovar",
+        role: "Senior Editor, CRN",
+        avatar: "/blogOPT/Joseph F. Kovar.webp",
       },
       content: {
         introduction: [
@@ -914,9 +914,9 @@ export const blogData = {
       tags: ["BigBear.ai", "Partnership", "U.S. Military", "Edge AI", "BRYCK"],
       readTime: "5 min",
       date: "Oct 13, 2025",
-      author: {
-        name: "Tsecond Inc.",
-        // role: "Wall Street Journal Reporter",
+       author: {
+        name: "Chris Wack",
+        role: "Wall Street Journal Reporter",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
       content: {
@@ -961,9 +961,9 @@ export const blogData = {
       readTime: "15 min",
       date: "Nov 21, 2023",
       author: {
-        name: "Tsecond Inc.",
-        // role: "Industry Publication",
-        avatar: "/blogOPT/tsecond_fav.webp",
+        name: 'David "TekDave" Graubard',
+        role: "Industry Publication",
+        avatar: "/blogOPT/Dave TekDave Graubard.jpg",
       },
       content: {
         introduction: [
