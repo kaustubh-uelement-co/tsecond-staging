@@ -503,7 +503,7 @@ export default function Footer() {
         </div>
 
         {/* RIGHT FORM */}
-        <div className="max-w-[550px] md:min-w-[450px] flex justify-center items-start relative mx-auto">
+        <div className="max-w-[550px] md:min-w-[450px] flex justify-center items-start relative mx-auto mt-8">
           <div className="w-full">
             <h1
               className="absolute -top-8 sm:-top-10 left-1/2 transform -translate-x-1/2 
