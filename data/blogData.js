@@ -254,6 +254,7 @@ export const blogData = {
       id: 3,
       BreadcrumbTitle: "Tsecond & RED",
       issource: true,
+      whitepaperurl: "/whitepapers/Tsecond_RED_Whitepaper_v1.2.pdf",
       title: "RED and Tsecond: Streamlining Multi-Camera Recording and Data",
       slug: "red-tsecond-multi-camera-workflow",
       description:
@@ -963,6 +964,7 @@ export const blogData = {
       id: 11,
       BreadcrumbTitle: "Tsecond & Picture Shop",
       issource: false,
+      whitepaperurl: "/whitepapers/Tsecond_Picture Shop_Whitepaper_v1.7.pdf",
       title:
         "Picture Shop Accelerates Its Dailies Workflow With Tsecond's BRYCK Storage",
       slug: "picture-shop-accelerates-dailies-workflow-with-bryck",

@@ -294,16 +294,27 @@ export default function BlogDetail() {
                 For more information about BRYCK Platform visit our{" "}
                 <a href="/products" className="underline transition">
                   Product Page
-                </a>{" "}
-                or{" "}
-                <a href="#" className="underline transition">
-                  Download Whitepaper
                 </a>
+                {blog?.whitepaperurl && (
+                  <>
+                    {" "}
+                    or{" "}
+                    <a
+                      href={blog?.whitepaperurl}
+                      download
+                      className="underline transition"
+                    >
+                      Download Whitepaper
+                    </a>
+                  </>
+                )}
               </h2>
             </div>
 
             <div className="flex flex-col gap-4 border-l-2 border-[#232323] dark:border-white md:pr-14 px-6 mb-4 md:mb-0">
-              <div className="fl3">{blog?.issource ? "Source:" : "Article Written by:"}</div>
+              <div className="fl3">
+                {blog?.issource ? "Source:" : "Article Written by:"}
+              </div>
 
               <div className="flex gap-3 items-center">
                 <div className="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden flex-shrink-0">
