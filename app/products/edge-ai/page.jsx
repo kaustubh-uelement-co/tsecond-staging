@@ -9,37 +9,37 @@ const productsData = {
     title: "AI Drive | Tsecond",
     description:
       "U.2 form-factor AI accelerator built for rugged, real-time edge inferencing.",
-    image: "https://tsecondtest.thedigitaldrift.in/ai-drive-front.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/edge-ai?tab=ai-drive",
+    image: "https://tsecond.ai/ai-drive-front.png",
+    url: "https://tsecond.ai/products/edge-ai?tab=ai-drive",
   },
   "bryck-ai-cube": {
     title: "BRYCK AI Cube | Tsecond",
     description:
       "Ruggedized GPU compute platform for mission-critical edge AI workloads.",
-    image: "https://tsecondtest.thedigitaldrift.in/products/bryck-ai-cube.jpeg",
-    url: "https://tsecondtest.thedigitaldrift.in/products/edge-ai?tab=bryck-ai-cube",
+    image: "https://tsecond.ai/products/bryck-ai-cube.jpeg",
+    url: "https://tsecond.ai/products/edge-ai?tab=bryck-ai-cube",
   },
   "bryck-ai-mini": {
     title: "BRYCK AI Mini | Tsecond",
     description:
       "Compact and energy-efficient AI compute system for autonomous edge devices.",
-    image: "https://tsecondtest.thedigitaldrift.in/BRYCK-Mini.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/edge-ai?tab=bryck-ai-mini",
+    image: "https://tsecond.ai/BRYCK-Mini.png",
+    url: "https://tsecond.ai/products/edge-ai?tab=bryck-ai-mini",
   },
   "bryck-ai-mini-gpu": {
     title: "BRYCK AI Mini GPU | Tsecond",
     description:
       "High-performance GPU server optimized for real-time AI inferencing at the tactical edge.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/products/BRYCK-AI-Mini-GPU.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/edge-ai?tab=bryck-ai-mini-gpu",
+      "https://tsecond.ai/products/BRYCK-AI-Mini-GPU.png",
+    url: "https://tsecond.ai/products/edge-ai?tab=bryck-ai-mini-gpu",
   },
   "bryck-ai": {
     title: "BRYCK AI | Tsecond",
     description:
       "High-speed, rugged storage solution built for AI pipelines and edge data capture.",
-    image: "https://tsecondtest.thedigitaldrift.in/BRYCK_isolated.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/edge-ai?tab=bryck-ai",
+    image: "https://tsecond.ai/BRYCK_isolated.png",
+    url: "https://tsecond.ai/products/edge-ai?tab=bryck-ai",
   },
 };
 
@@ -47,8 +47,8 @@ const defaultMeta = {
   title: "Edge AI Products | Tsecond",
   description:
     "Rugged edge AI devices for real-time inferencing. Explore AI Drive, BRYCK AI Cube, BRYCK AI Mini and more.",
-  image: "https://tsecondtest.thedigitaldrift.in/ai-drive-front.png",
-  url: "https://tsecondtest.thedigitaldrift.in/products/edge-ai",
+  image: "https://tsecond.ai/ai-drive-front.png",
+  url: "https://tsecond.ai/products/edge-ai",
 };
 
 export async function generateMetadata({ searchParams }) {

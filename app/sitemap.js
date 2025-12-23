@@ -49,7 +49,7 @@ export default async function sitemap() {
   const BASE_URL =
     process.env.NODE_ENV === "development"
       ? "http://localhost:3000"
-      : "https://tsecondtest.thedigitaldrift.in";
+      : "https://tsecond.ai";
 
   const appDir = resolve("app");
   const routes = getRoutes(appDir);

@@ -11,7 +11,7 @@ import CookieBanner from "@components/global/CookieBanner";
 import NavbarV3 from "@components/global/NavbarV3";
 import LayoutPaddingController from "@components/global/LayoutPaddingController";
 
-const DEFAULT_SITE_URL = "https://tsecondtest.thedigitaldrift.in";
+const DEFAULT_SITE_URL = "https://tsecond.ai";
 
 const siteBaseUrl = (
   process.env.NEXT_PUBLIC_API_BASE_URL || DEFAULT_SITE_URL

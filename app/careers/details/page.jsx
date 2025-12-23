@@ -5,7 +5,7 @@ import PageLoader from "@components/global/PageLoader2";
 import { jobsData } from "../../../data/jobsData";
 import CareerDetails from "@components/CareersPage/CareerDetails";
 
-const siteUrl = "https://tsecondtest.thedigitaldrift.in"; // change if different
+const siteUrl = "https://tsecond.ai"; // change if different
 
 function getJobById(id) {
   const idx = Number.isFinite(id) ? id : NaN;

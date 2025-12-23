@@ -8,18 +8,18 @@ export const metadata = {
   description:
     "Tsecond enters a Cooperative Research & Development Agreement with the U.S. Army DEVCOM C5ISR Center to evaluate BRYCK's low-SWaP edge AI capabilities for mission-critical AITDR, ISR and tactical applications.",
   alternates: {
-    canonical: "https://tsecondtest.thedigitaldrift.in/partners/devcom",
+    canonical: "https://tsecond.ai/partners/devcom",
   },
   openGraph: {
     title:
       "Tsecond Signs CRADA with U.S. Army C5ISR Center to Advance Edge AI for Defense Missions",
     description:
       "Tsecond enters a Cooperative Research & Development Agreement with the U.S. Army DEVCOM C5ISR Center to evaluate BRYCK's low-SWaP edge AI capabilities for mission-critical AITDR, ISR and tactical applications.",
-    url: "https://tsecondtest.thedigitaldrift.in/partners/devcom",
+    url: "https://tsecond.ai/partners/devcom",
     siteName: "Tsecond",
     images: [
       {
-        url: "https://tsecondtest.thedigitaldrift.in//usecaseOPT/tsecond-press-release.jpg",
+        url: "https://tsecond.ai//usecaseOPT/tsecond-press-release.jpg",
         width: 1200,
         height: 630,
         alt: "Tsecond and DEVCOM C5ISR Partnership",
@@ -35,7 +35,7 @@ export const metadata = {
     description:
       "Tsecond enters a Cooperative Research & Development Agreement with the U.S. Army DEVCOM C5ISR Center to evaluate BRYCK's low-SWaP edge AI capabilities for mission-critical AITDR, ISR and tactical applications.",
     images: [
-      "https://tsecondtest.thedigitaldrift.in//usecaseOPT/tsecond-press-release.jpg",
+      "https://tsecond.ai//usecaseOPT/tsecond-press-release.jpg",
     ],
   },
 };

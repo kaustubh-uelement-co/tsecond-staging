@@ -7,17 +7,17 @@ export const metadata = {
   description:
     "Powerful edge hardware and data systems built for fast, reliable AI performance.",
   alternates: {
-    canonical: "https://tsecondtest.thedigitaldrift.in/products",
+    canonical: "https://tsecond.ai/products",
   },
   openGraph: {
     title: "Products | Tsecond",
     description:
       "Powerful edge hardware and data systems built for fast, reliable AI performance.",
-    url: "https://tsecondtest.thedigitaldrift.in/products",
+    url: "https://tsecond.ai/products",
     siteName: "Tsecond",
     images: [
       {
-        url: "https://tsecondtest.thedigitaldrift.in/ai-drive-front.png",
+        url: "https://tsecond.ai/ai-drive-front.png",
         width: 1200,
         height: 630,
         alt: "Products Tsecond",
@@ -31,7 +31,7 @@ export const metadata = {
     title: "Products | Tsecond",
     description:
       "Powerful edge hardware and data systems built for fast, reliable AI performance.",
-    images: ["https://tsecondtest.thedigitaldrift.in/ai-drive-front.png"],
+    images: ["https://tsecond.ai/ai-drive-front.png"],
   },
 };
 

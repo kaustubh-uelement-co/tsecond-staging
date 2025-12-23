@@ -17,32 +17,32 @@ const productsData = {
     description:
       "Rugged U.2 form-factor storage device built for mission-critical edge data operations.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/block-image.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/edge-storage?tab=bryck-block",
+      "https://tsecond.ai/block-image.png",
+    url: "https://tsecond.ai/products/edge-storage?tab=bryck-block",
   },
   "bryck-cube": {
     title: "BRYCK Cube | Tsecond",
     description:
       "High-density edge storage system engineered for secure, deployable data centers.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/products/bryck-ai-cube.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/edge-storage?tab=bryck-cube",
+      "https://tsecond.ai/products/bryck-ai-cube.png",
+    url: "https://tsecond.ai/products/edge-storage?tab=bryck-cube",
   },
   "bryck-mini": {
     title: "BRYCK Mini | Tsecond",
     description:
       "BRYCK is Tsecond's rugged edge AI platform combining fast compute and NVMe storage for real-time AI in critical applications.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/BRYCK-Mini.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/edge-storage?tab=bryck-mini",
+      "https://tsecond.ai/BRYCK-Mini.png",
+    url: "https://tsecond.ai/products/edge-storage?tab=bryck-mini",
   },
   "bryck": {
     title: "BRYCK | Tsecond",
     description:
       "Scalable petabyte-class edge storage for air-gapped and DDIL environments.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/BRYCK_isolated.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/edge-storage?tab=bryck",
+      "https://tsecond.ai/BRYCK_isolated.png",
+    url: "https://tsecond.ai/products/edge-storage?tab=bryck",
   },
 };
 
@@ -51,8 +51,8 @@ const defaultMeta = {
   description:
     "Mission-critical edge storage devices. BRYCK Block, BRYCK Cube, BRYCK Mini and petabyte-scale storage for secure air-gapped environments.",
   image:
-    "https://tsecondtest.thedigitaldrift.in/block-image.png",
-  url: "https://tsecondtest.thedigitaldrift.in/products/edge-storage",
+    "https://tsecond.ai/block-image.png",
+  url: "https://tsecond.ai/products/edge-storage",
 };
 
 export async function generateMetadata({ searchParams }) {

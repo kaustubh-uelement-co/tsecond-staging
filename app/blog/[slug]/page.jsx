@@ -9,7 +9,7 @@ const BlogDetail = dynamic(
   { ssr: false }
 );
 
-const siteUrl = "https://tsecondtest.thedigitaldrift.in"; // change if different
+const siteUrl = "https://tsecond.ai"; // change if different
 
 function getPostBySlug(slug) {
   // Search in main lists (articles, topBlogs, recommendations)
