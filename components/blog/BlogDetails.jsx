@@ -158,7 +158,7 @@ export default function BlogDetail() {
         </div>
 
         {/* Engagement Bar */}
-        <div className="flex flex-col items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0 md:pr-20">
+        <div className="flex flex-col items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0 md:pr-20 pr-4">
           <button
             className="flex flex-col items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors fl4"
             onClick={handleShare}
@@ -190,6 +190,8 @@ export default function BlogDetail() {
               modules={[Pagination, Autoplay]}
               spaceBetween={10}
               slidesPerView="auto"
+              centeredSlides={false}
+              centerInsufficientSlides={true}
               speed={600}
               autoplay={{
                 delay: 5000,
@@ -229,12 +231,12 @@ export default function BlogDetail() {
                 }
               }}
               onResize={(swiper) => checkIfPaginationNeeded(swiper)}
-              className="overflow-hidden hero-swiper has-custom-pagination "
+              className="overflow-hidden hero-swiper has-custom-pagination"
             >
               {blog?.content?.keyAdvantages?.points.map((point, index) => (
                 <SwiperSlide
                   key={index}
-                  className="!h-auto p-4 pr-0 "
+                  className="!h-auto p-4 pr-0"
                   style={{ width: "min(400px, 90vw)" }}
                 >
                   <div className="rounded-[10px] overflow-hidden shadow-global min-h-[150px] md:min-h-[375px] 3xl:min-h-[275px] bg-[var(--card-bg)] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 p-4 w-full h-full">

@@ -10,6 +10,26 @@ const Devcom = () => {
     Partners: "/partners/devcom",
   };
 
+  const handleShare = async () => {
+    if (typeof window === "undefined") return;
+
+    const shareData = {
+      title: "Tsecond Signs CRADA with U.S. Army DEVCOM C5ISR Center",
+      text: "Tsecond Inc. has entered into a Cooperative Research & Development Agreement (CRADA) with the U.S. Army DEVCOM C5ISR Center to advance mission-critical edge AI and intelligence.",
+      url: window.location.href,
+    };
+    try {
+      if (navigator.share) {
+        await navigator.share(shareData);
+      } else {
+        await navigator.clipboard.writeText(shareData.url);
+        alert("Link copied to clipboard");
+      }
+    } catch (err) {
+      console.error("Error sharing:", err);
+    }
+  };
+
   return (
     <>
       <section className="container-padding md:mb-16 mb-8">
@@ -59,7 +79,7 @@ const Devcom = () => {
               Reconnaissance (C5ISR) Center.
             </p>
 
-            <figure className="mb-8">
+            <figure className="mb-4">
               <img
                 loading="lazy"
                 src="/usecaseOPT/tsecond-press-release.jpg"
@@ -71,6 +91,16 @@ const Devcom = () => {
                 {defenceText()} and government operations
               </figcaption>
             </figure>
+
+            <div className="flex flex-col items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0">
+              <button
+                className="flex flex-col items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors fl4"
+                onClick={handleShare}
+              >
+                <img src="/forward.svg" alt="" className="size-7 md:size-10" />
+                <span>Share</span>
+              </button>
+            </div>
 
             <p className="mb-6 text-[#232323] dark:text-[#fff]">
               The CRADA establishes a collaborative framework for evaluating the
@@ -158,7 +188,7 @@ const Devcom = () => {
                     loading="lazy"
                     src="/usecaseOPT/BryckDevcom.png"
                     alt="Devcom and Tsecond powering AI-driven mission intelligence at the tactical edge"
-                    className="rounded-[10px] w-full h-auto mb-3"
+                    className="rounded-[10px] md:max-w-[400px] w-full md:max-h-[425px] h-auto mb-3"
                   />
                   <figcaption className="text-sm text-gray-500 mt-2 text-center">
                     Devcom and Tsecond streamlining secure mission data

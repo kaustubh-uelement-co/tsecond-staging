@@ -13,6 +13,26 @@ export default function Partners() {
     Partners: "/solutions/partners",
   };
 
+  const handleShare = async () => {
+    if (typeof window === "undefined") return;
+    
+    const shareData = {
+      title: "Tsecond & NVIDIA Partnership | Advancing Edge AI & Security",
+      text: "Tsecond collaborates with NVIDIA to deliver mission-critical intelligence using NVIDIA BlueField DPUs and RTX 4000 GPUs.",
+      url: window.location.href,
+    };
+
+    try {
+      if (navigator.share) {
+        await navigator.share(shareData);
+      } else {
+        alert("Sharing is not supported on this browser.");
+      }
+    } catch (err) {
+      console.error("Error sharing:", err);
+    }
+  };
+
   return (
     <section className="container-padding md:mb-16 mb-8">
       <div className="pt-10 mb-16">
@@ -79,8 +99,18 @@ export default function Partners() {
             alt="Partnership"
             width={1200}
             height={675}
-            className="w-full h-auto rounded-[10px] mb-8"
+            className="w-full h-auto rounded-[10px] mb-4"
           />
+
+          <div className="flex flex-col items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0">
+            <button
+              className="flex flex-col items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors fl4"
+              onClick={handleShare}
+            >
+              <img src="/forward.svg" alt="" className="size-7 md:size-10" />
+              <span>Share</span>
+            </button>
+          </div>
 
           <p className="mb-6 text-[#232323] dark:text-[#fff]">
             In today’s security and government operations, data is vital to
@@ -104,30 +134,22 @@ export default function Partners() {
           </p> */}
 
           {/* Image and Text Side by Side */}
-          <div className="flex flex-row flex-wrap items-center gap-8 mb-8">
-            {/* Left Side - Image */}
-            <div className="flex-shrink-0 w-full md:w-[300px] !items-center my-auto">
+          <div className="flex flex-col md:flex-row items-center gap-8 mb-8">
+            {/* Image */}
+            <div className="flex-shrink-0 w-full md:w-[300px]">
               <Image
                 loading="lazy"
                 src="/usecaseOPT/bryck-ai-mini-with-logo.webp"
                 alt="BRYCK AI Mini GPU"
                 width={300}
                 height={300}
-                className="rounded-[10px] w-full h-auto md:ml-[8rem]"
-              />
-            </div>
-            {/* <div className="flex-shrink-0 w-full md:w-[300px] !items-center my-auto">
-              <Image
-                loading="lazy"
-                src="/usecaseOPT/BRYCK-AI-Mini-GPU-right.webp"
-                alt="BRYCK AI Mini GPU"
                 className="rounded-[10px] w-full h-auto"
               />
-            </div> */}
+            </div>
 
-            {/* Right Side - Text Content */}
-            <div className="flex-1 min-w-[300px] justify-items-end">
-              <p className="text-justify  mb-4 leading-relaxed mlg:w-[80%] text-[#232323] dark:text-[#fff]">
+            {/* Text */}
+            <div className="flex-1">
+              <p className="mb-4 leading-relaxed text-[#232323] dark:text-[#fff]">
                 Tsecond addresses these challenges with the BRYCK AI Mini.GPU, a
                 hyperconverged compact edge AI and storage solution designed for
                 challenging environments, particularly those with limited or
@@ -135,8 +157,8 @@ export default function Partners() {
                 operate in low Size Weight and Power (SwaP) environments, the
                 BRYCK AI Mini.GPU offers petabyte-scale storage in the smallest
                 form factor available in the market today. It tackles data
-                processing, security and ingest speed at forward-deployed
-                sites. <br />
+                processing, security and ingest speed at forward-deployed sites.
+                <br />
                 <br />
                 The BRYCK AI Mini.GPU's key innovation lies in harnessing the
                 combined acceleration capabilities of the{" "}
@@ -153,10 +175,7 @@ export default function Partners() {
                 >
                   NVIDIA RTX 4000 GPU
                 </a>{" "}
-                to deliver high-performance edge computing. This enables secure,
-                high-volume data collection, transport and processing from the
-                point of collection to central facilities without relying on
-                continuous network connectivity.
+                to deliver high-performance edge computing.
               </p>
             </div>
           </div>
@@ -176,12 +195,12 @@ export default function Partners() {
             <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
               Built from the ground-up for demanding operational environmental
               conditions, BRYCK AI Mini.GPU withstands shock, vibration and
-              temperature extremes, making it deployable across mobile,
-              airborne and maritime operation. By shifting security and
-              data-movement tasks to BlueField, the BRYCK rapidly captures,
-              transports and consolidates intelligence, even where bandwidth is
-              measured in kilobits per second or where connectivity is
-              completely nonexistent.
+              temperature extremes, making it deployable across mobile, airborne
+              and maritime operation. By shifting security and data-movement
+              tasks to BlueField, the BRYCK rapidly captures, transports and
+              consolidates intelligence, even where bandwidth is measured in
+              kilobits per second or where connectivity is completely
+              nonexistent.
             </p>
           </div>
         </div>
@@ -283,9 +302,7 @@ export default function Partners() {
                 height={400}
                 className="rounded-[10px] w-full h-auto mb-3"
               />
-              <p className="text-center fl2-1">
-                NVIDIA BlueField
-              </p>
+              <p className="text-center fl2-1">NVIDIA BlueField</p>
             </div>
           </div>
 
@@ -338,9 +355,7 @@ export default function Partners() {
                 analytics for faster validation and standardization.
               </li>
               <li>
-                <span className="">
-                  Geospatial Data Capture & Processing:
-                </span>
+                <span className="">Geospatial Data Capture & Processing:</span>
                 &nbsp;Enables efficient ingestion and analysis of vast satellite
                 and GIS datasets directly at the point of collection, delivering
                 faster insights and secure transfer to central systems.
@@ -418,8 +433,8 @@ relentless throughput in disconnected or high-intensity conditions. */}
             The integration of BlueField-4 with BRYCK AI Mini.GPU will further
             accelerate the consolidation of intelligence, reduce latency and
             enhance the overall security posture of mission-critical operations.
-            As the ${defenceText()} and intelligence communities continue to rely on
-            actionable intelligence at the edge, solutions like BRYCK AI
+            As the ${defenceText()} and intelligence communities continue to
+            rely on actionable intelligence at the edge, solutions like BRYCK AI
             Mini.GPU, empowered by next-generation DPUs like BlueField-4, will
             be crucial in meeting these challenges head-on.
           </p>

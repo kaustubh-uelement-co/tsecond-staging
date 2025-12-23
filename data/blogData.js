@@ -201,7 +201,7 @@ export const blogData = {
       slug: "tsecond-carahsoft-public-sector-partnership",
       description:
         "Tsecond, a growth stage portfolio company of AeroEquity HorizonX and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced a partnership to make Tsecond’s flagship BRYCK® Platform available to the Public Sector.",
-      image: "/blogOPT/tsecondcarahsoft.png",
+      image: "/blogOPT/tsecondcarahsoft1.jpg",
       tags: ["Government", "Defense", "Carahsoft", "BRYCK", "Public Sector"],
       readTime: "10 min",
       date: "Jun 25, 2024",
@@ -319,7 +319,7 @@ export const blogData = {
       slug: "bryck-launch-petabyte-portable-storage",
       description:
         "Tsecond, a developer of technologies that reimagines how enterprises and organizations activate big data, today announced the release of BRYCK, a powerful, one-of-a-kind solution that makes it easy to capture, process, move and store data from anywhere.",
-      image: "/blogOPT/bryck-tsecond.jpg",
+      image: "/blogOPT/tsecondlaunchesbryck.jpg",
       tags: ["Product Launch", "BRYCK", "Edge Computing", "Data Transport"],
       readTime: "12 min",
       date: "Oct 11, 2021",
@@ -580,7 +580,7 @@ export const blogData = {
       slug: "crn-hottest-storage-startups-2021",
       description:
         "CRN highlights Tsecond as one of the 10 hottest data storage startups of 2021 for the launch of its BRYCK portable and rugged petabyte-scale data migration and storage device.",
-      image: "/blogOPT/top_10.webp",
+      image: "/blogOPT/top_10_startup.jpg",
       tags: ["CRN", "Startup", "BRYCK", "Data Storage", "2021"],
       readTime: "3 min",
       date: "Nov 17, 2021",
@@ -734,7 +734,7 @@ export const blogData = {
       slug: "true-costs-big-data-migration-combat",
       description:
         "Understand the financial, time, and productivity costs of big data migration and how BRYCK® provides solutions to combat these challenges.",
-      image: "/blogOPT/big_data_migration.webp",
+      image: "/blogOPT/big_data_migration1.jpg",
       tags: ["Big Data", "Data Migration", "Costs", "BRYCK", "Data Transfer"],
       readTime: "9 min",
       date: "Dec 5, 2021",
@@ -794,7 +794,7 @@ export const blogData = {
       slug: "indo-us-strategic-partnership-technology-win-win",
       description:
         "Explore how the Indo-US strategic partnership, strengthened through technology initiatives like iCET and INDUS X Summit, creates mutual benefits for both nations.",
-      image: "/blogOPT/indo_us.webp",
+      image: "/blogOPT/indo_us1.jpg",
       tags: [
         "Indo-US Partnership",
         "Technology",

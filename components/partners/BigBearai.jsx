@@ -10,6 +10,27 @@ const BigBearPress = () => {
     Partners: "/partners/bigbear-ai",
   };
 
+  const handleShare = async () => {
+    if (typeof window === "undefined") return;
+
+    const shareData = {
+      title:
+        "Tsecond & BigBear.ai Collaborate to Enable Next-Generation Edge Infrastructure",
+      text: "Tsecond has announced a strategic partnership with BigBear.ai to enable next-generation, mission-ready AI and edge infrastructure for national security and defense operations.",
+      url: window.location.href,
+    };
+    try {
+      if (navigator.share) {
+        await navigator.share(shareData);
+      } else {
+        await navigator.clipboard.writeText(shareData.url);
+        alert("Link copied to clipboard");
+      }
+    } catch (err) {
+      console.error("Error sharing:", err);
+    }
+  };
+
   return (
     <>
       <section className="container-padding md:mb-16 mb-8">
@@ -50,7 +71,7 @@ const BigBearPress = () => {
             </p>
 
             {/* First Section Image */}
-            <figure className="mb-8">
+            <figure className="mb-4">
               <img
                 loading="lazy"
                 src="/usecaseOPT/bigbear-press-hero.png"
@@ -59,12 +80,23 @@ const BigBearPress = () => {
               />
             </figure>
 
+            <div className="flex flex-col items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0">
+              <button
+                className="flex flex-col items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors fl4"
+                onClick={handleShare}
+              >
+                <img src="/forward.svg" alt="" className="size-7 md:size-10" />
+                <span>Share</span>
+              </button>
+            </div>
+
             <p className="mb-6 text-[#232323] dark:text-[#fff]">
               This partnership brings the strength of Tsecond s BRYCKTM
               hyperconverged edge platform together with BigBear.ai s
-              ConductorOS orchestration platform enabling ${defenceText()} and national
-              security teams to run AI with unmatched speed, reliability, and
-              resilience, even in disconnected or contested environments.
+              ConductorOS orchestration platform enabling ${defenceText()} and
+              national security teams to run AI with unmatched speed,
+              reliability, and resilience, even in disconnected or contested
+              environments.
             </p>
           </div>
         </div>
@@ -78,7 +110,7 @@ const BigBearPress = () => {
             <figure className="mb-8">
               <img
                 loading="lazy"
-                src="/usecaseOPT/bigbear-joint-value.png"
+                src="/blogOPT/bigbear1.jpg"
                 alt="Joint value proposition between Tsecond and BigBear.ai"
                 className="w-full h-auto rounded-[10px]"
               />
@@ -90,12 +122,12 @@ const BigBearPress = () => {
               performance edge hardware, where ConductorOS delivers intelligent
               control over distributed sensors, data flows, and AI models while
               BRYCK brings petabyte scale rugged storage and massive AI compute
-              into a sub-15 lb deployable form factor. Key benefits for ${defenceText()}
-              and national security teams include real time multi domain sensor
-              fusion and analytics to accelerate situational awareness and
-              targeting, local execution of AI models in D DIL (denied,
-              degraded, intermittent, limited) environments to reduce dependence
-              on cloud connectivity, and rapid re tasking and remote
+              into a sub-15 lb deployable form factor. Key benefits for{" "}
+              {defenceText()} and national security teams include real time
+              multi domain sensor fusion and analytics to accelerate situational
+              awareness and targeting, local execution of AI models in DDIL
+              (denied, degraded, intermittent, limited) environments to reduce
+              dependence on cloud connectivity, and rapid re tasking and remote
               orchestration of AI workloads across heterogeneous edge devices
               and platforms.
             </p>

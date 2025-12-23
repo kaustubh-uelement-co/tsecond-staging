@@ -7,6 +7,8 @@ import {
   FaTwitter,
   FaLinkedinIn,
   FaMediumM,
+  FaFacebookSquare,
+  FaInstagramSquare,
 } from "react-icons/fa";
 import "react-phone-input-2/lib/style.css";
 import Link from "next/link";
@@ -22,6 +24,7 @@ import {
 import PhoneInput from "react-phone-input-2";
 import useSafeGoogleReCaptcha from "utils/useSafeGoogleReCaptcha";
 import { defenceText } from "utils/localize";
+import { FaLinkedin, FaSquareXTwitter } from "react-icons/fa6";
 
 export default function Footer() {
   const router = useRouter();
@@ -396,7 +399,7 @@ export default function Footer() {
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/partners/devcom"}>US Army</Link>
                   </li>
-                   <li className="hover:text-white cursor-pointer">
+                  <li className="hover:text-white cursor-pointer">
                     <Link href={"/partners/bigbear-ai"}>BigBear.ai</Link>
                   </li>
 
@@ -442,61 +445,50 @@ export default function Footer() {
               </span>
             </div>
           </div> */}
-          <div className="absolute bottom-6">
-            <div className="flex gap-3 text-[20px] 3xl:text-[22px] md:mb-2">
-              <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
-                <a
-                  href="https://www.facebook.com/tsecond.inc/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FaFacebookF />
-                </a>
-              </div>
-              <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
-                <a
-                  href="https://www.instagram.com/tsecond.inc/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FaInstagram />
-                </a>
-              </div>
-              <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
-                <a
-                  href="https://x.com/tsecondinc"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Image
-                    src="/twitter-footer.png"
-                    alt="Twitter"
-                    width={17}
-                    height={17}
-                    className="object-contain"
-                  />
-                </a>
-              </div>
-              <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
-                <a
-                  href="https://www.linkedin.com/company/tsecondinc/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FaLinkedinIn />
-                </a>
-              </div>
-              {/* <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
-                <a
-                  href="https://medium.com/@tsecond.inc"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FaMediumM />
-                </a>
-              </div> */}
+          <div className="absolute bottom-4 md:bottom-10">
+            <div className="flex gap-1 text-[18px] 3xl:text-[22px] md:mb-2">
+              <a
+                href="https://www.facebook.com/tsecond.inc/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                className="size-[38px] 3xl:size-[50px] grid place-content-center hover:bg-gray-900 transition-all duration-300 ease-in-out"
+              >
+                <FaFacebookSquare />
+              </a>
+
+              <a
+                href="https://www.instagram.com/tsecond.inc/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="size-[38px] 3xl:size-[50px] grid place-content-center hover:bg-gray-900 transition-all duration-300 ease-in-out"
+              >
+                <FaInstagramSquare />
+              </a>
+
+              <a
+                href="https://x.com/tsecondinc"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X (Twitter)"
+                className="size-[38px] 3xl:size-[50px] grid place-content-center hover:bg-gray-900 transition-all duration-300 ease-in-out"
+              >
+                <FaSquareXTwitter />
+              </a>
+
+              <a
+                href="https://www.linkedin.com/company/tsecondinc/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                className="size-[38px] 3xl:size-[50px] bg-black grid place-content-center hover:bg-gray-900 transition-all duration-300 ease-in-out"
+              >
+                <FaLinkedin  />
+              </a>
             </div>
-            <p className="text-gray-500 text-sm ml-4">
+
+            <p className="text-gray-500 text-sm ml-2">
               © {new Date().getFullYear()} Tsecond Inc. All Rights Reserved.
             </p>
           </div>

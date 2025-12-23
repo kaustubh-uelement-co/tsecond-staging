@@ -16,7 +16,7 @@ import ArrowRight from "../icons/ArrowRight";
 export default function BlogContent({ data }) {
   const breadObj = {
     home: "/",
-    Blogs: "/blog",
+    Blog: "/blog",
   };
   const [hoveredArticle, setHoveredArticle] = useState(null);
   const swiperRef = useRef(null);
