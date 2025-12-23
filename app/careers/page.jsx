@@ -4,7 +4,7 @@ import PageLoader from "@components/global/PageLoader2";
 import Careers from "@components/CareersPage/Careers";
 
 export const metadata = {
-  title: "Careers | TSecond",
+  title: "Careers | Tsecond",
   description:
     "Join TSecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
   alternates: {

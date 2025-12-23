@@ -6,7 +6,7 @@ import AboutUs from "@components/AboutUs/AboutUs";
 
 
 export const metadata = {
-  title: "About Us | TSecond",
+  title: "About Us | Tsecond",
   description: "Know More about TSecond, our mission and our team.",
   alternates: {
     canonical: "https://tsecondtest.thedigitaldrift.in/about-us",

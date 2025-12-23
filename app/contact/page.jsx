@@ -4,7 +4,7 @@ import PageLoader from "@components/global/PageLoader2";
 import ContactUs from "@components/ContactUs/ContactUs";
 
 export const metadata = {
-  title: "Contact TSecond | Get in Touch with Our Team",
+  title: "Contact Tsecond | Get in Touch with Our Team",
   description:
     "Reach out to TSecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
     alternates: {
