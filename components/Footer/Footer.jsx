@@ -486,7 +486,7 @@ export default function Footer() {
                   <FaLinkedinIn />
                 </a>
               </div>
-              <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
+              {/* <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
                 <a
                   href="https://medium.com/@tsecond.inc"
                   target="_blank"
@@ -494,7 +494,7 @@ export default function Footer() {
                 >
                   <FaMediumM />
                 </a>
-              </div>
+              </div> */}
             </div>
             <p className="text-gray-500 text-sm ml-4">
               © {new Date().getFullYear()} Tsecond Inc. All Rights Reserved.

@@ -201,7 +201,7 @@ export const blogData = {
       slug: "tsecond-carahsoft-public-sector-partnership",
       description:
         "Tsecond, a growth stage portfolio company of AeroEquity HorizonX and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced a partnership to make Tsecond’s flagship BRYCK® Platform available to the Public Sector.",
-      image: "/blogOPT/blog-image.webp",
+      image: "/blogOPT/tsecondcarahsoft.png",
       tags: ["Government", "Defense", "Carahsoft", "BRYCK", "Public Sector"],
       readTime: "10 min",
       date: "Jun 25, 2024",
@@ -269,7 +269,7 @@ export const blogData = {
       readTime: "10 min",
       date: "Apr 27, 2024",
       author: {
-        name: "Tsecond Inc",
+        name: "Tsecond",
         role: "Company Update",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
@@ -324,7 +324,7 @@ export const blogData = {
       readTime: "12 min",
       date: "Oct 11, 2021",
       author: {
-        name: "Tsecond Inc.",
+        name: "Tsecond",
         role: "News Release",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
@@ -411,7 +411,7 @@ export const blogData = {
       readTime: "14 min",
       date: "Jan 2, 2024",
       author: {
-        name: "Tsecond Inc.",
+        name: "Tsecond",
         // role: "Co-Founder & CEO, Tsecond",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
@@ -480,7 +480,7 @@ export const blogData = {
       readTime: "11 min",
       date: "Apr 30, 2024",
       author: {
-        name: "Tsecond Inc.",
+        name: "Tsecond",
         // role: "Co-founder & CEO, Tsecond",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
@@ -531,12 +531,12 @@ export const blogData = {
       slug: "tsecond-joins-sosa-consortium-us-defense",
       description:
         "Tsecond, a defense tech company, announces its membership in The Open Group Sensor Open Systems Architecture™ (SOSA) Consortium to drive open standards for modularity and interoperability in mission-critical environments.",
-      image: "/blogOPT/blog-image.webp",
+      image: "/blogOPT/tsecondsossa.jpg",
       tags: ["SOSA Consortium", "U.S. Defense", "Edge AI", "MOSA", "BRYCK"],
       readTime: "8 min",
       date: "Sep 3, 2025",
       author: {
-        name: "Tsecond Inc",
+        name: "Tsecond",
         role: "News Release",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
@@ -634,9 +634,9 @@ export const blogData = {
         "Data Storage",
       ],
       readTime: "8 min",
-      date: "2021",
+      date: "Nov 1, 2021",
       author: {
-        name: "Tsecond Inc.",
+        name: "Tsecond",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
       content: {
@@ -689,9 +689,9 @@ export const blogData = {
         "BRYCK",
       ],
       readTime: "10 min",
-      date: "2021",
+      date: "Nov 7, 2021",
       author: {
-        name: "Tsecond Inc.",
+        name: "Tsecond",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
       content: {
@@ -737,9 +737,9 @@ export const blogData = {
       image: "/blogOPT/big_data_migration.webp",
       tags: ["Big Data", "Data Migration", "Costs", "BRYCK", "Data Transfer"],
       readTime: "9 min",
-      date: "2021",
+      date: "Dec 5, 2021",
       author: {
-        name: "Tsecond Inc.",
+        name: "Tsecond",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
       content: {
@@ -803,9 +803,9 @@ export const blogData = {
         "Emerging Technology",
       ],
       readTime: "7 min",
-      date: "2023",
+      date: "Sept 5, 2023",
       author: {
-        name: "Tsecond Inc.",
+        name: "Tsecond",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
       content: {
@@ -928,7 +928,7 @@ export const blogData = {
       slug: "bigbear-ai-tsecond-partnership-us-military",
       description:
         "BigBear.ai and Tsecond partner to deliver AI-enabled infrastructure for mission-critical U.S. military operations by combining BigBear.ai's ConductorOS with Tsecond's BRYCK platform.",
-      image: "/blogOPT/blog-image.webp",
+      image: "/blogOPT/bigbear1.jpg",
       tags: ["BigBear.ai", "Partnership", "U.S. Military", "Edge AI", "BRYCK"],
       readTime: "5 min",
       date: "Oct 13, 2025",
@@ -1037,7 +1037,7 @@ export const blogData = {
       slug: "raj-iyer-president-public-sector",
       description:
         "Defense tech veteran joins Tsecond leadership as militaries modernize their infrastructure for decision dominance at the tactical edge. Tsecond appoints Raj Iyer, former U.S. Army CIO, as President of Public Sector Markets.",
-      image: "/blogOPT/blog-image.webp",
+      image: "/blogOPT/tsecondarmycio.png",
       tags: [
         "Raj Iyer",
         "U.S. Army CIO",
@@ -1048,7 +1048,7 @@ export const blogData = {
       readTime: "7 min",
       date: "Jul 08, 2025",
       author: {
-        name: "Tsecond Inc.",
+        name: "Tsecond",
         role: "News Release",
         avatar: "/blogOPT/tsecond_fav.webp",
       },
@@ -1069,12 +1069,12 @@ export const blogData = {
             {
               title: "Addressing Edge Data Challenges",
               description:
-                "“Today, government agencies are creating more data at the edge than at the enterprise. This offers a tremendous opportunity to leverage this data for decision making at the point of data collection, but requires solutions that can operate efficiently in constrained environments,” said Iyer.",
+                "Today, government agencies are creating more data at the edge than at the enterprise. This offers a tremendous opportunity to leverage this data for decision making at the point of data collection, but requires solutions that can operate efficiently in constrained environments, said Iyer.",
             },
             {
               title: "Vision for Mission-Centric Infrastructure",
               description:
-                "“Joining Tsecond presents an exciting opportunity to shape the future of mission-centric infrastructure for these customers, who need unmatched agility, expertise and flexibility. I'm excited to build on the company’s strong foundation and drive our next phase of growth—one focused on helping governments around the world lay the infrastructure needed to harness the full potential of AI in serving citizens and protecting national interests.”",
+                "Joining Tsecond presents an exciting opportunity to shape the future of mission-centric infrastructure for these customers, who need unmatched agility, expertise and flexibility. I'm excited to build on the company’s strong foundation and drive our next phase of growth—one focused on helping governments around the world lay the infrastructure needed to harness the full potential of AI in serving citizens and protecting national interests.",
             },
           ],
         },
