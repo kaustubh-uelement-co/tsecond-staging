@@ -16,13 +16,13 @@ export const metadata = {
     description:
       "Tsecond enters a Cooperative Research & Development Agreement with the U.S. Army DEVCOM C5ISR Center to evaluate BRYCK's low-SWaP edge AI capabilities for mission-critical AITDR, ISR and tactical applications.",
     url: "https://tsecondtest.thedigitaldrift.in/partners/devcom",
-    siteName: "TSecond",
+    siteName: "Tsecond",
     images: [
       {
         url: "https://tsecondtest.thedigitaldrift.in//usecaseOPT/tsecond-press-release.jpg",
         width: 1200,
         height: 630,
-        alt: "TSecond and DEVCOM C5ISR Partnership",
+        alt: "Tsecond and DEVCOM C5ISR Partnership",
       },
     ],
     locale: "en_US",

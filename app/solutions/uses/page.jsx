@@ -12,24 +12,24 @@ const ApplicationLayout = dynamic(
 );
 
 export const metadata = {
-  title: "Defense & Intelligence Applications | TSecond Use Cases",
+  title: "Defense & Intelligence Applications | Tsecond Use Cases",
   description:
-    "Explore how TSecond's AI-driven platforms power distributed command, autonomous navigation and mission-critical intelligence at the edge — across air, land, sea, space and cyber domains.",
+    "Explore how Tsecond's AI-driven platforms power distributed command, autonomous navigation and mission-critical intelligence at the edge — across air, land, sea, space and cyber domains.",
     alternates: {
     canonical: "https://tsecondtest.thedigitaldrift.in/solutions",
   },
   openGraph: {
-    title: "Defense & Intelligence Applications | TSecond Use Cases",
+    title: "Defense & Intelligence Applications | Tsecond Use Cases",
     description:
-      "Explore how TSecond's AI-driven platforms power distributed command, autonomous navigation and mission-critical intelligence at the edge — across air, land, sea, space and cyber domains.",
+      "Explore how Tsecond's AI-driven platforms power distributed command, autonomous navigation and mission-critical intelligence at the edge — across air, land, sea, space and cyber domains.",
     url: "https://tsecondtest.thedigitaldrift.in/solutions",
-    siteName: "TSecond",
+    siteName: "Tsecond",
     images: [
       {
         url: "https://tsecondtest.thedigitaldrift.in/applications/Autonomousguidanceandnavi.png",
         width: 1200,
         height: 630,
-        alt: "TSecond Defense and AI Applications",
+        alt: "Tsecond Defense and AI Applications",
       },
     ],
     locale: "en_US",
@@ -37,9 +37,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Defense & Intelligence Applications | TSecond Use Cases",
+    title: "Defense & Intelligence Applications | Tsecond Use Cases",
     description:
-      "Explore how TSecond's AI-driven platforms power distributed command, autonomous navigation and mission-critical intelligence at the edge.",
+      "Explore how Tsecond's AI-driven platforms power distributed command, autonomous navigation and mission-critical intelligence at the edge.",
     images: ["https://tsecondtest.thedigitaldrift.in/applications/Autonomousguidanceandnavi.png"],
   },
 };

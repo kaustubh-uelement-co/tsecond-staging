@@ -6,22 +6,22 @@ import Careers from "@components/CareersPage/Careers";
 export const metadata = {
   title: "Careers | Tsecond",
   description:
-    "Join TSecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
+    "Join Tsecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
   alternates: {
     canonical: "https://tsecondtest.thedigitaldrift.in/careers",
   },
   openGraph: {
-    title: "Careers | TSecond",
+    title: "Careers | Tsecond",
     description:
-      "Join TSecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
+      "Join Tsecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
     url: "https://tsecondtest.thedigitaldrift.in/careers",
-    siteName: "TSecond",
+    siteName: "Tsecond",
     images: [
       {
         url: "https://tsecondtest.thedigitaldrift.in/contact/tsecond-office-1.jpg",
         width: 1200,
         height: 630,
-        alt: "Careers at TSecond",
+        alt: "Careers at Tsecond",
       },
     ],
     locale: "en_US",
@@ -29,9 +29,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Careers | TSecond",
+    title: "Careers | Tsecond",
     description:
-      "Join TSecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
+      "Join Tsecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
     images: ["https://tsecondtest.thedigitaldrift.in/contact/tsecond-office-1.jpg"],
   },
 };

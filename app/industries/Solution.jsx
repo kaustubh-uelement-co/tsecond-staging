@@ -82,7 +82,7 @@ export default function Solution() {
             Industries <span className="text-black">We Serve</span>
           </h1>
           <h5 className="desc !text-[20px] leading-tight md:mt-2">
-            TSecond partners with diverse industries to drive innovation,
+            Tsecond partners with diverse industries to drive innovation,
             resilience and growth. From finance and healthcare to manufacturing
             and retail, we deliver secure, scalable and future-ready technology
             solutions tailored to each sector. By combining deep domain

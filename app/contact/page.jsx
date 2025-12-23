@@ -6,22 +6,22 @@ import ContactUs from "@components/ContactUs/ContactUs";
 export const metadata = {
   title: "Contact Tsecond | Get in Touch with Our Team",
   description:
-    "Reach out to TSecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
+    "Reach out to Tsecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
     alternates: {
     canonical: "https://tsecondtest.thedigitaldrift.in/contact",
   },
   openGraph: {
-    title: "Contact TSecond | Get in Touch with Our Team",
+    title: "Contact Tsecond | Get in Touch with Our Team",
     description:
-      "Reach out to TSecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
+      "Reach out to Tsecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
     url: "https://tsecondtest.thedigitaldrift.in/contact",
-    siteName: "TSecond",
+    siteName: "Tsecond",
     images: [
       {
         url: "https://tsecondtest.thedigitaldrift.in/contact/tsecond-office-1.jpg",
         width: 1200,
         height: 630,
-        alt: "TSecond Office",
+        alt: "Tsecond Office",
       },
     ],
     locale: "en_US",
@@ -29,9 +29,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact TSecond | Get in Touch with Our Team",
+    title: "Contact Tsecond | Get in Touch with Our Team",
     description:
-      "Reach out to TSecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
+      "Reach out to Tsecond for product inquiries, partnership opportunities, or technical support. We're here to help you accelerate innovation at the edge.",
     images: ["https://tsecondtest.thedigitaldrift.in/contact/tsecond-office-1.jpg"],
   },
 };

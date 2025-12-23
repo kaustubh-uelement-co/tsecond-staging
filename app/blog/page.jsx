@@ -9,22 +9,22 @@ import BlogContent from '@components/blog/BlogContent';
 export const metadata = {
     title: "Blog | Tsecond",
     description:
-        "Insights on edge computing, NVMe storage, AI infrastructure and enterprise data strategy from TSecond.",
+        "Insights on edge computing, NVMe storage, AI infrastructure and enterprise data strategy from Tsecond.",
     alternates: {
         canonical: "https://tsecondtest.thedigitaldrift.in/blog",
     },
     openGraph: {
-        title: "Blog | TSecond",
+        title: "Blog | Tsecond",
         description:
-            "Insights on edge computing, NVMe storage, AI infrastructure and enterprise data strategy from TSecond.",
+            "Insights on edge computing, NVMe storage, AI infrastructure and enterprise data strategy from Tsecond.",
         url: "https://tsecondtest.thedigitaldrift.in/blog",
-        siteName: "TSecond",
+        siteName: "Tsecond",
         images: [
             {
                 url: "https://tsecondtest.thedigitaldrift.in/blogOPT/blog-image.webp", // default listing OG image
                 width: 1200,
                 height: 630,
-                alt: "TSecond Blog",
+                alt: "Tsecond Blog",
             },
         ],
         locale: "en_US",
@@ -32,9 +32,9 @@ export const metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "Blog | TSecond",
+        title: "Blog | Tsecond",
         description:
-            "Insights on edge computing, NVMe storage, AI infrastructure and enterprise data strategy from TSecond.",
+            "Insights on edge computing, NVMe storage, AI infrastructure and enterprise data strategy from Tsecond.",
         images: ["https://tsecondtest.thedigitaldrift.in/blogOPT/blog-image.webp"],
     },
     robots: {

@@ -26,7 +26,7 @@ function buildJsonLd(job, url) {
     employmentType: job.jobType || "FULL_TIME",
     hiringOrganization: {
       "@type": "Organization",
-      name: "TSecond",
+      name: "Tsecond",
       sameAs: siteUrl,
       logo: `${siteUrl}/contact/tsecond-office-1.jpg`,
     },
@@ -48,7 +48,7 @@ export async function generateMetadata({ searchParams }) {
 
   if (!job) {
     return {
-      title: "Career Details | TSecond",
+      title: "Career Details | Tsecond",
       description: "Job not found.",
       robots: {
         index: false,
@@ -58,7 +58,7 @@ export async function generateMetadata({ searchParams }) {
   }
 
   const url = `${siteUrl}/careers/details?id=${id}`;
-  const title = `${job.title} | Careers at TSecond`;
+  const title = `${job.title} | Careers at Tsecond`;
   const description = job.description || job.summary || job.title;
   const ogImage = `${siteUrl}/contact/tsecond-office-1.jpg`;
 
@@ -70,7 +70,7 @@ export async function generateMetadata({ searchParams }) {
       title,
       description,
       url,
-      siteName: "TSecond",
+      siteName: "Tsecond",
       images: [
         {
           url: ogImage,

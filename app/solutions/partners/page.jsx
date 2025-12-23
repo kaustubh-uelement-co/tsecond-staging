@@ -7,25 +7,25 @@ import Partners from "../Partners";
 
 export const metadata = {
   title:
-    "TSecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
+    "Tsecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
   description:
-    "With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, TSecond delivers accelerated ISR, enabling real-time intelligence and analytics at the edge.",
+    "With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, Tsecond delivers accelerated ISR, enabling real-time intelligence and analytics at the edge.",
   alternates: {
     canonical: "https://tsecondtest.thedigitaldrift.in/solutions/partners",
   },
   openGraph: {
     title:
-      "TSecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
+      "Tsecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
     description:
-      "With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, TSecond delivers accelerated ISR, enabling real-time intelligence and analytics at the edge.",
+      "With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, Tsecond delivers accelerated ISR, enabling real-time intelligence and analytics at the edge.",
     url: "https://tsecondtest.thedigitaldrift.in/solutions/partners",
-    siteName: "TSecond",
+    siteName: "Tsecond",
     images: [
       {
         url: "https://tsecondtest.thedigitaldrift.in/tsecond-nvidia.jpg",
         width: 1200,
         height: 630,
-        alt: "TSecond and NVIDIA Partnership",
+        alt: "Tsecond and NVIDIA Partnership",
       },
     ],
     locale: "en_US",
@@ -34,9 +34,9 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "TSecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
+      "Tsecond Collaborates with NVIDIA to Advance Security & Mission Critical Intelligence",
     description:
-      "With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, TSecond delivers accelerated ISR, enabling real-time intelligence and analytics at the edge.",
+      "With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, Tsecond delivers accelerated ISR, enabling real-time intelligence and analytics at the edge.",
     images: ["https://tsecondtest.thedigitaldrift.in/tsecond-nvidia.jpg"],
   },
 };

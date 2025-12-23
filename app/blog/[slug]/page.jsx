@@ -41,11 +41,11 @@ function buildJsonLd(post) {
       : `${siteUrl}/blogOPT/blog-image.webp`,
     author: {
       "@type": "Person",
-      name: post.author?.name || "TSecond",
+      name: post.author?.name || "Tsecond",
     },
     publisher: {
       "@type": "Organization",
-      name: "TSecond",
+      name: "Tsecond",
       logo: {
         "@type": "ImageObject",
         url: `${siteUrl}/contact/tsecond-office-1.jpg`,
@@ -67,7 +67,7 @@ export async function generateMetadata({ params }) {
 
   if (!post) {
     return {
-      title: "Not found | TSecond",
+      title: "Not found | Tsecond",
       robots: { index: false, follow: false },
     };
   }
@@ -80,14 +80,14 @@ export async function generateMetadata({ params }) {
     post.description || (post.content?.introduction?.[0] || "").slice(0, 160);
 
   return {
-    title: `${post.title} | TSecond`,
+    title: `${post.title} | Tsecond`,
     description,
     alternates: { canonical: url },
     openGraph: {
-      title: `${post.title} | TSecond`,
+      title: `${post.title} | Tsecond`,
       description,
       url,
-      siteName: "TSecond",
+      siteName: "Tsecond",
       images: [
         {
           url: ogImage,
@@ -103,13 +103,13 @@ export async function generateMetadata({ params }) {
         modifiedTime: post.content?.updatedAt
           ? new Date(post.content.updatedAt).toISOString()
           : new Date(post.date).toISOString(),
-        authors: [post.author?.name || "TSecond"],
+        authors: [post.author?.name || "Tsecond"],
         tags: post.tags || [],
       },
     },
     twitter: {
       card: "summary_large_image",
-      title: `${post.title} | TSecond`,
+      title: `${post.title} | Tsecond`,
       description,
       images: [ogImage],
     },

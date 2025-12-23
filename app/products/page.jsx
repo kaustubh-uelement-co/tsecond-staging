@@ -3,24 +3,24 @@ import PageLoader from "@components/global/PageLoader2";
 import Products from "./Products";
 
 export const metadata = {
-  title: "Products | TSecond",
+  title: "Products | Tsecond",
   description:
     "Powerful edge hardware and data systems built for fast, reliable AI performance.",
   alternates: {
     canonical: "https://tsecondtest.thedigitaldrift.in/products",
   },
   openGraph: {
-    title: "Products | TSecond",
+    title: "Products | Tsecond",
     description:
       "Powerful edge hardware and data systems built for fast, reliable AI performance.",
     url: "https://tsecondtest.thedigitaldrift.in/products",
-    siteName: "TSecond",
+    siteName: "Tsecond",
     images: [
       {
         url: "https://tsecondtest.thedigitaldrift.in/ai-drive-front.png",
         width: 1200,
         height: 630,
-        alt: "Products TSecond",
+        alt: "Products Tsecond",
       },
     ],
     locale: "en_US",
@@ -28,7 +28,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Products | TSecond",
+    title: "Products | Tsecond",
     description:
       "Powerful edge hardware and data systems built for fast, reliable AI performance.",
     images: ["https://tsecondtest.thedigitaldrift.in/ai-drive-front.png"],
