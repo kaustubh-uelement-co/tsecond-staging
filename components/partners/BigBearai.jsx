@@ -67,7 +67,7 @@ const BigBearPress = () => {
               Tsecond is proud to announce a strategic partnership with
               BigBear.ai, a leader in mission ready artificial intelligence for
               national security. Together, we are redefining how AI is deployed,
-              executed, and scaled at the tactical edge.
+              executed and scaled at the tactical edge.
             </p>
 
             {/* First Section Image */}
@@ -95,7 +95,7 @@ const BigBearPress = () => {
               hyperconverged edge platform together with BigBear.ai s
               ConductorOS orchestration platform enabling ${defenceText()} and
               national security teams to run AI with unmatched speed,
-              reliability, and resilience, even in disconnected or contested
+              reliability and resilience, even in disconnected or contested
               environments.
             </p>
           </div>
@@ -120,14 +120,14 @@ const BigBearPress = () => {
               Together, BigBear.ai and Tsecond provide a mission ready stack
               that unites vendor agnostic AI orchestration with compact, high
               performance edge hardware, where ConductorOS delivers intelligent
-              control over distributed sensors, data flows, and AI models while
+              control over distributed sensors, data flows and AI models while
               BRYCK brings petabyte scale rugged storage and massive AI compute
               into a sub-15 lb deployable form factor. Key benefits for{" "}
               {defenceText()} and national security teams include real time
               multi domain sensor fusion and analytics to accelerate situational
               awareness and targeting, local execution of AI models in DDIL
               (denied, degraded, intermittent, limited) environments to reduce
-              dependence on cloud connectivity, and rapid re tasking and remote
+              dependence on cloud connectivity and rapid re tasking and remote
               orchestration of AI workloads across heterogeneous edge devices
               and platforms.
             </p>
@@ -143,8 +143,8 @@ const BigBearPress = () => {
               Conductor OS (BigBear.ai): A distributed AI and sensor
               orchestration platform designed for mission ready edge systems,
               enabling any model, any hardware deployment with remote
-              configuration, open architecture, and vendor agnostic
-              interoperability across sensors, data sources, and applications.​​
+              configuration, open architecture and vendor agnostic
+              interoperability across sensors, data sources and applications.​​
             </p>
 
             <p className="mb-6 text-[#232323] dark:text-[#fff]">
@@ -164,7 +164,7 @@ const BigBearPress = () => {
             <p className="mb-6 text-[#232323] dark:text-[#fff]">
               Tseconds BRYCK AI Mini.GPU, powered by NVIDIA BlueField DPU
               revolutionizes the way intelligence communities handle mission
-              critical data at the edge. By providing secure, rugged, and high
+              critical data at the edge. By providing secure, rugged and high
               performance solutions, Tsecond enables faster decision making and
               more effective operations. As DPU and GPU technology continue to
               evolve with advancements like BlueField-4 and NVIDIA RTX PRO 6000

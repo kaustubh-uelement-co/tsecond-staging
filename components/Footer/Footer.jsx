@@ -338,7 +338,7 @@ export default function Footer() {
                 <ul className="!text-gray-400 space-y-2 fl4">
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/industries/federal-defence"}>
-                      Federal & {defenceText()}
+                      Federal & {defenceText({ capitalize: true })}
                     </Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">

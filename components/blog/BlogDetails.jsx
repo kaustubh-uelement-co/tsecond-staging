@@ -179,103 +179,105 @@ export default function BlogDetail() {
       </div>
 
       {/* Key Advantages - Full Width Background */}
-      <div className="bg-[#FAFAFA] dark:bg-[#252525] section-block-padding transition-colors">
-        <div className="container-padding mx-auto">
-          <h2 className="fl1 text-center title-content-gap">
-            {blog?.content?.keyAdvantages?.title}
-          </h2>
+      {blog?.content?.keyAdvantages && (
+        <div className="bg-[#FAFAFA] dark:bg-[#252525] section-block-padding transition-colors">
+          <div className="container-padding mx-auto">
+            <h2 className="fl1 text-center title-content-gap">
+              {blog?.content?.keyAdvantages?.title}
+            </h2>
 
-          <div className="w-full relative">
-            <Swiper
-              modules={[Pagination, Autoplay]}
-              spaceBetween={10}
-              slidesPerView="auto"
-              centeredSlides={false}
-              centerInsufficientSlides={true}
-              speed={600}
-              autoplay={{
-                delay: 5000,
-                disableOnInteraction: false,
-                pauseOnMouseEnter: true,
-              }}
-              pagination={{
-                el: paginationRef.current,
-                clickable: true,
-                bulletClass:
-                  "swiper-pagination-bullet hero-bullet blog-cat-dot",
-                bulletActiveClass:
-                  "swiper-pagination-bullet-active hero-bullet-active",
-              }}
-              touchEventsTarget="container"
-              simulateTouch={true}
-              allowTouchMove={true}
-              onSwiper={(swiper) => {
-                swiperRef.current = swiper;
-                checkIfPaginationNeeded(swiper);
-                if (paginationRef.current) {
-                  swiper.params.pagination.el = paginationRef.current;
-                  swiper.pagination.destroy();
-                  swiper.pagination.init();
-                  swiper.pagination.render();
-                  swiper.pagination.update();
-                }
-              }}
-              onInit={(swiper) => {
-                checkIfPaginationNeeded(swiper);
-                if (paginationRef.current && isMounted) {
-                  swiper.params.pagination.el = paginationRef.current;
-                  swiper.pagination.destroy();
-                  swiper.pagination.init();
-                  swiper.pagination.render();
-                  swiper.pagination.update();
-                }
-              }}
-              onResize={(swiper) => checkIfPaginationNeeded(swiper)}
-              className="overflow-hidden hero-swiper has-custom-pagination"
-            >
-              {blog?.content?.keyAdvantages?.points.map((point, index) => (
-                <SwiperSlide
-                  key={index}
-                  className="!h-auto p-4 pr-0"
-                  style={{ width: "min(400px, 90vw)" }}
-                >
-                  <div className="rounded-[10px] overflow-hidden shadow-global min-h-[150px] md:min-h-[375px] 3xl:min-h-[275px] bg-[var(--card-bg)] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 p-4 w-full h-full">
-                    <div>
-                      <p className="fl3 mb-2 md:mb-4">{point.title}</p>
-                      <p className="fl5">{point.description}</p>
+            <div className="w-full relative">
+              <Swiper
+                modules={[Pagination, Autoplay]}
+                spaceBetween={10}
+                slidesPerView="auto"
+                centeredSlides={false}
+                centerInsufficientSlides={true}
+                speed={600}
+                autoplay={{
+                  delay: 5000,
+                  disableOnInteraction: false,
+                  pauseOnMouseEnter: true,
+                }}
+                pagination={{
+                  el: paginationRef.current,
+                  clickable: true,
+                  bulletClass:
+                    "swiper-pagination-bullet hero-bullet blog-cat-dot",
+                  bulletActiveClass:
+                    "swiper-pagination-bullet-active hero-bullet-active",
+                }}
+                touchEventsTarget="container"
+                simulateTouch={true}
+                allowTouchMove={true}
+                onSwiper={(swiper) => {
+                  swiperRef.current = swiper;
+                  checkIfPaginationNeeded(swiper);
+                  if (paginationRef.current) {
+                    swiper.params.pagination.el = paginationRef.current;
+                    swiper.pagination.destroy();
+                    swiper.pagination.init();
+                    swiper.pagination.render();
+                    swiper.pagination.update();
+                  }
+                }}
+                onInit={(swiper) => {
+                  checkIfPaginationNeeded(swiper);
+                  if (paginationRef.current && isMounted) {
+                    swiper.params.pagination.el = paginationRef.current;
+                    swiper.pagination.destroy();
+                    swiper.pagination.init();
+                    swiper.pagination.render();
+                    swiper.pagination.update();
+                  }
+                }}
+                onResize={(swiper) => checkIfPaginationNeeded(swiper)}
+                className="overflow-hidden hero-swiper has-custom-pagination"
+              >
+                {blog?.content?.keyAdvantages?.points.map((point, index) => (
+                  <SwiperSlide
+                    key={index}
+                    className="!h-auto p-4 pr-0"
+                    style={{ width: "min(400px, 90vw)" }}
+                  >
+                    <div className="rounded-[10px] overflow-hidden shadow-global min-h-[150px] md:min-h-[375px] 3xl:min-h-[275px] bg-[var(--card-bg)] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 p-4 w-full h-full">
+                      <div>
+                        <p className="fl3 mb-2 md:mb-4">{point.title}</p>
+                        <p className="fl5">{point.description}</p>
+                      </div>
+                    </div>
+                  </SwiperSlide>
+                ))}
+              </Swiper>
+
+              {/* Play/Pause + Pagination Controls */}
+              {showControls && (
+                <div className="w-full flex justify-center items-center ">
+                  <div className="flex justify-center items-center gap-0">
+                    <button
+                      onClick={toggleAutoplay}
+                      className="play-pause-btn"
+                      aria-label={isPlaying ? "Pause" : "Play"}
+                    >
+                      {isPlaying ? (
+                        <IoPause className="w-4 h-4" />
+                      ) : (
+                        <IoPlay className="w-4 h-4" />
+                      )}
+                    </button>
+                    <div className="h-6 items-center flex justify-center">
+                      <div
+                        ref={paginationRef}
+                        className="custom-pagination"
+                      ></div>
                     </div>
                   </div>
-                </SwiperSlide>
-              ))}
-            </Swiper>
-
-            {/* Play/Pause + Pagination Controls */}
-            {showControls && (
-              <div className="w-full flex justify-center items-center ">
-                <div className="flex justify-center items-center gap-0">
-                  <button
-                    onClick={toggleAutoplay}
-                    className="play-pause-btn"
-                    aria-label={isPlaying ? "Pause" : "Play"}
-                  >
-                    {isPlaying ? (
-                      <IoPause className="w-4 h-4" />
-                    ) : (
-                      <IoPlay className="w-4 h-4" />
-                    )}
-                  </button>
-                  <div className="h-6 items-center flex justify-center">
-                    <div
-                      ref={paginationRef}
-                      className="custom-pagination"
-                    ></div>
-                  </div>
                 </div>
-              </div>
-            )}
+              )}
+            </div>
           </div>
         </div>
-      </div>
+      )}
 
       {/* Continue Article Content */}
       <div className="mx-auto">

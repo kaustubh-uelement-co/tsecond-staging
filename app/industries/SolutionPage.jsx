@@ -194,7 +194,7 @@ const SolutionPage = () => {
     },
     {
       id: "federal-defence",
-      title: `Federal & ${defenceText()}`,
+      title: `Federal & ${defenceText({ capitalize: true })}`,
       subtitle: "Empowering National Security with Intelligent data solutions",
       heroImage: "/landingOPT/aircraft2.svg",
       features: [
@@ -205,13 +205,13 @@ const SolutionPage = () => {
       heading: "Secure, Reliable, Mission-Critical",
       iswhitepaper: false,
       content: {
-        title: `${defenceText()}-Grade Data Solutions`,
+        title: `${defenceText({ capitalize: true })}-Grade Data Solutions`,
         description:
           `In high-stakes environments, data integrity and speed are paramount. Our Federal & ${defenceText()} solutions provide military-grade security, reliable storage and AI-powered decision support directly at the edge. Designed to withstand harsh environments, our platforms ensure uninterrupted mission success.`,
         image: "/landingOPT/fnd3.webp",
       },
       intro: {
-        title: `Mission-Critical Edge AI for ${defenceText()} Operations`,
+        title: `Mission-Critical Edge AI for ${defenceText()} operations`,
         subtitle:
           "Ensuring tactical superiority with real-time intelligence in contested environments",
         description:

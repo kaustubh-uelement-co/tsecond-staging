@@ -186,7 +186,7 @@ const NavbarV3 = () => {
       items: [
         {
           id: "federal-defence",
-          name: `Federal & ${defenceText()}`,
+          name: `Federal & ${defenceText({ capitalize: true })}`,
           desc: "Air-gapped security for tactical environments",
         },
         {
