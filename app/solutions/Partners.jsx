@@ -15,7 +15,7 @@ export default function Partners() {
 
   const handleShare = async () => {
     if (typeof window === "undefined") return;
-    
+
     const shareData = {
       title: "Tsecond & NVIDIA Partnership | Advancing Edge AI & Security",
       text: "Tsecond collaborates with NVIDIA to deliver mission-critical intelligence using NVIDIA BlueField DPUs and RTX 4000 GPUs.",
@@ -35,7 +35,7 @@ export default function Partners() {
 
   return (
     <section className="container-padding md:mb-16 mb-8">
-      <div className="pt-10 mb-16">
+      <div className="md:pt-10 pt-8 md:mb-16">
         <Breadcrumb breadObj={breadObj} />
       </div>
 

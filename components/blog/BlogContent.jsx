@@ -419,7 +419,7 @@ export default function BlogContent({ data }) {
           >
             {data.topBlogs.map((blog) => (
               <SwiperSlide key={blog.id}>
-                <Link href={`/blog/${blog.slug}`} className="block">
+                <Link href={blog?.redirectUrl ?? `/blog/${blog.slug}`} className="block">
                   <div className="rounded-[10px] overflow-hidden p-5 flex flex-col bg-[#f3f3f3] dark:bg-[#555] transition-all duration-300">
                     {/* IMAGE */}
 
