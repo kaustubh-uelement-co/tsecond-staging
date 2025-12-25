@@ -1,5 +1,6 @@
 export const jobsData = [
   {
+    id: 0,
     title: "Logistics Operations Specialist",
     location: "Texas or Midwest, USA",
     sitting: "office",
@@ -54,6 +55,7 @@ shipments and coordination with global teams. `,
     ],
   },
   {
+    id: 1,
     title: "Forward Deployed Engineer",
     location: "Washington, D.C. Metro Area",
     sitting: "Hybrid",
@@ -122,6 +124,7 @@ driving successful solution adoption and ensuring customer missions are supporte
     ],
   },
   {
+    id: 2,
     title: "Federal Account Executive",
     location: "Washington, D.C. Metro Area ",
     sitting: "Hybrid",
@@ -168,6 +171,7 @@ and a proven track record of selling advanced technology solutions to government
     ],
   },
   {
+    id: 3,
     title: "Federal Marketing Lead",
     location: "Washington, D.C. Metro Area ",
     sitting: "Hybrid",
@@ -215,6 +219,7 @@ and a proven track record of selling advanced technology solutions to government
     ],
   },
   {
+    id: 4,
     title: "AI/ML Software Engineer",
     location: "Bangalore, India ",
     sitting: "office",
@@ -267,6 +272,7 @@ high-performance systems such as storage, servers and embedded platforms.<br/>
     ],
   },
   {
+    id: 5,
     title: "Software Development Engineer – C++ Developer",
     location: "Bangalore, India",
     sitting: "office",
@@ -310,6 +316,7 @@ high-performance systems such as storage, servers and embedded platforms.<br/>
     ],
   },
   {
+    id: 6,
     title: "Software Development Engineer – Backend Engineering",
     location: "Bangalore, India",
     sitting: "office",
@@ -348,6 +355,7 @@ high-performance systems such as storage, servers and embedded platforms.<br/>
     ],
   },
   {
+    id: 7,
     title: "Executive Assistant",
     location: "Bangalore, India ",
     sitting: "office",
@@ -417,6 +425,7 @@ The ideal candidate should have strong organizational skills, attention to detai
     ],
   },
   {
+    id: 8,
     title: "Finance Executive",
     location: "Bangalore, India ",
     sitting: "office",
@@ -472,6 +481,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
+    id: 9,
     title: "Mechanical Design Engineer – Enclosure Systems",
     location: "Bangalore, India",
     sitting: "office",
@@ -525,6 +535,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
+    id: 10,
     title: "PCB Design Engineer",
     location: "Bangalore, India",
     sitting: "office",
@@ -572,6 +583,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
+    id: 11,
     title: "Software Development Engineer: Automation & Tooling",
     location: "Bangalore, India ",
     sitting: "office",
@@ -609,6 +621,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
+    id: 12,
     title: "Sales Enablement Lead",
     location: "Bangalore, India ",
     sitting: "office",
@@ -664,6 +677,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
+    id: 13,
     title: "Solution Engineer – Pre-Sales (Server/Storage & AI Solutions)",
     location: "Bangalore, India ",
     sitting: "office",
@@ -710,6 +724,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
+    id: 14,
     title: "Tech Intern – Storage Development",
     location: "Bangalore, India ",
     sitting: "office",
@@ -752,6 +767,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
+    id: 15,
     title: "Sales Manager – Enterprise Sales",
     location: "Bangalore, India ",
     sitting: "office",
@@ -789,6 +805,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
+    id: 16,
     title: "Sales Manager – Government & Defence Sales",
     location: "Bangalore, India ",
     sitting: "office",

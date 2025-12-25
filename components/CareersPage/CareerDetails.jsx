@@ -44,8 +44,8 @@ const CareerDetails = () => {
   });
 
   useEffect(() => {
-    if (jobId >= 0 && jobId < jobsData?.length) {
-      const job = jobsData[jobId];
+    const job = jobsData.find((j) => j.id === jobId);
+    if (job) {
       setJobData(job);
       setFormData((prev) => ({
         ...prev,
