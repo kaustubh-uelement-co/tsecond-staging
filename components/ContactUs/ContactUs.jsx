@@ -221,14 +221,13 @@ export default function ContactUs() {
           </div>
         </div>
 
-        <section
-          className="relative h-[400px] sm:h-[600px] flex items-center justify-center bg-cover bg-center"
-          style={{
-            backgroundImage: `url('/products/subpage/block-u.2-device-ad.png')`,
-          }}
-        >
+        <section className="relative w-full">
+          <img
+            src="/products/subpage/block-u.2-device-ad.png"
+            alt="Product banner"
+            className="w-full h-auto object-contain"
+          />
           <div className="absolute inset-0 bg-black/20"></div>
-          <div className="relative z-10 text-center container-padding"></div>
         </section>
       </main>
     </div>
