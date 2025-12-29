@@ -129,7 +129,7 @@ const UseCasesPage = () => {
       const id = hash.replace("#", "");
       // Wait for page to fully load
       setTimeout(() => {
-        const element = document.getElementById(id); 
+        const element = document.getElementById(id);
         if (element) {
           const navbarHeight = 80; // Adjust this to your actual navbar height
           const extraOffset = 20; // Additional spacing for better visibility
@@ -160,7 +160,7 @@ const UseCasesPage = () => {
   ].filter(Boolean);
 
   return (
-    <div className="bg-white dark:bg-[#323232] min-h-screen">
+    <div className="bg-white dark:bg-[#323232] min-h-screen scroll-pt-[140px]">
       <HeroSection showBreadcrumb={true} breadObj={breadObj} />
       <IntroSection />
 
