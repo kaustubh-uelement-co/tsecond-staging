@@ -319,7 +319,7 @@ export default function Footer() {
                     <Link href={"/products/drive"}> Drives</Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
-                    <Link href={"/products/data-center"}>Data Center</Link>
+                    <Link href={"/products/data-center?tab=ai-rack"}>Data Center</Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
                     <a
@@ -364,9 +364,9 @@ export default function Footer() {
               <div>
                 <h3 className="mb-3 fl3 !text-white">Resources</h3>
                 <ul className="!text-gray-400 space-y-2 fl4">
-                  <li className="hover:text-white cursor-pointer">
+                  {/* <li className="hover:text-white cursor-pointer">
                     <Link href={"/contact"}>Help Center</Link>
-                  </li>
+                  </li> */}
                   <li
                     className="hover:text-white cursor-pointer"
                     onClick={() =>
