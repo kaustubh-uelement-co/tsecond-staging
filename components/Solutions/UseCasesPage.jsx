@@ -127,12 +127,17 @@ const UseCasesPage = () => {
     const hash = window.location.hash;
     if (hash) {
       const id = hash.replace("#", "");
+      // Wait for page to fully load
       setTimeout(() => {
-        const el = document.getElementById(id);
-        if (el) {
-          el.scrollIntoView({ behavior: "smooth", block: "start" });
-        }
-      }, 200);
+      const jobSection = document.getElementById("job-section");
+      if (jobSection) {
+        const yOffset = -80;
+        const y =
+          jobSection.getBoundingClientRect().top + window.pageYOffset + yOffset;
+
+        window.scrollTo({ top: y, behavior: "smooth" });
+      }
+    }, 200);
     }
   }, []);
 
