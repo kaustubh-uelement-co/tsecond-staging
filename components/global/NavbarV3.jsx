@@ -236,9 +236,9 @@ const NavbarV3 = () => {
           desc: "Air-gapped protection for sensitive information.",
         },
         {
-          id: "critical-infrastructure-protection",
-          name: "Critical Infrastructure Protection",
-          desc: "Secure, real-time monitoring and anomaly detection.",
+          id: "contested-logistics",
+          name: "Contested Logistics",
+          desc: "Autonomous UGV navigation with adaptive pathfinding & terrain analysis.",
         },
         {
           id: "gis-data-mapping",
@@ -698,8 +698,7 @@ left-1/2 -translate-x-1/2 z-50`}
                                             : subItem.id
                                             ? `/solutions#${subItem.id}`
                                             : `/solutions`
-                                          :
-                                          subItem.id
+                                          : subItem.id
                                           ? `/${item.name
                                               .replace(/\s+/g, "-")
                                               .toLowerCase()}/${subItem.id}`
@@ -964,8 +963,7 @@ left-1/2 -translate-x-1/2 z-50`}
                                       : subItem.id
                                       ? `/solutions#${subItem.id}`
                                       : `/solutions`
-                                    :
-                                    subItem.id
+                                    : subItem.id
                                     ? `/${item.name
                                         .replace(/\s+/g, "-")
                                         .toLowerCase()}/${subItem.id}`
