@@ -127,12 +127,20 @@ const UseCasesPage = () => {
     const hash = window.location.hash;
     if (hash) {
       const id = hash.replace("#", "");
+      // Wait for page to fully load
       setTimeout(() => {
         const el = document.getElementById(id);
         if (el) {
-          el.scrollIntoView({ behavior: "smooth", block: "start" });
+          const offset = 80; // Navbar height offset
+          const elementPosition = el.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - offset;
+
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: "smooth",
+          });
         }
-      }, 200);
+      }, 300); // Increased timeout for better reliability
     }
   }, []);
 

@@ -221,37 +221,45 @@ const NavbarV3 = () => {
       alignment: "center",
       items: [
         {
+          id: "distributed-command-and-control",
           name: "Distributed Command & Control",
           desc: "Enabling autonomous, secure & coordinated decision-making.",
         },
         {
+          id: "autonomous-guidance-and-navigation-of-unmanned-systems",
           name: "Guidance & Navigation",
           desc: "Real-time autonomous management of unmanned systems.",
         },
         {
+          id: "safeguard-national-security-data",
           name: "Safeguarding National Security Data",
           desc: "Air-gapped protection for sensitive information.",
         },
         {
+          id: "critical-infrastructure-protection",
           name: "Critical Infrastructure Protection",
           desc: "Secure, real-time monitoring and anomaly detection.",
         },
         {
-          name: "Telemetry Intelligence",
-          desc: "Multi-domain sensor data collection, analysis & forecasting at the Edge.",
+          id: "gis-data-mapping",
+          name: "GIS Data Mapping",
+          desc: "AI-powered detection, tagging & redaction of sensitive data in documents.",
         },
         {
+          id: "object-detection-using-computer-vision",
           name: "Object Detection",
           desc: "Edge AI application using Computer Vision for real-time, localized Object Detection.",
         },
         {
           name: "More Use-cases ...",
           desc: "Explore other Edge AI applications here ...",
+          href: "/solutions",
         },
         {
-          name: "Tsecond-NVIDIA",
           id: "partners",
+          name: "Tsecond-NVIDIA",
           desc: "Solutions built for Autonomy, Security and Speed.",
+          href: "/solutions/partners",
         },
       ],
     },
@@ -332,8 +340,7 @@ const NavbarV3 = () => {
   const solutionsImageData = {
     imageSrc: "/publicOPT/tsec-nvidia-v3.webp",
     title: "SOLUTIONS BUILT FOR AUTONOMY, SECURITY and SPEED.",
-    description:
-      `Empowering ${defenceText()}, enterprise and industrial missions through edge intelligence and real-time decision-making.`,
+    description: `Empowering ${defenceText()}, enterprise and industrial missions through edge intelligence and real-time decision-making.`,
   };
 
   const navItems = [
@@ -673,7 +680,7 @@ left-1/2 -translate-x-1/2 z-50`}
                                       className="p-3 rounded-md hover:bg-white/10 font-mont h-full w-full flex flex-col"
                                     >
                                       <span className="text-[15px] 3xl:text-[16px] font-mont font-medium">
-                                        {subItem.name}
+                                        {subItem.name} xxxxx
                                       </span>
                                       {subItem.desc && (
                                         <span className="text-[13px] 3xl:text-[14px] text-gray-300">
@@ -684,7 +691,15 @@ left-1/2 -translate-x-1/2 z-50`}
                                   ) : (
                                     <Link
                                       href={
-                                        subItem.id
+                                        // Special handling for Solutions
+                                        item.name === "Solutions"
+                                          ? subItem.href
+                                            ? subItem.href
+                                            : subItem.id
+                                            ? `/solutions#${subItem.id}`
+                                            : `/solutions`
+                                          :
+                                          subItem.id
                                           ? `/${item.name
                                               .replace(/\s+/g, "-")
                                               .toLowerCase()}/${subItem.id}`
@@ -692,6 +707,7 @@ left-1/2 -translate-x-1/2 z-50`}
                                               .replace(/\s+/g, "-")
                                               .toLowerCase()}`
                                       }
+                                      scroll={item.name === "Solutions"}
                                       className="p-3 rounded-md hover:bg-white/10 font-mont h-full w-full flex flex-col"
                                     >
                                       <span className="text-[15px] 3xl:text-[16px] font-mont font-medium">
@@ -941,7 +957,15 @@ left-1/2 -translate-x-1/2 z-50`}
                             ) : (
                               <Link
                                 href={
-                                  subItem.id
+                                  // Special handling for Solutions
+                                  item.name === "Solutions"
+                                    ? subItem.href
+                                      ? subItem.href
+                                      : subItem.id
+                                      ? `/solutions#${subItem.id}`
+                                      : `/solutions`
+                                    :
+                                    subItem.id
                                     ? `/${item.name
                                         .replace(/\s+/g, "-")
                                         .toLowerCase()}/${subItem.id}`
@@ -949,6 +973,7 @@ left-1/2 -translate-x-1/2 z-50`}
                                         .replace(/\s+/g, "-")
                                         .toLowerCase()}`
                                 }
+                                scroll={item.name === "Solutions"}
                                 onClick={() => setMobileMenu(false)}
                                 className="font-medium"
                               >
