@@ -129,15 +129,18 @@ const UseCasesPage = () => {
       const id = hash.replace("#", "");
       // Wait for page to fully load
       setTimeout(() => {
-      const jobSection = document.getElementById("job-section");
-      if (jobSection) {
-        const yOffset = -80;
-        const y =
-          jobSection.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        const element = document.getElementById(id); 
+        if (element) {
+          const navbarHeight = 80; // Adjust this to your actual navbar height
+          const extraOffset = 20; // Additional spacing for better visibility
+          const yOffset = -(navbarHeight + extraOffset); // Total offset
 
-        window.scrollTo({ top: y, behavior: "smooth" });
-      }
-    }, 200);
+          const y =
+            element.getBoundingClientRect().top + window.pageYOffset + yOffset;
+
+          window.scrollTo({ top: y, behavior: "smooth" });
+        }
+      }, 300); // Slightly longer timeout for reliability
     }
   }, []);
 
