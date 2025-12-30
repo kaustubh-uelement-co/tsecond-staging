@@ -102,7 +102,7 @@ const BryBlockV5 = () => {
       datasheet: "/Tsecond_BRYCK-AI-CUBE_datasheet.pdf",
       img: "/productsNewOPT/Bryck-Ai-Cube.webp",
       name: "BRYCK AI Cube",
-      activelink: "/products/edge-storage?tab=bryck-cube",
+      activelink: "/products/edge-ai?tab=bryck-ai-cube",
       AI: true,
       content:
         "SOSA-aligned, CMOSS-compliant Edge Al platform delivering scalable, secure compute and storage for rugged airborne and ground mobile inferencing ",
