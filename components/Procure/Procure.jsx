@@ -25,30 +25,35 @@ const Procure = ({ data }) => {
         id: 1,
         name: "Distributor 1",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "distributor-1",
       },
       {
         id: 2,
         name: "Distributor 2",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "distributor-2",
       },
       {
         id: 3,
         name: "Distributor 3",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "distributor-3",
       },
       {
         id: 4,
         name: "Distributor 4",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "distributor-4",
       },
       {
         id: 5,
         name: "Distributor 5",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "distributor-5",
       },
     ],
@@ -57,30 +62,35 @@ const Procure = ({ data }) => {
         id: 1,
         name: "Reseller 1",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "reseller-1",
       },
       {
         id: 2,
         name: "Reseller 2",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "reseller-2",
       },
       {
         id: 3,
         name: "Reseller 3",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "reseller-3",
       },
       {
         id: 4,
         name: "Reseller 4",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "reseller-4",
       },
       {
         id: 5,
         name: "Reseller 5",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "reseller-5",
       },
     ],
@@ -89,30 +99,35 @@ const Procure = ({ data }) => {
         id: 1,
         name: "Partner 1",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "partner-1",
       },
       {
         id: 2,
         name: "Partner 2",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "partner-2",
       },
       {
         id: 3,
         name: "Partner 3",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "partner-3",
       },
       {
         id: 4,
         name: "Partner 4",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "partner-4",
       },
       {
         id: 5,
         name: "Partner 5",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "partner-5",
       },
     ],
@@ -121,30 +136,35 @@ const Procure = ({ data }) => {
         id: 1,
         name: "Marketplace 1",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "marketplace-1",
       },
       {
         id: 2,
         name: "Marketplace 2",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "marketplace-2",
       },
       {
         id: 3,
         name: "Marketplace 3",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "marketplace-3",
       },
       {
         id: 4,
         name: "Marketplace 4",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "marketplace-4",
       },
       {
         id: 5,
         name: "Marketplace 5",
         image: "/nvidia_logo.png",
+        text: " This is dummy text",
         slug: "marketplace-5",
       },
     ],
@@ -157,16 +177,21 @@ const Procure = ({ data }) => {
   };
 
   return (
-    <div className="w-full relative transition-colors container-padding section-block-padding">
-       <div className=" md:mb-16">
+    <div className="w-full relative transition-colors section-block-padding">
+      <div className="md:mb-16">
         <Breadcrumb breadObj={breadObj} />
       </div>
-      <section className="flex flex-col justify-center items-center mb-8 md:mb-15">
+      <section className="flex flex-col justify-center items-start mb-8 md:mb-15 container-padding">
         <h1 className="fl1 mb-4">How to Procure</h1>
         <p className="fl3 text-center">
           Tsecond products are accessible through multiple channels, ensuring
           flexibility in procurement.
         </p>
+        <img
+          src="/procure.png"
+          alt=""
+          className="h-[300px] md:h-[500px] w-full py-6"
+        />
       </section>
 
       <section className="bg-white">
@@ -179,6 +204,7 @@ const Procure = ({ data }) => {
           category="Our Resellers"
           products={procureData.resellers}
           linkPrefix="/resellers"
+           bg="white"
         />
         <CategorySection
           category="Our Partners"
@@ -189,13 +215,14 @@ const Procure = ({ data }) => {
           category="Market Place"
           products={procureData.marketplace}
           linkPrefix="/marketplace"
+           bg="white"
         />
       </section>
     </div>
   );
 };
 
-const CategorySection = ({ category, products, linkPrefix = "/" }) => {
+const CategorySection = ({ category, products, linkPrefix = "/", bg = "gray", }) => {
   const prevRefDesktop = useRef(null);
   const nextRefDesktop = useRef(null);
   const prevRefMobile = useRef(null);
@@ -208,7 +235,9 @@ const CategorySection = ({ category, products, linkPrefix = "/" }) => {
   const needsMobileNavigation = products.length > 1;
 
   return (
-    <div className="container-padding section-block-bottom last:!pb-0">
+    <div
+      className={`p-10 my-6 ${bg === "white" ? "bg-white" : "bg-[#F6F6F6]"}`}
+    >
       <div className="flex items-center justify-between text-center md:text-start">
         <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] pb-4 gradient-text">
           {category}
@@ -331,7 +360,7 @@ const CategorySection = ({ category, products, linkPrefix = "/" }) => {
                 width: "min(400px, 90vw)",
               }}
             >
-              <ProcureCard product={product} linkPrefix={linkPrefix} />
+              <ProcureCard product={product} linkPrefix={linkPrefix}  cardBg={bg === "white" ? "gray" : "default"}/>
             </SwiperSlide>
           ))}
         </Swiper>
@@ -340,12 +369,14 @@ const CategorySection = ({ category, products, linkPrefix = "/" }) => {
   );
 };
 
-const ProcureCard = ({ product, linkPrefix = "/" }) => {
+const ProcureCard = ({ product, linkPrefix = "/",cardBg = "default" }) => {
   return (
     <>
-      <div className="bg-[#EEEEEE] p-10 md:p-12 rounded-[6px] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-lg mb-6 cursor-pointer hover:scale-[1.01]">
+      <div className={`${
+    cardBg === "gray" ? "bg-[#F6F6F6]" : "bg-white"
+  } p-10 md:p-12 pb-0 rounded-[6px] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-lg mb-6 cursor-pointer hover:scale-[1.01]`}>
         <div className="flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
-          <div className="relative w-full h-[100px]">
+          <div className="relative w-full h-[100px] ">
             {product.image ? (
               <Image
                 src={product.image}
@@ -357,8 +388,9 @@ const ProcureCard = ({ product, linkPrefix = "/" }) => {
           </div>
         </div>
       </div>
+      <p className="fl3 text-center mb-4">{product?.text}</p>
       <Link href={`${linkPrefix}/${product.slug || product.id}`}>
-        <button className="w-full mx-auto rounded-lg font-medium transition-colors fl3 whitespace-nowrap">
+        <button className="w-full mx-auto transition-colors fl4-1 !font-bold whitespace-nowrap">
           Visit Now →
         </button>
       </Link>
