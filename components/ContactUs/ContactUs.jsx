@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 import { Phone, Mail, MapPin, LocateIcon } from "lucide-react";
 import Breadcrumb from "@components/global/Breadcrumb";
 export default function ContactUs() {
@@ -130,7 +131,7 @@ export default function ContactUs() {
         <Breadcrumb breadObj={breadObj} />
       </div>
       <main className="">
-        <div className=" w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-2 md:pb-6 3xl:pb-10 pt-8 md:pt-4 container-padding">
+        <div className="w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-2 md:pb-6 3xl:pb-10 pt-8 md:pt-4 container-padding">
           <div className="title-content-gap">
             <h2 className="text-center fl1 mb-2">Connect with Us</h2>
             <h2 className="text-center fl3">
@@ -138,6 +139,9 @@ export default function ContactUs() {
               data ecosystems?
             </h2>
           </div>
+          <Link href={"/Procure"} className="py-4 2xl:py-1">
+            <button class="gradient-bg-btn">How to Procure</button>
+          </Link>
         </div>
 
         <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-6 md:10 container-padding bg-[#EEE] dark:bg-black ">

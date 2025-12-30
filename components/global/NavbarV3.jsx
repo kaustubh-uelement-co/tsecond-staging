@@ -530,6 +530,11 @@ left-1/2 -translate-x-1/2 z-50`}
                                 )}
                               </Link>
                             ))}
+                          <Link href={"/Procure"} className="py-4 2xl:py-1 md:ml-2">
+                            <button class="gradient-bg-btn">
+                              How to Procure
+                            </button>
+                          </Link>
                         </div>
 
                         {/* Column 2 */}
