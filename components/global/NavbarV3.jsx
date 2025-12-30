@@ -959,61 +959,76 @@ left-1/2 -translate-x-1/2 z-50`}
                     </>
                   ) : (
                     dropdownData[item.name]?.items && (
-                      <div className="pl-4 py-2 flex flex-col gap-2 mt-2">
-                        {dropdownData[item.name]?.items.map((subItem) => (
-                          <div key={subItem.name} className="py-2 text-sm">
-                            {item.name === "About Us" ? (
-                              <Link
-                                href="/about-us"
-                                onClick={() => setMobileMenu(false)}
-                                className="font-medium"
-                              >
-                                {subItem.name}
-                              </Link>
-                            ) : subItem.external ? (
-                              <a
-                                href={subItem.external}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="font-medium"
-                              >
-                                {subItem.name}
-                              </a>
-                            ) : (
-                              <Link
-                                href={
-                                  // Special handling for Solutions
-                                  item.name === "Solutions"
-                                    ? subItem.href
-                                      ? subItem.href
-                                      : subItem.id
-                                      ? `/solutions#${subItem.id}`
-                                      : `/solutions`
-                                    : subItem.id
-                                    ? `/${item.name
-                                        .replace(/\s+/g, "-")
-                                        .toLowerCase()}/${subItem.id}`
-                                    : `/${item.name
-                                        .replace(/\s+/g, "-")
-                                        .toLowerCase()}`
-                                }
-                                scroll={item.name === "Solutions"}
-                                onClick={() => setMobileMenu(false)}
-                                className="font-medium"
-                              >
-                                {subItem.name}
-                              </Link>
-                            )}
+  <div className="pl-4 py-2 flex flex-col gap-2 mt-2">
+    {dropdownData[item.name]?.items.map((subItem) => (
+      <div key={subItem.name} className="py-2 text-sm">
+        
+        {/* ✅ BUTTON CASE (More Use-cases) */}
+        {subItem.isButton ? (
+          <Link
+            href={subItem.href}
+            onClick={() => setMobileMenu(false)}
+            className="inline-flex mt-2"
+          >
+            <button type="button" className="gradient-bg-btn">
+              {subItem.name}
+            </button>
+          </Link>
 
-                            {subItem.desc && (
-                              <div className="text-xs text-gray-300">
-                                {subItem.desc}
-                              </div>
-                            )}
-                          </div>
-                        ))}
-                      </div>
-                    )
+        ) : item.name === "About Us" ? (
+
+          <Link
+            href="/about-us"
+            onClick={() => setMobileMenu(false)}
+            className="font-medium"
+          >
+            {subItem.name}
+          </Link>
+
+        ) : subItem.external ? (
+
+          <a
+            href={subItem.external}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium"
+          >
+            {subItem.name}
+          </a>
+
+        ) : (
+
+          <Link
+            href={
+              item.name === "Solutions"
+                ? subItem.href
+                  ? subItem.href
+                  : subItem.id
+                  ? `/solutions#${subItem.id}`
+                  : `/solutions`
+                : subItem.id
+                ? `/${item.name.replace(/\s+/g, "-").toLowerCase()}/${subItem.id}`
+                : `/${item.name.replace(/\s+/g, "-").toLowerCase()}`
+            }
+            scroll={item.name === "Solutions"}
+            onClick={() => setMobileMenu(false)}
+            className="font-medium"
+          >
+            {subItem.name}
+          </Link>
+        )}
+
+        {/* Description (skip for button automatically) */}
+        {subItem.desc && !subItem.isButton && (
+          <div className="text-xs text-gray-300">
+            {subItem.desc}
+          </div>
+        )}
+      </div>
+    ))}
+  </div>
+)
+
                   )}
                 </div>
               </div>
