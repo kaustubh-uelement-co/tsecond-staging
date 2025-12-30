@@ -228,12 +228,14 @@ const DashboardDemoV3 = () => {
 
                       {/* Buttons */}
                       <div className="flex flex-col md:flex-row lg:justify-start justify-center items-center gap-4 pt-2 md:pt-4">
-                        <button
-                          className="gradient-bg-btn w-[250px]"
-                          onClick={() => handleKnowMore(slide)}
-                        >
-                          {slide.primaryBtn}
-                        </button>
+                        {slide.id !== 3 && (
+                          <button
+                            className="gradient-bg-btn w-[250px]"
+                            onClick={() => handleKnowMore(slide)}
+                          >
+                            {slide.primaryBtn}
+                          </button>
+                        )}
 
                         <div className="gradient-btn-wrapper min-w-[250px]">
                           <button
