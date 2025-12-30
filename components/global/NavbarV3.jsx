@@ -251,9 +251,10 @@ const NavbarV3 = () => {
           desc: "Edge AI application using Computer Vision for real-time, localized Object Detection.",
         },
         {
-          name: "More Use-cases ...",
+          name: "How to Procure",
           desc: "Explore other Edge AI applications here ...",
-          href: "/solutions",
+          href: "/procure",
+          isButton: true,
         },
         {
           id: "partners",
@@ -530,7 +531,10 @@ left-1/2 -translate-x-1/2 z-50`}
                                 )}
                               </Link>
                             ))}
-                          <Link href={"/Procure"} className="py-4 2xl:py-1 md:ml-2">
+                          <Link
+                            href={"/procure"}
+                            className="py-4 2xl:py-2 md:ml-2"
+                          >
                             <button class="gradient-bg-btn">
                               How to Procure
                             </button>
@@ -677,7 +681,17 @@ left-1/2 -translate-x-1/2 z-50`}
                                     i % 2 !== 0 ? "ps-6" : ""
                                   } cursor-pointer transition text-left pe-6`}
                                 >
-                                  {subItem.external ? (
+                                  {subItem.isButton ? (
+                                    <Link
+                                      href={subItem.href}
+                                      scroll={false}
+                                      className="p-3 flex items-center justify-start h-full"
+                                    >
+                                      <button className="gradient-bg-btn">
+                                        How to Procure
+                                      </button>
+                                    </Link>
+                                  ) : subItem.external ? (
                                     <a
                                       href={subItem.external}
                                       target="_blank"
@@ -685,7 +699,7 @@ left-1/2 -translate-x-1/2 z-50`}
                                       className="p-3 rounded-md hover:bg-white/10 font-mont h-full w-full flex flex-col"
                                     >
                                       <span className="text-[15px] 3xl:text-[16px] font-mont font-medium">
-                                        {subItem.name} xxxxx
+                                        {subItem.name}
                                       </span>
                                       {subItem.desc && (
                                         <span className="text-[13px] 3xl:text-[14px] text-gray-300">
@@ -696,7 +710,6 @@ left-1/2 -translate-x-1/2 z-50`}
                                   ) : (
                                     <Link
                                       href={
-                                        // Special handling for Solutions
                                         item.name === "Solutions"
                                           ? subItem.href
                                             ? subItem.href
@@ -870,7 +883,7 @@ left-1/2 -translate-x-1/2 z-50`}
                   {item.name === "Products" ? (
                     <>
                       <div
-                        className="pt-4 text-[16px] cursor-pointer font-poppins-semibold flex items-center gap-2 pl-4"
+                        className="pt-4 text-[16px] cursor-pointer font-poppins-semibold flex items-center gap-2 pl-4 pb-2"
                         onClick={() => {
                           router.push("/products");
                           setMobileMenu(false);
@@ -878,6 +891,14 @@ left-1/2 -translate-x-1/2 z-50`}
                       >
                         View All Products <FiArrowRight />
                       </div>
+                      <Link
+                            href={"/procure"}
+                            className="py-4 !mt-4 2xl:py-1 ml-4"
+                          >
+                            <button class="gradient-bg-btn">
+                              How to Procure
+                            </button>
+                          </Link>
                       <div>
                         {dropdownData[item.name]?.categories?.map(
                           (category) => (

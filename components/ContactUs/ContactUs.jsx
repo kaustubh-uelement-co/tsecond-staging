@@ -139,7 +139,7 @@ export default function ContactUs() {
               data ecosystems?
             </h2>
           </div>
-          <Link href={"/Procure"} className="py-4 2xl:py-1">
+          <Link href={"/procure"} className="py-4 2xl:py-1">
             <button class="gradient-bg-btn">How to Procure</button>
           </Link>
         </div>

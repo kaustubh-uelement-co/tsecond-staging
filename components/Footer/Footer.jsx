@@ -365,7 +365,7 @@ export default function Footer() {
                 <h3 className="mb-3 fl3 !text-white">Resources</h3>
                 <ul className="!text-gray-400 space-y-2 fl4">
                    <li className="hover:text-white cursor-pointer">
-                    <Link href={"/Procure"}>How to Procure</Link>
+                    <Link href={"/procure"}>How to Procure</Link>
                   </li>
                   {/* <li className="hover:text-white cursor-pointer">
                     <Link href={"/contact"}>Help Center</Link>
