@@ -7,12 +7,13 @@ import { Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import { defenceText } from "utils/localize";
 
 const caseStudiesData = {
   Defense: [
     {
       title: "Operation Sentinel",
-      desc: `An advanced defense initiative designed to modernize communication systems, enhance secure tactical networks, and improve rapid response capabilities in high-stakes environments. This project demonstrates how robust edge computing platforms can provide real-time intelligence, interoperability with legacy systems, and seamless integration into mission-critical operations.`,
+      desc: `Highlights how modern ${defenceText()} operations leverage secure, upgraded communication systems and edge computing to deliver real-time intelligence, improved interoperability and faster response in mission-critical environments.`,
       image: "/casestudyOPT/1-case-study.webp",
       labels: ["BRYCK AI", "Data Capture", "Edge Compute", "Backup"],
       images: [
@@ -26,7 +27,7 @@ const caseStudiesData = {
   Aerospace: [
     {
       title: "Space-Edge Computing",
-      desc: `Explores how aerospace missions benefit from localized data processing at the edge. Key highlights include reduced communication latency, AI-driven anomaly detection, and resilient onboard systems for space operations.`,
+      desc: `Explores how aerospace missions benefit from localized data processing at the edge. Key highlights include reduced communication latency, AI-driven anomaly detection and resilient onboard systems for space operations.`,
       image: "/casestudyOPT/2-case-study.webp",
       labels: ["Flight Data", "Navigation", "Telemetry", "AI Systems"],
       images: [
@@ -38,7 +39,7 @@ const caseStudiesData = {
     },
     {
       title: "Next-Gen Aviation Systems",
-      desc: `Predictive maintenance of aircraft using real-time data streams processed at the edge. reducing operational downtime, improved passenger safety, and enhanced fleet efficiency.`,
+      desc: `Predictive maintenance of aircraft using real-time data streams processed at the edge. reducing operational downtime, improved passenger safety and enhanced fleet efficiency.`,
       image: "/casestudyOPT/3-case-study.webp",
       labels: ["Flight Data", "Navigation", "Telemetry", "AI Systems"],
       images: [
@@ -52,7 +53,7 @@ const caseStudiesData = {
   Manufacturing: [
     {
       title: "Industry 4.0 Transformation",
-      desc: `smart factories leveraging edge intelligence to monitor production lines, predict equipment failures, and optimize workflows in real-time. highlighting automation, robotics integration, and scalable infrastructure designed to meet global manufacturing demands.`,
+      desc: `smart factories leveraging edge intelligence to monitor production lines, predict equipment failures and optimize workflows in real-time. highlighting automation, robotics integration and scalable infrastructure designed to meet global manufacturing demands.`,
       image: "/casestudyOPT/4a-case-study.webp",
       labels: ["Automation", "IoT", "Robotics", "Efficiency"],
       images: [
@@ -64,7 +65,7 @@ const caseStudiesData = {
     },
     {
       title: "Supply Chain Visibility",
-      desc: `Enhancing supply chain transparency with edge-based sensors and blockchain integration, resulting faster decision-making, reduced fraud risk, and improved logistics efficiency.`,
+      desc: `Enhancing supply chain transparency with edge-based sensors and blockchain integration, resulting faster decision-making, reduced fraud risk and improved logistics efficiency.`,
       image: "/casestudyOPT/4-case-study.webp",
       labels: ["Automation", "IoT", "Robotics", "Efficiency"],
       images: [
@@ -92,7 +93,7 @@ const caseStudiesData = {
   Energy: [
     {
       title: "Smart Grid Evolution",
-      desc: `Transforming traditional energy infrastructure into intelligent, data-driven systems that enhances renewable energy adoption, predictive maintenance of power assets, and real-time monitoring at the edge.`,
+      desc: `Transforming traditional energy infrastructure into intelligent, data-driven systems that enhances renewable energy adoption, predictive maintenance of power assets and real-time monitoring at the edge.`,
       image: "/casestudyOPT/6-case-study.webp",
       labels: ["Smart Grid", "Storage", "Sustainability", "Renewables"],
       images: [
@@ -106,7 +107,7 @@ const caseStudiesData = {
   Media: [
     {
       title: "Next-Gen Broadcast",
-      desc: `Live broadcasting by integrating ultra-low latency edge servers with advanced media compression techniques such as cloud-to-edge workflows, content security, and immersive viewer experiences for global audiences.`,
+      desc: `Live broadcasting by integrating ultra-low latency edge servers with advanced media compression techniques such as cloud-to-edge workflows, content security and immersive viewer experiences for global audiences.`,
       image: "/casestudyOPT/7-case-study.webp",
       labels: ["Content Flow", "Streaming", "Low Latency", "Analytics"],
       images: [
@@ -182,20 +183,10 @@ const CaseStudy = () => {
   }, []);
 
   return (
-    <div className="w-full bg-[var(--eee-gray)] text-[var(--foreground)] section-block-padding transition-colors duration-300 overflow-hidden">
+    <div className="w-full bg-[var(--eee-gray)] text-[var(--foreground)] section-block-padding transition-colors duration-300 overflow-hidden" id="case-study">
       {/* Header */}
-      <div className="container-padding mb-6">
-        <h1
-          className="title text-3xl md:text-4xl lg:text-5xl "
-          style={{
-            background: "linear-gradient(90deg, #7214FF, #14B7FF)",
-            WebkitBackgroundClip: "text",
-            WebkitTextFillColor: "transparent",
-            backgroundClip: "text",
-          }}
-        >
-          Case Studies
-        </h1>
+      <div className="container-padding ">
+        <h1 className="title title-content-gap">Case Studies</h1>
       </div>
 
       {/* Swiper Section */}
@@ -203,22 +194,22 @@ const CaseStudy = () => {
         <div className="container-padding">
           <Swiper
             modules={[Navigation]}
-            spaceBetween={20}
-            slidesPerView={1}
-            breakpoints={{
-              640: {
-                slidesPerView: 1,
-                spaceBetween: 15,
-              },
-              768: {
-                slidesPerView: 2,
-                spaceBetween: 15,
-              },
-              1024: {
-                slidesPerView: 3,
-                spaceBetween: 20,
-              },
-            }}
+            spaceBetween={10}
+            slidesPerView="auto"
+            // breakpoints={{
+            //   640: {
+            //     slidesPerView: 1,
+            //     spaceBetween: 15,
+            //   },
+            //   768: {
+            //     slidesPerView: 2.3,
+            //     spaceBetween: 15,
+            //   },
+            //   1024: {
+            //     slidesPerView: 2.7,
+            //     spaceBetween: 20,
+            //   },
+            // }}
             onBeforeInit={(swiper) => {
               swiper.params.navigation.prevEl = prevRef.current;
               swiper.params.navigation.nextEl = nextRef.current;
@@ -240,7 +231,11 @@ const CaseStudy = () => {
             className="!pb-4 case-study-swiper"
           >
             {allCaseStudies.map((study, index) => (
-              <SwiperSlide key={index}>
+              <SwiperSlide
+                key={index}
+                className="p-4 pr-0"
+                style={{ width: "min(480px, 90vw)" }}
+              >
                 <CaseStudyCard study={study} />
               </SwiperSlide>
             ))}
@@ -294,11 +289,11 @@ const CaseStudy = () => {
 // Case Study Card Component with Viewport-Based Height
 const CaseStudyCard = ({ study }) => {
   return (
-    <div className="bg-white dark:bg-[#444444] rounded-[12px] overflow-hidden shadow-lg flex flex-col case-study-card">
+    <div className="bg-[var(--card-bg)] rounded-[12px] overflow-hidden shadow-global flex flex-col case-study-card ">
       {/* Category Header */}
       <div className="px-4 md:px-6 pt-4 md:pt-5 pb-5 flex-shrink-0">
         <h3
-          className="text-lg md:text-xl lg:text-2xl font-poppins-bold text-black dark:text-white"
+          className="fl2 !text-black/60 dark:!text-white"
           style={{ fontWeight: 900 }}
         >
           {study.category}
@@ -306,8 +301,8 @@ const CaseStudyCard = ({ study }) => {
       </div>
 
       {/* Main Image */}
-      <div className="px-4 md:px-6 pb-3 flex-shrink-0">
-        <div className="relative w-full rounded-[10px] overflow-hidden case-study-image">
+      <div className="px-4 md:px-6 pb-5 flex-shrink-0">
+        <div className="relative w-full rounded-[8px] overflow-hidden case-study-image">
           <Image
             src={study.image}
             alt={study.title}
@@ -322,14 +317,12 @@ const CaseStudyCard = ({ study }) => {
       {/* Content */}
       <div className="px-4 md:px-6 flex-1 flex flex-col min-h-0">
         {/* Title */}
-        <h4 className="text-base md:text-lg lg:text-xl font-semibold text-black dark:text-white mb-2 flex-shrink-0">
+        <h4 className="fl3 text-[#232323] dark:text-white mb-2 flex-shrink-0">
           {study.title}
         </h4>
 
         {/* Description */}
-        <p className="text-xs md:text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-3 line-clamp-3 flex-shrink-0">
-          {study.desc}
-        </p>
+        <p className="fl5 leading-relaxed mb-3 flex-shrink-0">{study.desc}</p>
 
         {/* Spacer */}
         <div className="flex-grow"></div>
@@ -338,7 +331,7 @@ const CaseStudyCard = ({ study }) => {
         <div className="grid grid-cols-4 gap-2 md:gap-3 pb-4 md:pb-5 flex-shrink-0">
           {study.labels.map((label, idx) => (
             <div key={idx} className="flex flex-col items-center text-center">
-              <div className="relative w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden mb-1.5 ">
+              <div className="relative w-12 h-12 md:w-14 3xl:w-17 md:h-14 3xl:h-17 rounded-full overflow-hidden mb-1.5 ">
                 <Image
                   src={study.images[idx]}
                   alt={label}
@@ -348,9 +341,7 @@ const CaseStudyCard = ({ study }) => {
                   quality={75}
                 />
               </div>
-              <span className="text-[10px] md:text-xs font-medium text-gray-700 line-clamp-2">
-                {label}
-              </span>
+              <span className="fl5 text-gray-700 line-clamp-2">{label}</span>
             </div>
           ))}
         </div>

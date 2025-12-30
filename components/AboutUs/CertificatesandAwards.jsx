@@ -1,8 +1,7 @@
-import React, { useEffect, useRef } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
-import { FaAward } from "react-icons/fa";
 import Image from "next/image";
 
 import "swiper/css";
@@ -25,6 +24,7 @@ const certificates = [
   {
     id: 8,
     img: "/certificatesOPT/bigbear-ai.webp",
+    darkimg: "/certificatesOPT/dark/bigbear-ai-dark.webp",
     desc: (
       <>
         Proudly announcing Tsecond's collaboration with BigBear.ai to dominate
@@ -33,9 +33,10 @@ const certificates = [
       </>
     ),
   },
-   {
+  {
     id: 7,
     img: "/certificatesOPT/tsecond-sosa2.webp",
+    darkimg: "/certificatesOPT/dark/tsecond-sosa2-dark.webp",
     desc: (
       <>
         Tsecond is now a member of <strong>SOSA Consortium</strong>, driving
@@ -44,9 +45,10 @@ const certificates = [
       </>
     ),
   },
-   {
+  {
     id: 9,
     img: "/certificatesOPT/the-open-group-logo.webp",
+    darkimg: "/certificatesOPT/dark/the-open-group-logo.webp",
     desc: (
       <>
         Tsecond is a proud member of <strong>The Open Group</strong>,
@@ -57,6 +59,7 @@ const certificates = [
   {
     id: 10,
     img: "/certificatesOPT/xma.webp",
+    darkimg: "/certificatesOPT/dark/xma.webp",
     desc: (
       <>
         Tsecond is a member of <strong>xMach Alliance (XMA)</strong>, advancing
@@ -68,6 +71,7 @@ const certificates = [
   {
     id: 1,
     img: "/certificatesOPT/g20.webp",
+    darkimg: "/certificatesOPT/dark/g20-dark.webp",
     desc: (
       <>
         Tsecond won Best Audience Choice Award at G20 Digital Innovation
@@ -78,6 +82,7 @@ const certificates = [
   {
     id: 2,
     img: "/certificatesOPT/sv.webp",
+    darkimg: "/certificatesOPT/dark/sv-dark.webp",
     desc: (
       <>
         TiECon 2023 Silicon Valley recognized Tsecond as one of the Top 50
@@ -88,6 +93,7 @@ const certificates = [
   {
     id: 3,
     img: "/certificatesOPT/confederation.webp",
+    darkimg: "/certificatesOPT/dark/confederation.webp",
     desc: (
       <>
         Confederation of Indian Industry (CII) recognized Tsecond as one of the
@@ -98,6 +104,7 @@ const certificates = [
   {
     id: 4,
     img: "/certificatesOPT/leaders.webp",
+    darkimg: "/certificatesOPT/dark/leaders-dark.webp",
     desc: (
       <>
         Tsecond won Company of the Year Award at ET Now Leaders of Tomorrow
@@ -108,6 +115,7 @@ const certificates = [
   {
     id: 5,
     img: "/certificatesOPT/coffee.webp",
+    darkimg: "/certificatesOPT/dark/coffee.webp",
     desc: (
       <>
         Tsecond was honoured as Visionaries of Vidarbha in the Coffee Table Book
@@ -118,6 +126,7 @@ const certificates = [
   {
     id: 6,
     img: "/certificatesOPT/crn.webp",
+    darkimg: "/certificatesOPT/dark/crn-dark.webp",
     desc: (
       <>
         Recognized as one of the 10 Hottest Data Storage Startups of 2021 by
@@ -128,101 +137,184 @@ const certificates = [
 ];
 
 const CertificatesAndAwards = () => {
+  const [progress, setProgress] = useState(0);
+  const [isBeginning, setIsBeginning] = useState(true);
+  const [isEnd, setIsEnd] = useState(false);
   const prevRef = useRef(null);
   const nextRef = useRef(null);
   const swiperRef = useRef(null);
 
+  const handleSlideChange = (swiper) => {
+    // Calculate progress based on visible slides
+    const totalSlides = swiper.slides.length;
+    const slidesPerView =
+      swiper.params.slidesPerView === "auto"
+        ? swiper.slidesPerViewDynamic()
+        : swiper.params.slidesPerView;
+
+    const currentIndex = swiper.activeIndex;
+    const maxIndex = totalSlides - slidesPerView;
+
+    // Calculate percentage
+    const progressPercentage =
+      maxIndex > 0
+        ? Math.min(((currentIndex + 1) / (maxIndex + 1)) * 100, 100)
+        : 100;
+
+    setProgress(progressPercentage);
+
+    // Update beginning/end states
+    setIsBeginning(swiper.isBeginning);
+    setIsEnd(swiper.isEnd);
+  };
+
   useEffect(() => {
-    if (swiperRef.current && prevRef.current && nextRef.current) {
-      swiperRef.current.params.navigation.prevEl = prevRef.current;
-      swiperRef.current.params.navigation.nextEl = nextRef.current;
-      swiperRef.current.navigation.init();
-      swiperRef.current.navigation.update();
+    if (swiperRef.current) {
+      // Set initial progress
+      const swiper = swiperRef.current;
+      const totalSlides = swiper.slides.length;
+      const slidesPerView =
+        swiper.params.slidesPerView === "auto"
+          ? swiper.slidesPerViewDynamic()
+          : swiper.params.slidesPerView;
+
+      const maxIndex = totalSlides - slidesPerView;
+      // Initial progress shows first segment
+      const initialProgress = maxIndex > 0 ? (1 / (maxIndex + 1)) * 100 : 100;
+      setProgress(initialProgress);
+
+      // Set initial beginning/end states
+      setIsBeginning(swiper.isBeginning);
+      setIsEnd(swiper.isEnd);
     }
-  }, [swiperRef, prevRef, nextRef]);
+  }, []);
 
   return (
-    <section className="section-block-padding container-padding !bg-[var(--eee-gray)] relative">
-      <div>
-        <div className="flex items-center gap-4 mb-8">
-          <h2 className="title">Accolades & Media Coverage</h2>
-        </div>
+    <section className="pt-10 md:pt-16 3xl:pt-20 container-padding !bg-[var(--eee-gray)] relative overflow-hidden">
+      <div className="pb-4">
+        {/* Header */}
+          <h2 className="fl1 title-content-gap">Accolades & Media Coverage</h2>
 
-        <p className="desc text-[var(--muted)] mb-12 max-w-3xl">
+        <p className="fl3 text-[var(--muted)] mb-6 md:mb-12 md:w-[70%] w-full">
           Tsecond is proud to be recognized with industry-leading certifications
           and prestigious awards, reflecting our unwavering commitment to
-          technological excellence, innovation, and impact at the edge.
+          technological excellence, innovation and impact at the edge.
         </p>
 
+        {/* Swiper Section */}
         <div className="relative">
           <Swiper
             modules={[Navigation]}
-            spaceBetween={30}
-            slidesPerView={3}
+            spaceBetween={10}
+            slidesPerView="auto"
             speed={1400}
+            // breakpoints={{
+            //   0: {
+            //     slidesPerView: 1,
+            //     spaceBetween: 20,
+            //   },
+            //   768: {
+            //     slidesPerView: 2,
+            //     spaceBetween: 25,
+            //   },
+            //   1024: {
+            //     slidesPerView: 3,
+            //     spaceBetween: 30,
+            //   },
+            // }}
             onBeforeInit={(swiper) => {
               swiper.params.navigation.prevEl = prevRef.current;
               swiper.params.navigation.nextEl = nextRef.current;
               swiperRef.current = swiper;
             }}
+            onSlideChange={handleSlideChange}
             onInit={(swiper) => {
               swiper.navigation.init();
               swiper.navigation.update();
+              swiperRef.current = swiper;
+              handleSlideChange(swiper);
             }}
             navigation={{
               prevEl: prevRef.current,
               nextEl: nextRef.current,
               disabledClass: "opacity-30 pointer-events-none",
             }}
-            breakpoints={{
-              0: { slidesPerView: 1 },
-              768: { slidesPerView: 2 },
-              1024: { slidesPerView: 3 },
-            }}
-            className="pb-12 overflow-hidden"
+            watchSlidesProgress={true}
+            className="!pb-4 "
           >
             {certificates.map((cert) => (
-              <SwiperSlide key={cert.id}>
+              <SwiperSlide
+                key={cert.id}
+                className="p-4 pr-0"
+                style={{ width: "min(480px, 90vw)" }}
+              >
                 <div
-                  className="bg-[var(--white-gray)] content-threesixt w-full h-full md:min-h-[300px] transition-all transform 
-       hover:scale-101 hover:shadow-xl !rounded-[10px] p-4 group cursor-pointer flex items-center justify-center text-center"
+                  className="bg-[var(--card-bg)] shadow-global w-full h-[250px] 2xl:h-[300px] md:min-h-[300px] transition-all transform 
+                    !rounded-[10px] p-4 group flex items-center justify-center text-center"
                 >
                   <div className="flex flex-col items-center justify-start h-full">
                     <div className="md:h-[120px] h-[100px] flex items-center justify-center">
                       <img
-                          src={cert?.img}
+                        src={cert?.img}
                         loading="lazy"
                         alt="Certificate"
-                        className="md:max-h-[120px] max-h-[100px] w-auto object-contain"
+                        className="dark:hidden md:max-h-[120px] max-h-[100px] w-auto object-contain"
+                      />
+
+                      <img
+                        src={cert?.darkimg}
+                        loading="lazy"
+                        alt="Certificate"
+                        className="hidden dark:block md:max-h-[120px] max-h-[100px] w-auto object-contain"
                       />
                     </div>
-                    <p className="md:text-[20px] text-[16px] font-bold text-[var(--muted)] mt-4 leading-snug">
-                      {cert.desc}
-                    </p>
+                    <p className="fl5 mt-4 leading-snug">{cert.desc}</p>
                   </div>
                 </div>
               </SwiperSlide>
             ))}
           </Swiper>
+        </div>
 
-          <div
-            ref={prevRef}
-            className="absolute top-1/2 -translate-y-1/2 -left-2 md:-left-8 z-20 
-              size-10 md:size-12 flex items-center justify-center 
-              rounded-full bg-black/60 text-white text-xl md:text-2xl 
-              cursor-pointer hover:scale-110 transition"
-          >
-            <FiChevronLeft className="text-xl md:text-2xl" />
-          </div>
+        {/* Progress Bar Section */}
+        <div className="mt-6">
+          <div className="flex items-center gap-4">
+            {/* Left Arrow - Hidden at start */}
+            {!isBeginning && (
+              <button
+                ref={prevRef}
+                onClick={() => swiperRef.current?.slidePrev()}
+                className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
+                  rounded-full bg-white shadow-lg text-gray-800 text-xl md:text-2xl 
+                  cursor-pointer hover:scale-110 transition flex-shrink-0"
+              >
+                <FiChevronLeft />
+              </button>
+            )}
 
-          <div
-            ref={nextRef}
-            className="absolute top-1/2 -translate-y-1/2 -right-2 md:-right-8 z-20 
-              size-10 md:size-12 flex items-center justify-center 
-              rounded-full bg-black/60 text-white text-xl md:text-2xl 
-              cursor-pointer hover:scale-110 transition"
-          >
-            <FiChevronRight className="text-xl md:text-2xl" />
+            {/* Progress Bar */}
+            <div className="flex-1 h-2 bg-gray-300 rounded-full overflow-hidden">
+              <div
+                className="h-full rounded-full transition-all duration-300 ease-out"
+                style={{
+                  width: `${progress}%`,
+                  background: "linear-gradient(90deg, #7214FF, #14B7FF)",
+                }}
+              />
+            </div>
+
+            {/* Right Arrow - Hidden at end */}
+            {!isEnd && (
+              <button
+                ref={nextRef}
+                onClick={() => swiperRef.current?.slideNext()}
+                className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
+                  rounded-full bg-white shadow-lg text-gray-800 text-xl md:text-2xl 
+                  cursor-pointer hover:scale-110 transition flex-shrink-0"
+              >
+                <FiChevronRight />
+              </button>
+            )}
           </div>
         </div>
       </div>

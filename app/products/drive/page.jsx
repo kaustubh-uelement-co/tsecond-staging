@@ -1,6 +1,6 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
-import PageLoader from "@components/global/PageLoder";
+import PageLoader from "@components/global/PageLoader2";
 import ErrorBoundary from "@components/ErrorBoundary";
 
 const ProductsDrive = dynamic(
@@ -17,16 +17,16 @@ const productsData = {
     description:
       "AI-accelerated U.2 drive built for high-speed data movement and edge inferencing in rugged environments.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/ai-drive-front.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/drive?tab=drive-bryck-ai-block",
+      "https://tsecond.ai/ai-drive-front.png",
+    url: "https://tsecond.ai/products/drive?tab=drive-bryck-ai-block",
   },
   "bryck-block": {
     title: "BRYCK Block | Tsecond",
     description:
       "Rugged U.2 portable storage drive designed for secure data transport in mission-critical operations.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/products\subpage\block-image.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/drive?tab=bryck-block",
+      "https://tsecond.ai/products\subpage\block-image.png",
+    url: "https://tsecond.ai/products/drive?tab=bryck-block",
   },
 };
 
@@ -35,8 +35,8 @@ const defaultMeta = {
   description:
     "Secure data transport drives. BRYCK Block (U.2) and AI Drive (U.2) for safe, portable data movement in sensitive environments.",
   image:
-    "https://tsecondtest.thedigitaldrift.in/block-image.png",
-  url: "https://tsecondtest.thedigitaldrift.in/products/drive",
+    "https://tsecond.ai/block-image.png",
+  url: "https://tsecond.ai/products/drive",
 };
 
 export async function generateMetadata({ searchParams }) {

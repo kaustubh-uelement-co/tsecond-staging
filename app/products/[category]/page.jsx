@@ -2,12 +2,12 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoder";
+import ProductCategory from "../ProductsCategory/ProductsCategory";
 
-const ProductCategory = dynamic(() => import("../ProductsCategory/ProductsCategory"), { ssr: false });
+
 
 export default function Page({ params }) {
   const { category } = params;
-  console.log(params);
   
   return (
     <Suspense fallback={<PageLoader />}>

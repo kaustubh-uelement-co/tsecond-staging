@@ -8,11 +8,18 @@ import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import "react-phone-input-2/lib/style.css";
 import { FaLocationDot, FaUser, FaBriefcase } from "react-icons/fa6";
 import { jobsData } from "../../data/jobsData";
-import { buildApiUrl, INTERNAL_SECRET } from "utils/runtimeEnv";
+import {
+  buildApiUrl,
+  getInternalSecret,
+  RECAPTCHA_SITE_KEY,
+} from "utils/runtimeEnv";
+import useSafeGoogleReCaptcha from "utils/useSafeGoogleReCaptcha";
+import Breadcrumb from "@components/global/Breadcrumb";
 
 const CareerDetails = () => {
   const router = useRouter();
   const searchParams = useSearchParams();
+  const { executeRecaptcha } = useSafeGoogleReCaptcha();
 
   const jobId = parseInt(searchParams.get("id"));
   const fromPage = (parseInt(searchParams.get("page")) || 1) - 1;
@@ -26,7 +33,7 @@ const CareerDetails = () => {
     phone: "",
     email: "",
     workPermit: "",
-    jobRole: jobData?.title,
+    jobRole: "",
     city: "",
     state: "",
     country: "",
@@ -37,8 +44,13 @@ const CareerDetails = () => {
   });
 
   useEffect(() => {
-    if (jobId >= 0 && jobId < jobsData?.length) {
-      setJobData(jobsData[jobId]);
+    const job = jobsData.find((j) => j.id === jobId);
+    if (job) {
+      setJobData(job);
+      setFormData((prev) => ({
+        ...prev,
+        jobRole: job.title,
+      }));
     } else {
       router.push(`/careers?page=${fromPage + 1}`);
     }
@@ -62,9 +74,6 @@ const CareerDetails = () => {
       </div>
     );
   }
- 
-
-  console.log("Form Data:", formData);
 
   const heardAboutOptions = [
     { value: "LinkedIn", label: "LinkedIn" },
@@ -79,8 +88,6 @@ const CareerDetails = () => {
     { value: "No", label: "No" },
   ];
 
-  console.log(localStorage.getItem("selectedCountry"));
-
   const validateField = (name, value) => {
     let error = "";
 
@@ -92,8 +99,19 @@ const CareerDetails = () => {
         break;
       case "email":
         if (!value.trim()) error = "Email is required";
-        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value))
-          error = "Invalid email format";
+        else if (
+          !/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}(\.[a-zA-Z]{2,})?$/.test(
+            value
+          )
+        )
+          error = "Please enter a valid email address";
+        break;
+      case "linkedinProfile":
+        if (
+          value &&
+          !/^https?:\/\/(www\.)?linkedin\.com\/in\/[a-zA-Z0-9-]+$/.test(value)
+        )
+          error = "Please enter your LinkedIn Profile URL";
         break;
       case "phone":
         if (!value) error = "Phone number is required";
@@ -109,12 +127,12 @@ const CareerDetails = () => {
         if (!value.trim()) error = "Country is required";
         break;
       case "workPermit":
-        if (!value.trim()) error = "WorkPermit is required";
+        if (!value.trim()) error = "Work permit status is required";
         break;
       case "cv":
         if (!value) error = "CV is required";
-        else if (value.size > 5 * 1024 * 1024)
-          error = "File size must be less than 5MB";
+        else if (value.size > 10 * 1024 * 1024)
+          error = "File size must be less than 10MB";
         else if (
           ![
             "application/pdf",
@@ -161,14 +179,49 @@ const CareerDetails = () => {
     setErrors(newErrors);
 
     if (hasError) {
-      toast.error("Please fill all the required fields correctly.", {
-        duration: 4000,
-        position: "top-right",
-      });
+      // Check for specific field errors to show more specific messages
+      if (errors.email) {
+        toast.error("Please enter a valid email address", {
+          duration: 4000,
+          position: "top-right",
+        });
+      } else if (errors.linkedinProfile) {
+        toast.error("Please enter a valid LinkedIn Profile URL", {
+          duration: 4000,
+          position: "top-right",
+        });
+      } else if (errors.cv) {
+        toast.error(errors.cv, {
+          duration: 4000,
+          position: "top-right",
+        });
+      } else {
+        toast.error("Please fill all the required fields correctly.", {
+          duration: 4000,
+          position: "top-right",
+        });
+      }
+      setIsSubmitted(false);
       return;
     }
 
+    const loadingToast = toast.loading("Submitting your application...", {
+      position: "top-right",
+    });
+
     try {
+      // Check if executeRecaptcha is available
+      if (!executeRecaptcha) {
+        toast.error("reCAPTCHA not loaded. Please try again.", {
+          id: loadingToast,
+        });
+        setIsSubmitted(false);
+        return;
+      }
+
+      // Use executeRecaptcha from the hook instead of window.grecaptcha
+      const token = await executeRecaptcha("submit");
+
       const apiFieldMap = {
         name: "full_name",
         phone: "phone",
@@ -179,26 +232,37 @@ const CareerDetails = () => {
         state: "state",
         country: "country",
         linkedinProfile: "linkedin_profile",
-        heardAbout: "referral_source_id",
+        heardAbout: "heard_about",
         message: "message",
-        cv: "cv",
+        cv: "cv_file",
       };
 
       const submitData = new FormData();
 
+      if (formData.cv) {
+        submitData.append("cv", formData.cv);
+      }
+
       Object.keys(formData).forEach((key) => {
-        const apiKey = apiFieldMap[key] || key;
-        if (formData[key]) {
-          submitData.append(apiKey, formData[key]);
+        if (key !== "cv") {
+          const apiKey = apiFieldMap[key] || key;
+          if (
+            formData[key] !== null &&
+            formData[key] !== undefined &&
+            formData[key] !== ""
+          ) {
+            submitData.append(apiKey, formData[key]);
+          }
         }
       });
 
-      const headers = {
-        "Content-Type": "application/json",
-      };
+      submitData.append("g-recaptcha-response", token);
 
-      if (INTERNAL_SECRET) {
-        headers["X-Internal-Secret"] = INTERNAL_SECRET;
+      const headers = {};
+
+      const internalSecret = getInternalSecret();
+      if (internalSecret) {
+        headers["X-Internal-Secret"] = internalSecret;
       }
 
       const response = await fetch(buildApiUrl("/api/job-applications"), {
@@ -210,8 +274,11 @@ const CareerDetails = () => {
       if (!response.ok) throw new Error("Server error");
 
       const result = await response.json();
-      console.log("Submission result:", result);
-      toast.success("Application submitted successfully!");
+
+      toast.success("Application submitted successfully!", {
+        id: loadingToast,
+        duration: 4000,
+      });
 
       setFormData({
         name: "",
@@ -227,17 +294,25 @@ const CareerDetails = () => {
         message: "",
         cv: null,
       });
-      setIsSubmitted(false);
       setErrors({});
     } catch (error) {
       console.error("Submission error:", error);
-      toast.error("Error submitting application. Please try again.");
+      toast.error("Error submitting application. Please try again.", {
+        id: loadingToast,
+      });
+    } finally {
+      setIsSubmitted(false);
     }
   };
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    if (name === "name" || name === "city" || name === "state" || name === "country") {
+    if (
+      name === "name" ||
+      name === "city" ||
+      name === "state" ||
+      name === "country"
+    ) {
       const filtered = value.replace(/[^a-zA-Z\s'-]/g, "");
       setFormData({ ...formData, [name]: filtered });
     } else {
@@ -251,31 +326,71 @@ const CareerDetails = () => {
 
   const handleFileChange = (e) => {
     const file = e.target.files[0];
+
+    // Immediately validate file size
+    if (file && file.size > 10 * 1024 * 1024) {
+      toast.error(
+        "File size must be less than 10MB. Please choose a smaller file.",
+        {
+          duration: 5000,
+          position: "top-right",
+        }
+      );
+      e.target.value = ""; // Clear the file input
+      setFormData({ ...formData, cv: null });
+      setErrors({ ...errors, cv: "File size must be less than 10MB" });
+      return;
+    }
+
     setFormData({ ...formData, cv: file });
 
-    if (isSubmitted) {
-      const error = validateField("cv", file);
-      setErrors({ ...errors, cv: error });
+    // Clear any existing file errors when a new file is selected
+    if (errors.cv) {
+      setErrors({ ...errors, cv: "" });
     }
+  };
+
+  const breadObj = {
+    home: "/",
+    Careers: "/careers",
+    [jobData.title]: `/careers?id=${jobData.title}&page=${fromPage + 1}`,
   };
 
   return (
     <div className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
+      {/* <div className="pt-10 mb-10">
+        <Breadcrumb breadObj={breadObj} />
+      </div> */}
+
       <div
-        className="relative bg-cover bg-center h-[350px] flex items-center justify-center text-white"
+        className="w-full relative transition-colors section-block-breadcrumb container-padding !text-white"
         style={{
-          backgroundImage: "url('/careers/head-career.svg')",
+          backgroundColor: "#050816",
+          backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
         }}
       >
-        <div className="absolute inset-0 bg-black/80"></div>
-        <div className="relative text-center px-6">
-          <h1 className="text-[26px] md:text-[38px] font-poppins-bold mb-1 font-bold">
-            Your Next Career
-          </h1>
-          <h2 className="ttext-[26px] md:text-[38px] font-poppins-bold mb-2 font-bold">
+        <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+          <Breadcrumb breadObj={breadObj} />
+        </div>
+
+        <div className="absolute inset-0 bg-black/50"></div>
+        <div
+          className="relative text-center px-6 md:p-20 p-10 w-fit mx-auto rounded-[6px] border border-white/50"
+          style={{
+            background: "rgba(255, 255, 255, 0.1)",
+            backdropFilter: "blur(12px)",
+            WebkitBackdropFilter: "blur(12px)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+          }}
+        >
+          <h1 className="fl2 !text-white">Your Next Career</h1>
+          <h2 className="fl2-1 mb-6 !text-white">
             Where AI Meets Real-World Impact
           </h2>
-          <p className="md:w-[70%] w-full mx-auto text-gray-200 text-sm md:text-[20px] font-poppins-bold">
+          <p className="md:w-[60%] w-full mx-auto !text-gray-200 fl3 ">
             At Tsecond, you'll work at the intersection of cutting-edge
             technology & global mission-critical challenges.
           </p>
@@ -283,21 +398,23 @@ const CareerDetails = () => {
       </div>
       <div className="container-padding section-block-padding bg-[#EEE] dark:bg-[var(--background)]">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
-          <div className="order-2 lg:order-1 bg-white dark:bg-[#555] rounded-[10px] p-8">
-            <h1 className="text-[20px] md:text-[24px] lg:text-[28px] font-mont-bold mb-6 border-b pb-2 border-[#8a8a8a] dark:border-[#fff] inline-block">
+          <div className="order-2 lg:order-1 bg-white dark:bg-[#555] rounded-[10px] p-8 shadow-global">
+            <h1 className="fl1 mb-6 border-b pb-2 border-[#8a8a8a] dark:border-[#fff] inline-block">
               {jobData.title}
             </h1>
 
             <div className="flex flex-wrap md:flex-col gap-4 mb-8">
               {/* Location */}
               <div className="flex items-start gap-2">
-                <FaLocationDot className="w-5 h-5 text-gray-700 dark:text-gray-200 mt-[2px]" />
-                <div className="text-[16px] md:text-[18px] ml-2 w-full flex gap-3 items-start">
+                <FaLocationDot className="w-5 h-5 text-gray-700 dark:text-gray-200" />
+                <div className="ml-2 w-full flex gap-3 items-center">
                   <div className="flex gap-1 items-center w-1/3 md:w-fit">
-                    <span className="font-bold md:min-w-[110px]">Location</span>
+                    <span className="fl3-1 md:min-w-[110px] min-w-[80px]">
+                      Location
+                    </span>
                     <span className="mx-2">—</span>
                   </div>
-                  <div className="w-2/3 md:w-auto ml-2 md:ml-0">
+                  <div className="w-2/3 md:w-auto ml-6 md:ml-0 fl3-1">
                     {jobData.location}
                   </div>
                 </div>
@@ -305,15 +422,15 @@ const CareerDetails = () => {
 
               {/* Reporting To */}
               <div className="flex items-start gap-2">
-                <FaUser className="w-5 h-5 text-gray-700 dark:text-gray-200 mt-[2px]" />
-                <div className="text-[16px] md:text-[18px] ml-2 w-full flex gap-3 items-start">
+                <FaUser className="w-5 h-5 text-gray-700 dark:text-gray-200" />
+                <div className="ml-2 w-full flex gap-3 items-center">
                   <div className="flex gap-1 items-center md:w-auto">
-                    <span className="font-bold flex-shrink-0 md:min-w-[110px]">
+                    <span className="flex-shrink-0 fl3-1 md:min-w-[110px] min-w-[80px]">
                       Reporting to
                     </span>
                     <span className="mx-2">—</span>
                   </div>
-                  <div className="md:w-auto break-words ml-2 md:ml-0">
+                  <div className="md:w-auto break-words ml-2 md:ml-0 fl3-1">
                     {jobData.reporting}
                   </div>
                 </div>
@@ -321,15 +438,15 @@ const CareerDetails = () => {
 
               {/* Job Type */}
               <div className="flex items-start gap-2">
-                <FaBriefcase className="w-5 h-5 text-gray-700 dark:text-gray-200 mt-[2px]" />
-                <div className="text-[16px] md:text-[18px] ml-2 w-full flex gap-3 items-start">
+                <FaBriefcase className="w-5 h-5 text-gray-700 dark:text-gray-200" />
+                <div className="ml-2 w-full flex gap-3 items-center">
                   <div className="flex gap-1 items-center md:w-auto">
-                    <span className="font-bold flex-shrink-0 md:min-w-[110px]">
+                    <span className="fl3-1 flex-shrink-0 md:min-w-[110px] min-w-[80px]">
                       Job Type
                     </span>
                     <span className="mx-2">—</span>
                   </div>
-                  <div className="md:w-auto break-words ml-2 md:ml-0">
+                  <div className="md:w-auto break-words ml-2 md:ml-0 fl3-1">
                     {jobData.jobType}
                   </div>
                 </div>
@@ -337,19 +454,15 @@ const CareerDetails = () => {
             </div>
 
             <div className="mb-8">
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
-                Role Overview
-              </h2>
+              <h2 className="fl1 mb-4">Role Overview</h2>
               <p
-                className="text-[15px] md:text-[16px] leading-relaxed text-[var(--foreground)]"
+                className="fl4 leading-relaxed"
                 dangerouslySetInnerHTML={{ __html: jobData.summary }}
               />
             </div>
 
             <div className="mb-8">
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
-                Key Responsibilities
-              </h2>
+              <h2 className="fl1 mb-4">Key Responsibilities</h2>
 
               <ul className="space-y-3">
                 {jobData.responsibilities.map((item, index) => {
@@ -358,8 +471,9 @@ const CareerDetails = () => {
                   return (
                     <li
                       key={index}
-                      className={`text-[15px] md:text-[16px] leading-relaxed opacity-90 ${hasNestedList ? "list-none pl-0" : "flex gap-3"
-                        }`}
+                      className={`fl4 leading-relaxed opacity-90 ${
+                        hasNestedList ? "list-none pl-0" : "flex gap-3"
+                      }`}
                     >
                       {!hasNestedList && (
                         <span className="text-[var(--foreground)] flex-shrink-0">
@@ -375,15 +489,10 @@ const CareerDetails = () => {
 
             {/* Required Skills */}
             <div className="mb-8">
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
-                Required Qualifications
-              </h2>
+              <h2 className="fl1 mb-4">Required Qualifications</h2>
               <ul className="space-y-3">
                 {jobData.requiredSkills.map((item, index) => (
-                  <li
-                    key={index}
-                    className="flex gap-3 text-[15px] md:text-[16px] leading-relaxed"
-                  >
+                  <li key={index} className="flex gap-3 fl4 leading-relaxed">
                     <span className="text-[var(--foreground)] flex-shrink-0">
                       •
                     </span>
@@ -398,15 +507,10 @@ const CareerDetails = () => {
 
             {jobData?.preferredSkills && (
               <div className="mb-8">
-                <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
-                  Preferred Qualifications
-                </h2>
+                <h2 className="fl1 mb-4">Preferred Qualifications</h2>
                 <ul className="space-y-3">
                   {jobData.preferredSkills.map((item, index) => (
-                    <li
-                      key={index}
-                      className="flex gap-3 text-[15px] md:text-[16px] leading-relaxed"
-                    >
+                    <li key={index} className="flex gap-3 fl4 leading-relaxed">
                       <span className="text-[var(--foreground)] flex-shrink-0">
                         •
                       </span>
@@ -421,15 +525,10 @@ const CareerDetails = () => {
             )}
 
             <div>
-              <h2 className="text-[18px] md:text-[24px] 3xl:text-[28px] font-poppins-bold mb-2">
-                Why Join Tsecond?
-              </h2>
+              <h2 className="fl1 mb-4">Why Join Tsecond?</h2>
               <ul className="space-y-3">
                 {jobData.whyJoin.map((item, index) => (
-                  <li
-                    key={index}
-                    className="flex gap-3 text-[15px] md:text-[16px] leading-relaxed"
-                  >
+                  <li key={index} className="flex gap-3 fl4 leading-relaxed">
                     <span className="text-[var(--foreground)] flex-shrink-0">
                       •
                     </span>
@@ -445,23 +544,24 @@ const CareerDetails = () => {
 
           {/* Right Section - Application Form */}
           <div className="order-2">
-            <div className="bg-white dark:bg-[#555] backdrop-blur-[6px] border border-white/20 shadow-xl rounded-[10px] p-8 lg:sticky lg:top-24">
-              <h3 className="text-[22px] md:text-[28px] font-bold text-left mb-6 font-poppins-bold">
-                Apply for this Opportunity
-              </h3>
+            <div className="bg-white dark:bg-[#555] backdrop-blur-[6px] shadow-global rounded-[10px] p-8 lg:sticky lg:top-24">
+              <h3 className="fl1 text-left mb-6">Apply for this Opportunity</h3>
 
               <form onSubmit={handleSubmit} className="space-y-4">
                 {/* Name */}
                 <div className="grid grid-cols-1 sm:grid-cols-1 gap-4">
                   <div>
-                    <label className="block career-lable mb-1.5">Name</label>
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      Name
+                    </label>
                     <input
                       name="name"
                       type="text"
                       value={formData.name}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.name ? "ring-2 ring-red-500" : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.name ? "ring-2 ring-red-500" : ""
+                      }`}
                       placeholder="Name"
                     />
                     {isSubmitted && errors.name && (
@@ -475,7 +575,9 @@ const CareerDetails = () => {
                 {/* Phone & Email */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block career-lable mb-1.5">Phone</label>
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      Phone
+                    </label>
                     <div className="relative z-30 ">
                       <PhoneInput
                         country={(
@@ -541,15 +643,28 @@ const CareerDetails = () => {
                   </div>
 
                   <div>
-                    <label className="block career-lable mb-1.5">Email</label>
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      Email
+                    </label>
                     <input
                       name="email"
                       type="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.email ? "ring-2 ring-red-500" : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.email ? "ring-2 ring-red-500" : ""
+                      }`}
                       placeholder="Email"
+                      onBlur={(e) => {
+                        const error = validateField("email", e.target.value);
+                        if (error) {
+                          setErrors({ ...errors, email: error });
+                        } else if (errors.email) {
+                          // Clear error if fixed
+                          const { email, ...rest } = errors;
+                          setErrors(rest);
+                        }
+                      }}
                     />
                     {isSubmitted && errors.email && (
                       <p className="text-red-400 text-base mt-1">
@@ -560,7 +675,9 @@ const CareerDetails = () => {
                 </div>
 
                 <div>
-                  <label className="block career-lable mb-1.5">Job Role</label>
+                  <label className="block career-lable mb-1.5 fl3-1">
+                    Job Role
+                  </label>
                   <input
                     name="jobRole"
                     type="text"
@@ -574,14 +691,17 @@ const CareerDetails = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block career-lable mb-1.5">City</label>
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      City
+                    </label>
                     <input
                       name="city"
                       type="text"
                       value={formData.city}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.city ? "ring-2 ring-red-500" : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.city ? "ring-2 ring-red-500" : ""
+                      }`}
                       placeholder="City"
                     />
                     {isSubmitted && errors.city && (
@@ -592,14 +712,17 @@ const CareerDetails = () => {
                   </div>
 
                   <div>
-                    <label className="block career-lable mb-1.5">State</label>
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      State
+                    </label>
                     <input
                       name="state"
                       type="text"
                       value={formData.state}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.state ? "ring-2 ring-red-500" : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.state ? "ring-2 ring-red-500" : ""
+                      }`}
                       placeholder="State"
                     />
                     {isSubmitted && errors.state && (
@@ -612,16 +735,19 @@ const CareerDetails = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block career-lable mb-1.5">Country</label>
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      Country
+                    </label>
                     <input
                       name="country"
                       type="text"
                       value={formData.country}
                       onChange={handleChange}
-                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${isSubmitted && errors.country
-                        ? "ring-2 ring-red-500"
-                        : ""
-                        }`}
+                      className={`form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] ${
+                        isSubmitted && errors.country
+                          ? "ring-2 ring-red-500"
+                          : ""
+                      }`}
                       placeholder="Country"
                     />
                     {isSubmitted && errors.country && (
@@ -632,23 +758,36 @@ const CareerDetails = () => {
                   </div>
 
                   <div>
-                    <label className="block career-lable mb-1.5">
-                      LinkedIn Profile
+                    <label className="block career-lable mb-1.5 fl3-1">
+                      LinkedIn Profile URL
                     </label>
                     <input
                       name="linkedinProfile"
-                      type="text"
+                      type="url"
                       value={formData.linkedinProfile}
                       onChange={handleChange}
                       className="form-input !bg-[#EEEEEE] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223]"
-                      placeholder="LinkedIn Profile"
+                      placeholder="https://linkedin.com/in/username"
+                      onBlur={(e) => {
+                        const error = validateField(
+                          "linkedinProfile",
+                          e.target.value
+                        );
+                        if (error) {
+                          setErrors({ ...errors, linkedinProfile: error });
+                        } else if (errors.linkedinProfile) {
+                          // Clear error if fixed
+                          const { linkedinProfile, ...rest } = errors;
+                          setErrors(rest);
+                        }
+                      }}
                     />
                   </div>
                 </div>
 
                 {/* How did you hear about Tsecond */}
                 <div>
-                  <label className="block career-lable mb-1.5">
+                  <label className="block career-lable mb-1.5 fl3-1">
                     How did you hear about Tsecond?
                   </label>
                   <Select
@@ -676,8 +815,8 @@ const CareerDetails = () => {
                         borderColor: state.isFocused
                           ? "#a855f7"
                           : theme === "dark"
-                            ? "#444"
-                            : "#d1d5db",
+                          ? "#444"
+                          : "#d1d5db",
                         boxShadow: state.isFocused ? "0 0 0 2px #a855f7" : "",
                         borderRadius: "0.5rem",
                         minHeight: "2.5rem",
@@ -696,8 +835,8 @@ const CareerDetails = () => {
                             ? "#333"
                             : "#f3f4f6"
                           : theme === "dark"
-                            ? "#232323"
-                            : "#fff",
+                          ? "#232323"
+                          : "#fff",
                         color: theme === "dark" ? "#fff" : "#000",
                         cursor: "pointer",
                       }),
@@ -718,7 +857,7 @@ const CareerDetails = () => {
                 </div>
 
                 <div>
-                  <label className="block career-lable mb-1.5">
+                  <label className="block career-lable mb-1.5 fl3-1">
                     Do you have the legal right to work in the country for which
                     you are applying?
                   </label>
@@ -747,8 +886,8 @@ const CareerDetails = () => {
                         borderColor: state.isFocused
                           ? "#a855f7"
                           : theme === "dark"
-                            ? "#444"
-                            : "#d1d5db",
+                          ? "#444"
+                          : "#d1d5db",
                         boxShadow: state.isFocused ? "0 0 0 2px #a855f7" : "",
                         borderRadius: "0.5rem",
                         minHeight: "2.5rem",
@@ -767,8 +906,8 @@ const CareerDetails = () => {
                             ? "#333"
                             : "#f3f4f6"
                           : theme === "dark"
-                            ? "#232323"
-                            : "#fff",
+                          ? "#232323"
+                          : "#fff",
                         color: theme === "dark" ? "#fff" : "#000",
                         cursor: "pointer",
                       }),
@@ -794,7 +933,9 @@ const CareerDetails = () => {
                 </div>
                 {/* Message */}
                 <div>
-                  <label className="block career-lable mb-1.5">Message</label>
+                  <label className="block career-lable mb-1.5 fl3-1">
+                    Message
+                  </label>
                   <textarea
                     name="message"
                     value={formData.message}
@@ -808,12 +949,12 @@ const CareerDetails = () => {
                 {/* CV Upload */}
                 <div className="flex md:flex-row flex-col items-center gap-3">
                   {/* Styled label */}
-                  <span className="career-lable">Attach File:</span>
+                  <span className="career-lable fl3-1">Attach File:</span>
 
                   {/* Custom file input and button */}
                   <label
                     htmlFor="cv-upload"
-                    className="bg-[#D9D9D9] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] px-4 py-1.5 border border-[#b7b7b7] text-gray-900 text-base cursor-pointer transition hover:bg-[#cfcfcf]"
+                    className="bg-[#D9D9D9] dark:!bg-[#232323] dark:!text-[#fff] !text-[#232223] px-4 py-1.5 border border-[#b7b7b7] text-gray-900 text-base cursor-pointer transition hover:bg-[#cfcfcf] rounded-[10px]"
                   >
                     Choose File
                     <input
@@ -836,10 +977,32 @@ const CareerDetails = () => {
                 </div>
 
                 {/* Submit Button */}
-                <div className="pt-2 text-center md:mt-8 mt-6">
+                <div className="flex flex-col items-center gap-3 pt-2 text-center md:mt-8 mt-6">
                   <button type="submit" className="gradient-bg-btn">
                     Submit Application
                   </button>
+
+                  <p className="fl4 text-center px-4 mt-2 md:mt-4">
+                    This site is protected by reCAPTCHA and the Google{" "}
+                    <a
+                      href="https://policies.google.com/privacy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-pink-400 hover:text-pink-300 underline"
+                    >
+                      Privacy Policy
+                    </a>{" "}
+                    and{" "}
+                    <a
+                      href="https://policies.google.com/terms"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-pink-400 hover:text-pink-300 underline"
+                    >
+                      Terms of Service
+                    </a>{" "}
+                    apply.
+                  </p>
                 </div>
               </form>
             </div>

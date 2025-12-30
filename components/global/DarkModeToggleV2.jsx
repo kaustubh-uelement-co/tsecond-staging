@@ -19,8 +19,6 @@ export default function DarkModeToggle() {
     }
   }, []);
 
-  console.log({ darkMode });
-
   // Update theme when toggled
   useEffect(() => {
     if (darkMode === null) return;

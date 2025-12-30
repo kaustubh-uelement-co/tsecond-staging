@@ -16,9 +16,9 @@ const Legal = () => {
         {
             icon: <FiShield className="text-purple-500 text-2xl" />,
             title: "Privacy Policy",
-            desc: "Learn how we collect, use, and protect your personal information.",
+            desc: "Learn how we collect, use and protect your personal information.",
             type: "pdf",
-            path: "/datasheet/Tsecond-Privacy-Policy.pdf",
+            path: "/Tsecond-Privacy-Policy.pdf",
         },
         {
             icon: <FiFileText className="text-blue-500 text-2xl" />,
@@ -39,11 +39,11 @@ const Legal = () => {
 
     return (
         <div>
-            <div className="pt-10 mb-16">
+            <div className="md:pt-10 md:mb-16">
                 <Breadcrumb breadObj={breadObj} />
             </div>
 
-            <div className="container-padding pb-10 md:pb-16 3xl:pb-20 w-full mx-auto">
+            <div className="container-padding section-block-bottom pt-8 md:pt-0 w-full mx-auto">
                 <h1 className="title text-center dark:text-white mb-8">Legal</h1>
 
                 <p className="desc text-center text-[var(--muted)] mb-10 max-w-3xl mx-auto">

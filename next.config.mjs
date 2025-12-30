@@ -6,7 +6,7 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "tsecondtest.thedigitaldrift.in",
+        hostname: process.env.PUBLIC_HOSTNAME|| "tsecondtest.thedigitaldrift.in",
       },
     ],
   },

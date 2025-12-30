@@ -1,6 +1,6 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
-import PageLoader from "@components/global/PageLoder";
+import PageLoader from "@components/global/PageLoader2";
 import ErrorBoundary from "@components/ErrorBoundary";
 
 const ProductsDataCenter = dynamic(
@@ -17,32 +17,40 @@ const productsData = {
     description:
       "Enterprise-grade AI rack servers designed for scalable, high-performance inferencing and model training.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/landing/ai-rack.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/data-center?tab=ai-rack",
+      "https://tsecond.ai/landing/ai-rack.png",
+    url: "https://tsecond.ai/products/data-center?tab=ai-rack",
   },
   "bronto-stor": {
     title: "BRONTO STOR | Tsecond",
     description:
       "Massive-capacity storage system engineered for enterprise data centers and petabyte-scale workloads.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/dashboarddemo/bronto-stor (2)v2.jpg",
-    url: "https://tsecondtest.thedigitaldrift.in/products/data-center?tab=bronto-stor",
+      "https://tsecond.ai/dashboarddemo/bronto-stor (2)v2.jpg",
+    url: "https://tsecond.ai/products/data-center?tab=bronto-stor",
   },
   "t2-fx": {
     title: "T2-FX | Tsecond",
     description:
-      "High-density compute node optimized for performance, energy efficiency, and enterprise-grade reliability.",
+      "High-density compute node optimized for performance, energy efficiency and enterprise-grade reliability.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/landing/bronto-stor11.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/data-center?tab=t2-fx",
+      "/landingOPT/bronto-stor11.webp",
+    url: "https://tsecond.ai/products/data-center?tab=t2-fxr",
+  },
+   "t2-fxr": {
+    title: "T2-FXR | Tsecond",
+    description:
+      "RUGGEDIZED HIGH PERFORMANCE EDGE AI   FLYAWAY KIT",
+    image:
+      "https://tsecond.ai/landing/bronto-stor11.png",
+    url: "https://tsecond.ai/products/data-center?tab=t2-fx",
   },
   "t2-hx": {
     title: "T2-HX | Tsecond",
     description:
       "Powerful hybrid compute node for data center AI and HPC workloads, supporting GPU acceleration and scalability.",
     image:
-      "https://tsecondtest.thedigitaldrift.in/products/t2hx.png",
-    url: "https://tsecondtest.thedigitaldrift.in/products/data-center?tab=t2-hx",
+      "https://tsecond.ai/products/t2hx.png",
+    url: "https://tsecond.ai/products/data-center?tab=t2-hx",
   },
 };
 
@@ -51,7 +59,7 @@ export async function generateMetadata({ searchParams }) {
   const product = productsData[tabKey];
 
   return {
-    title: product.title,
+    title: product?.title,
     description: product.description,
     alternates: {
       canonical: product.url,

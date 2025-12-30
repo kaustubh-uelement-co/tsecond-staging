@@ -64,7 +64,7 @@ export default function FeaturesSection() {
 
             <div className="absolute bottom-0 left-0 w-full bg-black/50 h-fit text-white p-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-in-out z-10">
               <p className="text-[16px] 3xl:text-[22px]">
-                Our specialized EdgeAI solutions elevate safety, efficiency, and
+                Our specialized EdgeAI solutions elevate safety, efficiency and
                 innovation across the industry through the ruggedized BRYCK®
                 platform—air-gapped for secure airborne and space applications
               </p>

@@ -23,5 +23,6 @@ export default function ClientLayoutWrapper({ children }) {
     return <PageLoader />;
   }
 
-  return <>{children}</>;
+  return <>
+  {children}</>;
 }

@@ -17,28 +17,28 @@ function SolutionContent({
     <section className="bg-[#F0F0F0] dark:bg-[#555555] section-block-padding container-padding">
       <div className="w-full items-stretch flex md:flex-row flex-col-reverse gap-8 md:gap-16">
         {/* Left: image card */}
-        <div className="flex flex-col h-full md:w-1/2 w-full">
-          <h2 className="title mb-6 md:mb-8 dark:text-white md:text-left text-center">
-            {sectionHeading}
-          </h2>
-          <h3 className="sub-title mb-3 dark:text-[var(--muted)] !font-bold  md:text-left text-center">
-            {title}
-          </h3>
+        <div className="flex flex-col justify-center h-full md:w-1/2 w-full">
+          <div className="title-content-gap">
+            <h2 className="fl1 mb-4 md:text-left text-center ">
+              {sectionHeading}
+            </h2>
+            <h3 className="fl3 md:text-left text-center">{title}</h3>
+          </div>
 
-          <p className="desc leading-relaxed flex-1 dark:text-[var(--muted)] md:w-[80%] w-full !text-[18px] md:text-left text-center">
+          <p className="fl4 leading-relaxed flex-1 md:w-[80%] w-full  md:text-left text-center ">
             {description}
           </p>
 
-          <div className="mt-6 md:mt-8 flex justify-center md:justify-start">
+          <div className="mt-14 flex flex-col md:flex-row items-center justify-center md:justify-start md:gap-4">
             <button
-              className="gradient-bg-btn min-w-[200px]"
-              onClick={() => router.push("/contact")}
+              className="gradient-bg-btn min-w-[200px] md:min-w-0"
+              onClick={() => router.push("/contact#footer")}
             >
               {ctaLabel}
             </button>
 
             {iswhitepaper && (
-              <div className="gradient-btn-wrapper flex flex-wrap justify-center gap-4 min-w-[170px] mb-12 md:min-w-0">
+              <div className="gradient-btn-wrapper flex flex-wrap justify-center gap-4 min-w-[170px] mt-8 md:mt-0 md:min-w-0">
                 <a
                   href="/Tsecond_AWS_DT2_WP.pdf"
                   download
@@ -50,7 +50,7 @@ function SolutionContent({
             )}
           </div>
         </div>
-        <div className="relative w-full md:w-1/2 h-[260px] md:h-auto shadow-lg ">
+        <div className="relative w-full md:w-1/2 h-[260px] md:h-auto shadow-lg rounded-[12px]">
           <Image
             fill
             src={imageSrc}

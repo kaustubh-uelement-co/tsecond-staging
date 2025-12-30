@@ -11,7 +11,7 @@ const teamMembers = [
     tagline: "Rugged Inferencing Storage",
     link: "/products/edge-ai",
     img: "/productsOPT/legacy-drive.webp",
-    logo: "/productsOPT/ai-drive-u.2.webp",
+    logo: "/productsNewOPT/ai-drive-u.2.webp",
     features: [
       "Ultra-Compact U.2 Design",
       "Integrated AI and Storage",
@@ -25,7 +25,7 @@ const teamMembers = [
     tagline: "Integrated AI Storage",
     link: "/products/edge-storage",
     img: "/productsOPT/drive-u2.webp",
-    logo: "/productsOPT/Bryck Ai Cube.webp",
+    logo: "/productsNewOPT/Bryck-Ai-Cube.webp",
     features: [
       "Integrated Compute and Storage",
       "Scalable AI Performance",
@@ -39,7 +39,7 @@ const teamMembers = [
     tagline: "Portable AI Platform",
     link: "/products/drive",
     img: "/productsOPT/mini-gpu.webp",
-    logo: "/productsOPT/BRYCKAIMini_Logo.webp",
+    logo: "/productsNewOPT/BRYCKAIMini_Logo.webp",
     features: [
       "Compact, Rugged Enclosure",
       "Integrated Compute and Storage",
@@ -53,7 +53,7 @@ const teamMembers = [
     tagline: "GPU-Accelerated Edge AI",
     link: "/products/data-center",
     img: "/productsOPT/mini-ai.webp",
-    logo: "/productsOPT/BRYCK-AI-Gpu-logo.webp",
+    logo: "/productsNewOPT/BRYCK-AI-Gpu-logo.webp",
     features: [
       "Integrated NVIDIA GPU",
       "Powerful ARM Hercules Cores",
@@ -67,7 +67,7 @@ const teamMembers = [
     tagline: "Scalable AI Platform",
     link: "/products/data-movement",
     img: "/productsOPT/platform-ai.webp",
-    logo: "/productsOPT/BRYCKAI_Logo.webp",
+    logo: "/productsNewOPT/BRYCKAI_Logo.webp",
     features: [
       "Configurable AI Performance",
       "Integrated High-Speed Storage",
@@ -81,7 +81,7 @@ const teamMembers = [
     tagline: "Tiny Storage Platform",
     link: "/products/edge-ai",
     img: "/productsOPT/legacy-drive.webp",
-    logo: "/productsOPT/Bryck Block U.2.webp",
+    logo: "/productsNewOPT/Bryck-Block-U.2.webp",
     features: [
       "Rugged U.2 Form Factor",
       "High-Density NVMe Storage",
@@ -95,7 +95,7 @@ const teamMembers = [
     tagline: "Integrated AI Storage",
     link: "/products/edge-storage",
     img: "/productsOPT/drive-u2.webp",
-    logo: "/productsOPT/Bryck Cube.webp",
+    logo: "/productsNewOPT/Bryck-Cube.webp",
     features: [
       "Integrated AI Storage",
       "Compact Rugged Form",
@@ -109,7 +109,7 @@ const teamMembers = [
     tagline: "Rugged Portable Storage",
     link: "/products/drive",
     img: "/productsOPT/mini-gpu.webp",
-    logo: "/productsOPT/BRYCKMini_Logo.webp",
+    logo: "/productsNewOPT/BRYCKMini_Logo.webp",
     features: [
       "Compact, Harsh Environment Design",
       "Integrated Processing Cores",
@@ -123,7 +123,7 @@ const teamMembers = [
     tagline: "Petabyte-Scale Storage System",
     link: "/products/data-center",
     img: "/productsOPT/mini-ai.webp",
-    logo: "/productsOPT/BRYCK-Logo.webp",
+    logo: "/productsNewOPT/BRYCK-Logo.webp",
     features: [
       "Massive Petabyte Capacity",
       "Extreme Data Throughput",
@@ -137,7 +137,7 @@ const teamMembers = [
     tagline: "Rack-Mount AI Adapter",
     link: "/products/data-movement",
     img: "/productsOPT/platform-ai.webp",
-    logo: "/productsOPT/Ai rack.webp",
+    logo: "/productsNewOPT/Ai-rack.webp",
     features: [
       "Rugged 4U Rack System",
       "Houses BRYCK AI Modules",
@@ -151,7 +151,7 @@ const teamMembers = [
     tagline: "Compact, Rugged AI",
     link: "/products/edge-ai",
     img: "/productsOPT/legacy-drive.webp",
-    logo: "/productsOPT/BRONTO_STORlogo.webp",
+    logo: "/productsNewOPT/BRONTO_STORlogo.webp",
     features: [
       "Ultra-Compact AI Platform",
       "Integrated Compute and Storage",
@@ -165,7 +165,7 @@ const teamMembers = [
     tagline: "High-Performance Edge Storage",
     link: "/products/edge-storage",
     img: "/productsOPT/drive-u2.webp",
-    logo: "/productsOPT/T2-HX.webp",
+    logo: "/productsNewOPT/T2-HX.webp",
     features: [
       "HX Tier High Performance",
       "Low Latency Data Access",
@@ -179,7 +179,7 @@ const teamMembers = [
     tagline: "Fast AI-Optimized Storage",
     link: "/products/drive",
     img: "/productsOPT/mini-gpu.webp",
-    logo: "/productsOPT/T2-FX.webp",
+    logo: "/productsNewOPT/T2-FX.webp",
     features: [
       "FX Tier Fast Processing",
       "Optimized for AI Training",
@@ -193,7 +193,7 @@ const teamMembers = [
     tagline: "Ultra-Fast Data Movement",
     link: "/products/data-center",
     img: "/productsOPT/mini-ai.webp",
-    logo: "/productsOPT/DataDart.webp",
+    logo: "/productsNewOPT/DataDart.webp",
     features: [
       "Ultra-Fast Data Movement",
       "Low Latency Transfers",

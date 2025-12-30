@@ -9,11 +9,11 @@ const Terms = () => {
 
     return (
         <div>
-            <div className="pt-10 mb-16">
+            <div className="md:pt-10 md:mb-16">
                 <Breadcrumb breadObj={breadObj} />
             </div>
 
-            <div className="container-padding pb-10 md:pb-16 3xl:pb-20 w-full mx-auto">
+            <div className="container-padding section-block-bottom pt-8 md:pt-0 w-full mx-auto">
                 <h1 className="title text-center dark:text-white mb-8">
                     Terms of Use
                 </h1>
@@ -43,7 +43,7 @@ const Terms = () => {
                         <h2 className="sub-title text-[var(--foreground)] mb-3">3. Intellectual Property Rights</h2>
                         <p>
                             All content on this website, including but not limited to text,
-                            images, logos, graphics, and design elements, is the property of
+                            images, logos, graphics and design elements, is the property of
                             Tsecond or its licensors and is protected by copyright and
                             trademark laws. Unauthorized use, reproduction, or distribution is
                             strictly prohibited.

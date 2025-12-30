@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
+import Image from "next/image";
 
 const SolutionIntro = ({
   title,
@@ -20,23 +21,24 @@ const SolutionIntro = ({
         {/* Hero Section */}
         <div className="flex flex-col lg:flex-row gap-8 mb-12">
           {/* Image - 50% width */}
-          <div className="w-full lg:w-1/2">
+
+          <div className="relative w-full lg:w-1/2 md:h-auto rounded-[12px]">
             <img
               src={imageSrc}
               alt="Solution illustration"
-              className="w-full h-[200px] lg:h-[330px] 3xl:h-[270px] object-cover rounded-[12px]"
+              className="object-cover rounded-[12px] h-auto w-full"
             />
           </div>
 
           {/* Content - 50% width */}
-          <div className="w-full lg:w-1/2 flex flex-col ">
-            <h1 className="sub-title font-bold !font-poppins-bold text-black mb-6 dark:text-white text-center lg:text-left">
-              {title}
-            </h1>
-            <h1 className="!font-poppins-bold font-bold text-[16px] md:text-[18px] md:w-[80%] w-full text-gray-900 dark:text-white mb-6 text-center lg:text-left">
-              {subtitle}
-            </h1>
-            <p className="desc text-gray-600 leading-relaxed whitespace-pre-line dark:text-[#ccc] text-center lg:text-left">
+          <div className="w-full lg:w-1/2 flex flex-col justify-center">
+            <div className="title-content-gap">
+              <h1 className="fl1 mb-4 text-center lg:text-left">{title}</h1>
+              <h1 className="fl3 lg:w-[80%] w-full text-center lg:text-left">
+                {subtitle}
+              </h1>
+            </div>
+            <p className="fl4 leading-relaxed whitespace-pre-line text-center lg:text-left">
               {description}
             </p>
           </div>
@@ -47,23 +49,23 @@ const SolutionIntro = ({
           {features &&
             features.length > 0 &&
             features.map((feature, index) => (
-              <div key={index} className="border-b border-[#23232350]">
+              <div
+                key={index}
+                className="border-b border-[#23232330] dark:border-[#ffffff30]"
+              >
                 <button
                   onClick={() => toggle(index)}
-                  className="w-full flex justify-between items-center py-6 text-left transition-colors duration-200"
+                  className="w-full flex justify-between items-center py-6 pb-3 text-left transition-colors duration-200"
                 >
-                  <h3 className="text-xl lg:text-2xl font-bold font-poppins-bold text-gray-900 dark:text-white">
-                    {feature.title}
-                  </h3>
+                  <h3 className="fl2-1">{feature.title}</h3>
                   <div className="flex-shrink-0 ml-4">
                     {openIndex === index ? (
-                      <Minus className="w-6 h-6 dark:text-white" strokeWidth={3} />
+                      <Minus className="md:w-7 md:h-7 h-5 w-5 ml-2" />
                     ) : (
-                      <Plus className="w-6 h-6 dark:text-white" strokeWidth={3} />
+                      <Plus className="md:w-7 md:h-7 h-5 w-5 ml-2" />
                     )}
                   </div>
                 </button>
-
                 <div
                   className={`overflow-hidden transition-all duration-500 ease-in-out ${
                     openIndex === index
@@ -71,7 +73,7 @@ const SolutionIntro = ({
                       : "max-h-0 opacity-0"
                   }`}
                 >
-                  <p className="text-gray-600 dark:text-[#ccc] text-base lg:text-lg pb-6 leading-relaxed">
+                  <p className="fl4 pb-6 leading-relaxed ">
                     {feature.description}
                   </p>
                 </div>

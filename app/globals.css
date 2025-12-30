@@ -4,7 +4,7 @@
 /* CSS Variables */
 :root {
   --background: #ffffff;
-  --foreground: #000000;
+  --foreground: #232323;
   --muted: #555555;
   --card: #f0f0f0;
   --navbar-height: 80px;
@@ -12,9 +12,10 @@
   --white-gray: #ffffff;
   --gray-white: #555555;
   --white-black: #ffffff;
-  --black-white: #000000;
-  --eee-gray: #eee;
-  --eee-black: #eee;
+  --black-white: #232323;
+  --eee-gray: #f4f4f4;
+  --eee-black: #f4f4f4;
+  --card-bg: #ffffff;
   --product-tab: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
   --darkGray-white: #1e2939;
   --gradient-line: linear-gradient(
@@ -38,7 +39,7 @@
   --indicator-background: #ecf0f3;
   --ebeb-gray: #ebebeb;
   --shadow-neomorphism: 5px 5px 15px #cccccc, -5px -5px 15px #ffffff;
-  --shadow-neomorphism--white-bg: 5px 5px 6px #cccccc, -5px -5px 6px #e7e7e750;
+  --shadow-neomorphism--white-bg: 5px 5px 6px #00000060, -5px -5px 6px #e7e7e710;
 }
 
 .dark {
@@ -53,6 +54,7 @@
   --black-white: #ffffff;
   --eee-gray: #323232;
   --eee-black: #000;
+  --card-bg: #000;
   --product-tab: linear-gradient(135deg, #22222280 0%, #22222280 100%);
   --darkGray-white: #fff;
   --gradient-line: linear-gradient(
@@ -87,21 +89,42 @@
 
 @layer base {
   @font-face {
-    font-family: "Poppins";
-    src: url("/fonts/Poppins-ExtraLight.woff2");
-    font-weight: 300;
+    font-family: "PoppinsBold";
+    src: url("/fonts/Poppins-Bold.ttf");
+    font-weight: 600;
     font-display: swap;
   }
 
   @font-face {
-    font-family: "PoppinsBold";
+    font-family: "Poppins";
     src: url("/fonts/Poppins-Regular.woff2");
+    font-weight: 400;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "PoppinsSemiBold";
+    src: url("/fonts/Poppins-SemiBold.ttf");
     font-weight: 500;
     font-display: swap;
   }
 
   @font-face {
-    font-family: "Montserrat";
+    font-family: "PoppinsLight";
+    src: url("/fonts/Poppins-Light.ttf");
+    font-weight: 200;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "PoppinsMedium";
+    src: url("/fonts/Poppins-Medium.ttf");
+    font-weight: 200;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "MontserratLight";
     src: url("/fonts/Montserrat-Light.woff2");
     font-weight: 300;
     font-display: swap;
@@ -115,14 +138,14 @@
   }
 
   @font-face {
-    font-family: "Roboto";
-    src: url("/fonts/Roboto-Regular.woff2");
-    font-weight: 300;
+    font-family: "MontserratSemiBold";
+    src: url("/fonts/Montserrat-SemiBold.woff2");
+    font-weight: 600;
     font-display: swap;
   }
 
   body {
-    font-family: "Roboto", sans-serif;
+    font-family: "Poppins", sans-serif;
     background-color: var(--background);
     overflow-x: hidden;
   }
@@ -172,15 +195,19 @@
 
   --font-poppins: "Poppins", sans-serif;
   --font-poppins-bold: "PoppinsBold", sans-serif;
+  --font-poppins-semibold: "PoppinsSemiBold", sans-serif;
+  --font-poppins-light: "PoppinsLight", sans-serif;
+  --font-poppins-medium: "PoppinsMedium", sans-serif;
   --font-mont: "Montserrat", sans-serif;
   --font-mont-bold: "MontserratBold", sans-serif;
-  --font-roboto: "Roboto", sans-serif;
+  --font-mont-light: "MontserratLight", sans-serif;
+  --font-mont-semibold: "MontserratSemiBold", sans-serif;
 }
 
 /* Utilities */
 @layer utilities {
   .container-padding {
-    @apply px-4 md:px-14 2xl:px-16 3xl:px-20;
+    @apply px-4 md:px-10 2xl:px-12 3xl:px-16;
   }
 
   .section-gap {
@@ -188,7 +215,19 @@
   }
 
   .section-block-padding {
-    @apply py-10 md:py-16 3xl:py-20;
+    @apply py-10 md:py-20 3xl:py-22;
+  }
+
+  .section-block-top {
+    @apply pt-10 md:pt-20 3xl:pt-22;
+  }
+
+  .section-block-bottom {
+    @apply pb-10 md:pb-20 3xl:pb-22;
+  }
+
+  .section-block-breadcrumb {
+    @apply pb-10 md:pb-22 3xl:pb-24 pt-10 md:pt-[110px];
   }
 
   .title-content-gap {
@@ -283,7 +322,7 @@
   background: linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%);
   color: #fff;
   padding: 8px 28px;
-  border-radius: 9999px;
+  border-radius: 6px;
   cursor: pointer;
   font-size: 16px;
   font-weight: 400;
@@ -305,15 +344,43 @@
 }
 
 .title {
-  @apply text-[30px] leading-[1.15] md:text-[38px] font-mont-bold;
+  @apply text-[26px] leading-[1.15] md:text-[34px] font-mont-bold text-[#232323] dark:text-[#fff];
 }
 
 .sub-title {
-  @apply text-[24px] md:text-[30px] font-bold font-poppins;
+  @apply text-[22px] md:text-[28px] font-bold font-poppins text-[#232323] dark:text-[#fff];
 }
 
 .desc {
-  @apply text-[14px] md:text-[16px] 3xl:text-[18px] font-roboto;
+  @apply text-[14px] md:text-[16px] 3xl:text-[18px] font-poppins-semibold text-[#232323] dark:text-[#ccc];
+}
+
+.fl1 {
+  @apply text-[18px] leading-[1.15] md:text-[30px] font-mont-bold text-[#232323] dark:text-[#fff];
+}
+
+.fl2 {
+  @apply font-poppins-semibold md:text-[26px] text-[16px] text-[#232323] dark:text-[#fff];
+}
+
+.fl2-1 {
+  @apply font-poppins-medium md:text-[26px] text-[16px] text-[#232323] dark:text-[#fff];
+}
+
+.fl3 {
+  @apply font-poppins md:text-[20px] text-[14px] text-[#232323] dark:text-[#fff] leading-[1.2] md:leading-[1.4];
+}
+
+.fl3-1 {
+  @apply font-poppins md:text-[16px] text-[12px] text-[#232323] dark:text-[#fff] leading-[1.2] md:leading-[1.4];
+}
+
+.fl4 {
+  @apply font-poppins-light md:text-[14px] text-[12px] text-[#232323] dark:text-[#fff];
+}
+
+.fl5 {
+  @apply font-mont-light md:text-[14px] text-[12px] text-[#232323] dark:text-white;
 }
 
 #footer {
@@ -352,17 +419,17 @@
 }
 
 .gradient-btn-wrapper {
-  @apply p-[1px] rounded-full text-[16px];
+  @apply p-[1px] rounded-[6px] text-[16px];
   background: linear-gradient(90deg, #aa00f8 0%, #008dff 100%);
 }
 
 .gradient-btn {
-  @apply px-6 py-2 rounded-full cursor-pointer text-white shadow-lg transition transform duration-300 backdrop-blur-md hover:scale-105 text-sm md:text-base bg-[#212121];
+  @apply px-6 py-2 rounded-[6px] cursor-pointer text-white shadow-lg transition transform duration-300 backdrop-blur-md text-[14px] md:text-[16px] bg-[#212121];
 }
 
-.gradient-btn:hover {
+/* .gradient-btn:hover {
   box-shadow: 0 0 5px rgb(155, 14, 248), 0 0 10px rgba(32, 128, 249, 0.4);
-}
+} */
 
 .seperator-y {
   width: 2px;
@@ -517,7 +584,7 @@
   overflow: hidden;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .gradient-bg-btn {
     font-size: 14px;
     padding: 8px 16px;
@@ -774,13 +841,15 @@
   position: relative;
   border: 2px solid transparent;
   border-image: linear-gradient(90deg, #7214ff, #14b7ff) 1;
-  border-radius: 0.5rem; /* same as rounded-md */
+  border-radius: 0.5rem;
+  /* same as rounded-md */
 }
 
 .gradient-border {
   position: relative;
   border: 2px solid transparent;
-  border-radius: 9999px; /* fully rounded */
+  border-radius: 9999px;
+  /* fully rounded */
   background-image: linear-gradient(white, white),
     linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%);
   background-origin: border-box;
@@ -816,6 +885,7 @@ input:-webkit-autofill:focus {
     opacity: 0;
     transform: translateY(10px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -867,12 +937,14 @@ input:-webkit-autofill:focus {
 
 /* Card height - Taller and more balanced */
 .case-study-card {
-  height: 550px; /* Good respectable size */
+  height: 600px;
+  /* Good respectable size */
 }
 
 /* Image height - proportional to card */
 .case-study-image {
-  height: 220px; /* Taller image for better visual impact */
+  height: 220px;
+  /* Taller image for better visual impact */
 }
 
 /* Line clamp utilities */
@@ -898,7 +970,8 @@ body {
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .case-study-card {
-    height: 500px; /* Slightly shorter on mobile but still good */
+    height: 550px;
+    /* Slightly shorter on mobile but still good */
   }
 
   .case-study-image {
@@ -908,7 +981,8 @@ body {
 
 @media (min-width: 1440px) {
   .case-study-card {
-    height: 600px; /* Slightly taller on large screens */
+    height: 660px;
+    /* Slightly taller on large screens */
   }
 
   .case-study-image {
@@ -991,7 +1065,7 @@ body {
 
 /* Hero Swiper */
 .hero-swiper {
-  padding-bottom: 50px !important;
+  padding: 10px 0 25px 0 !important;
 }
 
 .hero-swiper .swiper-pagination {
@@ -999,15 +1073,22 @@ body {
 }
 
 .hero-bullet {
-  width: 10px;
-  height: 10px;
-  background: #d1d5db !important;
+  width: 15px;
+  height: 15px;
+  background: #d9d9d9 !important;
   opacity: 1 !important;
   margin: 0 5px !important;
+  border-radius: 1px !important;
 }
 
 .hero-bullet-active {
-  background: #000000 !important;
+  border-radius: 2px !important;
+  width: 57px !important;
+  background: linear-gradient(
+    92.9deg,
+    #aa00f8 -5.94%,
+    #2080f9 102.61%
+  ) !important;
 }
 
 /* Hero Swiper - Dark Mode */
@@ -1016,7 +1097,11 @@ body {
 }
 
 .dark .hero-bullet-active {
-  background: #ffffff !important;
+  background: linear-gradient(
+    92.9deg,
+    #aa00f8 -5.94%,
+    #2080f9 102.61%
+  ) !important;
 }
 
 /* Category Swiper */
@@ -1027,6 +1112,10 @@ body {
 .category-swiper .swiper-pagination {
   bottom: 10px !important;
 }
+
+/* .blog-cat-dot {
+  margin-bottom: -15px !important;
+} */
 
 .category-bullet {
   width: 10px;
@@ -1064,6 +1153,7 @@ body {
 .other-use-case-bullet-active {
   background: #000000 !important;
 }
+
 .react-tel-input .flag-dropdown:hover,
 .react-tel-input .flag-dropdown.open,
 .react-tel-input .country-list .country:hover {
@@ -1088,4 +1178,149 @@ body {
 
 .react-tel-input .selected-flag:hover {
   background-color: transparent !important;
+}
+
+/* Mobile Navigation Buttons - Vertically Centered on Sides */
+@media (max-width: 767px) {
+  .category-nav-btn-mobile {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+  }
+
+  .dark .category-nav-btn-mobile {
+    background-color: var(--primary-700, #4a5568);
+    color: black;
+  }
+
+  .category-nav-btn-left {
+    left: 5px;
+  }
+
+  .category-nav-btn-right {
+    right: 5px;
+  }
+
+  .category-swiper-mobile {
+    padding: 0 35px !important; /* More padding for breathing space */
+  }
+
+  .category-swiper-mobile .swiper-slide {
+    opacity: 0.2;
+    transition: opacity 0.3s ease;
+    padding: 0 10px; /* Add internal padding to make cards visually narrower */
+  }
+
+  .category-swiper-mobile .swiper-slide-active {
+    opacity: 1;
+  }
+
+  /* Hide pagination dots on mobile */
+  .category-swiper-mobile .swiper-pagination {
+    display: none !important;
+  }
+}
+
+/* Keep desktop navigation as is */
+@media (min-width: 768px) {
+  .category-nav-btn-mobile {
+    display: none;
+  }
+}
+
+/* Glassmorphism effect */
+.glass-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.grecaptcha-badge {
+  z-index: 100000;
+}
+
+.shadow-global {
+  box-shadow: 0 0 12px rgba(128, 128, 128, 0.5);
+}
+
+.card-btn {
+  padding: 0.5rem 1.5rem;
+  font-size: 16px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #232223;
+  color: #232223;
+  border-radius: 6px;
+  min-width: 180px;
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.card-btn:hover {
+  background-color: #232223;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .card-btn {
+    font-size: 14px;
+  }
+}
+
+.dark .card-btn {
+  border-color: white;
+  color: white;
+}
+
+.dark .card-btn:hover {
+  background-color: #555;
+  color: #fff;
+}
+
+/* Custom Pagination Container */
+.custom-pagination {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0px !important;
+  position: relative !important;
+}
+
+/* Remove default Swiper pagination positioning when using custom container */
+.hero-swiper.has-custom-pagination .swiper-pagination {
+  position: relative !important;
+  bottom: auto !important;
+  left: auto !important;
+  right: auto !important;
+}
+
+/* Play/Pause Button */
+.play-pause-btn {
+  width: 20px;
+  height: 40px;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.swiper-pagination-bullets,
+.swiper-pagination-bullets.swiper-pagination-horizontal {
+  bottom: 0px !important;
+}
+
+.grecaptcha-badge {
+  visibility: hidden;
 }

@@ -4,9 +4,50 @@ import { useParams } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { blogData } from "../../data/blogData";
-import { ArrowLeft, MessageCircle, Share2, ThumbsUp } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
+import Breadcrumb from "@components/global/Breadcrumb";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Pagination, Autoplay } from "swiper/modules";
+import { useEffect, useRef, useState } from "react";
+import { FiPause, FiPlay } from "react-icons/fi";
+import { IoPause, IoPlay } from "react-icons/io5";
+
+import "swiper/css";
+import "swiper/css/pagination";
+import "swiper/css/autoplay";
 
 export default function BlogDetail() {
+  const [isPlaying, setIsPlaying] = useState(true);
+  const [isMounted, setIsMounted] = useState(false);
+  const [showControls, setShowControls] = useState(true);
+  const swiperRef = useRef(null);
+  const paginationRef = useRef(null);
+
+  const checkIfPaginationNeeded = (swiper) => {
+    if (swiper && swiper.slides) {
+      const containerWidth = swiper.wrapperEl?.clientWidth || 0;
+      let totalSlidesWidth = 0;
+
+      swiper.slides.forEach((slide) => {
+        totalSlidesWidth += slide.offsetWidth;
+      });
+
+      const needsPagination = totalSlidesWidth > containerWidth;
+      setShowControls(needsPagination);
+    }
+  };
+
+  const toggleAutoplay = () => {
+    if (swiperRef.current && swiperRef.current.autoplay) {
+      if (isPlaying) {
+        swiperRef.current.autoplay.stop();
+      } else {
+        swiperRef.current.autoplay.start();
+      }
+      setIsPlaying(!isPlaying);
+    }
+  };
+
   const handleShare = async () => {
     const shareData = {
       title: blog.title,
@@ -42,29 +83,42 @@ export default function BlogDetail() {
         <h1 className="title">Blog not found</h1>
         <Link
           href="/blog"
-          className="text-purple-600 hover:text-purple-700 mt-4 inline-block"
+          className="text-purple-600 hover:text-purple-700 mt-4 inline-block fl4"
         >
           Back to Blogs
         </Link>
       </div>
     );
   }
+  const breadObj = {
+    home: "/",
+    Blog: "/blog",
+    [blog.BreadcrumbTitle]: `/blog/${blog.slug}`,
+  };
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
 
   return (
     <div className="min-h-screen bg-[var(--background)] transition-colors">
+      <div className="pt-6 ">
+        <Breadcrumb breadObj={breadObj} />
+      </div>
+
       {/* Header */}
       <div className="container-padding mx-auto py-6 sm:py-8 lg:py-12">
         {/* Back Button */}
         <Link
           href="/blog"
-          className="flex items-center gap-2 text-[var(--muted)] hover:text-[var(--foreground)] mb-6 sm:mb-8 transition-colors text-sm sm:text-base"
+          className="flex items-center gap-2 mb-6 sm:mb-8 transition-colors fl4"
         >
           <ArrowLeft size={18} className="sm:w-5 sm:h-5" />
           <span>Back to Blogs</span>
         </Link>
 
         {/* Author Header */}
-        <div className="flex items-center gap-2 sm:gap-3 mb-6 sm:mb-8 justify-center flex-col">
+        <div className="flex items-center title-content-gap gap-2 justify-center flex-col">
           <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-full overflow-hidden">
             <img
               src={blog.author.avatar}
@@ -73,55 +127,43 @@ export default function BlogDetail() {
             />
           </div>
           <div>
-            <p className="font-semibold text-[var(--foreground)] text-sm sm:text-base text-center">
-              {blog?.author.name}
-            </p>
-            <p className="desc text-[var(--muted)] text-[12px] md:text-[14px] text-center">
-              {blog?.date}
-            </p>
+            <p className="fl4 text-center">{blog?.author.name}</p>
+            <p className="fl4 text-center">{blog?.date}</p>
           </div>
         </div>
 
-        {/* Title */}
-        <div className="flex justify-center items-center flex-col px-2 sm:px-4">
-          <h1 className="title title-content-gap w-full sm:w-[90%] md:w-[75%] lg:w-[80%] text-center dark:text-white mb-4 sm:mb-6">
+        <div className="flex justify-center items-center flex-col title-content-gap">
+          <h1 className="fl1 mb-4 w-full sm:w-[90%] md:w-[75%] lg:w-[80%] text-center">
             {blog.title}
           </h1>
 
-          {/* Subtitle */}
-          <p className="text-sm sm:text-base md:text-lg lg:text-[20px] text-center mb-4 sm:mb-6 w-full sm:w-[85%] md:w-[70%] lg:w-[60%] font-poppins-bold dark:text-white leading-relaxed">
+          <p className="text-center fl3 w-full md:w-[70%]">
             {blog.description}
           </p>
         </div>
 
-        {/* Featured Image */}
-        <div className="relative w-full aspect-video sm:aspect-[16/8] md:aspect-[16/7] rounded-lg overflow-hidden mb-3 sm:mb-4">
-          <Image
-            src={blog.image}
-            alt={blog.title}
-            fill
-            className="object-cover"
-            priority
-          />
+        <div className="relative w-full rounded-[12px] overflow-hidden mb-3 sm:mb-4">
+          <div
+            className="relative w-full"
+            style={{ paddingBottom: "56.25%", maxHeight: "700px" }}
+          >
+            <Image
+              src={blog.image}
+              alt={blog.title}
+              fill
+              className="object-contain rounded-[10px]"
+              priority
+            />
+          </div>
         </div>
 
         {/* Engagement Bar */}
-        <div className="flex flex-col sm:flex-row items-start sm:items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0">
-          {/* <div className="flex items-center gap-4 sm:gap-6 flex-wrap">
-            <button className="flex items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors text-sm sm:text-base">
-              <ThumbsUp size={18} className="sm:w-5 sm:h-5" />
-              <span>{blog.likes} Likes</span>
-            </button>
-            <button className="flex items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors text-sm sm:text-base">
-              <MessageCircle size={18} className="sm:w-5 sm:h-5" />
-              <span>{blog.comments} Comments</span>
-            </button>
-          </div> */}
+        <div className="flex flex-col items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0 md:pr-20 pr-4">
           <button
-            className="flex items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors text-sm sm:text-base"
+            className="flex flex-col items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors fl4"
             onClick={handleShare}
           >
-            <Share2 size={18} className="sm:w-5 sm:h-5" />
+            <img src="/forward.svg" alt="" className="size-7 md:size-10" />
             <span>Share</span>
           </button>
         </div>
@@ -129,10 +171,7 @@ export default function BlogDetail() {
         {/* Article Content */}
         <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none">
           {blog.content?.introduction?.map((paragraph, index) => (
-            <p
-              key={index}
-              className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6 desc text-sm sm:text-base"
-            >
+            <p key={index} className="fl4 mb-4 sm:mb-6 ">
               {paragraph}
             </p>
           ))}
@@ -140,65 +179,158 @@ export default function BlogDetail() {
       </div>
 
       {/* Key Advantages - Full Width Background */}
-      <div className="bg-[var(--eee-gray)] dark:bg-[#252525] section-block-padding transition-colors container-padding mx-auto">
-        <h2 className="sub-title font-poppins-bold font-bold text-[var(--foreground)] mb-4 sm:mb-6 leading-tight">
-          {blog?.content?.keyAdvantages?.title}
-        </h2>
+      {blog?.content?.keyAdvantages && (
+        <div className="bg-[#FAFAFA] dark:bg-[#252525] section-block-padding transition-colors">
+          <div className="container-padding mx-auto">
+            <h2 className="fl1 text-center title-content-gap">
+              {blog?.content?.keyAdvantages?.title}
+            </h2>
 
-        <div className="space-y-4 sm:space-y-6">
-          {blog?.content?.keyAdvantages?.points.map((point, index) => (
-            <div key={index}>
-              <p className="text-[var(--foreground)] font-semibold mb-2 desc text-sm sm:text-base md:text-lg">
-                • {point.title}
-              </p>
-              <p className="text-[var(--muted)] pl-4 sm:pl-6 desc text-sm sm:text-base leading-relaxed text-justify">
-                {point.description}
-              </p>
+            <div className="w-full relative">
+              <Swiper
+                modules={[Pagination, Autoplay]}
+                spaceBetween={10}
+                slidesPerView="auto"
+                centeredSlides={false}
+                centerInsufficientSlides={true}
+                speed={600}
+                autoplay={{
+                  delay: 5000,
+                  disableOnInteraction: false,
+                  pauseOnMouseEnter: true,
+                }}
+                pagination={{
+                  el: paginationRef.current,
+                  clickable: true,
+                  bulletClass:
+                    "swiper-pagination-bullet hero-bullet blog-cat-dot",
+                  bulletActiveClass:
+                    "swiper-pagination-bullet-active hero-bullet-active",
+                }}
+                touchEventsTarget="container"
+                simulateTouch={true}
+                allowTouchMove={true}
+                onSwiper={(swiper) => {
+                  swiperRef.current = swiper;
+                  checkIfPaginationNeeded(swiper);
+                  if (paginationRef.current) {
+                    swiper.params.pagination.el = paginationRef.current;
+                    swiper.pagination.destroy();
+                    swiper.pagination.init();
+                    swiper.pagination.render();
+                    swiper.pagination.update();
+                  }
+                }}
+                onInit={(swiper) => {
+                  checkIfPaginationNeeded(swiper);
+                  if (paginationRef.current && isMounted) {
+                    swiper.params.pagination.el = paginationRef.current;
+                    swiper.pagination.destroy();
+                    swiper.pagination.init();
+                    swiper.pagination.render();
+                    swiper.pagination.update();
+                  }
+                }}
+                onResize={(swiper) => checkIfPaginationNeeded(swiper)}
+                className="overflow-hidden hero-swiper has-custom-pagination"
+              >
+                {blog?.content?.keyAdvantages?.points.map((point, index) => (
+                  <SwiperSlide
+                    key={index}
+                    className="!h-auto p-4 pr-0"
+                    style={{ width: "min(400px, 90vw)" }}
+                  >
+                    <div className="rounded-[10px] overflow-hidden shadow-global min-h-[150px] md:min-h-[375px] 3xl:min-h-[275px] bg-[var(--card-bg)] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 p-4 w-full h-full">
+                      <div>
+                        <p className="fl3 mb-2 md:mb-4">{point.title}</p>
+                        <p className="fl5">{point.description}</p>
+                      </div>
+                    </div>
+                  </SwiperSlide>
+                ))}
+              </Swiper>
+
+              {/* Play/Pause + Pagination Controls */}
+              {showControls && (
+                <div className="w-full flex justify-center items-center ">
+                  <div className="flex justify-center items-center gap-0">
+                    <button
+                      onClick={toggleAutoplay}
+                      className="play-pause-btn"
+                      aria-label={isPlaying ? "Pause" : "Play"}
+                    >
+                      {isPlaying ? (
+                        <IoPause className="w-4 h-4" />
+                      ) : (
+                        <IoPlay className="w-4 h-4" />
+                      )}
+                    </button>
+                    <div className="h-6 items-center flex justify-center">
+                      <div
+                        ref={paginationRef}
+                        className="custom-pagination"
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+              )}
             </div>
-          ))}
+          </div>
         </div>
-      </div>
+      )}
 
       {/* Continue Article Content */}
-      <div className=" mx-auto">
-        <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none container-padding section-block-padding">
-          {/* Continuation Paragraphs */}
-          {blog.content?.continuation?.map((paragraph, index) => (
-            <p
-              key={index}
-              className="text-[var(--muted)] leading-relaxed mb-4 sm:mb-6 desc text-justify md:text-left"
-            >
-              {paragraph}
-            </p>
-          ))}
-        </article>
-        <section className="w-full bg-[#EDEDED] dark:bg-[#323232] rounded-lg container-padding section-block-padding">
-          {/* Heading */}
-          <h2 className="text-xl md:text-3xl font-bold leading-snug font-poppins-bold font-bold mb-8">
-            For more information about BRYCK Platform visit our{" "}
-            <a href="#" className="underline hover:text-blue-600 transition">
-              Website
-            </a>{" "}
-            or{" "}
-            <a href="#" className="underline hover:text-blue-600 transition">
-              Download Whitepaper
-            </a>
-          </h2>
+      <div className="mx-auto">
+        {blog.content?.continuation && (
+          <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none container-padding section-block-padding">
+            {/* Continuation Paragraphs */}
+            {blog.content?.continuation?.map((paragraph, index) => (
+              <p key={index} className="fl4 md:text-left mb-4 sm:mb-6">
+                {paragraph}
+              </p>
+            ))}
+          </article>
+        )}
+        <section className="w-full ">
+          <div className="flex flex-col md:flex-row items-center md:justify-between gap-8">
+            <div className="bg-[#EDEDED] dark:bg-[#1a1a1a] rounded-[10px] p-8 md:p-13 flex-1">
+              <h2 className="fl2">
+                For more information about BRYCK Platform visit our{" "}
+                <a href="/products" className="underline transition">
+                  Product Page
+                </a>
+                {blog?.whitepaperurl && (
+                  <>
+                    {" "}
+                    or{" "}
+                    <a
+                      href={blog?.whitepaperurl}
+                      download
+                      className="underline transition"
+                    >
+                      Download Whitepaper
+                    </a>
+                  </>
+                )}
+              </h2>
+            </div>
 
-          <div className="flex gap-6 border-l-2 border-black dark:border-white pl-4 flex-col">
-            <div className="desc !font-poppins-bold">Article Written By</div>
-            <div className="flex gap-2 items-center">
-              <div className="w-11 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-full overflow-hidden">
-                <img
-                  src={blog.author.avatar}
-                  alt={blog.author.name}
-                  className="w-full h-full object-cover"
-                />
+            <div className="flex flex-col gap-4 border-l-2 border-[#232323] dark:border-white md:pr-14 px-6 mb-4 md:mb-0">
+              <div className="fl3">
+                {blog?.issource ? "Source:" : "Article Written by:"}
               </div>
-              <div>
-                <p className="font-semibold text-[var(--foreground)] text-sm sm:text-base">
-                  {blog.author.name}
-                </p>
+
+              <div className="flex gap-3 items-center">
+                <div className="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden flex-shrink-0">
+                  <img
+                    src={blog.author.avatar}
+                    alt={blog.author.name}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div>
+                  <p className="fl4">{blog.author.name}</p>
+                </div>
               </div>
             </div>
           </div>
@@ -207,4 +339,3 @@ export default function BlogDetail() {
     </div>
   );
 }
-

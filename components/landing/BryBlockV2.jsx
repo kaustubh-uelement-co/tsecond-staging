@@ -41,9 +41,9 @@ const BryBlockV2 = () => {
   const tabs = [
     {
       src: "/publicOPT/BRYCK1.webp",
-      datasheet: "/datasheet/BRYCK Platform_Datasheet.pdf",
+      datasheet: "/Tsecond_BRYCK_datasheet.pdf",
       modelSrc: "/BRYCK_Model-1.glb",
-      img: "/productsOPT/BRYCK-Logo.webp",
+      img: "/productsNewOPT/BRYCK-Logo.webp",
       name: "BRYCK",
       activelink: "/products/edge-storage?tab=bryck",
       content: "Activating the Data that runs the world",
@@ -58,9 +58,9 @@ const BryBlockV2 = () => {
     },
     {
       src: "/publicOPT/BRYCK1.webp",
-      datasheet: "/datasheet/BRYCK-AI2.pdf",
+      datasheet: "/Tsecond_BRYCK-AI_datasheet.pdf",
       modelSrc: "/BRYCK_Model-1.glb",
-      img: "/productsOPT/BRYCKAI_Logo.webp",
+      img: "/productsNewOPT/BRYCKAI_Logo.webp",
       name: "BRYCK AI",
       activelink: "/products/edge-ai?tab=bryck-ai",
       AI: true,
@@ -77,9 +77,9 @@ const BryBlockV2 = () => {
     },
     {
       src: "/publicOPT/block-image.webp",
-      datasheet: "/datasheet/BRYCK-block2.pdf",
+      datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
       modelSrc: "/bryck_block-v1.0.glb",
-      img: "/productsOPT/BRYCKBlock_Logo.webp",
+      img: "/productsNewOPT/BRYCKBlock_Logo.webp",
       activelink: "/products/edge-storage?tab=bryck-block",
       name: "BRYCK Block (U.2)",
       content: "World's First 128 TB Fault Tolerance U.2 SSD",
@@ -94,9 +94,9 @@ const BryBlockV2 = () => {
     },
     {
       src: "/publicOPT/ai-drive-front.webp",
-      datasheet: "/datasheet/AI_Drive2.pdf",
+      datasheet: "/Tsecond_AI_Drive_datasheet.pdf",
       modelSrc: "/Block-AI-Drive.glb",
-      img: "/productsOPT/ai-drive-logo.webp",
+      img: "/productsNewOPT/ai-drive-logo.webp",
       name: "AI Drive (U.2)",
       activelink: "/products/edge-ai?tab=ai-drive",
       AI: true,
@@ -112,9 +112,9 @@ const BryBlockV2 = () => {
     },
     {
       src: "/publicOPT/BRYCK-Mini1.webp",
-      datasheet: "/datasheet/BRYCK_Mini2.pdf",
+      datasheet: "/Tsecond_BRYCK-Mini2_datasheet.pdf",
       modelSrc: "/Bryck-Block.glb",
-      img: "/productsOPT/BRYCKMini_Logo.webp",
+      img: "/productsNewOPT/BRYCKMini_Logo.webp",
       name: "BRYCK Mini",
       activelink: "/products/edge-storage?tab=bryck-mini",
       content:
@@ -130,9 +130,9 @@ const BryBlockV2 = () => {
     },
     {
       src: "/publicOPT/BRYCK-Mini1.webp",
-      datasheet: "/datasheet/BRYCK AI_Mini2.pdf",
+      datasheet: "/Tsecond_BRYCK-AI-Mini_datasheet.pdf",
       modelSrc: "/Bryck-Block.glb",
-      img: "/productsOPT/BRYCKAIMini_Logo.webp",
+      img: "/productsNewOPT/BRYCKAIMini_Logo.webp",
       name: "BRYCK AI Mini",
       activelink: "/products/edge-ai?tab=bryck-ai-mini",
       AI: true,
@@ -148,8 +148,8 @@ const BryBlockV2 = () => {
       },
     },
     {
-      src: "/productsOPT/Bryck Ai Cube.webp",
-      datasheet: "/datasheet/Tsecond_BRYCK AI CUBE_Datasheet.pdf",
+      src: "/productsNewOPT/Bryck-Ai-Cube.webp",
+      datasheet: "/Tsecond_BRYCK-AI-CUBE_datasheet.pdf",
       modelSrc: "/Bryck-Block.glb",
       img: "",
       name: "BRYCK AI Cube",
@@ -216,7 +216,7 @@ const BryBlockV2 = () => {
 
         <div className="flex flex-col-reverse lg:flex-row gap-4 lg:h-[500px] ">
           {/* Content Area */}
-          <div className="flex-1 !bg-[var(--white-gray)] rounded-lg content-threesixty overflow-hidden relative">
+          <div className="flex-1 !bg-[var(--white-gray)] rounded-[10px] content-threesixty overflow-hidden relative">
             <div className="flex flex-col md:flex-row md:items-center h-full">
               {/* Left: Image */}
               <div className="absolute md:top-15 md:left-15">
@@ -335,18 +335,17 @@ const BryBlockV2 = () => {
                         className="gradient-bg-btn min-w-[170px] md:min-w-0"
                         onClick={() => router.push(`${activeTab?.activelink}`)}
                       >
-                        Learn More
+                        Know More
                       </button>
                       <div className="gradient-btn-wrapper min-w-[170px] md:min-w-0">
-                        <button
+                        <a
                           className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
-                          onClick={() =>
-                            window.open(`${activeTab?.datasheet}`, "_blank")
-                          }
+                          href={activeTab?.datasheet}
+                          download
                         >
                           <FiDownloadCloud />
                           Datasheet
-                        </button>
+                        </a>
                       </div>
                     </div>
                   </div>
@@ -356,7 +355,7 @@ const BryBlockV2 = () => {
           </div>
           {/* Navigation Tabs */}
           <div className="lg:w-[17%] px-1 lg:px-4 overflow-auto flex-shrink-0">
-            <nav className="relative rounded-lg pt-[5px]">
+            <nav className="relative rounded-[10px] pt-[5px]">
               {/* Mobile Dropdown */}
               <div className="block lg:hidden mb-4">
                 <Select

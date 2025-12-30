@@ -191,7 +191,7 @@ const Navbar = () => {
       ],
     },
     "About Us": {
-      title: "About TSecond",
+      title: "About Tsecond",
       alignment: "center",
       items: [
         { name: "Our Team", desc: "Redefining Data Mobility and Edge AI" },

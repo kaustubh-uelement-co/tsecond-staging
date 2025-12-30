@@ -1,5 +1,5 @@
 export default function robots() {
-  const BASE_URL = "http://localhost:3000";
+  const BASE_URL = "https://tsecond.ai/";
 
   return {
     rules: [

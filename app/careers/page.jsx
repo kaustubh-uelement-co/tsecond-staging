@@ -1,28 +1,27 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
-import PageLoader from "@components/global/PageLoder";
-
-const CareersPage = dynamic(() => import("../../components/CareersPage/Careers"), { ssr: false });
+import PageLoader from "@components/global/PageLoader2";
+import Careers from "@components/CareersPage/Careers";
 
 export const metadata = {
-  title: "Careers | TSecond",
+  title: "Careers | Tsecond",
   description:
-    "Join TSecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
+    "Join Tsecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
   alternates: {
-    canonical: "https://tsecondtest.thedigitaldrift.in/careers",
+    canonical: "https://tsecond.ai/careers",
   },
   openGraph: {
-    title: "Careers | TSecond",
+    title: "Careers | Tsecond",
     description:
-      "Join TSecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
-    url: "https://tsecondtest.thedigitaldrift.in/careers",
-    siteName: "TSecond",
+      "Join Tsecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
+    url: "https://tsecond.ai/careers",
+    siteName: "Tsecond",
     images: [
       {
-        url: "https://tsecondtest.thedigitaldrift.in/contactOPT/tsecond-office-1.webp",
+        url: "https://tsecond.ai/contact/tsecond-office-1.jpg",
         width: 1200,
         height: 630,
-        alt: "Careers at TSecond",
+        alt: "Careers at Tsecond",
       },
     ],
     locale: "en_US",
@@ -30,17 +29,17 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Careers | TSecond",
+    title: "Careers | Tsecond",
     description:
-      "Join TSecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
-    images: ["https://tsecondtest.thedigitaldrift.in/contactOPT/tsecond-office-1.webp"],
+      "Join Tsecond and be part of a team shaping the future of innovation. Explore open positions and grow your career with us.",
+    images: ["https://tsecond.ai/contact/tsecond-office-1.jpg"],
   },
 };
 
 export default function Page() {
   return (
     <Suspense fallback={<PageLoader />}>
-      <CareersPage />
+      <Careers />
     </Suspense>
   );
 }

@@ -21,9 +21,9 @@ const BryBlockV4 = () => {
   const tabs = [
     {
       src: "/publicOPT/BRYCK1.webp",
-      datasheet: "/datasheet/BRYCK Platform_Datasheet.pdf",
+     datasheet: "/Tsecond_BRYCK_datasheet.pdf",
       modelSrc: "/BRYCK_Model-1.glb",
-      img: "/productsOPT/BRYCK-Logo.webp",
+      img: "/productsNewOPT/BRYCK-Logo.webp",
       name: "BRYCK",
       activelink: "/products/edge-storage?tab=bryck",
       content: "Activating the Data that runs the world",
@@ -38,9 +38,9 @@ const BryBlockV4 = () => {
     },
     {
       src: "/publicOPT/BRYCK1.webp",
-      datasheet: "/datasheet/BRYCK-AI2.pdf",
+     datasheet: "/Tsecond_BRYCK-AI_datasheet.pdf",
       modelSrc: "/BRYCK_Model-1.glb",
-      img: "/productsOPT/BRYCKAI_Logo.webp",
+      img: "/productsNewOPT/BRYCKAI_Logo.webp",
       name: "BRYCK AI",
       activelink: "/products/edge-ai?tab=bryck-ai",
       AI: true,
@@ -57,9 +57,9 @@ const BryBlockV4 = () => {
     },
     {
       src: "/publicOPT/block-image.webp",
-      datasheet: "/datasheet/BRYCK-block2.pdf",
+     datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
       modelSrc: "/bryck_block-v1.0.glb",
-      img: "/productsOPT/BRYCKBlock_Logo.webp",
+      img: "/productsNewOPT/BRYCKBlock_Logo.webp",
       activelink: "/products/edge-storage?tab=bryck-block",
       name: "BRYCK Block (U.2)",
       content: "World's First 128 TB Fault Tolerance U.2 SSD",
@@ -74,9 +74,9 @@ const BryBlockV4 = () => {
     },
     {
       src: "/publicOPT/ai-drive-front.webp",
-      datasheet: "/datasheet/AI_Drive2.pdf",
+      datasheet: "/Tsecond_AI_Drive_datasheet.pdf",
       modelSrc: "/Block-AI-Drive.glb",
-      img: "/productsOPT/ai-drive-logo.webp",
+      img: "/productsNewOPT/ai-drive-logo.webp",
       name: "AI Drive (U.2)",
       activelink: "/products/edge-ai?tab=ai-drive",
       AI: true,
@@ -92,9 +92,9 @@ const BryBlockV4 = () => {
     },
     {
       src: "/publicOPT/BRYCK-Mini1.webp",
-      datasheet: "/datasheet/BRYCK_Mini2.pdf",
+      datasheet: "/Tsecond_BRYCK-Mini2_datasheet.pdf",
       modelSrc: "/Bryck-Block.glb",
-      img: "/productsOPT/BRYCKMini_Logo.webp",
+      img: "/productsNewOPT/BRYCKMini_Logo.webp",
       name: "BRYCK Mini",
       activelink: "/products/edge-storage?tab=bryck-mini",
       content:
@@ -110,9 +110,9 @@ const BryBlockV4 = () => {
     },
     {
       src: "/publicOPT/BRYCK-Mini1.webp",
-      datasheet: "/datasheet/BRYCK AI_Mini2.pdf",
+       datasheet: "/Tsecond_BRYCK-AI-Mini_datasheet.pdf",
       modelSrc: "/Bryck-Block.glb",
-      img: "/productsOPT/BRYCKAIMini_Logo.webp",
+      img: "/productsNewOPT/BRYCKAIMini_Logo.webp",
       name: "BRYCK AI Mini",
       activelink: "/products/edge-ai?tab=bryck-ai-mini",
       AI: true,
@@ -128,8 +128,8 @@ const BryBlockV4 = () => {
       },
     },
     {
-      src: "/productsOPT/Bryck Ai Cube.webp",
-      datasheet: "/datasheet/Tsecond_BRYCK AI CUBE_Datasheet.pdf",
+      src: "/productsNewOPT/Bryck-Ai-Cube.webp",
+      datasheet: "/Tsecond_BRYCK-AI-CUBE_datasheet.pdf",
       modelSrc: "/Bryck-Block.glb",
       img: "",
       name: "BRYCK AI Cube",
@@ -229,9 +229,8 @@ const BryBlockV4 = () => {
                       src={tab.src}
                       alt={tab.name}
                       fill
-                      className={`object-contain transition-opacity duration-300 ${
-                        loadedImages[index] ? "opacity-100" : "opacity-0"
-                      }`}
+                      className={`object-contain transition-opacity duration-300 ${loadedImages[index] ? "opacity-100" : "opacity-0"
+                        }`}
                       sizes="(max-width: 768px) 100vw, 600px"
                       priority={index === 0}
                     />
@@ -264,15 +263,16 @@ const BryBlockV4 = () => {
                       className="gradient-bg-btn min-w-[170px]"
                       onClick={() => router.push(tab.activelink)}
                     >
-                      Learn More
+                      Know More
                     </button>
-                    <button
-                      className="px-6 py-3 rounded-full bg-black text-white font-semibold flex items-center justify-center gap-2 hover:bg-gray-800 transition min-w-[170px]"
-                      onClick={() => window.open(tab.datasheet, "_blank")}
+                    <a
+                      className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
+                      href={tab.datasheet}
+                      download
                     >
                       <FiDownloadCloud />
                       Datasheet
-                    </button>
+                    </a>
                   </div>
                 </div>
               </SwiperSlide>

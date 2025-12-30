@@ -18,17 +18,18 @@ export default function ContactUs() {
       address: "Suite# 110, 1735, N 1st St, San Jose, CA - 95112 (USA)",
       map: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3170.901588996827!2d-121.9179914!3d37.3685054!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fcb52df48cb45%3A0x646f16a6e6a90b88!2sTsecond%20Inc.!5e0!3m2!1sen!2sin!4v1758184772930!5m2!1sen!2sin",
       mapLink:
-        "https://www.google.com/maps/place/Tsecond+Inc/@37.3685054,-121.9179914,17z",
+        "https://www.google.com/maps/place/Tsecond+Inc./@37.3685054,-121.9154165,17z/data=!3m2!4b1!5s0x808fcb8dd6c83583:0x37d0e684ca875cf4!4m6!3m5!1s0x808fcb52df48cb45:0x646f16a6e6a90b88!8m2!3d37.3685054!4d-121.9154165!16s%2Fg%2F11hxk9s6x6?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
       phone: "+1 6123 4567",
       email: "info@tsecond.ai",
     },
+
     {
       city: "Bangalore, India",
       address:
         "Tsecond · 3rd Floor, B, Wing 20, Salarpuria Sattva Knowledge Court, 21, 7th Cross Rd, Green Domain Layout, EPIP Zone, Brookefield, Bengaluru, Karnataka - 560048 (India)",
       map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9617024876807!2d77.70724007793858!3d12.974301354701662!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae11a0b649f9c7%3A0xba96fc48b712399f!2sTsecond!5e0!3m2!1sen!2sin!4v1758184911369!5m2!1sen!2sin",
       mapLink:
-        "https://www.google.com/maps/place/Tsecond/@12.9743013,77.7072400,17z",
+        "https://www.google.com/maps/place/Tsecond/@12.9743066,77.7072455,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae11a0b649f9c7:0xba96fc48b712399f!8m2!3d12.9743014!4d77.712111!16s%2Fg%2F11vr570bln?entry=tts&g_ep=EgoyMDI1MTIwOS4wIPu8ASoASAFQAw%3D%3D&skid=6e2108bd-29e3-4bb4-8193-bccf0d6c33a8",
       phone: "+91 11-2345-6789",
       email: "info@tsecond.ai",
     },
@@ -39,7 +40,7 @@ export default function ContactUs() {
       {
         question: "How to create an account?",
         answer:
-          "To create an account, find the 'Sign up' or 'Create account' button, fill out the registration form with your details, verify your email, and log in.",
+          "To create an account, find the 'Sign up' or 'Create account' button, fill out the registration form with your details, verify your email and log in.",
       },
       {
         question: "Have any trust issue?",
@@ -113,7 +114,7 @@ export default function ContactUs() {
       {
         question: "Do you provide training or tutorials?",
         answer:
-          "Yes, we provide user guides, tutorials, and demo videos to help you get started quickly.",
+          "Yes, we provide user guides, tutorials and demo videos to help you get started quickly.",
       },
     ],
   };
@@ -125,39 +126,29 @@ export default function ContactUs() {
 
   return (
     <div className="bg-[var(--background)] text-[var(--foreground)] transition-colors duration-300 ">
-      <div className="pt-10 mb-16">
+      <div className="md:pt-10 md:mb-16">
         <Breadcrumb breadObj={breadObj} />
       </div>
       <main className="">
-        <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-10 md:pb-16 3xl:pb-20  container-padding">
+        <div className=" w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-2 md:pb-6 3xl:pb-10 pt-8 md:pt-4 container-padding">
           <div className="title-content-gap">
-            <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[38px] !text-[28px]">
-              Connect with Us
-            </h2>
-            <h2
-              className="text-center title !font-mont-bold font-bold  md:!text-[31px] !text-[26px]"
-              style={{
-                background: "linear-gradient(90deg, #7214FF, #14B7FF)",
-                WebkitBackgroundClip: "text",
-                WebkitTextFillColor: "transparent",
-                backgroundClip: "text",
-              }}
-            >
+            <h2 className="text-center fl1 mb-2">Connect with Us</h2>
+            <h2 className="text-center fl3">
               Ready to accelerate your journey into hyperconverged, intelligent
               data ecosystems?
             </h2>
           </div>
         </div>
 
-        <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-5 md:pt-10 3xl:pt-12 container-padding bg-[#EEE] dark:bg-black ">
+        <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-6 md:10 container-padding bg-[#EEE] dark:bg-black ">
           <div className="text-center title-content-gap">
             <div className="flex items-center flex-col justify-center mb-2">
-              <h2 className="title">Our Locations</h2>
+              <h2 className="fl1">Our Locations</h2>
             </div>
           </div>
 
           {/* Enhanced Location Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6 lg:gap-8 ">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 ">
             {locationsData.map((loc, i) => (
               <div
                 key={i}
@@ -171,9 +162,7 @@ export default function ContactUs() {
                       <MapPin size={20} className="text-white" />
                     </div>
                     <div className="flex-1">
-                      <h3 className="text-lg sm:text-xl font-bold text-[var(--foreground)] mb-1">
-                        {loc.city}
-                      </h3>
+                      <h3 className="fl3 mb-1">{loc.city}</h3>
                     </div>
                   </div>
                 </div>
@@ -203,7 +192,7 @@ export default function ContactUs() {
                       </div>
                       <a
                         // href={`tel:${loc.phone}`}
-                        className="text-sm font-medium text-[var(--foreground)] hover:text-purple-600 transition-colors"
+                        className="fl5 hover:text-purple-600 transition-colors"
                       >
                         {loc.address}
                       </a>
@@ -215,7 +204,7 @@ export default function ContactUs() {
                       </div>
                       <a
                         href={`mailto:${loc.email}`}
-                        className="text-sm font-medium text-[var(--foreground)] hover:text-purple-600 transition-colors truncate"
+                        className="fl5 hover:text-purple-600 transition-colors truncate"
                       >
                         {loc.email}
                       </a>
@@ -232,12 +221,13 @@ export default function ContactUs() {
           </div>
         </div>
 
-        <section
-          className="relative h-[400px] sm:h-[600px] flex items-center justify-center bg-cover bg-center"
-          style={{ backgroundImage: `url('/contactOPT/tsecond-office-1.webp')` }}
-        >
+        <section className="relative w-full">
+          <img
+            src="/products/subpage/block-u.2-device-ad.png"
+            alt="Product banner"
+            className="w-full h-auto object-contain"
+          />
           <div className="absolute inset-0 bg-black/20"></div>
-          <div className="relative z-10 text-center container-padding"></div>
         </section>
       </main>
     </div>

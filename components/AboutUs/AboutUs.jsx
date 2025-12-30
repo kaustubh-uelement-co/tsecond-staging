@@ -31,47 +31,41 @@ export default function AboutUs() {
 
   return (
     <div className="w-full bg-[var(--background)] text-[var(--foreground)] transition-colors duration-300">
-      <div className=" pt-10 mb-16">
+      <div className="md:pt-10 md:mb-16">
         <Breadcrumb breadObj={breadObj} />
       </div>
 
       {/* Hero Section */}
 
-      <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-10 md:pb-16 3xl:pb-20  container-padding">
+      <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-10 md:pb-16 3xl:pb-20 pt-8 md:pt-0 container-padding">
         <div className="title-content-gap">
-          <h2 className="text-center title !font-mont-bold font-bold mb-2 md:!text-[38px] !text-[28px]">
+          <h2 className="text-center fl1 mb-4 ">
             About Tsecond
           </h2>
           <h2
-            className="text-center title !font-mont-bold font-bold  md:!text-[34px] !text-[26px]"
-            style={{
-              background: "linear-gradient(90deg, #7214FF, #14B7FF)",
-              WebkitBackgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-              backgroundClip: "text",
-            }}
+            className="text-center fl3"
           >
-            Empowering organizations to act faster, think smarter, and operate
+            Empowering organizations to act faster, think smarter and operate
             anywhere
           </h2>
         </div>
-        <div className="text-center desc text-[var(--muted)] md:w-[80%] w-full">
+        <div className="text-center fl4 md:w-[80%] w-full">
           We believe the most powerful decisions happen at the edge—where speed,
-          resilience, and intelligence converge. Whether you’re defending
+          resilience and intelligence converge. Whether you’re defending
           nations, securing infrastructure, or driving innovation, Tsecond is
           your force multiplier at the tactical edge.
         </div>
       </div>
 
       <section
-        className="relative h-[400px] md:h-[600px] 3xl:h-[700px] flex items-center justify-center bg-cover bg-center"
+        className="relative h-[225px] sm:h-[400px] lg:h-[600px] 3xl:h-[700px] flex items-center justify-center bg-cover bg-center"
       // style={{ backgroundImage: `url('/aboutimages/optimise/tsec-team-main-web.webp')` }}
       >
         <Image
           src="/aboutimages/optimise/tsec-team-main-web.webp"
           alt="Tsecond team working on edge AI infrastructure"
           fill
-          className="object-cover"
+          className="md:object-cover"
           loading="lazy"
           decoding="async"
           sizes="(max-width:640px) 100vw, (max-width:1024px) 100vw, 1200px"
@@ -85,7 +79,7 @@ export default function AboutUs() {
       {/* Our Story */}
       <section className="section-block-padding container-padding">
         <div className="w-full flex flex-col">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
             {/* First image */}
             <div className="relative w-full h-44 md:h-88 overflow-hidden rounded-xl shadow-lg">
               <Image
@@ -217,7 +211,7 @@ export default function AboutUs() {
       </section> */}
 
       {/* Our Leaders */}
-      <section className="section-block-padding container-padding">
+      <section className="pb-10 md:pb-16 3xl:pb-20 container-padding">
         <div className="">
           <OurLeaders />
         </div>

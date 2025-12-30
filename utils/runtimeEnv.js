@@ -1,26 +1,54 @@
-const runtimeEnv =
-  typeof window !== "undefined" && window.__ENV ? window.__ENV : {};
+const getRuntimeEnv = () =>
+  typeof window !== "undefined" && window.__ENV__ ? window.__ENV__ : {};
 
-const loadViteEnv = () => {
-  try {
-    return import.meta.env || {};
-  } catch (error) {
-    return {};
+const buildEnv =
+  typeof process !== "undefined" && process.env ? process.env : {};
+
+const readValue = (key, fallback = "") => {
+  const runtimeValue = getRuntimeEnv()?.[key];
+  if (runtimeValue !== undefined && runtimeValue !== "") {
+    return runtimeValue;
   }
+
+  const builtValue = buildEnv[key];
+  if (builtValue !== undefined && builtValue !== "") {
+    return builtValue;
+  }
+
+  return fallback;
 };
 
-const normalizeBaseUrl = (url) => {
-  if (!url) return "";
-  return url.endsWith("/") ? url.slice(0, -1) : url;
-};
+const trimTrailingSlash = (value) =>
+  typeof value === "string" ? value.replace(/\/+$/, "") : value;
 
-const viteEnv = loadViteEnv();
+const defaultApiBase =
+  (typeof process !== "undefined" && process.env?.NODE_ENV === "production"
+    ? ""
+    : "http://localhost:5000") || "";
 
-export const API_BASE_URL = normalizeBaseUrl(
-  runtimeEnv.VITE_API_BASE_URL ?? viteEnv.VITE_API_BASE_URL ?? ""
+const resolveApiBaseUrl = () =>
+  trimTrailingSlash(readValue("NEXT_PUBLIC_API_BASE_URL", defaultApiBase));
+
+export const getApiBaseUrl = () => resolveApiBaseUrl();
+
+export const API_BASE_URL = getApiBaseUrl();
+
+export const getInternalSecret = () =>
+  readValue(
+    "NEXT_PUBLIC_INTERNAL_SECRET",
+    readValue("INTERNAL_SECRET", ""),
+  );
+
+export const INTERNAL_SECRET = getInternalSecret();
+
+export const RECAPTCHA_SITE_KEY = readValue(
+  "NEXT_PUBLIC_RECAPTCHA_SITE_KEY",
+  "",
 );
 
-export const INTERNAL_SECRET =
-  runtimeEnv.VITE_INTERNAL_SECRET ?? viteEnv.VITE_INTERNAL_SECRET ?? "";
-
-export const buildApiUrl = (path = "") => `${API_BASE_URL}${path}`;
+export const buildApiUrl = (path = "") => {
+  const baseUrl = getApiBaseUrl();
+  if (!path) return baseUrl || "";
+  const normalizedPath = path.startsWith("/") ? path : `/${path}`;
+  return `${baseUrl || ""}${normalizedPath}`;
+};

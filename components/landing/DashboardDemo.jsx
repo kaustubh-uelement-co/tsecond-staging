@@ -27,10 +27,10 @@ const DashboardDemo = () => {
   const slides = [
     {
       id: 1,
-      title: "/productsOPT/DataDart.webp",
+      title: "/productsNewOPT/DataDart.webp",
       subtitle: "Data Migration Made Effortless",
       description:
-        "Tsecond DataDart is a unified, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption, and seamless integration for rapid, reliable, and physically secure transfers across enterprise, government, and defense operations.",
+        "Tsecond DataDart is a unified, high-capacity data transport service that enables organizations to migrate any volume of data (up to petabytes) without network limitations. Using rugged BRYCK hardware, DataDart securely moves data to and from any cloud or on-premise location, with end-to-end management, encryption and seamless integration for rapid, reliable and physically secure transfers across enterprise, government and defense operations.",
       image: "/dashboarddemoOPT/datadart.webp",
       primaryBtn: "Know More",
       redirectlink: "https://datadart.services/",
@@ -40,24 +40,24 @@ const DashboardDemo = () => {
       bottomSubtitle:
         "Data Dart delivers the flexibility to transport any capacity between edges, clouds and data centers.",
       highlights: [
-        "Migrate Multiple PB's of data simultaneously",
+        "Migrate Multiple Petabytes of data simultaneously",
         "Cloud Agnostic",
         "Move 1PB daily",
       ],
     },
     {
       id: 2,
-      title: "/productsOPT/BRONTO_STORlogo.webp",
+      title: "/productsNewOPT/BRONTO_STORlogo.webp",
       subtitle: "Scale Out Software-Defined Storage",
       description:
-        "BRONTO STOR is a scale-out software-defined storage platform designed for exabyte-level capacity and high-performance access at enterprise scale. It features unified storage architecture, self-healing data protection, multi-protocol access, and strong data security, making it ideal for modern AI/ML workloads, HPC, data analytics, and containerized deployments. Its cloud-native design, Kubernetes support, multi-site WAN replication, and simplified management enable robust and flexible solutions for demanding applications across various industries.",
+        "BRONTO STOR is a scale-out software-defined storage platform designed for exabyte-level capacity and high-performance access at enterprise scale. It features unified storage architecture, self-healing data protection, multi-protocol access and strong data security, making it ideal for modern AI/ML workloads, HPC, data analytics and containerized deployments. Its cloud-native design, Kubernetes support, multi-site WAN replication and simplified management enable robust and flexible solutions for demanding applications across various industries.",
       image: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
       primaryBtn: "Know More",
       redirectlink: "/products/data-center?tab=bronto-stor",
       secondaryBtn: "Schedule a Demo",
       bottomTitle: "MADE FOR EXABYTES CAPABILITY",
       bottomSubtitle:
-        "Scalable, software-defined data platform built for exabyte-level AI/ML, cloud, and enterprise workloads—offering unified storage, self-healing protection, and multi-protocol access with cloud-native flexibility.",
+        "Scalable, software-defined data platform built for exabyte-level AI/ML, cloud and enterprise workloads—offering unified storage, self-healing protection and multi-protocol access with cloud-native flexibility.",
       highlights: [
         "Up to 3 PB NVMe storage per server",
         "Up to 8000 server nodes",
@@ -66,10 +66,10 @@ const DashboardDemo = () => {
     },
     {
       id: 3,
-      title: "/productsOPT/bryck-oslogo3.webp",
+      title: "/productsNewOPT/bryck-oslogo.webp",
       subtitle: "Activating Data That Runs World",
       description:
-        "BRYCK OS is an advanced edge computing platform from Tsecond, designed to bring large-scale data processing and AI inferencing directly to the edge. It integrates storage and AI processing into a single unit, enabling real-time decision-making without reliance on cloud infrastructure, thereby overcoming network limitations and the challenges of enormous data volumes.Empowering enterprises by transforming edge data into immediate, actionable intelligence, ensuring low latency, data privacy, and autonomy. It is built on an ontology and leverages industrial AI to enhance visibility and adaptability across the entire product lifecycle",
+        "BRYCK OS is an advanced edge computing platform from Tsecond, designed to bring large-scale data processing and AI inferencing directly to the edge. It integrates storage and AI processing into a single unit, enabling real-time decision-making without reliance on cloud infrastructure, thereby overcoming network limitations and the challenges of enormous data volumes.Empowering enterprises by transforming edge data into immediate, actionable intelligence, ensuring low latency, data privacy and autonomy. It is built on an ontology and leverages industrial AI to enhance visibility and adaptability across the entire product lifecycle",
       image: "/dashboarddemoOPT/bryck-os.webp",
       primaryBtn: "Know More",
       redirectlink: "/products/data-center?tab=bronto-stor",
@@ -165,7 +165,7 @@ const DashboardDemo = () => {
                   {/* Title and Subtitle */}
                   <div>
                     {slide.bottomTitle && (
-                      <h3 className="text-white uppercase font-poppins-bold font-bold text-[18px] md:text-[24px] mb-3 leading-tight">
+                      <h3 className="text-white uppercase font-poppins-semibold text-[18px] md:text-[24px] mb-3 leading-tight">
                         {slide.bottomTitle}
                       </h3>
                     )}

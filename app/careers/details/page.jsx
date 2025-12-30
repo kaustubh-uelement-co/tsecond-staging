@@ -1,15 +1,11 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import PageLoader from "@components/global/PageLoder";
+import PageLoader from "@components/global/PageLoader2";
 import { jobsData } from "../../../data/jobsData";
+import CareerDetails from "@components/CareersPage/CareerDetails";
 
-const CareerDetails = dynamic(
-  () => import("../../../components/CareersPage/CareerDetails"),
-  { ssr: false }
-);
-
-const siteUrl = "https://tsecondtest.thedigitaldrift.in"; // change if different
+const siteUrl = "https://tsecond.ai"; // change if different
 
 function getJobById(id) {
   const idx = Number.isFinite(id) ? id : NaN;
@@ -22,12 +18,15 @@ function buildJsonLd(job, url) {
     "@context": "https://schema.org/",
     "@type": "JobPosting",
     title: job.title,
-    description: String(job.description || job.title || job.summary || "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim(),
+    description: String(job.description || job.title || job.summary || "")
+      .replace(/<[^>]*>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim(),
     datePosted: job.datePosted || new Date().toISOString(),
     employmentType: job.jobType || "FULL_TIME",
     hiringOrganization: {
       "@type": "Organization",
-      name: "TSecond",
+      name: "Tsecond",
       sameAs: siteUrl,
       logo: `${siteUrl}/contactOPT/tsecond-office-1.webp`,
     },
@@ -49,7 +48,7 @@ export async function generateMetadata({ searchParams }) {
 
   if (!job) {
     return {
-      title: "Career Details | TSecond",
+      title: "Career Details | Tsecond",
       description: "Job not found.",
       robots: {
         index: false,
@@ -59,7 +58,7 @@ export async function generateMetadata({ searchParams }) {
   }
 
   const url = `${siteUrl}/careers/details?id=${id}`;
-  const title = `${job.title} | Careers at TSecond`;
+  const title = `${job.title} | Careers at Tsecond`;
   const description = job.description || job.summary || job.title;
   const ogImage = `${siteUrl}/contactOPT/tsecond-office-1.webp`;
 
@@ -71,7 +70,7 @@ export async function generateMetadata({ searchParams }) {
       title,
       description,
       url,
-      siteName: "TSecond",
+      siteName: "Tsecond",
       images: [
         {
           url: ogImage,
@@ -95,8 +94,8 @@ export async function generateMetadata({ searchParams }) {
       index: true,
       follow: true,
     },
-  }
-};
+  };
+}
 
 export default function Page({ searchParams }) {
   const id = parseInt(searchParams?.id);

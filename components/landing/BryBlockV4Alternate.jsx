@@ -21,8 +21,8 @@ const BryBlockV4Alternate = () => {
   const tabs = [
     {
       src: "/publicOPT/BRYCK1.webp",
-      datasheet: "/datasheet/BRYCK Platform_Datasheet.pdf",
-      img: "/productsOPT/BRYCK-Logo.webp",
+      datasheet: "/Tsecond_BRYCK_datasheet.pdf",
+      img: "/productsNewOPT/BRYCK-Logo.webp",
       name: "BRYCK",
       activelink: "/products/edge-storage?tab=bryck",
       content:
@@ -31,8 +31,8 @@ const BryBlockV4Alternate = () => {
     },
     {
       src: "/publicOPT/BRYCK1.webp",
-      datasheet: "/datasheet/BRYCK-AI2.pdf",
-      img: "/productsOPT/BRYCKAI_Logo.webp",
+      datasheet: "/Tsecond_BRYCK-AI_datasheet.pdf",
+      img: "/productsNewOPT/BRYCKAI_Logo.webp",
       name: "BRYCK AI",
       activelink: "/products/edge-ai?tab=bryck-ai",
       AI: true,
@@ -42,8 +42,8 @@ const BryBlockV4Alternate = () => {
     },
     {
       src: "/publicOPT/block-image.webp",
-      datasheet: "/datasheet/BRYCK-block2.pdf",
-      img: "/productsOPT/BRYCKBlock_Logo.webp",
+      datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
+      img: "/productsNewOPT/BRYCKBlock_Logo.webp",
       activelink: "/products/edge-storage?tab=bryck-block",
       name: "BRYCK Block (U.2)",
       content: "World's First 128 TB Fault Tolerance U.2 SSD",
@@ -51,8 +51,8 @@ const BryBlockV4Alternate = () => {
     },
     {
       src: "/publicOPT/ai-drive-front.webp",
-      datasheet: "/datasheet/AI_Drive2.pdf",
-      img: "/productsOPT/ai-drive-logo.webp",
+      datasheet: "/Tsecond_AI_Drive_datasheet.pdf",
+      img: "/productsNewOPT/ai-drive-logo.webp",
       name: "AI Drive (U.2)",
       activelink: "/products/edge-ai?tab=ai-drive",
       AI: true,
@@ -61,8 +61,8 @@ const BryBlockV4Alternate = () => {
     },
     {
       src: "/publicOPT/BRYCK-Mini1.webp",
-      datasheet: "/datasheet/BRYCK_Mini2.pdf",
-      img: "/productsOPT/BRYCKMini_Logo.webp",
+      datasheet: "/Tsecond_BRYCK-Mini2_datasheet.pdf",
+      img: "/productsNewOPT/BRYCKMini_Logo.webp",
       name: "BRYCK Mini",
       activelink: "/products/edge-storage?tab=bryck-mini",
       content:
@@ -71,8 +71,8 @@ const BryBlockV4Alternate = () => {
     },
     {
       src: "/publicOPT/BRYCK-Mini1.webp",
-      datasheet: "/datasheet/BRYCK AI_Mini2.pdf",
-      img: "/productsOPT/BRYCKAIMini_Logo.webp",
+      datasheet: "/Tsecond_BRYCK-AI-Mini_datasheet.pdf",
+      img: "/productsNewOPT/BRYCKAIMini_Logo.webp",
       name: "BRYCK AI Mini",
       activelink: "/products/edge-ai?tab=bryck-ai-mini",
       AI: true,
@@ -81,8 +81,8 @@ const BryBlockV4Alternate = () => {
       highlights: ["Up to 256TB", "Up to 832 TOPS", "260W"],
     },
     {
-      src: "/productsOPT/Bryck Ai Cube.webp",
-      datasheet: "/datasheet/Tsecond_BRYCK AI CUBE_Datasheet.pdf",
+      src: "/productsNewOPT/Bryck-Ai-Cube.webp",
+      datasheet: "/Tsecond_BRYCK-AI-CUBE_datasheet.pdf",
       img: "",
       name: "BRYCK AI Cube",
       activelink: "/products/edge-storage?tab=bryck-cube",
@@ -171,9 +171,8 @@ const BryBlockV4Alternate = () => {
                       src={tab.src}
                       alt={tab.name}
                       fill
-                      className={`object-contain transition-opacity duration-300 ${
-                        loadedImages[index] ? "opacity-100" : "opacity-0"
-                      }`}
+                      className={`object-contain transition-opacity duration-300 ${loadedImages[index] ? "opacity-100" : "opacity-0"
+                        }`}
                       sizes="(max-width: 600px) 100vw, 480px"
                       priority={index === 0}
                     />
@@ -182,7 +181,7 @@ const BryBlockV4Alternate = () => {
                   <div className="flex items-center justify-center gap-0 w-full max-w-3xl mb-6 px-4">
                     {tab.highlights?.map((highlight, idx) => (
                       <React.Fragment key={idx}>
-                        <div className="bg-white rounded-lg px-4 py-3 text-center shadow-md border border-gray-200 flex-1 min-h-[85px] flex items-center justify-center">
+                        <div className="bg-white rounded-[10px] px-4 py-3 text-center shadow-md border border-gray-200 flex-1 min-h-[85px] flex items-center justify-center">
                           <span className="text-sm font-medium text-gray-800">
                             {highlight}
                           </span>
@@ -203,15 +202,16 @@ const BryBlockV4Alternate = () => {
                       className="gradient-bg-btn min-w-[170px]"
                       onClick={() => router.push(tab.activelink)}
                     >
-                      Learn More
+                      Know More
                     </button>
-                    <button
-                      className="px-6 py-2 rounded-full bg-black text-white font-semibold flex items-center justify-center gap-2 hover:bg-gray-800 transition min-w-[170px]"
-                      onClick={() => window.open(tab.datasheet, "_blank")}
+                    <a
+                      className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
+                      href={tab.datasheet}
+                      download
                     >
                       <FiDownloadCloud />
                       Datasheet
-                    </button>
+                    </a>
                   </div>
                 </div>
 
@@ -240,7 +240,7 @@ const BryBlockV4Alternate = () => {
                     <div className="flex items-center gap-0 mb-8">
                       {tab.highlights?.map((highlight, idx) => (
                         <React.Fragment key={idx}>
-                          <div className="bg-white rounded-lg px-3 py-4 text-center shadow-md border border-gray-200 w-[170px] min-h-[90px] flex items-center justify-center">
+                          <div className="bg-white rounded-[10px] px-3 py-4 text-center shadow-md border border-gray-200 w-[170px] min-h-[90px] flex items-center justify-center">
                             <span className="text-base font-medium text-gray-800 leading-tight">
                               {highlight}
                             </span>
@@ -263,15 +263,16 @@ const BryBlockV4Alternate = () => {
                         className="gradient-bg-btn min-w-[170px]"
                         onClick={() => router.push(tab.activelink)}
                       >
-                        Learn More
+                        Know More
                       </button>
-                      <button
-                        className="px-6 py-3 rounded-full bg-black text-white font-semibold flex items-center justify-center gap-2 hover:bg-gray-800 transition min-w-[170px]"
-                        onClick={() => window.open(tab.datasheet, "_blank")}
+                      <a
+                        className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
+                        href={tab.datasheet}
+                        download
                       >
                         <FiDownloadCloud />
                         Datasheet
-                      </button>
+                      </a>
                     </div>
                   </div>
 
@@ -286,9 +287,8 @@ const BryBlockV4Alternate = () => {
                       src={tab.src}
                       alt={tab.name}
                       fill
-                      className={`object-contain transition-opacity duration-300 ${
-                        loadedImages[index] ? "opacity-100" : "opacity-0"
-                      }`}
+                      className={`object-contain transition-opacity duration-300 ${loadedImages[index] ? "opacity-100" : "opacity-0"
+                        }`}
                       sizes="(max-width: 768px) 0px, 50vw"
                       priority={index === 0}
                     />

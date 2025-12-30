@@ -7,6 +7,8 @@ import {
   FaTwitter,
   FaLinkedinIn,
   FaMediumM,
+  FaFacebookSquare,
+  FaInstagramSquare,
 } from "react-icons/fa";
 import "react-phone-input-2/lib/style.css";
 import Link from "next/link";
@@ -14,24 +16,43 @@ import { useRouter } from "next/navigation";
 
 import Select from "react-select";
 import toast from "react-hot-toast";
-import { buildApiUrl, INTERNAL_SECRET } from "utils/runtimeEnv";
+import {
+  buildApiUrl,
+  getInternalSecret,
+  RECAPTCHA_SITE_KEY,
+} from "utils/runtimeEnv";
 import PhoneInput from "react-phone-input-2";
+import useSafeGoogleReCaptcha from "utils/useSafeGoogleReCaptcha";
+import { defenceText } from "utils/localize";
+import { FaLinkedin, FaSquareXTwitter } from "react-icons/fa6";
 
 export default function Footer() {
   const router = useRouter();
   const [theme, setTheme] = useState("light");
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const { executeRecaptcha } = useSafeGoogleReCaptcha();
 
   useEffect(() => {
-      const updateTheme = () => {
-        const currentTheme = localStorage.getItem("theme") || "light";
-        setTheme(currentTheme);
-      };
-  
-      updateTheme();
-      window.addEventListener("themeChange", updateTheme);
-      return () => window.removeEventListener("themeChange", updateTheme);
-    }, []);
+    if (window.location.hash === "#footer") {
+      setTimeout(() => {
+        const footer = document.getElementById("footer");
+        if (footer) {
+          footer.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 100);
+    }
+  }, [router]);
+
+  useEffect(() => {
+    const updateTheme = () => {
+      const currentTheme = localStorage.getItem("theme") || "light";
+      setTheme(currentTheme);
+    };
+
+    updateTheme();
+    window.addEventListener("themeChange", updateTheme);
+    return () => window.removeEventListener("themeChange", updateTheme);
+  }, []);
 
   const [formData, setFormData] = useState({
     name: "",
@@ -43,14 +64,14 @@ export default function Footer() {
   });
   const productOptions = [
     // EDGE AI Category
-    { value: "AI Drive (U.2)", label: "AI Drive (U.2)" },
+    { value: "AI Drive (U.2)", label: "AI Drive" },
     { value: "BRYCK AI CUBE", label: "BRYCK AI CUBE" },
     { value: "BRYCK AI Mini", label: "BRYCK AI Mini" },
     { value: "BRYCK AI Mini GPU", label: "BRYCK AI Mini GPU" },
     { value: "BRYCK AI", label: "BRYCK AI" },
 
     // EDGE STORAGE Category
-    { value: "BRYCK Block (U.2)", label: "BRYCK Block (U.2)" },
+    { value: "BRYCK Block (U.2)", label: "BRYCK Block" },
     { value: "BRYCK CUBE", label: "BRYCK CUBE" },
     { value: "BRYCK Mini", label: "BRYCK Mini" },
     { value: "BRYCK", label: "BRYCK" },
@@ -59,6 +80,7 @@ export default function Footer() {
     { value: "AI Rack", label: "AI Rack" },
     { value: "BRONTO STOR", label: "BRONTO STOR" },
     { value: "T2-FX", label: "T2-FX" },
+    { value: "T2-FXR", label: "T2-FXR" },
     { value: "T2-HX", label: "T2-HX" },
 
     // DATA MOVEMENT Category
@@ -141,12 +163,11 @@ export default function Footer() {
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    if( name === "name" || name === "company" || name === "product of"){
+    if (name === "name" || name === "company" || name === "product of") {
       const filtered = value.replace(/[^a-zA-Z\s'-]/g, "");
-      setFormData((prev) => ({ ...prev, [name] : filtered}));
-    }
-    else{
-      setFormData((prev) => ({ ...prev, [name] : value}));
+      setFormData((prev) => ({ ...prev, [name]: filtered }));
+    } else {
+      setFormData((prev) => ({ ...prev, [name]: value }));
     }
     validateForm(name, value);
   };
@@ -170,12 +191,26 @@ export default function Footer() {
 
     if (Object.keys(newErrors).length > 0) {
       toast.error("Please fill all required fields before submitting.");
+      setIsSubmitted(false);
       return;
     }
 
     const loadingToast = toast.loading("Submitting...");
 
     try {
+      // Check if executeRecaptcha is available
+      if (!executeRecaptcha) {
+        toast.error("reCAPTCHA not loaded. Please try again.", {
+          id: loadingToast,
+        });
+        setIsSubmitted(false);
+        return;
+      }
+
+      // Use executeRecaptcha from the hook instead of window.grecaptcha
+      const token = await executeRecaptcha("submit");
+
+      // Map frontend keys to backend API keys
       const apiFieldMap = {
         name: "full_name",
         company: "company_name",
@@ -191,12 +226,15 @@ export default function Footer() {
         payload[apiKey] = formData[key];
       });
 
+      payload["g-recaptcha-response"] = token;
+
       const headers = {
         "Content-Type": "application/json",
       };
 
-      if (INTERNAL_SECRET) {
-        headers["X-Internal-Secret"] = INTERNAL_SECRET;
+      const internalSecret = getInternalSecret();
+      if (internalSecret) {
+        headers["X-Internal-Secret"] = internalSecret;
       }
 
       const res = await fetch(buildApiUrl("/api/contact"), {
@@ -210,6 +248,7 @@ export default function Footer() {
         toast.error(errorMessage || "Submission failed. Please try again.", {
           id: loadingToast,
         });
+        setIsSubmitted(false);
         return;
       }
 
@@ -230,6 +269,7 @@ export default function Footer() {
       toast.error("Something went wrong. Please try again later.", {
         id: loadingToast,
       });
+      setIsSubmitted(false);
     }
   };
 
@@ -242,7 +282,7 @@ export default function Footer() {
       <div className="gap-12 flex flex-col-reverse lg:flex-row z-10 justify-between">
         {/* LEFT CONTENT */}
         <div className="z-10 3xl:flex-1 max-w-[1200px]">
-          <div className="mb-6">
+          <div className="md:mb-6 mb-4">
             <img
               loading="lazy"
               src="/publicOPT/tsecond-logo.webp"
@@ -252,8 +292,8 @@ export default function Footer() {
           </div>
 
           <div className="ml-2">
-            <p className="text-gray-300 mb-6 leading-relaxed text-[12px] sm:text-[14px] 3xl:text-[16px]">
-              Tsecond is a defense-tech company specializing in
+            <p className="!text-gray-300 md:mb-10 mb-6 leading-relaxed fl4">
+              Tsecond is a {defenceText()}-tech company specializing in
               mission-critical, low-SWaP Edge AI and storage infrastructure for
               tactical operations. Its hyperconverged BRYCK platform integrates
               AI inferencing, petabyte-scale storage and high-performance
@@ -266,11 +306,9 @@ export default function Footer() {
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 md:mb-10 mb-14">
               <div>
                 <Link href={"/products"}>
-                  <h3 className="font-semibold mb-3 text-[14px] sm:text-[16px] 3xl:text-[18px]">
-                    Products
-                  </h3>
+                  <h3 className="mb-3 fl3 !text-white">Products</h3>
                 </Link>
-                <ul className="text-gray-400 space-y-2 text-[13px] sm:text-[14px] 3xl:text-[16px]">
+                <ul className="!text-gray-400 space-y-2 fl4">
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/products/edge-ai"}>EdgeAI</Link>
                   </li>
@@ -281,7 +319,7 @@ export default function Footer() {
                     <Link href={"/products/drive"}> Drives</Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
-                    <Link href={"/products/data-center"}>Data Center</Link>
+                    <Link href={"/products/data-center?tab=ai-rack"}>Data Center</Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
                     <a
@@ -296,13 +334,11 @@ export default function Footer() {
               </div>
 
               <div>
-                <h3 className="font-semibold mb-3 text-[14px] sm:text-[16px] 3xl:text-[18px]">
-                  Industries
-                </h3>
-                <ul className="text-gray-400 space-y-2 text-[13px] sm:text-[14px] 3xl:text-[16px]">
+                <h3 className="mb-3 fl3 !text-white">Industries</h3>
+                <ul className="!text-gray-400 space-y-2 fl4">
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/industries/federal-defence"}>
-                      Federal & Defense
+                      Federal & {defenceText({ capitalize: true })}
                     </Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
@@ -326,20 +362,15 @@ export default function Footer() {
               </div>
 
               <div>
-                <h3 className="font-semibold mb-3 text-[14px] sm:text-[16px] 3xl:text-[18px]">
-                  Support
-                </h3>
-                <ul className="text-gray-400 space-y-2 text-[13px] sm:text-[14px] 3xl:text-[16px]">
-                  <li className="hover:text-white cursor-pointer">
+                <h3 className="mb-3 fl3 !text-white">Resources</h3>
+                <ul className="!text-gray-400 space-y-2 fl4">
+                  {/* <li className="hover:text-white cursor-pointer">
                     <Link href={"/contact"}>Help Center</Link>
-                  </li>
+                  </li> */}
                   <li
                     className="hover:text-white cursor-pointer"
                     onClick={() =>
-                      window.open(
-                        "/datasheet/Tsecond-Privacy-Policy.pdf",
-                        "_blank"
-                      )
+                      window.open("/Tsecond-Privacy-Policy.pdf", "_blank")
                     }
                   >
                     Privacy Policy
@@ -353,16 +384,23 @@ export default function Footer() {
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/careers"}>Careers</Link>
                   </li>
+                  <li className="hover:text-white cursor-pointer">
+                    <Link href={"/sitemap"}>Sitemap</Link>
+                  </li>
                 </ul>
               </div>
 
               <div className="">
-                <h3 className="font-semibold mb-3 text-[14px] sm:text-[16px] 3xl:text-[18px]">
-                  Partnerships
-                </h3>
-                <ul className="text-gray-400 space-y-2 text-[13px] sm:text-[14px] 3xl:text-[16px]">
+                <h3 className="mb-3 fl3 !text-white">Partnerships</h3>
+                <ul className="!text-gray-400 space-y-2 fl4">
                   <li className="hover:text-white cursor-pointer">
-                    <Link href={"/solutions/partners"}>Tsecond-NVIDIA</Link>
+                    <Link href={"/solutions/partners"}>NVIDIA</Link>
+                  </li>
+                  <li className="hover:text-white cursor-pointer">
+                    <Link href={"/partners/devcom"}>US Army</Link>
+                  </li>
+                  <li className="hover:text-white cursor-pointer">
+                    <Link href={"/partners/bigbear-ai"}>BigBear.ai</Link>
                   </li>
 
                   {/* <li className="hover:text-white cursor-pointer">
@@ -407,62 +445,57 @@ export default function Footer() {
               </span>
             </div>
           </div> */}
-          <div className="absolute bottom-6">
-            <div className="flex gap-3 text-[20px] 3xl:text-[22px] md:mb-4">
-              <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
-                <a
-                  href="https://www.facebook.com/tsecond.inc/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FaFacebookF />
-                </a>
-              </div>
-              <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
-                <a
-                  href="https://www.instagram.com/tsecond.inc/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FaInstagram />
-                </a>
-              </div>
-              <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
-                <a
-                  href="https://x.com/tsecondinc"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FaTwitter />
-                </a>
-              </div>
-              <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
-                <a
-                  href="https://www.linkedin.com/company/tsecondinc/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FaLinkedinIn />
-                </a>
-              </div>
-              <div className="size-[40px] 3xl:size-[50px] hover:bg-gray-900 transition-all duration-300 ease-in-out grid place-content-center">
-                <a
-                  href="https://medium.com/@tsecond.inc"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FaMediumM />
-                </a>
-              </div>
+          <div className="absolute bottom-4 md:bottom-10">
+            <div className="flex gap-1 text-[18px] 3xl:text-[22px] md:mb-2">
+              <a
+                href="https://www.facebook.com/tsecond.inc/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                className="size-[38px] 3xl:size-[50px] grid place-content-center hover:bg-gray-900 transition-all duration-300 ease-in-out"
+              >
+                <FaFacebookSquare />
+              </a>
+
+              <a
+                href="https://www.instagram.com/tsecond.inc/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="size-[38px] 3xl:size-[50px] grid place-content-center hover:bg-gray-900 transition-all duration-300 ease-in-out"
+              >
+                <FaInstagramSquare />
+              </a>
+
+              <a
+                href="https://x.com/tsecondinc"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X (Twitter)"
+                className="size-[38px] 3xl:size-[50px] grid place-content-center hover:bg-gray-900 transition-all duration-300 ease-in-out"
+              >
+                <FaSquareXTwitter />
+              </a>
+
+              <a
+                href="https://www.linkedin.com/company/tsecondinc/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                className="size-[38px] 3xl:size-[50px] bg-black grid place-content-center hover:bg-gray-900 transition-all duration-300 ease-in-out"
+              >
+                <FaLinkedin  />
+              </a>
             </div>
-            <p className="text-gray-500 text-sm ml-4">
+
+            <p className="text-gray-500 text-sm ml-2">
               © {new Date().getFullYear()} Tsecond Inc. All Rights Reserved.
             </p>
           </div>
         </div>
 
         {/* RIGHT FORM */}
-        <div className="lg:min-w-[450px] flex justify-center items-start relative">
+        <div className="max-w-[550px] md:min-w-[450px] flex justify-center items-start relative mx-auto mt-8">
           <div className="w-full">
             <h1
               className="absolute -top-8 sm:-top-10 left-1/2 transform -translate-x-1/2 
@@ -473,7 +506,7 @@ export default function Footer() {
             </h1>
 
             <div className="bg-gray-700/20 backdrop-blur-[6px] border border-white/20 shadow-xl rounded-[10px] p-6 sm:p-8 z-10">
-              <h3 className="text-xl sm:text-2xl 3xl:text-3xl font-semibold text-center mb-6">
+              <h3 className="fl2 !text-white text-center mb-6">
                 Stay Ahead at the Edge
               </h3>
 
@@ -488,8 +521,9 @@ export default function Footer() {
                     value={formData.name}
                     onChange={handleChange}
                     className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 
-      px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.name ? "focus:ring-red-500" : "focus:ring-pink-500"
-                      }`}
+      px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+        errors.name ? "focus:ring-red-500" : "focus:ring-pink-500"
+      }`}
                     placeholder="Enter Name"
                   />
                   {isSubmitted && errors.phone && (
@@ -507,10 +541,11 @@ export default function Footer() {
                       type="text"
                       value={formData.company}
                       onChange={handleChange}
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.company
-                        ? "focus:ring-red-500"
-                        : "focus:ring-pink-500"
-                        }`}
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+                        errors.company
+                          ? "focus:ring-red-500"
+                          : "focus:ring-pink-500"
+                      }`}
                       placeholder="Company Name"
                     />
                     {isSubmitted && errors.phone && (
@@ -529,10 +564,11 @@ export default function Footer() {
                       type="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${errors.email
-                        ? "focus:ring-red-500"
-                        : "focus:ring-pink-500"
-                        }`}
+                      className={`w-full rounded-md bg-white/10 text-white placeholder-gray-400 px-3 py-2 lg:py-3 outline-none focus:ring-2 ${
+                        errors.email
+                          ? "focus:ring-red-500"
+                          : "focus:ring-pink-500"
+                      }`}
                       placeholder="Enter Email"
                     />
                     {isSubmitted && errors.phone && (
@@ -549,7 +585,7 @@ export default function Footer() {
                     <label className="block text-sm lg:text-base font-medium mb-1">
                       Phone Number
                     </label>
-                     <div className="relative z-30 ">
+                    <div className="relative z-30 ">
                       <PhoneInput
                         country={(
                           localStorage.getItem("selectedCountry") || "IN"
@@ -565,7 +601,7 @@ export default function Footer() {
                             setErrors({ ...errors, phone: error });
                           }
                         }}
-                         inputStyle={{
+                        inputStyle={{
                           width: "100%",
                           backgroundColor: "rgba(255,255,255,0.1)",
                           color: "white",
@@ -634,7 +670,7 @@ export default function Footer() {
                       }
                       onChange={handleProductChange}
                       styles={customStyles}
-                      placeholder="Select Product"
+                      placeholder="Select"
                       classNamePrefix="react-select"
                     />
                   </div>
@@ -655,16 +691,32 @@ export default function Footer() {
                   />
                 </div>
 
-                <div className="flex flex-col sm:flex-row justify-center gap-4 pt-4">
+                <div className="flex flex-col items-center gap-3 pt-4">
                   <button type="submit" className="gradient-bg-btn">
                     Submit Now
                   </button>
 
-                  {/* <div className="gradient-btn-wrapper">
-                    <button className="gradient-btn w-full" onClick={() => navigate('/contact')}>
-                      Schedule a Demo
-                    </button>
-                  </div> */}
+                  <p className="!text-gray-400 fl4 text-center px-4 mt-2 md:mt-4">
+                    This site is protected by reCAPTCHA and the Google{" "}
+                    <a
+                      href="https://policies.google.com/privacy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-pink-400 hover:text-pink-300 underline"
+                    >
+                      Privacy Policy
+                    </a>{" "}
+                    and{" "}
+                    <a
+                      href="https://policies.google.com/terms"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-pink-400 hover:text-pink-300 underline"
+                    >
+                      Terms of Service
+                    </a>{" "}
+                    apply.
+                  </p>
                 </div>
               </form>
             </div>

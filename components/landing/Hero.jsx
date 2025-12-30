@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import HeroVideo from "./HeroVideo";
+import { defenceText } from "utils/localize";
 
 export default function Hero() {
   const [country, setCountry] = useState("india");
@@ -68,9 +69,9 @@ export default function Hero() {
       ],
       subtitle: [
         "Driving Open Standards & Powering Innovation at the Edge.",
-        "Real-time AI Inferencing to accelerate descicsion advantage.",
-        "Shaping the Future of Defense Data.",
-        "Zero-trust security designed for defense operations.",
+        "Real-time AI Inferencing to accelerate decision advantage.",
+        `Shaping the Future of ${defenceText()} Data.`,
+        `Zero-trust security designed for ${defenceText()} operations.`,
       ],
     },
     usa: {
@@ -89,9 +90,9 @@ export default function Hero() {
       ],
       subtitle: [
         "Driving Open Standards & Powering Innovation at the Edge.",
-        "Real-time AI Inferencing to accelerate descicsion advantage.",
-        "Shaping the Future of Defense Data.",
-        "Zero-trust security designed for defense operations.",
+        "Real-time AI Inferencing to accelerate decision advantage.",
+        `Shaping the Future of ${defenceText()} Data.`,
+        `Zero-trust security designed for ${defenceText()} operations.`,
       ],
     },
     uk: {
@@ -110,9 +111,9 @@ export default function Hero() {
       ],
       subtitle: [
         "Driving Open Standards & Powering Innovation at the Edge.",
-        "Real-time AI Inferencing to accelerate descicsion advantage.",
-        "Shaping the Future of Defense Data.",
-        "Zero-trust security designed for defense operations.",
+        "Real-time AI Inferencing to accelerate decision advantage.",
+        `Shaping the Future of ${defenceText()} Data.`,
+        `Zero-trust security designed for ${defenceText()} operations.`,
       ],
     },
   };
@@ -180,7 +181,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-black/50"></div>
 
       <div className="w-full flex flex-col-reverse lg:flex-row gap-3 items-center">
-        <div className="z-10 mx-auto lg:mx-[unset] md:w-full w-full container-padding flex flex-col items-start justify-start lg:h-screen lg:justify-center text-white absolute bottom-20 lg:static left-0">
+        <div className="z-10 mx-auto lg:mx-[unset] md:w-full w-full container-padding flex flex-col items-start justify-start lg:h-screen lg:justify-center text-white absolute bottom-18 lg:static left-0">
           <h1
             className="md:text-[40px] gradient-text text-[25px] w-full md:w-auto font-mont-bold font-bold"
             style={{
@@ -192,7 +193,7 @@ export default function Hero() {
             AI. Data. Unbounded
           </h1>
 
-          <h1 className="md:text-[40px] text-[17px] font-mont-bold font-bold leading-relaxed tracking-wide mb-2 md:mb-4">
+          <h1 className="md:text-[40px] text-[17px] font-mont-bold font-bold leading-relaxed tracking-wide mb-2 md:mb-4 -mt-[8px] md:-mt-[12px]">
             <span className="whitespace-pre-line">
               {displayedText}
               {showCursor && (
@@ -216,17 +217,17 @@ export default function Hero() {
             ))}
           </div>
 
-          <div className="flex flex-wrap gap-4 justify-start w-full">
+          <div className="flex flex-wrap gap-4 justify-center md:justify-start items-center w-full md:mt-10 mt-4">
             <button
               className="gradient-bg-btn min-w-[170px]"
-              onClick={() => router.push("/products/edge-ai?tab=ai-drive")}
+              onClick={() => router.push("/products")}
             >
               Explore Products
             </button>
             <div className="gradient-btn-wrapper min-w-[170px]">
               <button
                 className="gradient-btn min-w-[170px]"
-                onClick={() => router.push("/contact")}
+                onClick={() => router.push("/contact#footer")}
               >
                 Schedule a Demo
               </button>

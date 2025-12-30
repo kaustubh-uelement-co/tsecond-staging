@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 import Breadcrumb from "@components/global/Breadcrumb";
 import { Plus, Minus } from "lucide-react";
 import { useRouter } from "next/navigation";
@@ -23,27 +23,20 @@ const ProductsCategoryPageLayoutV4 = ({
   const [openIndex, setOpenIndex] = useState(null);
   const [openSectionTwo, setOpenSectionTwo] = useState(0);
   const [openDropdown, setOpenDropdown] = useState(false);
+  const dropdownRef = useRef(null);
 
-  const customDropdownOptions = tabs.map((t) => ({
-    ...t,
-    label: (
-      <div className="flex items-center gap-3">
-        <span
-          className={`text-base font-semibold ${
-            t.label === activeTab.label ? "text-black" : "text-gray-700"
-          }`}
-        >
-          {t.label}
-        </span>
-      </div>
-    ),
-  }));
+  useEffect(() => {
+    function handleClickOutside(e) {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
+        setOpenDropdown(false);
+      }
+    }
+
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
 
   const router = useRouter();
-
-  const toggleAccordion = (index) => {
-    setOpenIndex(openIndex === index ? null : index);
-  };
 
   const tabActiveHandler = (tab) => {
     setActiveTab(tab);
@@ -59,45 +52,62 @@ const ProductsCategoryPageLayoutV4 = ({
 
   return (
     <div>
-      <div className="pt-10 mb-12">
+      {/* <div className="pt-10 mb-12">
         <Breadcrumb breadObj={breadObj} />
-      </div>
+      </div> */}
 
       <div className="pb-8 sm:pb-10 ">
-        {/* Content */}
         <div className="">
-          <div className="flex flex-col items-center">
-            <div className="flex flex-col bg-[#EEE] dark:bg-[#555] container-padding section-block-padding">
-              <section className="w-full text-center flex md:flex-row flex-col gap-10 md:gap-2">
-                {/* Image & Description */}
-                <div className="text-left md:w-[60%] w-full">
-                  <div className="flex w-fit items-center justify-between mx-auto md:mx-0 border border-[#00000080] dark:border-white title-content-gap rounded-[4px] p-1 px-3">
-                    <h1 className="text-[16px] md:text-[22px] font-bold text-black dark:text-white font-poppins-bold">
+          <div className="flex flex-col">
+            <div
+              className="flex flex-col w-full relative py-16 md:py-22 3xl:py-26 container-padding"
+              style={{
+                backgroundColor: "#050816",
+                backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
+                backgroundSize: "cover",
+                backgroundPosition: "center",
+                backgroundRepeat: "no-repeat",
+              }}
+            >
+              <div className="absolute md:top-7 3xl:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+                <Breadcrumb breadObj={breadObj} />
+              </div>
+
+              <section
+                className={`w-full text-center flex lg:flex-row  ${
+                  tabContent[activeTab.label]?.iscube
+                    ? "items-center"
+                    : "items-start"
+                } container-padding flex-col gap-10 lg:gap-2 lg:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60`}
+                style={{
+                  background: "rgba(255, 255, 255, 0.1)",
+                  backdropFilter: "blur(12px)",
+                  WebkitBackdropFilter: "blur(12px)",
+                  boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+                }}
+              >
+                <div className="text-left lg:w-[55%] w-full">
+                  <div className="flex w-fit items-center justify-between mx-auto lg:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 pl-6 pr-3 min-h-[64px]">
+                    <h1 className="fl3 !text-white">
                       {tabContent[activeTab?.label]?.category}
                     </h1>
 
-                    <div className="w-[2px] mx-4 h-12 bg-black dark:bg-white  opacity-40 dark:opacity-90"></div>
+                    <div className="w-[2px] ml-6 mr-3 h-6 lg:h-12 bg-white opacity-40 dark:opacity-90"></div>
 
-                    <div className="relative">
+                    <div className="relative" ref={dropdownRef}>
                       <div
                         onClick={() => setOpenDropdown(!openDropdown)}
-                        className="cursor-pointer p-2 rounded-[4px] text-xl font-semibold
-      border-2 border-transparent
-      bg-clip-padding
-      hover:opacity-90
-      flex items-center gap-3
-      relative
-      "
+                        className="cursor-pointer p-2 rounded-[4px] border-2 border-transparent bg-clip-padding hover:opacity-90 flex items-center gap-3 relative"
                       >
                         <img
                           src={tabContent[activeTab?.label]?.logoimage}
                           alt=""
-                          className="md:max-w-[200px] md:h-[50px] max-w-[100px] w-auto h-[30px] object-contain"
+                          className="lg:max-w-[200px] lg:h-[50px] max-w-[100px] w-auto h-[30px] object-contain"
                         />
 
                         {/* Arrow Icon */}
                         <FaChevronDown
-                          className={`transition-transform dark:text-white ${
+                          className={`transition-transform text-white ${
                             openDropdown ? "rotate-180" : "rotate-0"
                           }`}
                         />
@@ -105,7 +115,7 @@ const ProductsCategoryPageLayoutV4 = ({
 
                       {/* DROPDOWN MENU */}
                       {openDropdown && (
-                        <div className="absolute right-0 mt-3 w-56 bg-white shadow-xl rounded-xl border border-gray-200 z-50">
+                        <div className="absolute right-0 mt-3 w-56 bg-white rounded-[8px] border border-gray-200 z-50">
                           {tabs.map((tab) => (
                             <div
                               key={tab.value}
@@ -113,7 +123,7 @@ const ProductsCategoryPageLayoutV4 = ({
                                 setOpenDropdown(false);
                                 tabActiveHandler(tab);
                               }}
-                              className="px-4 py-3 text-lg hover:bg-gray-100 cursor-pointer"
+                              className="px-4 py-3 text-lg hover:bg-gray-100 rounded-[8px] cursor-pointer"
                             >
                               {tab.label}
                             </div>
@@ -123,81 +133,92 @@ const ProductsCategoryPageLayoutV4 = ({
                     </div>
                   </div>
 
-                  <h1 className="text-xl md:text-3xl font-mont-bold text-center md:text-left text-[var(--black-white)]">
-                    {tabContent[activeTab?.label]?.hero?.title}
-                  </h1>
-                  <p className="mt-5 title-content-gap text-[var(--black-white)] text-center md:text-left md:w-[85%] text-xl md:text-2xl w-full font-poppins font-bold">
-                    {tabContent[activeTab?.label]?.hero?.desc}
-                  </p>
-                  <p className="font-poppins-bold text-[var(--black-white)] text-center md:text-left md:text-[18px] text-[15px] md:w-[85%] w-full font-bold">
-                    {tabContent[activeTab?.label]?.hero?.desc2}
-                  </p>
+                  <div className="lg:mt-20">
+                    <h1 className="fl2 text-center lg:text-left !text-white">
+                      {tabContent[activeTab?.label]?.hero?.title}
+                    </h1>
+                    <p className="mt-5 !text-white text-center lg:text-left lg:w-[85%] fl3 w-full">
+                      {tabContent[activeTab?.label]?.hero?.desc}
+                    </p>
+                  </div>
+
                   {tabContent[activeTab.label]?.iscube && (
                     <img
                       loading="lazy"
                       src={tabContent[activeTab.label]?.isCubeimage}
                       alt={activeTab.label}
                       className={`
-                      drop-shadow-md md:h-20 h-12 my-3 w-auto md:-ml-6 mx-auto md:mx-0
+                      drop-shadow-md lg:h-20 h-12 my-3 w-auto lg:-ml-6 mx-auto lg:mx-0
                       
                       `}
                     />
                   )}
                 </div>
-                <div className="flex items-center justify-end py-3 relative md:w-[40%] w-full">
+                <div className="flex items-center justify-center py-3 lg:justify-center relative lg:w-[45%] w-full">
                   <img
                     loading="lazy"
                     src={tabContent[activeTab.label]?.image}
                     alt={activeTab.label}
                     className={`
-                  drop-shadow-md h-auto
+                  drop-shadow-md
                   ${
                     tabContent[activeTab.label]?.iscube
-                      ? "md:h-16 h-8 w-auto"
+                      ? "lg:h-16 h-8 w-auto"
                       : tabContent[activeTab.label]?.id === "t2fx"
-                      ? "md:h-[200px] h-[100px] md:w-[600px] w-[200px]"
-                      : "md:h-[250px] 3xl:h-[350px] h-[125px]"
+                      ? "lg:h-[200px] h-[100px] lg:w-[600px] w-[200px]"
+                      : tabContent[activeTab.label]?.id === "airack"
+                      ? "lg:!h-[300px] 3xl:!h-[400px] !h-[250px]"
+                      : "lg:h-[300px] 3xl:h-[350px] h-[150px] sm:h-[225px]"
                   }
                 `}
                   />
 
                   {tabContent[activeTab?.label]?.isAi && (
-                    <div className="absolute -top-2 right-1 -translate-x-1/2">
+                    <div className="absolute -top-2 right-6 md:right-10 -translate-x-1/2">
                       <Image
                         loading="lazy"
                         src="/landingOPT/Ailogo.webp"
                         alt="AI Logo"
                         width={40}
                         height={40}
-                        className="w-10 z-10"
+                        className="w-6 md:w-10 z-10"
                       />
                     </div>
                   )}
                 </div>
               </section>
-              <p className="md:mt-20 mt-10 text-[var(--black-white)] bg-[#FBFBFB] dark:bg-[#323232] p-8 rounded-[12px] font-poppins md:text-[20px] text-[16px]">
+            </div>
+
+            <div className="w-full flex flex-col items-center container-padding section-block-padding">
+              <p className="fl2 title-content-gap text-center  md:w-[75%] w-full">
+                {tabContent[activeTab?.label]?.hero?.desc2}
+              </p>
+              <p className="text-[var(--black-white)] fl3 md:w-[75%] w-full bg-[#FBFBFB] dark:bg-[#323232] text-center p-8 rounded-[8px]">
                 {tabContent[activeTab?.label]?.hero?.desc3}
               </p>
             </div>
 
-            <div className="container-padding section-block-padding">
+            <div className="container-padding pb-10 md:pb-16 3xl:pb-20">
               <section className="w-full flex flex-col gap-4 md:gap-6">
                 {tabContent[activeTab.label]?.sectionTwo?.map((item, index) => (
-                  <div key={index} className="border-[#23222350] border-b">
+                  <div
+                    key={index}
+                    className="border-[#23222350] dark:border-[#ffffff60] border-b"
+                  >
                     <button
                       onClick={() =>
                         setOpenSectionTwo(
                           openSectionTwo === index ? null : index
                         )
                       }
-                      className="text-[18px] text-left sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)] flex justify-between items-center w-full bg-white dark:bg-[#323232] py-3 rounded-[10px]"
+                      className="fl2-1 text-[var(--black-white)] flex justify-between items-center w-full bg-white dark:bg-[#323232] py-6 rounded-[10px]"
                     >
                       {item.title}
 
                       {openSectionTwo === index ? (
-                        <Minus className="w-5 h-5 text-gray-500 dark:text-white ml-2" />
+                        <Minus className="md:w-7 md:h-7 h-5 w-5 text-gray-500 dark:text-white ml-2 text-gradient-primary" />
                       ) : (
-                        <Plus className="w-5 h-5 text-gray-500 dark:text-white ml-2" />
+                        <Plus className="md:w-7 md:h-7 h-5 w-5 text-gray-500 dark:text-white ml-2" />
                       )}
                     </button>
 
@@ -206,7 +227,7 @@ const ProductsCategoryPageLayoutV4 = ({
                         openSectionTwo === index ? "max-h-50" : "max-h-0"
                       }`}
                     >
-                      <div className="mt-1 text-[var(--black-white)] mb-3 md:mb-6">
+                      <div className="mt-1 fl4 w-[90%] mb-3 md:mb-6">
                         {item.desc}
                       </div>
                     </div>
@@ -214,26 +235,16 @@ const ProductsCategoryPageLayoutV4 = ({
                 ))}
               </section>
 
-              <section className="w-full flex flex-col gap-6 pt-10 md:pt-16 3xl:pt-20">
-                <h6
-                  className="text-lg sm:text-3xl font-bold font-poppins-bold text-[var(--black-white)]"
-                  style={{
-                    background: "linear-gradient(90deg, #7214FF, #14B7FF)",
-                    WebkitBackgroundClip: "text",
-                    WebkitTextFillColor: "transparent",
-                    backgroundClip: "text",
-                  }}
-                >
+              <section className="w-full flex flex-col gap-6 section-block-top">
+                <h6 className="fl1 text-[var(--black-white)]">
                   Key Capabilities
                 </h6>
                 {tabContent[activeTab.label]?.keycapabilities?.map((data) => (
                   <div key={data.title}>
-                    <h1 className="text-lg sm:text-2xl font-poppins-bold font-bold text-[var(--black-white)]">
+                    <h1 className="fl2-1 text-[var(--black-white)]">
                       {data.title}
                     </h1>
-                    <p className="mt-2 text-[var(--black-white)]">
-                      {data.desc}
-                    </p>
+                    <p className="text-[var(--black-white)] fl4">{data.desc}</p>
                   </div>
                 ))}
               </section>
@@ -241,131 +252,50 @@ const ProductsCategoryPageLayoutV4 = ({
 
             {/* Deployment-Ready Platforms with Swiper */}
             {deploymentPlatforms.length > 0 && (
-              <section className="w-full p-6 md:px-20 flex flex-col gap-6 bg-[#EEE] dark:bg-[#555] container-padding section-block-padding">
-                <h6
-                  className="text-lg sm:text-3xl font-bold font-poppins-bold text-[var(--black-white)]"
-                  style={{
-                    background: "linear-gradient(90deg, #7214FF, #14B7FF)",
-                    WebkitBackgroundClip: "text",
-                    WebkitTextFillColor: "transparent",
-                    backgroundClip: "text",
-                  }}
-                >
-                  Deployment-Ready Platforms
-                </h6>
+              <section className="w-full flex flex-col p-4 gap-6 bg-[#fafafa] dark:bg-[#555] container-padding section-block-padding">
+                <h6 className="fl1">Deployment-Ready Platforms</h6>
 
                 {/* Desktop - Show grid if 4 or less, Swiper if more */}
-                <div className="hidden md:block">
-                  {deploymentPlatforms.length <= 4 ? (
-                    <div className="grid grid-cols-4 gap-4">
-                      {deploymentPlatforms.map((data) => (
-                        <div
-                          key={data.title}
-                          className="bg-white dark:bg-[#323232] p-4 rounded-[12px] flex flex-col items-center h-full"
-                        >
-                          {/* Title - Fixed at top with min-height */}
-                          <h1 className="text-lg sm:text-2xl font-poppins-bold text-center font-bold text-[var(--black-white)] min-h-[80px] flex items-center justify-center">
+                <div className="">
+                  <Swiper
+                    modules={[Pagination, Autoplay]}
+                    spaceBetween={10}
+                    slidesPerView="auto"
+                    autoplay={{
+                      delay: 3000,
+                      disableOnInteraction: false,
+                    }}
+                    pagination={{
+                      clickable: true,
+                      bulletClass: "swiper-pagination-bullet hero-bullet",
+                      bulletActiveClass:
+                        "swiper-pagination-bullet-active hero-bullet-active",
+                    }}
+                    touchEventsTarget="container"
+                    simulateTouch={true}
+                    allowTouchMove={true}
+                    className="overflow-hidden hero-swiper"
+                  >
+                    {deploymentPlatforms.map((data, idx) => (
+                      <SwiperSlide
+                        key={idx}
+                        className="!h-auto p-4 pr-0 pb-6 "
+                        style={{
+                          width: "min(400px, 90vw)",
+                        }}
+                      >
+                        <div className="bg-[var(--card-bg)] shadow-global p-6 rounded-[12px] flex flex-col items-center h-full">
+                          <h1 className="fl3 text-center flex items-center justify-center">
                             {data.title}
                           </h1>
 
-                          {/* Description - Starts at same level with line spacing */}
-                          <p className="mt-1 font-poppins text-center dark:text-white leading-relaxed">
+                          <p className="mt-1 fl4 text-center dark:text-white leading-relaxed">
                             {data.desc}
                           </p>
                         </div>
-                      ))}
-                    </div>
-                  ) : (
-                    <Swiper
-                      modules={[Pagination, Autoplay]}
-                      spaceBetween={16}
-                      slidesPerView={4}
-                      autoplay={{
-                        delay: 3000,
-                        disableOnInteraction: false,
-                      }}
-                      pagination={{
-                        clickable: true,
-                        bulletClass: "swiper-pagination-bullet hero-bullet",
-                        bulletActiveClass:
-                          "swiper-pagination-bullet-active hero-bullet-active",
-                      }}
-                      className="hero-swiper"
-                    >
-                      {deploymentPlatforms.map((data, idx) => (
-                        <SwiperSlide key={idx}>
-                          <div className="bg-white dark:bg-[#323232] p-4 rounded-[12px] flex flex-col items-center h-full">
-                            {/* Title - Fixed at top with min-height */}
-                            <h1 className="text-lg sm:text-2xl font-poppins-bold text-center font-bold text-[var(--black-white)] min-h-[80px] flex items-center justify-center">
-                              {data.title}
-                            </h1>
-
-                            {/* Description - Starts at same level with line spacing */}
-                            <p className="mt-1 font-poppins text-center dark:text-white leading-relaxed">
-                              {data.desc}
-                            </p>
-                          </div>
-                        </SwiperSlide>
-                      ))}
-                    </Swiper>
-                  )}
-                </div>
-
-                {/* Mobile - Show single card if 1, Swiper if more */}
-                <div className="block md:hidden">
-                  {deploymentPlatforms.length <= 1 ? (
-                    <div className="flex justify-center">
-                      {deploymentPlatforms.map((data) => (
-                        <div
-                          key={data.title}
-                          className="bg-white dark:bg-[#323232] pb-8 rounded-[12px] flex flex-col items-center justify-center w-full min-h-[200px] mx-8"
-                        >
-                          {/* Title - Fixed at top with min-height */}
-                          <h1 className="text-lg sm:text-2xl font-poppins-bold text-center font-bold text-[var(--black-white)] min-h-[60px] flex items-center justify-center">
-                            {data.title}
-                          </h1>
-
-                          {/* Description - Starts at same level with line spacing */}
-                          <p className="mt-1 font-poppins text-center dark:text-white leading-relaxed">
-                            {data.desc}
-                          </p>
-                        </div>
-                      ))}
-                    </div>
-                  ) : (
-                    <Swiper
-                      modules={[Pagination, Autoplay]}
-                      spaceBetween={16}
-                      slidesPerView={1}
-                      autoplay={{
-                        delay: 3000,
-                        disableOnInteraction: false,
-                      }}
-                      pagination={{
-                        clickable: true,
-                        bulletClass: "swiper-pagination-bullet hero-bullet",
-                        bulletActiveClass:
-                          "swiper-pagination-bullet-active hero-bullet-active",
-                      }}
-                      className="hero-swiper"
-                    >
-                      {deploymentPlatforms.map((data, idx) => (
-                        <SwiperSlide key={idx}>
-                          <div className="bg-white dark:bg-[#323232] pb-8 rounded-[12px] flex flex-col items-center justify-center min-h-[200px] mx-8">
-                            {/* Title - Fixed at top with min-height */}
-                            <h1 className="text-lg sm:text-2xl font-poppins-bold text-center font-bold text-[var(--black-white)] min-h-[60px]  flex items-center justify-center">
-                              {data.title}
-                            </h1>
-
-                            {/* Description - Starts at same level with line spacing */}
-                            <p className="mt-1 font-poppins text-center dark:text-white leading-relaxed">
-                              {data.desc}
-                            </p>
-                          </div>
-                        </SwiperSlide>
-                      ))}
-                    </Swiper>
-                  )}
+                      </SwiperSlide>
+                    ))}
+                  </Swiper>
                 </div>
               </section>
             )}
@@ -379,15 +309,8 @@ const ProductsCategoryPageLayoutV4 = ({
                     : "pb-10 md:pb-16 3xl:pb-20"
                 }`}
               >
-                <h4
-                  className="text-lg sm:text-3xl font-bold font-poppins-bold text-[var(--black-white)]"
-                  style={{
-                    background: "linear-gradient(90deg, #7214FF, #14B7FF)",
-                    WebkitBackgroundClip: "text",
-                    WebkitTextFillColor: "transparent",
-                  }}
-                >
-                  Technical Specification
+                <h4 className="fl1 mb-4 md:mb-6 3xl:mb-8">
+                  Technical Specifications
                 </h4>
 
                 <div className="mt-8 w-full">
@@ -404,9 +327,7 @@ const ProductsCategoryPageLayoutV4 = ({
                         {/* TITLE */}
                         <div
                           className="
-              font-poppins-bold 
-              text-[15px] sm:text-[18px] md:text-[20px]
-              text-black dark:text-white
+              fl3
               pr-4
               border-r border-[#00000030] dark:border-[#6b6b6b]
               flex items-center
@@ -418,10 +339,10 @@ const ProductsCategoryPageLayoutV4 = ({
                         {/* VALUE */}
                         <div
                           className="
-              text-gray-700 dark:text-gray-300 
-              text-[14px] sm:text-[16px] md:text-[17px]
+              !text-gray-700 dark:!text-gray-300 
+              fl4
               md:pl-20 pl-6
-              flex items-center
+              flex items-center font-poppins-light
             "
                         >
                           {item.content}
@@ -434,19 +355,15 @@ const ProductsCategoryPageLayoutV4 = ({
             )}
 
             {tabContent[activeTab.label]?.datasheet && (
-              <div className="gradient-btn-wrapper min-w-[170px] mb-12 md:min-w-0">
-                <button
-                  className="gradient-btn flex items-center justify-center gap-2 min-w-[170px] md:min-w-0"
-                  onClick={() =>
-                    window.open(
-                      `${tabContent[activeTab.label]?.datasheet}`,
-                      "_blank"
-                    )
-                  }
+              <div className="gradient-btn-wrapper min-w-[170px] mx-auto mb-12 md:min-w-0">
+                <a
+                  className="gradient-btn flex items-center justify-center gap-2 w-fit min-w-[170px] md:min-w-0"
+                  href={tabContent[activeTab.label]?.datasheet}
+                  download
                 >
                   <FiDownloadCloud />
                   Datasheet
-                </button>
+                </a>
               </div>
             )}
           </div>

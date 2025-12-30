@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import HeroVideo from "./HeroVideo";
+import { defenceText } from "utils/localize";
 
 export default function HeroV2() {
   const [country, setCountry] = useState("india");
@@ -73,8 +74,8 @@ export default function HeroV2() {
       subtitle: [
         "Driving Open Standards & Powering Innovation at the Edge.",
         "Real-time AI Inferencing to accelerate descicsion advantage.",
-        "Shaping the Future of Defense Data.",
-        "Zero-trust security designed for defense operations.",
+        `Shaping the Future of ${defenceText()} Data.`,
+        `Zero-trust security designed for ${defenceText()} operations.`,
       ],
     },
     usa: {
@@ -95,8 +96,8 @@ export default function HeroV2() {
       subtitle: [
         "Driving Open Standards & Powering Innovation at the Edge.",
         "Real-time AI Inferencing to accelerate descicsion advantage.",
-        "Shaping the Future of Defense Data.",
-        "Zero-trust security designed for defense operations.",
+        `Shaping the Future of ${defenceText()} Data.`,
+        `Zero-trust security designed for ${defenceText()} operations.`,
       ],
     },
     uk: {
@@ -116,8 +117,8 @@ export default function HeroV2() {
       subtitle: [
         "Driving Open Standards & Powering Innovation at the Edge.",
         "Real-time AI Inferencing to accelerate descicsion advantage.",
-        "Shaping the Future of Defense Data.",
-        "Zero-trust security designed for defense operations.",
+        `Shaping the Future of Defe${defenceText()}nse Data.`,
+        `Zero-trust security designed for ${defenceText()} operations.`,
       ],
     },
   };

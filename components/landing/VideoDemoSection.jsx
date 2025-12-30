@@ -151,20 +151,8 @@ const VideoDemoSection = () => {
           onSlideChange={handleSlideChange}
         >
           {videos.map((video, index) => (
-            <SwiperSlide key={video.id}>
-              <div className="flex flex-col items-center h-full w-full relative">
-                <Image
-                  src={video?.src}
-                  alt={video?.title}
-                  width={1920}
-                  height={1080}
-                  className="w-full h-[calc(100vh-var(--navbar-height))] object-cover"
-                  priority
-                />
-
-                <div className="absolute inset-0 bg-black/50"></div>
-
-                <div className="absolute md:bottom-[60px] 3xl:bottom-[80px] 3xl:right-[80px] md:right-[60px] bottom-4 right-2 z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-white/20 md:p-6 p-4 rounded-[10px] backdrop-blur-md text-left">
+            <>
+            <div className="z-10 title md:w-[45%] w-[90%] mr-[13px] mb-4 bg-white/20 md:p-6 p-4 rounded-[10px] backdrop-blur-md text-left">
                   <div className="title !font-mont md:!text-[20px] !text-[16px] !text-white">
                     {video?.text}
                   </div>
@@ -193,31 +181,27 @@ const VideoDemoSection = () => {
                     ))}
                   </ul> */}
                 </div>
+            <SwiperSlide key={video.id}>
+              <div className="flex flex-col items-center h-full w-full relative">
+                <Image
+                  src={video?.src}
+                  alt={video?.title}
+                  width={1920}
+                  height={1080}
+                  className="w-full h-[calc(100vh-var(--navbar-height))] object-cover"
+                  priority
+                />
+
+                <div className="absolute inset-0 bg-black/50"></div>
+
+                
               </div>
             </SwiperSlide>
+            </>
           ))}
         </Swiper>
       )}
-
-      {/* Desktop Buttons */}
-      <div className="absolute left-2 top-4 z-10 3xl:top-10 3xl:left-10 gap-2 flex-wrap hidden md:flex">
-        {videos.map((video, index) => (
-          <div
-            key={video.id}
-            onClick={() =>
-              swiperRef.current && swiperRef.current.slideToLoop(index)
-            }
-            className={`p-2 px-3 py-1 text-12 card-glass bg-white/30 !rounded-md !border-1 !border-[#b8b8b8] flex gap-1 items-center cursor-pointer shadow-sm transition-all duration-300 ${activeIndex === index
-              ? "!bg-gradient-to-r from-purple-500 to-indigo-600 text-white"
-              : "text-white"
-              }`}
-          >
-            {video.title} 
-            {/* <FiPlayCircle /> */}
-          </div>
-        ))}
-      </div>
-
+      
       {/* Mobile Dropdown */}
       <div className="absolute right-0 top-4 z-10 w-full px-4 md:hidden">
         <Select

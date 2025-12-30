@@ -1,48 +1,55 @@
-import Loading from "./Loading";
+"use client";
+import { useEffect, useState } from "react";
 
-const Skeleton = ({ className }) => (
-  <div className={`animate-pulse bg-gray-400 rounded ${className}`} />
-);
+export default function PageLoader({ isLanding = false }) {
+  const text = "AI . Data . Unbounded";
+  const [visibleCount, setVisibleCount] = useState(0);
+  const [startTyping, setStartTyping] = useState(false);
+  const [showLoadingText, setShowLoadingText] = useState(false);
 
-const PageLoader = ({ text = "Please Wait", isDark = true }) => {
+  useEffect(() => {
+    if (!isLanding) return; // Skip entirely on non-landing
+
+    const startTimeout = setTimeout(() => {
+      setStartTyping(true);
+    }, 100);
+
+    return () => clearTimeout(startTimeout);
+  }, [isLanding]);
+
+  useEffect(() => {
+    if (!startTyping) return;
+
+    const interval = setInterval(() => {
+      setVisibleCount((prev) => {
+        if (prev === text.length) {
+          clearInterval(interval);
+          setTimeout(() => setShowLoadingText(true), 200);
+          return prev;
+        }
+        return prev + 1;
+      });
+    }, 100);
+
+    return () => clearInterval(interval);
+  }, [startTyping]);
+
+  if (!isLanding) return null; // Render nothing on other pages
+
   return (
-    <div
-      className={`fixed inset-0 z-[999999999999] flex items-center justify-center backdrop-blur-[12px] ${
-        isDark ? "bg-white" : "bg-white/80"
-      }`}
-    >
-      {/* Background skeleton */}
-      <div className="absolute inset-0 flex flex-col items-center px-6 py-10 gap-6 opacity-50 overflow-y-auto">
-        <Skeleton className="w-full max-w-2xl h-64 rounded-xl" />
-
-        <Skeleton className="w-56 h-8 mt-4 mr-auto md:mx-auto" />
-
-        <div className="flex flex-col gap-3 w-full max-w-2xl mr-auto md:mx-auto">
-          <Skeleton className="h-4 w-full" />
-          <Skeleton className="h-4 w-11/12" />
-        </div>
-
-        <Skeleton className="w-64 h-7 mt-6 mr-auto md:mx-auto" />
-
-        <div className="flex flex-col gap-3 w-full max-w-2xl mr-auto md:mx-auto">
-          <Skeleton className="h-4 w-full" />
-          <Skeleton className="h-4 w-11/12" />
-          <Skeleton className="h-4 w-10/12" />
-        </div>
-      </div>
-
-      {/* <div className="relative z-10 flex flex-col items-center">
-        <Loading />
-        <p
-          className={`${
-            isDark ? "text-black" : "text-white"
-          } font-bold text-center mt-5 md:hidden text-xl md:text-2xl animate-pulse`}
-        >
-          {text}
-        </p>
-      </div> */}
+    <div className="flex flex-col items-center justify-center h-screen bg-white text-black gap-4">
+      <h1 className="font-mont-bold font-bold sm:text-[50px] 3xl:text-[100px] gradient-text text-[18px] flex gap-2">
+        {text.split("").map((char, index) => (
+          <span
+            key={index}
+            className={`transition-opacity duration-300 ${
+              index < visibleCount ? "opacity-100" : "opacity-0"
+            }`}
+          >
+            {char}
+          </span>
+        ))}
+      </h1>
     </div>
   );
-};
-
-export default PageLoader;
+}

@@ -73,12 +73,12 @@ const Application = () => {
                     <p className="text-gray-600 dark:text-gray-400">
                         Tsecond delivers impactful solutions across diverse sectors,
                         including Media &amp; Entertainment, Enterprise, Federal &amp;
-                        Defence, Manufacturing, and Aerospace.
+                        Defence, Manufacturing and Aerospace.
                     </p>
                     <p className="text-gray-600 dark:text-gray-400">
-                        Focus on innovation, security, and scalability, our technology
+                        Focus on innovation, security and scalability, our technology
                         empowers organizations to manage critical data efficiently, enhance
-                        performance, and drive digital transformation tailored to their
+                        performance and drive digital transformation tailored to their
                         industry needs.
                     </p>
                     <button
@@ -131,7 +131,7 @@ const Application = () => {
                         <div className="p-6  rounded-[10px] bg-black/50 backdrop-blur-md max-w-md">
                             <p className="text-gray-200">
                                 Bridge the gap between legacy data and modern infrastructure by
-                                enabling seamless integration, secure migration, and real-time
+                                enabling seamless integration, secure migration and real-time
                                 accessibility.
                             </p>
                             <p className="text-gray-200 mt-4">
@@ -145,7 +145,7 @@ const Application = () => {
                         className="gradient-bg-btn"
                         onClick={() => router.push("/industries")}
                     >
-                        Learn more
+                        Know More
                     </button>
                 </div>
             </section>

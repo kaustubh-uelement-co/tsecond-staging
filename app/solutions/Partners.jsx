@@ -2,6 +2,7 @@
 import Breadcrumb from "@components/global/Breadcrumb";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
+import { defenceText } from "utils/localize";
 
 export default function Partners() {
   const router = useRouter();
@@ -12,9 +13,29 @@ export default function Partners() {
     Partners: "/solutions/partners",
   };
 
+  const handleShare = async () => {
+    if (typeof window === "undefined") return;
+
+    const shareData = {
+      title: "Tsecond & NVIDIA Partnership | Advancing Edge AI & Security",
+      text: "Tsecond collaborates with NVIDIA to deliver mission-critical intelligence using NVIDIA BlueField DPUs and RTX 4000 GPUs.",
+      url: window.location.href,
+    };
+
+    try {
+      if (navigator.share) {
+        await navigator.share(shareData);
+      } else {
+        alert("Sharing is not supported on this browser.");
+      }
+    } catch (err) {
+      console.error("Error sharing:", err);
+    }
+  };
+
   return (
     <section className="container-padding md:mb-16 mb-8">
-      <div className="pt-10 mb-16">
+      <div className="md:pt-10 pt-8 md:mb-16">
         <Breadcrumb breadObj={breadObj} />
       </div>
 
@@ -27,14 +48,22 @@ export default function Partners() {
             alt="Tsecond and NVIDIA Partnership"
             width={300}
             height={48}
-            className="w-auto h-8 md:h-12"
+            className="block dark:hidden w-auto h-8 md:h-12"
+          />
+          <Image
+            loading="lazy"
+            src="/usecaseOPT/tsecond+nvidia-dark.webp"
+            alt="Tsecond and NVIDIA Partnership"
+            width={300}
+            height={48}
+            className="dark:block hidden w-auto h-8 md:h-12"
           />
         </div>
 
         {/* Partnership Title */}
         <div className="text-center w-full md:w-3/4 lg:w-2/3 px-4">
           <h2
-            className="text-[24px] leading-[1.15] md:text-[40px] font-mont-bold text-black dark:text-white"
+            className="fl1"
             style={{
               background:
                 "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -53,11 +82,11 @@ export default function Partners() {
       <div className="md:py-8 py-4 rounded-t-[10px] content-threesixty ">
         <div className="container-padding">
           {/* Author and Date */}
-          <h3 className="font-mont-bold mb-4 text-black dark:text-white">
+          <h3 className="mb-4 fl2 !text-[18px]">
             October 28, 2025 | by Raj Iyer, Ph.D.
           </h3>
 
-          <p className="text-lg text-[#000000] dark:text-gray-400 mb-6">
+          <p className="mb-6 text-[#232323] dark:text-[#fff]">
             With NVIDIA BlueField DPUs and NVIDIA RTX 4000 GPUs, Tsecond
             delivers accelerated ISR, enabling real-time intelligence and
             analytics at the edge.
@@ -70,16 +99,26 @@ export default function Partners() {
             alt="Partnership"
             width={1200}
             height={675}
-            className="w-full h-auto rounded-[10px] mb-8"
+            className="w-full h-auto rounded-[10px] mb-4"
           />
 
-          <p className="text-lg text-gray-600 dark:text-gray-400 mb-6">
+          <div className="flex flex-col items-end justify-end pb-3 sm:py-4 border-b border-[var(--ebeb-gray)] mb-6 sm:mb-8 gap-4 sm:gap-0">
+            <button
+              className="flex flex-col items-center gap-1.5 sm:gap-2 text-[var(--muted)] hover:text-purple-600 transition-colors fl4"
+              onClick={handleShare}
+            >
+              <img src="/forward.svg" alt="" className="size-7 md:size-10" />
+              <span>Share</span>
+            </button>
+          </div>
+
+          <p className="mb-6 text-[#232323] dark:text-[#fff]">
             In today’s security and government operations, data is vital to
             intelligence. Modern ISR platforms can generate 10-20 terabytes of
             full-motion video per mission, while cyber monitoring systems may
-            log multiple petabytes annually, and satellite imagery collections
+            log multiple petabytes annually and satellite imagery collections
             often exceed 50 terabytes in a single day. The challenge is not just
-            capturing this data—it is securely storing, transporting, and
+            capturing this data—it is securely storing, transporting and
             analyzing it fast enough to drive actionable decisions, often in
             disconnected, bandwidth-constrained, or high-risk environments.
           </p>
@@ -87,7 +126,7 @@ export default function Partners() {
       </div>
 
       {/* Section 2 - BRYCK AI Mini.GPU with side-by-side layout */}
-      <div className="md:py-10 py-4 content-threesixty ">
+      <div className="md:py-10 py-8 content-threesixty ">
         <div className="container-padding">
           {/* Full-width text at top */}
           {/* <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 mb-8 leading-relaxed">
@@ -95,30 +134,22 @@ export default function Partners() {
           </p> */}
 
           {/* Image and Text Side by Side */}
-          <div className="flex flex-row flex-wrap items-center gap-8 mb-8">
-            {/* Left Side - Image */}
-            <div className="flex-shrink-0 w-full md:w-[300px] !items-center my-auto">
+          <div className="flex flex-col md:flex-row items-center gap-8 mb-8">
+            {/* Image */}
+            <div className="flex-shrink-0 w-full md:w-[300px]">
               <Image
                 loading="lazy"
                 src="/usecaseOPT/bryck-ai-mini-with-logo.webp"
                 alt="BRYCK AI Mini GPU"
                 width={300}
                 height={300}
-                className="rounded-[10px] w-full h-auto md:ml-[8rem]"
-              />
-            </div>
-            {/* <div className="flex-shrink-0 w-full md:w-[300px] !items-center my-auto">
-              <Image
-                loading="lazy"
-                src="/usecaseOPT/BRYCK-AI-Mini-GPU-right.webp"
-                alt="BRYCK AI Mini GPU"
                 className="rounded-[10px] w-full h-auto"
               />
-            </div> */}
+            </div>
 
-            {/* Right Side - Text Content */}
-            <div className="flex-1 min-w-[300px] justify-items-end">
-              <p className="text-base md:text-lg text-[#000000] text-justify dark:text-gray-400 mb-4 leading-relaxed md:w-[80%]">
+            {/* Text */}
+            <div className="flex-1">
+              <p className="mb-4 leading-relaxed text-[#232323] dark:text-[#fff]">
                 Tsecond addresses these challenges with the BRYCK AI Mini.GPU, a
                 hyperconverged compact edge AI and storage solution designed for
                 challenging environments, particularly those with limited or
@@ -126,8 +157,8 @@ export default function Partners() {
                 operate in low Size Weight and Power (SwaP) environments, the
                 BRYCK AI Mini.GPU offers petabyte-scale storage in the smallest
                 form factor available in the market today. It tackles data
-                processing, security, and ingest speed at forward-deployed
-                sites. <br />
+                processing, security and ingest speed at forward-deployed sites.
+                <br />
                 <br />
                 The BRYCK AI Mini.GPU's key innovation lies in harnessing the
                 combined acceleration capabilities of the{" "}
@@ -144,10 +175,7 @@ export default function Partners() {
                 >
                   NVIDIA RTX 4000 GPU
                 </a>{" "}
-                to deliver high-performance edge computing. This enables secure,
-                high-volume data collection, transport, and processing from the
-                point of collection to central facilities without relying on
-                continuous network connectivity.
+                to deliver high-performance edge computing.
               </p>
             </div>
           </div>
@@ -156,34 +184,34 @@ export default function Partners() {
           <div className="w-full">
             {/* <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 mb-4 leading-relaxed">
               GPU offers petabyte-scale storage in the
-              smallest form factor available in the market today. It tackles data processing, security, and
+              smallest form factor available in the market today. It tackles data processing, security and
               ingest speed at forward-deployed sites. The BRYCKAI Mini.GPU's key innovation lies in
               harnessing the combined acceleration capabilities of the NVIDIA BlueField-3 Data Processing
               Unit (DPU) and NVIDIA RTX 4000 GPU to deliver high-performance edge computing. This
-              enables secure, high-volume data collection, transport, and processing from the point of
+              enables secure, high-volume data collection, transport and processing from the point of
               collection to central facilities without relying on continuous network connectivity.
 
             </p> */}
-            <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 leading-relaxed">
+            <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
               Built from the ground-up for demanding operational environmental
-              conditions, BRYCK AI Mini.GPU withstands shock, vibration, and
-              temperature extremes, making it deployable across mobile,
-              airborne, and maritime operation. By shifting security and
-              data-movement tasks to BlueField, the BRYCK rapidly captures,
-              transports, and consolidates intelligence, even where bandwidth is
-              measured in kilobits per second or where connectivity is
-              completely nonexistent.
+              conditions, BRYCK AI Mini.GPU withstands shock, vibration and
+              temperature extremes, making it deployable across mobile, airborne
+              and maritime operation. By shifting security and data-movement
+              tasks to BlueField, the BRYCK rapidly captures, transports and
+              consolidates intelligence, even where bandwidth is measured in
+              kilobits per second or where connectivity is completely
+              nonexistent.
             </p>
           </div>
         </div>
       </div>
 
       {/* Section 3 - BlueField DPU (Full Width Layout) */}
-      <div className="md:py-10 py-4 content-threesixty  ">
+      <div className="md:py-10 py-8 content-threesixty  ">
         <div className="container-padding">
           {/* Full-width Heading */}
           <h2
-            className="text-[28px] leading-[1.15] md:text-[35px] w-full md:w-[100%] font-mont-bold mb-10 text-black dark:text-white text-center"
+            className="fl1 leading-[1.15] w-full md:w-[100%] mb-10 text-center"
             style={{
               background:
                 "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -207,7 +235,7 @@ export default function Partners() {
           />
 
           {/* Paragraph 1 */}
-          <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 mb-4 leading-relaxed">
+          <p className=" mb-4 leading-relaxed text-[#232323] dark:text-[#fff]">
             NVIDIA BlueField DPU is an accelerated infrastructure platform that
             revolutionizes secure and efficient data management in
             high-performance and mission-critical environments. By offloading
@@ -225,33 +253,33 @@ export default function Partners() {
             improves efficiency for analytics workloads and provides secure,
             isolated processing to meet stringent government compliance
             standards. This powerful combination of high bandwidth, host
-            isolation, and in-line security makes BlueField an ideal foundation
+            isolation and in-line security makes BlueField an ideal foundation
             for demanding applications in geospatial intelligence, secure
-            maritime chart processing, and airborne data workflows.
+            maritime chart processing and airborne data workflows.
           </p>
         </div>
       </div>
 
       {/* Section 4 - AI-Driven Insights (Text Left, Image Right) */}
-      <div className="md:py-10 py-4 content-threesixty  ">
+      <div className="md:py-10 py-8 content-threesixty  ">
         <div className="container-padding">
           {/* Two Column Layout */}
           <div className="flex flex-wrap items-start gap-8 mb-8">
             {/* Left Column - Text Content */}
             <div className="flex-1 min-w-[300px]">
-              <h3 className="text-[24px] md:text-[32px] font-mont-bold mb-4 dark:text-white text-black">
+              <h3 className="fl1 mb-4">
                 AI-Driven Insights processed with NVIDIA RTX 4000 GPU
               </h3>
 
-              <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 text-justify leading-relaxed md:w-[80%]">
+              <p className="text-justify leading-relaxed lg:w-[80%] text-[#232323] dark:text-[#fff]">
                 The NVIDIA RTX 4000 GPU delivers powerful parallel computing and
                 AI acceleration engineered for edge and high-performance data
                 applications. With its advanced Tensor Cores and AI-optimized
                 frameworks, it enables rapid analysis and processing of large
-                datasets including satellite imagery, bathymetry, LiDAR, and
+                datasets including satellite imagery, bathymetry, LiDAR and
                 other sensor data. RTX 4000 dramatically increases throughput
                 for AI-driven analysis such as feature extraction,
-                classification, segmentation, and anomaly detection, enabling
+                classification, segmentation and anomaly detection, enabling
                 faster and more accurate results in the field.
                 <br />
                 <br />
@@ -274,9 +302,7 @@ export default function Partners() {
                 height={400}
                 className="rounded-[10px] w-full h-auto mb-3"
               />
-              <p className="text-center font-black text-[30px] text-black dark:text-white text-lg">
-                NVIDIA BlueField
-              </p>
+              <p className="text-center fl2-1">NVIDIA BlueField</p>
             </div>
           </div>
 
@@ -286,11 +312,11 @@ export default function Partners() {
       </div>
 
       {/* Section 5 - Mission-Critical Applications (Full Width) */}
-      <div className="md:py-10 py-4 content-threesixty  ">
+      <div className="md:py-10 py-8 content-threesixty  ">
         <div className="container-padding">
           {/* Full-width Heading with Gradient */}
           <h2
-            className="text-[28px] leading-[1.15] md:text-[35px] font-mont-bold mb-10 text-black dark:text-white"
+            className="fl1 mb-10"
             style={{
               background:
                 "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -313,7 +339,7 @@ export default function Partners() {
           />
 
           {/* Full-width Paragraph */}
-          <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 leading-relaxed">
+          <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
             Tsecond supports mission-critical deployments for the public sector
             with cutting-edge technology that enables secure, high-performance
             data processing and analysis, including:
@@ -321,7 +347,7 @@ export default function Partners() {
             <br />
             <ul className="list-disc pl-6 md:pl-8 space-y-2">
               <li>
-                <span className="font-semibold">
+                <span className="">
                   Secure ENC Processing for Government Agencies:
                 </span>
                 &nbsp;Accelerates and secures electronic navigational chart
@@ -329,15 +355,13 @@ export default function Partners() {
                 analytics for faster validation and standardization.
               </li>
               <li>
-                <span className="font-semibold">
-                  Geospatial Data Capture & Processing:
-                </span>
+                <span className="">Geospatial Data Capture & Processing:</span>
                 &nbsp;Enables efficient ingestion and analysis of vast satellite
                 and GIS datasets directly at the point of collection, delivering
                 faster insights and secure transfer to central systems.
               </li>
               <li>
-                <span className="font-semibold">Airborne Data Workflows:</span>
+                <span className="">Airborne Data Workflows:</span>
                 &nbsp;Powers onboard data processing for UAV and aircraft sensor
                 systems, offering rugged, real-time encryption and analytics
                 while maintaining relentless throughput in disconnected or
@@ -358,15 +382,15 @@ relentless throughput in disconnected or high-intensity conditions. */}
       </div>
 
       {/* Section 6 - Futureproofing with Next-Generation Technology */}
-      <div className="md:py-10 py-4 content-threesixty  ">
+      <div className="md:py-10 py-8 content-threesixty  ">
         <div className="container-padding">
           {/* Heading */}
-          <h3 className="text-[24px] md:text-[28px] font-mont-bold  mb-4 dark:text-white text-black">
+          <h3 className="fl2 mb-4">
             Futureproofing with Next-Generation Technology
           </h3>
 
           {/* Paragraph 1 */}
-          <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 mb-6 leading-relaxed">
+          <p className=" mb-6 leading-relaxed text-[#232323] dark:text-[#fff]">
             As Tsecond continues to push the boundaries of edge intelligence
             with BRYCK AI Mini.GPU, the integration of NVIDIA's latest
             technology remains a key factor in ongoing innovation. With the
@@ -382,13 +406,13 @@ relentless throughput in disconnected or high-intensity conditions. */}
           </p>
 
           {/* Bold Heading for List */}
-          <h4 className="text-[24px] md:text-[28px] font-mont-bold mb-4 dark:text-white text-black">
+          <h4 className="fl2 mb-4 text-[#232323] dark:text-[#fff]">
             We expect BRYCK AI Mini.GPU to build upon the successes of its
             predecessor by offering:
           </h4>
 
           {/* Bullet List */}
-          <ul className="list-disc list-inside text-base md:text-lg text-[#000000] dark:text-gray-400 mb-6 leading-relaxed space-y-2">
+          <ul className="list-disc list-inside mb-6 leading-relaxed space-y-2 text-[#232323] dark:text-[#fff]">
             <li>
               {" "}
               Enhanced performance capabilities for real-time data processing in
@@ -405,12 +429,12 @@ relentless throughput in disconnected or high-intensity conditions. */}
           </ul>
 
           {/* Paragraph 2 - Full Width */}
-          <p className="text-base md:text-lg text-[#000000] dark:text-gray-400 leading-relaxed">
+          <p className="leading-relaxed text-[#232323] dark:text-[#fff]">
             The integration of BlueField-4 with BRYCK AI Mini.GPU will further
-            accelerate the consolidation of intelligence, reduce latency, and
+            accelerate the consolidation of intelligence, reduce latency and
             enhance the overall security posture of mission-critical operations.
-            As the defense and intelligence communities continue to rely on
-            actionable intelligence at the edge, solutions like BRYCK AI
+            As the ${defenceText()} and intelligence communities continue to
+            rely on actionable intelligence at the edge, solutions like BRYCK AI
             Mini.GPU, empowered by next-generation DPUs like BlueField-4, will
             be crucial in meeting these challenges head-on.
           </p>
@@ -418,10 +442,10 @@ relentless throughput in disconnected or high-intensity conditions. */}
       </div>
 
       {/* Conclusion Section */}
-      <div className="md:py-10 py-4 rounded-b-[10px] content-threesixty ">
+      <div className="md:py-10 py-8 rounded-b-[10px] content-threesixty ">
         <div className="container-padding">
           <h2
-            className="text-[28px] leading-[1.15] md:text-[35px] font-mont-bold mb-10 text-black dark:text-white"
+            className="fl1 mb-6"
             style={{
               background:
                 "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -432,10 +456,10 @@ relentless throughput in disconnected or high-intensity conditions. */}
           >
             Conclusion
           </h2>
-          <p className="text-lg text-[#000000] dark:text-gray-400 mb-6">
+          <p className="mb-6 text-[#232323] dark:text-[#fff]">
             Tsecond's BRYCK AI Mini.GPU, powered by NVIDIA BlueField DPU
             revolutionizes the way intelligence communities handle
-            mission-critical data at the edge. By providing secure, rugged, and
+            mission-critical data at the edge. By providing secure, rugged and
             high-performance solutions, Tsecond enables faster decision-making
             and more effective operations. As DPU and GPU technology continue to
             evolve with advancements like BlueField-4 and NVIDIA RTX PRO 6000

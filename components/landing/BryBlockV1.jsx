@@ -67,7 +67,6 @@ const BryBlockV1 = () => {
 
   function Model({ url }) {
     const gltf = useGLTF(url);
-    console.log("✅ Model loaded:", url, gltf);
     return <primitive object={gltf.scene} scale={2.5} />;
   }
 
