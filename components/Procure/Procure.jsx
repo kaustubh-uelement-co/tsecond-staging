@@ -215,7 +215,7 @@ const Procure = ({ data }) => {
 
   return (
     <div className="w-full relative transition-colors md:section-block-padding">
-      <div className="md:mb-16">
+      <div className="md:mb-16 md:pt-10">
         <Breadcrumb breadObj={breadObj} />
       </div>
       <section
@@ -238,7 +238,7 @@ const Procure = ({ data }) => {
             <div className="text-center md:text-left">
               <h1 className="fl1 mb-8 !text-white">How to Procure</h1>
 
-              <p className="fl3 !text-white/80 max-w-xl mx-auto md:mx-0">
+              <p className="fl3 !text-white/80 w-[90%] mx-auto md:mx-0">
                 Tsecond products are accessible through multiple channels,
                 ensuring flexibility in procurement.
               </p>
@@ -324,8 +324,12 @@ const CategorySection = ({
 
   return (
     <div
-      className={`p-10 my-6 ${bg === "white" ? "bg-white" : "bg-[#F6F6F6]"}`}
-    >
+  className={`p-10 my-6 bg-white ${
+    bg === "white"
+      ? "md:bg-white"
+      : "md:bg-[#F6F6F6]"
+  }`}
+>
       <div className="flex items-center justify-between text-center md:text-start">
         <h2 className="font-poppins-semibold md:text-[26px] w-full text-center md:text-left text-[20px] pb-4 gradient-text">
           {category}
@@ -465,9 +469,18 @@ const ProcureCard = ({ product, linkPrefix = "/", cardBg = "default" }) => {
   return (
     <>
       <div
-        className={`${
-          cardBg === "gray" ? "bg-[#F6F6F6]" : "bg-white"
-        } p-10 md:p-12 rounded-[6px] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-lg mb-6 cursor-pointer hover:scale-[1.01]`}
+        className={`p-10 md:p-12 rounded-[6px]
+  overflow-hidden flex flex-col
+  transition-all duration-300 hover:shadow-lg
+  mb-6 cursor-pointer hover:scale-[1.01]
+  bg-[#F6F6F6]
+  ${
+    cardBg === "gray"
+      ? "md:bg-[#F6F6F6]"
+      : "md:bg-white"
+  }
+`}
+
       >
         <div className="flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
           <div className="relative w-full h-[100px] ">
