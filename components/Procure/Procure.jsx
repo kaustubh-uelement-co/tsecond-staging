@@ -168,6 +168,43 @@ const Procure = ({ data }) => {
         slug: "marketplace-5",
       },
     ],
+    throughTsecond: [
+      {
+        id: 1,
+        name: "Direct Purchase",
+        image: "/nvidia_logo.png",
+        text: "This is dummy text",
+        slug: "direct-purchase",
+      },
+      {
+        id: 2,
+        name: "Enterprise Sales",
+        image: "/nvidia_logo.png",
+        text: "This is dummy text",
+        slug: "enterprise-sales",
+      },
+      {
+        id: 3,
+        name: "Custom Engagement",
+        image: "/nvidia_logo.png",
+        text: "This is dummy text",
+        slug: "custom-engagement",
+      },
+      {
+        id: 4,
+        name: "Enterprise Sales",
+        image: "/nvidia_logo.png",
+        text: "This is dummy text",
+        slug: "enterprise-sales",
+      },
+      {
+        id: 5,
+        name: "Custom Engagement",
+        image: "/nvidia_logo.png",
+        text: "This is dummy text",
+        slug: "custom-engagement",
+      },
+    ],
   };
 
   const procureData = data || defaultData;
@@ -177,21 +214,62 @@ const Procure = ({ data }) => {
   };
 
   return (
-    <div className="w-full relative transition-colors section-block-padding">
+    <div className="w-full relative transition-colors md:section-block-padding">
       <div className="md:mb-16">
         <Breadcrumb breadObj={breadObj} />
       </div>
-      <section className="flex flex-col justify-center items-start mb-8 md:mb-15 container-padding">
+      <section
+        className="relative w-full overflow-hidden md:block hidden"
+        style={{
+          backgroundColor: "#050816",
+          backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+        }}
+      >
+        {/* Dark overlay for readability */}
+        <div className="absolute inset-0 bg-[#050816]/30" />
+
+        {/* Content */}
+        <div className="relative container-padding section-block-padding">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
+            {/* TEXT BLOCK */}
+            <div className="text-center md:text-left">
+              <h1 className="fl1 mb-8 !text-white">How to Procure</h1>
+
+              <p className="fl3 !text-white/80 max-w-xl mx-auto md:mx-0">
+                Tsecond products are accessible through multiple channels,
+                ensuring flexibility in procurement.
+              </p>
+            </div>
+
+            {/* IMAGE BLOCK */}
+            <div className="flex justify-center md:justify-end">
+              <div
+                className="p-4 border-[0.5px] border-white/60 
+                      bg-black/10 backdrop-blur-[1px] glass-box w-full rounded-[8px]"
+              >
+                <div className="relative w-full">
+                  <img
+                    src="/procure.png"
+                    alt="Procurement Platforms"
+                    className="object-contain"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="block md:hidden text-center container-padding my-8">
         <h1 className="fl1 mb-4">How to Procure</h1>
-        <p className="fl3 text-center">
-          Tsecond products are accessible through multiple channels, ensuring
-          flexibility in procurement.
-        </p>
-        <img
-          src="/procure.png"
-          alt=""
-          className="h-[300px] md:h-[500px] w-full py-6"
-        />
+
+              <p className="fl3">
+                Tsecond products are accessible through multiple channels,
+                ensuring flexibility in procurement.
+              </p>
       </section>
 
       <section className="bg-white">
@@ -204,7 +282,7 @@ const Procure = ({ data }) => {
           category="Our Resellers"
           products={procureData.resellers}
           linkPrefix="/resellers"
-           bg="white"
+          bg="white"
         />
         <CategorySection
           category="Our Partners"
@@ -215,14 +293,24 @@ const Procure = ({ data }) => {
           category="Market Place"
           products={procureData.marketplace}
           linkPrefix="/marketplace"
-           bg="white"
+          bg="white"
+        />
+        <CategorySection
+          category="Through Tsecond"
+          products={procureData.throughTsecond}
+          linkPrefix="/through-tsecond"
         />
       </section>
     </div>
   );
 };
 
-const CategorySection = ({ category, products, linkPrefix = "/", bg = "gray", }) => {
+const CategorySection = ({
+  category,
+  products,
+  linkPrefix = "/",
+  bg = "gray",
+}) => {
   const prevRefDesktop = useRef(null);
   const nextRefDesktop = useRef(null);
   const prevRefMobile = useRef(null);
@@ -239,7 +327,7 @@ const CategorySection = ({ category, products, linkPrefix = "/", bg = "gray", })
       className={`p-10 my-6 ${bg === "white" ? "bg-white" : "bg-[#F6F6F6]"}`}
     >
       <div className="flex items-center justify-between text-center md:text-start">
-        <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] pb-4 gradient-text">
+        <h2 className="font-poppins-semibold md:text-[26px] w-full text-center md:text-left text-[20px] pb-4 gradient-text">
           {category}
         </h2>
 
@@ -273,7 +361,7 @@ const CategorySection = ({ category, products, linkPrefix = "/", bg = "gray", })
           <div className="md:hidden">
             <button
               ref={prevRefMobile}
-              className={`absolute left-2 top-[40%] -translate-y-1/2 z-10 p-2 rounded-full w-8 h-8 flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all pointer-events-auto dark:bg-[#424242] ${
+              className={`absolute left-0 top-[35%] -translate-y-1/2 z-10 p-2 rounded-full w-8 h-8 flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all pointer-events-auto dark:bg-[#424242] ${
                 isBeginning ? "opacity-0 pointer-events-none" : "opacity-100"
               }`}
               aria-label="Previous"
@@ -282,7 +370,7 @@ const CategorySection = ({ category, products, linkPrefix = "/", bg = "gray", })
             </button>
             <button
               ref={nextRefMobile}
-              className={`absolute right-2 top-[40%] -translate-y-1/2 z-10 p-2 rounded-full w-8 h-8 flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all pointer-events-auto dark:bg-[#424242] ${
+              className={`absolute right-0 top-[35%] -translate-y-1/2 z-10 p-2 rounded-full w-8 h-8 flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all pointer-events-auto dark:bg-[#424242] ${
                 isEnd ? "opacity-0 pointer-events-none" : "opacity-100"
               }`}
               aria-label="Next"
@@ -295,7 +383,7 @@ const CategorySection = ({ category, products, linkPrefix = "/", bg = "gray", })
         <Swiper
           modules={[Navigation, Pagination]}
           spaceBetween={10}
-          slidesPerView="auto"
+          // slidesPerView="auto"
           centeredSlides={false}
           loop={false}
           breakpoints={{
@@ -360,7 +448,11 @@ const CategorySection = ({ category, products, linkPrefix = "/", bg = "gray", })
                 width: "min(400px, 90vw)",
               }}
             >
-              <ProcureCard product={product} linkPrefix={linkPrefix}  cardBg={bg === "white" ? "gray" : "default"}/>
+              <ProcureCard
+                product={product}
+                linkPrefix={linkPrefix}
+                cardBg={bg === "white" ? "gray" : "default"}
+              />
             </SwiperSlide>
           ))}
         </Swiper>
@@ -369,12 +461,14 @@ const CategorySection = ({ category, products, linkPrefix = "/", bg = "gray", })
   );
 };
 
-const ProcureCard = ({ product, linkPrefix = "/",cardBg = "default" }) => {
+const ProcureCard = ({ product, linkPrefix = "/", cardBg = "default" }) => {
   return (
     <>
-      <div className={`${
-    cardBg === "gray" ? "bg-[#F6F6F6]" : "bg-white"
-  } p-10 md:p-12 pb-0 rounded-[6px] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-lg mb-6 cursor-pointer hover:scale-[1.01]`}>
+      <div
+        className={`${
+          cardBg === "gray" ? "bg-[#F6F6F6]" : "bg-white"
+        } p-10 md:p-12 rounded-[6px] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-lg mb-6 cursor-pointer hover:scale-[1.01]`}
+      >
         <div className="flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
           <div className="relative w-full h-[100px] ">
             {product.image ? (
@@ -388,7 +482,7 @@ const ProcureCard = ({ product, linkPrefix = "/",cardBg = "default" }) => {
           </div>
         </div>
       </div>
-      <p className="fl3 text-center mb-4">{product?.text}</p>
+      <p className="fl3 text-center mb-4 md:block hidden">{product?.text}</p>
       <Link href={`${linkPrefix}/${product.slug || product.id}`}>
         <button className="w-full mx-auto transition-colors fl4-1 !font-bold whitespace-nowrap">
           Visit Now →

@@ -18,7 +18,7 @@ export const metadata = {
     siteName: "Tsecond",
     images: [
       {
-        url: "https://tsecond.ai/procure/procure-hero.jpg",
+        url: "https://tsecond.ai/procure.png",
         width: 1200,
         height: 630,
         alt: "How to Procure Tsecond Solutions",
@@ -32,7 +32,7 @@ export const metadata = {
     title: "How to Procure Tsecond Solutions | Procurement Guidance",
     description:
       "Learn how to procure Tsecond's BRYCK platform and data infrastructure solutions — contract vehicles, reseller partners, procurement steps for government and enterprise buyers.",
-    images: ["https://tsecond.ai/procure/procure-hero.jpg"],
+    images: ["https://tsecond.ai/procure.png"],
   },
   robots: {
     index: true,
