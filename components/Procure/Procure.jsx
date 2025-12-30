@@ -9,6 +9,7 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import Link from "next/link";
+import Breadcrumb from "@components/global/Breadcrumb";
 
 const Procure = ({ data }) => {
   const categories = [
@@ -150,9 +151,16 @@ const Procure = ({ data }) => {
   };
 
   const procureData = data || defaultData;
+  const breadObj = {
+    home: "/",
+    "How to Procure": "/procure",
+  };
 
   return (
-    <div className="w-full mb-16 relative transition-colors container-padding section-block-padding">
+    <div className="w-full relative transition-colors container-padding section-block-padding">
+       <div className=" md:mb-16">
+        <Breadcrumb breadObj={breadObj} />
+      </div>
       <section className="flex flex-col justify-center items-center mb-8 md:mb-15">
         <h1 className="fl1 mb-4">How to Procure</h1>
         <p className="fl3 text-center">
@@ -200,9 +208,9 @@ const CategorySection = ({ category, products, linkPrefix = "/" }) => {
   const needsMobileNavigation = products.length > 1;
 
   return (
-    <div className="container-padding section-block-bottom">
-      <div className="flex items-center justify-between text-center md:text-start mb-6">
-        <h2 className="fl1 !w-full" style={{ color: "#9333ea" }}>
+    <div className="container-padding section-block-bottom last:!pb-0">
+      <div className="flex items-center justify-between text-center md:text-start">
+        <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] pb-4 gradient-text">
           {category}
         </h2>
 
@@ -232,12 +240,11 @@ const CategorySection = ({ category, products, linkPrefix = "/" }) => {
       </div>
 
       <div className="relative">
-        {/* Mobile Navigation Buttons */}
         {needsMobileNavigation && (
           <div className="md:hidden">
             <button
               ref={prevRefMobile}
-              className={`absolute left-2 top-1/2 -translate-y-1/2 z-10 p-2 rounded-full w-8 h-8 flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all pointer-events-auto dark:bg-[#424242] ${
+              className={`absolute left-2 top-[40%] -translate-y-1/2 z-10 p-2 rounded-full w-8 h-8 flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all pointer-events-auto dark:bg-[#424242] ${
                 isBeginning ? "opacity-0 pointer-events-none" : "opacity-100"
               }`}
               aria-label="Previous"
@@ -246,7 +253,7 @@ const CategorySection = ({ category, products, linkPrefix = "/" }) => {
             </button>
             <button
               ref={nextRefMobile}
-              className={`absolute right-2 top-1/2 -translate-y-1/2 z-10 p-2 rounded-full w-8 h-8 flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all pointer-events-auto dark:bg-[#424242] ${
+              className={`absolute right-2 top-[40%] -translate-y-1/2 z-10 p-2 rounded-full w-8 h-8 flex items-center justify-center bg-white shadow-md hover:shadow-lg transition-all pointer-events-auto dark:bg-[#424242] ${
                 isEnd ? "opacity-0 pointer-events-none" : "opacity-100"
               }`}
               aria-label="Next"
@@ -264,7 +271,7 @@ const CategorySection = ({ category, products, linkPrefix = "/" }) => {
           loop={false}
           breakpoints={{
             0: {
-              slidesPerView: 1.1,
+              slidesPerView: 1,
               spaceBetween: 10,
               centeredSlides: true,
             },
@@ -336,9 +343,9 @@ const CategorySection = ({ category, products, linkPrefix = "/" }) => {
 const ProcureCard = ({ product, linkPrefix = "/" }) => {
   return (
     <>
-      <div className="bg-[#EEEEEE] py-10 rounded-[6px] overflow-hidden shadow-global flex flex-col transition-all duration-300 hover:shadow-lg mb-6 cursor-pointer hover:scale-[1.01]">
+      <div className="bg-[#EEEEEE] p-10 md:p-12 rounded-[6px] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-lg mb-6 cursor-pointer hover:scale-[1.01]">
         <div className="flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
-          <div className="relative w-[50vw] h-[10vh]">
+          <div className="relative w-full h-[100px]">
             {product.image ? (
               <Image
                 src={product.image}
@@ -351,7 +358,7 @@ const ProcureCard = ({ product, linkPrefix = "/" }) => {
         </div>
       </div>
       <Link href={`${linkPrefix}/${product.slug || product.id}`}>
-        <button className="w-full mx-auto rounded-lg font-medium transition-colors fl2 whitespace-nowrap">
+        <button className="w-full mx-auto rounded-lg font-medium transition-colors fl3 whitespace-nowrap">
           Visit Now →
         </button>
       </Link>
