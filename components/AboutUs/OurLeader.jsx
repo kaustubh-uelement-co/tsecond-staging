@@ -99,7 +99,7 @@ const businessTeam_IN = [
   },
   {
     name: "Mohan Raj",
-    designation: "VP Hardware Engineering",
+    designation: "VP (Hardware Engineering)",
     departments: ["Business", "Support"],
     avatar: "/aboutimages/optimise/mohanraj.webp",
     linkedin: "https://www.linkedin.com/in/mohan-r-841aa4a/",
@@ -312,7 +312,7 @@ const businessTeam_US = [
   },
   {
     name: "Mohan Raj",
-    designation: "VP Hardware Engineering",
+    designation: "VP (Hardware Engineering)",
     departments: ["Business", "Support"],
     avatar: "/aboutimages/optimise/mohanraj.webp",
     linkedin: "https://www.linkedin.com/in/mohan-r-841aa4a/",
@@ -505,7 +505,7 @@ const businessTeam_GB = [
   },
   {
     name: "Mohan Raj",
-    designation: "VP Hardware Engineering",
+    designation: "VP (Hardware Engineering)",
     departments: ["Business", "Support"],
     avatar: "/aboutimages/optimise/mohanraj.webp",
     linkedin: "https://www.linkedin.com/in/mohan-r-841aa4a/",
