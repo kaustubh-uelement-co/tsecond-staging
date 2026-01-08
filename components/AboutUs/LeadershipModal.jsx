@@ -102,7 +102,7 @@ export default function LeadershipModal({ isOpen, onClose, teams }) {
 
         {/* Modal Content - Scrollable */}
         <div className="flex-1 overflow-y-auto">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
             {activeTeam?.members.map((member, idx) => (
               <div
                 key={idx}
@@ -125,7 +125,7 @@ export default function LeadershipModal({ isOpen, onClose, teams }) {
                 <div className="relative rounded-[8px] p-3 md:p-4 bg-white min-h-[100px]">
                   <div className="">
                     <h4 className="fl3 mb-1">{member.name}</h4>
-                    <p className="fl4 text-[var(--muted)] line-clamp-2 pr-14 md:pr-16">
+                    <p className="fl4 text-[var(--muted)] line-clamp-2 pr-10 md:pr-10">
                       {member.designation}
                     </p>
                   </div>
