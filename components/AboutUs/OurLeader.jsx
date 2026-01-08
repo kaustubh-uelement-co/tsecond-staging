@@ -664,6 +664,7 @@ export default function OurLeaders() {
         isOpen={isModalOpen}
         onClose={() => setIsModalOpen(false)}
         teams={teams}
+        country={country} 
       />
     </div>
   );
