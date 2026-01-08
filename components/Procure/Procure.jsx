@@ -79,7 +79,7 @@ const Procure = ({ data }) => {
         name: "Bigbear.ai",
         image: "/Procure/partners/bigbear-ai-logo.png",
         text: "Bigbear.ai",
-        slug: "partner-1",
+        slug: "https://bigbear.ai/",
       },
       {
         id: 2,
@@ -146,7 +146,7 @@ const Procure = ({ data }) => {
               </div>
 
               {/* IMAGE BLOCK */}
-              <div className="flex w-full md:w-[70vw] justify-center order-1 md:order-2  md:justify-end">
+              <div className="flex justify-center order-1 md:order-2  md:justify-end">
                 <div
                   className="p-4 border-[0.5px] border-white/60 
                       bg-black/10 backdrop-blur-[1px] glass-box w-full rounded-[8px]"
@@ -219,10 +219,12 @@ const CategorySection = ({ category, products, bg = "gray" }) => {
         bg === "white" ? "md:bg-white" : "md:bg-[#F6F6F6]"
       }`}
     >
-      <div className="flex items-center justify-between text-center md:text-start w-fit">
+      <div className="flex items-center justify-between text-center md:text-start">
+      <div className="w-fit">
         <h2 className="font-poppins-semibold md:text-[26px] w-full text-center md:text-left text-[20px] pb-4 gradient-text">
           {category}
         </h2>
+        </div>
 
         {needsDesktopNavigation && (
           <div className="hidden md:flex gap-2">

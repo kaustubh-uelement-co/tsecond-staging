@@ -533,7 +533,7 @@ left-1/2 -translate-x-1/2 z-50`}
                             ))}
                           <Link
                             href={"/procure"}
-                            className="py-4 2xl:py-2 md:ml-2"
+                            className="md:ml-2 absolute bottom-8"
                           >
                             <button class="gradient-bg-btn">
                               How to Procure
