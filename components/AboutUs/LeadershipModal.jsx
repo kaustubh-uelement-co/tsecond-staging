@@ -73,13 +73,13 @@ export default function LeadershipModal({ isOpen, onClose, teams }) {
           </button>
         </div>
 
-        <div className="text-center flex flex-col gap-1 md:gap-2">
+        <div className="text-center flex flex-col gap-1 md:gap-2 mb-8">
           <h2 className="fl1">Leadership</h2>
           <p className="fl3-1">The minds behind our mission</p>
         </div>
 
         {/* Tabs */}
-        <div className="mb-4 md:mb-6">
+        <div className="mb-4 md:mb-6 px-10">
           <div className="flex justify-around md:justify-between gap-2 md:gap-4">
             {teams.map((team) => (
               <button
@@ -101,7 +101,7 @@ export default function LeadershipModal({ isOpen, onClose, teams }) {
         </div>
 
         {/* Modal Content - Scrollable */}
-        <div className="flex-1 overflow-y-auto -mx-4 md:-mx-6 lg:-mx-8 px-4 md:px-6 lg:px-8">
+        <div className="flex-1 overflow-y-auto">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
             {activeTeam?.members.map((member, idx) => (
               <div
@@ -122,26 +122,23 @@ export default function LeadershipModal({ isOpen, onClose, teams }) {
                 </div>
 
                 {/* Member Info */}
-                <div className="flex items-center justify-between gap-2 rounded-[8px] p-2 md:p-3 bg-white">
-                  <div className="flex-1 min-w-0">
-                    <h4 className="fl3 mb-1 truncate">{member.name}</h4>
-                    <p className="fl4 text-[var(--muted)] line-clamp-2">
+                <div className="relative rounded-[8px] p-3 md:p-4 bg-white min-h-[100px]">
+                  <div className="">
+                    <h4 className="fl3 mb-1">{member.name}</h4>
+                    <p className="fl4 text-[var(--muted)] line-clamp-2 pr-14 md:pr-16">
                       {member.designation}
                     </p>
                   </div>
 
-                  {/* LinkedIn Button - Styled like reference image */}
-                  <div className="flex items-center justify-center">
-                    <a
-                      href={member.linkedin}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={(e) => handleLinkedInClick(e, member.linkedin)}
-                      className="w-10 h-10 md:w-12 md:h-12 bg-white rounded-full flex items-center justify-center hover:shadow-lg transition-all shrink-0 border border-gray-200 shadow-sm"
-                    >
-                      <FaLinkedin className="text-[#0A66C2] text-[20px] md:text-[24px]" />
-                    </a>
-                  </div>
+                  <a
+                    href={member.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => handleLinkedInClick(e, member.linkedin)}
+                    className="absolute bottom-3 right-3 md:bottom-2 md:right-2 w-10 h-10 md:w-12 md:h-12 bg-white rounded-full flex items-center justify-center hover:shadow-lg transition-all shrink-0 border border-gray-200 shadow-sm"
+                  >
+                    <FaLinkedin className="text-[#0A66C2] text-[20px] md:text-[24px]" />
+                  </a>
                 </div>
               </div>
             ))}

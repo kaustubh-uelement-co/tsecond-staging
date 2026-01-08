@@ -63,11 +63,18 @@ export default function AboutUs() {
             <div className="flex flex-col justify-center">
               <h2 className="fl1 mb-6">Our Story</h2>
               <p className="fl4 leading-relaxed">
-                Founded on Innovation, Driven by Purpose. What started as a
+                Founded on innovation and driven by purpose, what began as a
                 small team with a big idea in a home office has grown into a
-                mission to redefine how people interact with data at the edge.
-                We noticed a gap in the market a need for more transparency and
-                efficiency and decided to build the solution ourselves.
+                focused mission to redesign how organizations see, secure, and
+                act on data at the edge. The team saw frontline users struggling
+                with opaque, fragmented systems and realized that without
+                visibility and trust, edge data remained an underused asset
+                rather than a strategic advantage. Instead of waiting for legacy
+                vendors to evolve, the founders chose to build a platform that
+                brings real-time insight, accountability, and control to where
+                decisions actually happen, addressing the market’s need for
+                greater transparency and efficiency in every interaction with
+                data.
               </p>
             </div>
 
