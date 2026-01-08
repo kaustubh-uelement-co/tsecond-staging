@@ -17,7 +17,7 @@ const Procure = ({ data }) => {
       {
         id: 1,
         name: "Immix Group",
-        image: "/Procure/distributor/immix-logo.jpg",
+        image: "/Procure/distributor/immix-logo.png",
         text: "Immix Group",
         slug: "https://www.arrow.com/globalecs/immixgroup/contact-us/",
       },
