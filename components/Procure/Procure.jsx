@@ -226,7 +226,7 @@ const CategorySection = ({ category, products, bg = "gray" }) => {
         bg === "white" ? "md:bg-white" : "md:bg-[#F6F6F6]"
       }`}
     >
-      <div className="flex items-center justify-between text-center md:text-start">
+      <div className="flex items-center justify-between text-center md:text-start w-fit">
         <h2 className="font-poppins-semibold md:text-[26px] w-full text-center md:text-left text-[20px] pb-4 gradient-text">
           {category}
         </h2>
@@ -384,7 +384,7 @@ const ProcureCard = ({ product, cardBg = "default" }) => {
           </div>
         </div>
       </div>
-      <p className="fl3 text-center mb-4 md:block hidden">{product?.text}</p>
+      <p className="fl3 text-center mb-4 md:h-14 h-5">{product?.text}</p>
       <Link href={`${product.slug}`} target="_blank" rel="noopener noreferrer">
         <button className="w-full mx-auto transition-colors fl4-1 !font-bold whitespace-nowrap">
           Visit Now →
