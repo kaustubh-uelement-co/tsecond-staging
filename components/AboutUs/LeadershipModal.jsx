@@ -79,7 +79,7 @@ export default function LeadershipModal({ isOpen, onClose, teams }) {
         </div>
 
         {/* Tabs */}
-        <div className="mb-4 md:mb-6 px-10">
+        <div className="mb-4 md:mb-6 md:px-10">
           <div className="flex justify-around md:justify-between gap-2 md:gap-4">
             {teams.map((team) => (
               <button
