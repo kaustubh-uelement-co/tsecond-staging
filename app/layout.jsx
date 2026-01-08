@@ -10,6 +10,7 @@ import RecaptchaProvider from "./RecaptchaProvider";
 import CookieBanner from "@components/global/CookieBanner";
 import NavbarV3 from "@components/global/NavbarV3";
 import LayoutPaddingController from "@components/global/LayoutPaddingController";
+import { CountryProvider } from "utils/CountryContext";
 
 const DEFAULT_SITE_URL = "https://tsecond.ai";
 
@@ -85,7 +86,9 @@ export default function RootLayout({ children }) {
       process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || "",
   };
 
-  const runtimeEnvScript = `window.__ENV__ = Object.assign({}, window.__ENV__, ${JSON.stringify(runtimeEnv)});`;
+  const runtimeEnvScript = `window.__ENV__ = Object.assign({}, window.__ENV__, ${JSON.stringify(
+    runtimeEnv
+  )});`;
 
   return (
     <html lang="en">
@@ -227,7 +230,8 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         {/* <ThemeProvider> */}
-          <RecaptchaProvider>
+        <RecaptchaProvider>
+          <CountryProvider>
             <ClientLayoutWrapper>
               <Suspense fallback={<div style={{ height: "64px" }}></div>}>
                 <NavbarV3 />
@@ -235,9 +239,7 @@ export default function RootLayout({ children }) {
               <Suspense fallback={null}>
                 <ScrollToTop />
               </Suspense>
-              <LayoutPaddingController>
-                {children}
-              </LayoutPaddingController>
+              <LayoutPaddingController>{children}</LayoutPaddingController>
               <Suspense fallback={null}>
                 <Footer />
               </Suspense>
@@ -254,7 +256,8 @@ export default function RootLayout({ children }) {
                 }}
               />
             </ClientLayoutWrapper>
-          </RecaptchaProvider>
+          </CountryProvider>
+        </RecaptchaProvider>
         {/* </ThemeProvider> */}
         <Script
           id="runtime-env"

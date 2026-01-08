@@ -15,6 +15,7 @@ import {
 import DarkModeToggle from "./DarkModeToggle";
 import NavbarImageDropdown from "./NavbarImageDropdown";
 import { defenceText } from "utils/localize";
+import { useCountry } from "utils/CountryContext";
 
 const NavbarV3 = () => {
   const [showLangDesktop, setShowLangDesktop] = useState(false);
@@ -24,6 +25,7 @@ const NavbarV3 = () => {
   const [hoveredItem, setHoveredItem] = useState(null);
   const [expandedMobileItem, setExpandedMobileItem] = useState(null);
   const navRef = useRef(null);
+  const { changeCountry } = useCountry();
 
   useEffect(() => {
     const handleClickOutside = (event) => {
@@ -367,6 +369,7 @@ const NavbarV3 = () => {
   const handleLangChange = (langCode) => {
     setCurrentLang(langCode);
     localStorage.setItem("selectedCountry", langCode);
+    changeCountry(langCode);
 
     const params = new URLSearchParams(
       Array.from(searchParams?.entries ? searchParams.entries() : [])
@@ -892,13 +895,11 @@ left-1/2 -translate-x-1/2 z-50`}
                         View All Products <FiArrowRight />
                       </div>
                       <Link
-                            href={"/procure"}
-                            className="py-4 !mt-4 2xl:py-1 ml-4"
-                          >
-                            <button class="gradient-bg-btn">
-                              How to Procure
-                            </button>
-                          </Link>
+                        href={"/procure"}
+                        className="py-4 !mt-4 2xl:py-1 ml-4"
+                      >
+                        <button class="gradient-bg-btn">How to Procure</button>
+                      </Link>
                       <div>
                         {dropdownData[item.name]?.categories?.map(
                           (category) => (
@@ -959,76 +960,75 @@ left-1/2 -translate-x-1/2 z-50`}
                     </>
                   ) : (
                     dropdownData[item.name]?.items && (
-  <div className="pl-4 py-2 flex flex-col gap-2 mt-2">
-    {dropdownData[item.name]?.items.map((subItem) => (
-      <div key={subItem.name} className="py-2 text-sm">
-        
-        {/* ✅ BUTTON CASE (More Use-cases) */}
-        {subItem.isButton ? (
-          <Link
-            href={subItem.href}
-            onClick={() => setMobileMenu(false)}
-            className="inline-flex mt-2"
-          >
-            <button type="button" className="gradient-bg-btn">
-              {subItem.name}
-            </button>
-          </Link>
+                      <div className="pl-4 py-2 flex flex-col gap-2 mt-2">
+                        {dropdownData[item.name]?.items.map((subItem) => (
+                          <div key={subItem.name} className="py-2 text-sm">
+                            {/* ✅ BUTTON CASE (More Use-cases) */}
+                            {subItem.isButton ? (
+                              <Link
+                                href={subItem.href}
+                                onClick={() => setMobileMenu(false)}
+                                className="inline-flex mt-2"
+                              >
+                                <button
+                                  type="button"
+                                  className="gradient-bg-btn"
+                                >
+                                  {subItem.name}
+                                </button>
+                              </Link>
+                            ) : item.name === "About Us" ? (
+                              <Link
+                                href="/about-us"
+                                onClick={() => setMobileMenu(false)}
+                                className="font-medium"
+                              >
+                                {subItem.name}
+                              </Link>
+                            ) : subItem.external ? (
+                              <a
+                                href={subItem.external}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="font-medium"
+                              >
+                                {subItem.name}
+                              </a>
+                            ) : (
+                              <Link
+                                href={
+                                  item.name === "Solutions"
+                                    ? subItem.href
+                                      ? subItem.href
+                                      : subItem.id
+                                      ? `/solutions#${subItem.id}`
+                                      : `/solutions`
+                                    : subItem.id
+                                    ? `/${item.name
+                                        .replace(/\s+/g, "-")
+                                        .toLowerCase()}/${subItem.id}`
+                                    : `/${item.name
+                                        .replace(/\s+/g, "-")
+                                        .toLowerCase()}`
+                                }
+                                scroll={item.name === "Solutions"}
+                                onClick={() => setMobileMenu(false)}
+                                className="font-medium"
+                              >
+                                {subItem.name}
+                              </Link>
+                            )}
 
-        ) : item.name === "About Us" ? (
-
-          <Link
-            href="/about-us"
-            onClick={() => setMobileMenu(false)}
-            className="font-medium"
-          >
-            {subItem.name}
-          </Link>
-
-        ) : subItem.external ? (
-
-          <a
-            href={subItem.external}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-medium"
-          >
-            {subItem.name}
-          </a>
-
-        ) : (
-
-          <Link
-            href={
-              item.name === "Solutions"
-                ? subItem.href
-                  ? subItem.href
-                  : subItem.id
-                  ? `/solutions#${subItem.id}`
-                  : `/solutions`
-                : subItem.id
-                ? `/${item.name.replace(/\s+/g, "-").toLowerCase()}/${subItem.id}`
-                : `/${item.name.replace(/\s+/g, "-").toLowerCase()}`
-            }
-            scroll={item.name === "Solutions"}
-            onClick={() => setMobileMenu(false)}
-            className="font-medium"
-          >
-            {subItem.name}
-          </Link>
-        )}
-
-        {/* Description (skip for button automatically) */}
-        {subItem.desc && !subItem.isButton && (
-          <div className="text-xs text-gray-300">
-            {subItem.desc}
-          </div>
-        )}
-      </div>
-    ))}
-  </div>
-)
-
+                            {/* Description (skip for button automatically) */}
+                            {subItem.desc && !subItem.isButton && (
+                              <div className="text-xs text-gray-300">
+                                {subItem.desc}
+                              </div>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    )
                   )}
                 </div>
               </div>

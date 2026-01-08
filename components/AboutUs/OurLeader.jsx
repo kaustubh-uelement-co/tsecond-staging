@@ -2,6 +2,7 @@ import Image from "next/image";
 import React, { useEffect, useState } from "react";
 import { FaUser, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import LeadershipModal from "./LeadershipModal";
+import { useCountry } from "utils/CountryContext";
 
 // IN
 const leadershipTeam_IN = [
@@ -585,24 +586,21 @@ const salesTeam_GB = [
 export default function OurLeaders() {
   const [teams, setTeams] = useState([]);
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const { country } = useCountry();
 
+  // Update teams whenever country changes
   useEffect(() => {
-    const selectedCountry =
-      typeof window !== "undefined"
-        ? localStorage.getItem("selectedCountry")
-        : "IN";
-
     let leadership = leadershipTeam_IN;
     let business = businessTeam_IN;
     let sales = salesTeam_IN;
 
-    if (selectedCountry === "US") {
+    if (country === "US") {
       leadership = leadershipTeam_US;
       business = businessTeam_US;
       sales = salesTeam_US;
     }
 
-    if (selectedCountry === "GB") {
+    if (country === "GB") {
       leadership = leadershipTeam_GB;
       business = businessTeam_GB;
       sales = salesTeam_GB;
@@ -613,7 +611,7 @@ export default function OurLeaders() {
       { title: "Technocrats", members: business },
       { title: "Advisors", members: sales },
     ]);
-  }, []);
+  }, [country]); // Re-run when country changes
 
   return (
     <div className="w-full">
