@@ -1,11 +1,10 @@
 "use client";
 import Image from "next/image";
-import { useState } from "react";
-import { FaPlay, FaStar, FaAward, FaTrophy } from "react-icons/fa";
 import OurLeaders from "@components/AboutUs/OurLeader";
 import Breadcrumb from "@components/global/Breadcrumb";
-import Testimonials from "@components/landing/Testimonials";
 import CertificatesAndAwards from "@components/AboutUs/CertificatesandAwards";
+import TrustedBy from "@components/landing/TrustedByV2";
+
 
 export default function AboutUs() {
   const breadObj = {
@@ -193,7 +192,7 @@ export default function AboutUs() {
       {/* Testimonials */}
       <section className="">
         <div className="">
-          <Testimonials />
+          <TrustedBy />
         </div>
       </section>
     </div>
