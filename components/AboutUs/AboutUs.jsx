@@ -66,7 +66,7 @@ export default function AboutUs() {
                 Founded on Innovation, Driven by Purpose. What started as a
                 small team with a big idea in a home office has grown into a
                 mission to redefine how people interact with data at the edge.
-                We noticed a gap in the market—a need for more transparency and
+                We noticed a gap in the market a need for more transparency and
                 efficiency and decided to build the solution ourselves.
               </p>
             </div>
