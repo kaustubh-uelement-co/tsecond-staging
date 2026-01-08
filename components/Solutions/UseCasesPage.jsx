@@ -313,7 +313,7 @@ const UseCaseSection = ({ section, index, router }) => {
   return (
     <div
       id={slugify(section.imgTitle)}
-      className={`py-8 scroll-mt-[var(--navbar-height)] ${
+      className={`py-8 ${
         hasBackground
           ? "bg-[#eeeeee] dark:bg-[#3a3a3a]"
           : "bg-white dark:bg-[#323232]"
