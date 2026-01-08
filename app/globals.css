@@ -1324,3 +1324,9 @@ body {
 .grecaptcha-badge {
   visibility: hidden;
 }
+
+html {
+  scroll-padding-top: var(
+    --navbar-height
+  );
+}
