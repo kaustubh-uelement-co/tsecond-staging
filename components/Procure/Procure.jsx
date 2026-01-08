@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useRef,useEffect } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination } from "swiper/modules";
@@ -115,7 +115,6 @@ const Procure = ({ data }) => {
 
   return (
     <div className="w-full relative transition-colors md:section-block-padding">
-     
       <section
         className="w-full relative transition-colors py-0 md:py-8"
         style={{
@@ -133,35 +132,33 @@ const Procure = ({ data }) => {
         </div>
         {/* Content */}
         <div className="relative container-padding section-block-padding">
-         
-            <div className="flex flex-col lg:flex-row items-center gap-4 md:gap-8 p-10 rounded-[10px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
-              {/* TEXT BLOCK */}
-              <div className="text-center md:text-left order-2 md:order-1">
-                <h1 className="fl1 mb-8 !text-white">How to Procure</h1>
+          <div className="flex flex-col lg:flex-row items-center gap-4 md:gap-8 p-10 rounded-[10px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
+            {/* TEXT BLOCK */}
+            <div className="text-center md:text-left order-2 md:order-1">
+              <h1 className="fl1 mb-8 !text-white">How to Procure</h1>
 
-                <p className="fl3 !text-white/80 w-[90%] mx-auto md:mx-0">
-                  Tsecond products are accessible through multiple channels,
-                  ensuring flexibility in procurement.
-                </p>
-              </div>
+              <p className="fl3 !text-white/80 w-[90%] mx-auto md:mx-0">
+                Tsecond products are accessible through multiple channels,
+                ensuring flexibility in procurement.
+              </p>
+            </div>
 
-              {/* IMAGE BLOCK */}
-              <div className="flex justify-center order-1 md:order-2  md:justify-end">
-                <div
-                  className="p-4 border-[0.5px] border-white/60 
+            {/* IMAGE BLOCK */}
+            <div className="flex justify-center order-1 md:order-2  md:justify-end">
+              <div
+                className="p-4 border-[0.5px] border-white/60 
                       bg-black/10 backdrop-blur-[1px] glass-box w-full rounded-[8px]"
-                >
-                  <div className="relative w-full">
-                    <img
-                      src="/Procure/procure-hero.webp"
-                      alt="Procurement Platforms"
-                      className="object-contain"
-                    />
-                  </div>
+              >
+                <div className="relative w-full">
+                  <img
+                    src="/Procure/procure-hero.webp"
+                    alt="Procurement Platforms"
+                    className="object-contain"
+                  />
                 </div>
               </div>
             </div>
-          
+          </div>
         </div>
       </section>
 
@@ -187,10 +184,12 @@ const Procure = ({ data }) => {
       </section>
       <section>
         <p className="pb-10 flex  justify-center items-center gap-6">
-          <span className="gradient-text w-fit fl2 ">Feel free to reach out to us</span>
+          <span className="gradient-text w-fit fl2 ">
+            Feel free to reach out to us
+          </span>
           <Link
-            href="/contact"
-            className="gradient-bg-btn"
+            href="#footer"
+            className="gradient-bg-btn scroll-mt-[var(--navbar-height)]"
             aria-label="Contact us"
           >
             Contact us
@@ -214,12 +213,12 @@ const CategorySection = ({ category, products, bg = "gray" }) => {
   const needsMobileNavigation = products.length > 1;
 
   useEffect(() => {
-  if (!needsMobileNavigation) return;
+    if (!needsMobileNavigation) return;
 
-  // Force buttons to render on mount
-  setIsBeginning(true);
-  setIsEnd(products.length <= 1);
-}, [products.length, needsMobileNavigation]);
+    // Force buttons to render on mount
+    setIsBeginning(true);
+    setIsEnd(products.length <= 1);
+  }, [products.length, needsMobileNavigation]);
 
   return (
     <div
@@ -228,10 +227,10 @@ const CategorySection = ({ category, products, bg = "gray" }) => {
       }`}
     >
       <div className="flex items-center justify-between text-center md:text-start">
-      <div className="w-fit">
-        <h2 className="font-poppins-semibold md:text-[26px] w-full text-center md:text-left text-[20px] pb-4 gradient-text">
-          {category}
-        </h2>
+        <div className="w-fit">
+          <h2 className="font-poppins-semibold md:text-[26px] w-full text-center md:text-left text-[20px] pb-4 gradient-text">
+            {category}
+          </h2>
         </div>
 
         {needsDesktopNavigation && (
@@ -366,9 +365,9 @@ const ProcureCard = ({ product, cardBg = "default" }) => {
   return (
     <>
       <div
-        className={`px-10 md:px-12 py-6 md:py-8 rounded-[6px]
+        className={`px-10 md:px-12 md:py-4 rounded-[6px]
   overflow-hidden flex flex-col
-  transition-all duration-300 hover:shadow-lg
+  transition-all duration-300 shadow-global
   mb-6 cursor-pointer hover:scale-[1.01]
   bg-[#F6F6F6]
   ${cardBg === "gray" ? "md:bg-[#F6F6F6]" : "md:bg-white"}
