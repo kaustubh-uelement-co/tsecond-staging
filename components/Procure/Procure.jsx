@@ -186,7 +186,7 @@ const Procure = ({ data }) => {
         />
       </section>
       <section>
-        <p className="pb-10 flex flex-col justify-center items-center gap-6">
+        <p className="pb-10 flex  justify-center items-center gap-6">
           <span className="gradient-text w-fit fl2 ">Feel free to reach out to us</span>
           <Link
             href="/contact"
