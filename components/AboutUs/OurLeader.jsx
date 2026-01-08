@@ -3,6 +3,7 @@ import React, { useEffect, useState } from "react";
 import { FaUser, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import LeadershipModal from "./LeadershipModal";
 
+// IN
 const leadershipTeam_IN = [
   {
     name: "Sahil Chawla",

@@ -72,7 +72,7 @@ export default function AboutUs() {
             </div>
 
             {/* Right side - Images Grid (65%) */}
-            <div className="w-full min-w-0 bg-[#f3f3f3] p-8">
+            <div className="w-full min-w-0 bg-[#f3f3f3] p-8 rounded-[8px]">
               <div
                 className="grid gap-4 h-[400px] md:h-[500px]"
                 style={{ gridTemplateColumns: "minmax(0, 2fr) minmax(0, 1fr)" }}
