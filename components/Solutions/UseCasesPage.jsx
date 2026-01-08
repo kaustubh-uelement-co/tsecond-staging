@@ -75,14 +75,14 @@ const applicationData = {
       },
       {
         imgTitle: "Field Parts Manufacturing",
-        img: "/applicationsOPT/GISMapping1.webp",
+        img: "/applicationsOPT/Field-Parts-Manufacturing.webp",
         title: "AI-Driven Precision for Mission-Critical Components",
         text: "Enable on-site, real-time quality inspections via image analysis for defect detection, predictive maintenance through continuous sensor monitoring to prevent equipment failures during high-volume assembly, and supply chain optimization by fusing production and logistics data for just-in-time inventory ensuring rapid, reliable delivery of field-deployable defense parts in secure, disconnected environments.",
         btn: "Book A Demo",
       },
       {
         imgTitle: "Test and Evaluation Analytics",
-        img: "/applicationsOPT/offlineChatbots1.webp",
+        img: "/applicationsOPT/Test-and-Evaluation-Analytics.webp",
         title: "Precision T&E Analytics for Defense Excellence",
         text: "Process & analyze vast test datasets from sensors, simulations, and field trials to deliver instant performance insights, anomaly detection, and compliance verification for weapons systems, aircraft, and munitions, enabling faster certification cycles and reduced evaluation costs in demanding defense scenarios.",
         btn: "Book A Demo",
