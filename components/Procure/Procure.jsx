@@ -115,11 +115,9 @@ const Procure = ({ data }) => {
 
   return (
     <div className="w-full relative transition-colors md:section-block-padding">
-      <div className="md:mb-16 md:pt-10">
-        <Breadcrumb breadObj={breadObj} />
-      </div>
+     
       <section
-        className="relative w-full overflow-hidden md:block hidden"
+        className="w-full relative transition-colors py-0 md:py-8"
         style={{
           backgroundColor: "#050816",
           backgroundImage: "url('/dashboarddemo/dashboardnew.svg')",
@@ -130,46 +128,41 @@ const Procure = ({ data }) => {
       >
         {/* Dark overlay for readability */}
         <div className="absolute inset-0 bg-[#050816]/30" />
-
+        <div className="absolute md:top-10 top-3 left-1/2 -translate-x-1/2 z-20">
+          <Breadcrumb breadObj={breadObj} />
+        </div>
         {/* Content */}
         <div className="relative container-padding section-block-padding">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
-            {/* TEXT BLOCK */}
-            <div className="text-center md:text-left">
-              <h1 className="fl1 mb-8 !text-white">How to Procure</h1>
+         
+            <div className="flex flex-col lg:flex-row items-center gap-4 md:gap-8 p-10 rounded-[10px] border-[0.5px] border-white/60 bg-[#16183450] backdrop-blur-lg ">
+              {/* TEXT BLOCK */}
+              <div className="text-center md:text-left order-2 md:order-1">
+                <h1 className="fl1 mb-8 !text-white">How to Procure</h1>
 
-              <p className="fl3 !text-white/80 w-[90%] mx-auto md:mx-0">
-                Tsecond products are accessible through multiple channels,
-                ensuring flexibility in procurement.
-              </p>
-            </div>
+                <p className="fl3 !text-white/80 w-[90%] mx-auto md:mx-0">
+                  Tsecond products are accessible through multiple channels,
+                  ensuring flexibility in procurement.
+                </p>
+              </div>
 
-            {/* IMAGE BLOCK */}
-            <div className="flex justify-center md:justify-end">
-              <div
-                className="p-4 border-[0.5px] border-white/60 
+              {/* IMAGE BLOCK */}
+              <div className="flex w-full md:w-[70vw] justify-center order-1 md:order-2  md:justify-end">
+                <div
+                  className="p-4 border-[0.5px] border-white/60 
                       bg-black/10 backdrop-blur-[1px] glass-box w-full rounded-[8px]"
-              >
-                <div className="relative w-full">
-                  <img
-                    src="/procure.png"
-                    alt="Procurement Platforms"
-                    className="object-contain"
-                  />
+                >
+                  <div className="relative w-full">
+                    <img
+                      src="/procure.png"
+                      alt="Procurement Platforms"
+                      className="object-contain"
+                    />
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
+          
         </div>
-      </section>
-
-      <section className="block md:hidden text-center container-padding my-8">
-        <h1 className="fl1 mb-4">How to Procure</h1>
-
-        <p className="fl3">
-          Tsecond products are accessible through multiple channels, ensuring
-          flexibility in procurement.
-        </p>
       </section>
 
       <section className="bg-white">
