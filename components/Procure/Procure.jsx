@@ -153,7 +153,7 @@ const Procure = ({ data }) => {
                 >
                   <div className="relative w-full">
                     <img
-                      src="/procure.png"
+                      src="/Procure/procure-hero.webp"
                       alt="Procurement Platforms"
                       className="object-contain"
                     />
@@ -215,7 +215,7 @@ const CategorySection = ({ category, products, bg = "gray" }) => {
 
   return (
     <div
-      className={`p-10 my-6 bg-white ${
+      className={`p-10 bg-white ${
         bg === "white" ? "md:bg-white" : "md:bg-[#F6F6F6]"
       }`}
     >
