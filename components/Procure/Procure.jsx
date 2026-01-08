@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useRef } from "react";
+import React, { useState, useRef,useEffect } from "react";
 import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination } from "swiper/modules";
@@ -186,14 +186,14 @@ const Procure = ({ data }) => {
         />
       </section>
       <section>
-        <p className="fl3 pb-10 flex justify-center items-center gap-1">
-          <span>Feel free to reach out to us</span>
+        <p className="pb-10 flex flex-col justify-center items-center gap-6">
+          <span className="gradient-text w-fit fl2 ">Feel free to reach out to us</span>
           <Link
             href="/contact"
-            className="text-blue-500 underline"
+            className="gradient-bg-btn"
             aria-label="Contact us"
           >
-            {" directly"}
+            Contact us
           </Link>
         </p>
       </section>
@@ -212,6 +212,14 @@ const CategorySection = ({ category, products, bg = "gray" }) => {
 
   const needsDesktopNavigation = products.length > 3;
   const needsMobileNavigation = products.length > 1;
+
+  useEffect(() => {
+  if (!needsMobileNavigation) return;
+
+  // Force buttons to render on mount
+  setIsBeginning(true);
+  setIsEnd(products.length <= 1);
+}, [products.length, needsMobileNavigation]);
 
   return (
     <div
@@ -322,10 +330,10 @@ const CategorySection = ({ category, products, bg = "gray" }) => {
             setIsBeginning(swiper.isBeginning);
             setIsEnd(swiper.isEnd);
           }}
-          navigation={{
-            prevEl: [prevRefDesktop.current, prevRefMobile.current],
-            nextEl: [nextRefDesktop.current, nextRefMobile.current],
-          }}
+          // navigation={{
+          //   prevEl: [prevRefDesktop.current, prevRefMobile.current],
+          //   nextEl: [nextRefDesktop.current, nextRefMobile.current],
+          // }}
           pagination={{
             clickable: true,
             bulletClass: "swiper-pagination-bullet hero-bullet",
