@@ -5,7 +5,6 @@ import Breadcrumb from "@components/global/Breadcrumb";
 import CertificatesAndAwards from "@components/AboutUs/CertificatesandAwards";
 import TrustedBy from "@components/landing/TrustedByV2";
 
-
 export default function AboutUs() {
   const breadObj = {
     home: "/",
@@ -41,7 +40,7 @@ export default function AboutUs() {
         // style={{ backgroundImage: `url('/aboutimages/optimise/tsec-team-main-web.webp')` }}
       >
         <Image
-          src="/aboutimages/optimise/tsec-team-main-web.webp"
+          src="/aboutimages/optimise/aboutus-hero.png"
           alt="Tsecond team working on edge AI infrastructure"
           fill
           className="md:object-cover"
@@ -55,9 +54,9 @@ export default function AboutUs() {
       </section>
 
       {/* Our Story */}
-      <section className="section-block-padding container-padding">
-        <div className="w-full pr-4 md:pr-10 2xl:pr-12 3xl:pr-16 ">
-          <div className="grid grid-cols-1 lg:grid-cols-[35%_65%] gap-8 lg:gap-12 items-center">
+      <section className="section-block-padding container-padding ">
+        <div className="w-full pr-0 md:pr-10 2xl:pr-12 3xl:pr-16 ">
+          <div className="grid grid-cols-1 lg:grid-cols-[35%_65%] gap-8 lg:gap-12 items-center mx">
             {/* Left side - Text Content (35%) */}
             <div className="flex flex-col justify-center">
               <h2 className="fl1 mb-6">Our Story</h2>
@@ -78,7 +77,7 @@ export default function AboutUs() {
             </div>
 
             {/* Right side - Images Grid (65%) */}
-            <div className="w-full min-w-0 bg-[#f3f3f3] p-4 md:p-8 rounded-[8px]">
+            <div className="w-full min-w-0 bg-[#f3f3f3] p-4 md:p-8 rounded-[8px] ">
               {/* Desktop: Fancy Grid Layout */}
               <div
                 className="hidden lg:grid gap-4 h-[400px] md:h-[500px]"
@@ -180,7 +179,7 @@ export default function AboutUs() {
       </section>
 
       {/* Our Leaders */}
-      <section className="pb-10 md:pb-16 3xl:pb-20 container-padding">
+      <section className=" container-padding !bg-[var(--eee-gray)] section-block-padding">
         <div className="">
           <OurLeaders />
         </div>

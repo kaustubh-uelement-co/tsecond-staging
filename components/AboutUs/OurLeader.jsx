@@ -621,55 +621,40 @@ export default function OurLeaders() {
   }, [country]); // Re-run when country changes
 
   return (
-    <div className="w-full">
+    <div className="w-full ">
       {/* Section Header */}
-      <div className="flex flex-col xl:flex-row w-full 3xl:items-center lg:items-stretch gap-6">
-        <div className="flex flex-col justify-between xl:w-1/2 w-full">
-          <div className="title-content-gap">
-            <h2 className="fl1 mb-2">Tsecond Leadership</h2>
-            <h3>
-              <span className="fl2 md:w-[90%] w-full">
-                Driving Innovation. Shaping the Future.
-              </span>
-            </h3>
-          </div>
-          <p className="fl4 leading-relaxed md:w-[90%] w-full">
-            Tsecond's leadership team blends decades of industry expertise with
+
+      <div className="text-center">
+        <div className="title-content-gap">
+          <h2 className="fl1 mb-2 gradient-text w-fit mx-auto">
+            Tsecond Leadership
+          </h2>
+          <h3>
+            <span className="fl2">Driving Innovation. Shaping the Future.</span>
+          </h3>
+        </div>
+
+        <div className="rounded-[8px] bg-white p-10">
+          <p className="fl4 leading-relaxed mx-auto">
+            Tsecond’s leadership team blends decades of industry expertise with
             a bold vision for AI-powered transformation. United by a passion for
             cutting-edge technology and strategic foresight, they lead
             initiatives that push boundaries, ignite collaboration and deliver
-            lasting impact.
-            <br />
-            <br />
-            With deep roots in engineering, business strategy and research, our
-            leaders set new benchmarks in innovation guiding teams to build
-            resilient, scalable solutions that redefine what's possible at the
-            edge. Their commitment to excellence, mentorship and
+            lasting impact.With deep roots in engineering, business strategy and
+            research, our leaders set new benchmarks in innovation guiding teams
+            to build resilient, scalable solutions that redefine what’s possible
+            at the edge. Their commitment to excellence, mentorship and
             forward-thinking leadership fuels our mission to empower industries
             across the globe.
           </p>
 
-          <div className="flex w-full justify-center lg:justify-start">
+          <div className="flex w-full justify-center">
             <button
               onClick={() => setIsModalOpen(true)}
               className="gradient-bg-btn mt-4 !min-w-[200px] !font-poppins text-[14px] sm:text-[16px] md:text-[18px]"
             >
               See Profile
             </button>
-          </div>
-        </div>
-
-        <div className="relative group xl:w-1/2 w-full">
-          <div className="relative w-full aspect-video overflow-hidden rounded-[10px]">
-            <Image
-              src="/aboutimages/optimise/tsec-our-leaders-web.webp"
-              alt="Tsecond leadership team driving innovation and strategy"
-              fill
-              className="object-cover group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
-              sizes="(max-width: 1024px) 100vw, 50vw"
-              quality={75}
-            />
           </div>
         </div>
       </div>
