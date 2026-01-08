@@ -1,7 +1,9 @@
 import Image from "next/image";
 import React, { useEffect, useState } from "react";
 import { FaUser, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import LeadershipModal from "./LeadershipModal";
 
+// IN
 const leadershipTeam_IN = [
   {
     name: "Sahil Chawla",
@@ -582,11 +584,7 @@ const salesTeam_GB = [
 
 export default function OurLeaders() {
   const [teams, setTeams] = useState([]);
-  const handleLinkedInClick = (e, url) => {
-    e.preventDefault();
-    e.stopPropagation();
-    window.open(url, "_blank", "noopener,noreferrer");
-  };
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
   useEffect(() => {
     const selectedCountry =
@@ -610,18 +608,12 @@ export default function OurLeaders() {
       sales = salesTeam_GB;
     }
 
-    // Final structure EXACT like your existing code:
     setTeams([
       { title: "Leadership", members: leadership },
       { title: "Technocrats", members: business },
       { title: "Advisors", members: sales },
     ]);
-  }, [localStorage.getItem("selectedCountry")]);
-
-  // const handleEmailClick = (e) => {
-  //   e.preventDefault();
-  //   e.stopPropagation();
-  // };
+  }, []);
 
   return (
     <div className="w-full">
@@ -630,28 +622,38 @@ export default function OurLeaders() {
         <div className="flex flex-col justify-between xl:w-1/2 w-full">
           <div className="title-content-gap">
             <h2 className="fl1 mb-2">Tsecond Leadership</h2>
-            <h3 className="">
-              {" "}
+            <h3>
               <span className="fl2 md:w-[90%] w-full">
                 Driving Innovation. Shaping the Future.
               </span>
             </h3>
           </div>
           <p className="fl4 leading-relaxed md:w-[90%] w-full">
-            Tsecond’s leadership team blends decades of industry expertise with
+            Tsecond's leadership team blends decades of industry expertise with
             a bold vision for AI-powered transformation. United by a passion for
             cutting-edge technology and strategic foresight, they lead
             initiatives that push boundaries, ignite collaboration and deliver
-            lasting impact. <br />
+            lasting impact.
+            <br />
             <br />
             With deep roots in engineering, business strategy and research, our
             leaders set new benchmarks in innovation guiding teams to build
-            resilient, scalable solutions that redefine what’s possible at the
+            resilient, scalable solutions that redefine what's possible at the
             edge. Their commitment to excellence, mentorship and
             forward-thinking leadership fuels our mission to empower industries
             across the globe.
           </p>
+
+          <div className="flex w-full justify-center lg:justify-start">
+            <button
+              onClick={() => setIsModalOpen(true)}
+              className="gradient-bg-btn mt-4 !min-w-[200px] !font-poppins text-[14px] sm:text-[16px] md:text-[18px]"
+            >
+              See Profile
+            </button>
+          </div>
         </div>
+
         <div className="relative group xl:w-1/2 w-full">
           <div className="relative w-full aspect-video overflow-hidden rounded-[10px]">
             <Image
@@ -667,80 +669,12 @@ export default function OurLeaders() {
         </div>
       </div>
 
-      <section className="w-full md:mt-20 mt-10">
-        {/* Grid: 3 columns for Leadership, Business and Sales */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          {teams.map((team, colIdx) => (
-            <div key={colIdx} className="space-y-4">
-              {/* Column Heading */}
-              <h3 className="fl1 title-content-gap mb-6 text-left">
-                {team.title}
-              </h3>
-
-              {/* Team Members */}
-              {team.members.map((member, idx) => (
-                <div
-                  key={idx}
-                  className="normal-glass !rounded-[10px] p-3 sm:p-4 group hover:scale-[1.02] transition-all duration-300"
-                  style={{ boxShadow: "var(--shadow-neomorphism--white-bg)" }}
-                >
-                  <div className="flex items-center gap-3 sm:gap-4">
-                    {/* Avatar */}
-                    <div className="relative shrink-0">
-                      <div className="relative w-14 h-14 rounded-full overflow-hidden">
-                        <Image
-                          src={member.avatar}
-                          alt={member.name}
-                          fill
-                          className="object-cover"
-                          loading="lazy"
-                          quality={75}
-                          sizes="56px"
-                        />
-                      </div>
-                    </div>
-
-                    {/* Name & Designation */}
-                    <div className="flex-1 min-w-0">
-                      <h4 className="fl3 truncate transition-colors">
-                        {member.name}
-                      </h4>
-                      <p className="fl4">{member.designation}</p>
-                    </div>
-
-                    {/* Department + Socials */}
-                    <div className="flex flex-col items-end gap-2">
-                      {/* Social Links */}
-                      <div className="flex gap-1 duration-300">
-                        {/* LinkedIn Button */}
-                        <a
-                          href={member.linkedin}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          onClick={(e) =>
-                            handleLinkedInClick(e, member.linkedin)
-                          }
-                          className="w-6 h-6 sm:w-9 sm:h-9 bg-[#007AB9] rounded-full flex items-center justify-center hover:bg-blue-800 transition-colors cursor-pointer z-10"
-                        >
-                          <FaLinkedin className="text-white  text-[10px] sm:text-[18px]" />
-                        </a>
-
-                        {/* Email Button */}
-                        {/* <button
-                          onClick={handleEmailClick}
-                          className="w-5 h-5 sm:w-7 sm:h-7 bg-black rounded-full flex items-center justify-center transition-colors cursor-pointer z-10"
-                        >
-                          <FaEnvelope className="text-white text-[9px] sm:text-[14px]" />
-                        </button> */}
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          ))}
-        </div>
-      </section>
+      {/* Leadership Modal */}
+      <LeadershipModal
+        isOpen={isModalOpen}
+        onClose={() => setIsModalOpen(false)}
+        teams={teams}
+      />
     </div>
   );
 }
