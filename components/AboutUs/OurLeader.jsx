@@ -3,7 +3,7 @@ import React, { useEffect, useState } from "react";
 import { FaUser, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
 const leadershipTeam_IN = [
-   {
+  {
     name: "Sahil Chawla",
     designation: "Co-Founder and CEO",
     departments: ["Leadership", "Engineering"],
@@ -59,7 +59,7 @@ const leadershipTeam_IN = [
     avatar: "/aboutimages/optimise/shadowman.jpeg",
     linkedin: "linkedin.com/in/palnikita",
   },
-    {
+  {
     name: "Ishan Kakar",
     designation: "Senior Manager (Government Programs)",
     departments: ["Sales", "Development"],
@@ -99,7 +99,7 @@ const businessTeam_IN = [
   },
   {
     name: "Mohan Raj",
-    designation: "VP Hardware Engineering",
+    designation: "VP (Hardware Engineering)",
     departments: ["Business", "Support"],
     avatar: "/aboutimages/optimise/mohanraj.webp",
     linkedin: "https://www.linkedin.com/in/mohan-r-841aa4a/",
@@ -107,7 +107,7 @@ const businessTeam_IN = [
 ];
 
 const salesTeam_IN = [
-   {
+  {
     name: "Raj Iyer, Ph.D.",
     designation: "President (Public Sector USA)",
     departments: ["Leadership", "Business"],
@@ -121,7 +121,7 @@ const salesTeam_IN = [
     avatar: "/aboutimages/optimise/tsec-team-5-john.webp",
     linkedin: "https://www.linkedin.com/in/john-williams-09a3461/",
   },
- {
+  {
     name: "Jordon Bushong",
     designation: "VP (Business Development)",
     departments: ["Business and Management"],
@@ -195,7 +195,7 @@ const salesTeam_IN = [
 
 // USA
 const leadershipTeam_US = [
-   {
+  {
     name: "Sahil Chawla",
     designation: "Co-Founder and CEO",
     departments: ["Leadership", "Engineering"],
@@ -312,7 +312,7 @@ const businessTeam_US = [
   },
   {
     name: "Mohan Raj",
-    designation: "VP Hardware Engineering",
+    designation: "VP (Hardware Engineering)",
     departments: ["Business", "Support"],
     avatar: "/aboutimages/optimise/mohanraj.webp",
     linkedin: "https://www.linkedin.com/in/mohan-r-841aa4a/",
@@ -320,14 +320,14 @@ const businessTeam_US = [
 ];
 
 const salesTeam_US = [
-   {
+  {
     name: "Rajesh Mehta",
     designation: " Chairman & Director (India)",
     departments: ["Leadership", "Sales"],
     avatar: "/aboutimages/optimise/rajesh.webp",
     linkedin: "https://www.linkedin.com/in/rajesh-mehta-3950aa32/",
   },
-    {
+  {
     name: "Ishan Kakar",
     designation: "Senior Manager (Government Programs)",
     departments: ["Sales", "Development"],
@@ -388,7 +388,7 @@ const salesTeam_US = [
 
 // UK (GB)
 const leadershipTeam_GB = [
-   {
+  {
     name: "Sahil Chawla",
     designation: "Co-Founder and CEO",
     departments: ["Leadership", "Engineering"],
@@ -505,7 +505,8 @@ const businessTeam_GB = [
   },
   {
     name: "Mohan Raj",
-    designation: "VP Hardware Engineering",
+    designation: "VP (Hardware Engineering)",
+
     departments: ["Business", "Support"],
     avatar: "/aboutimages/optimise/mohanraj.webp",
     linkedin: "https://www.linkedin.com/in/mohan-r-841aa4a/",
@@ -520,7 +521,7 @@ const salesTeam_GB = [
     avatar: "/aboutimages/optimise/rajesh.webp",
     linkedin: "https://www.linkedin.com/in/rajesh-mehta-3950aa32/",
   },
-    {
+  {
     name: "Ishan Kakar",
     designation: "Senior Manager (Government Programs)",
     departments: ["Sales", "Development"],
@@ -555,7 +556,7 @@ const salesTeam_GB = [
     avatar: "/aboutimages/optimise/jagdish.webp",
     linkedin: "https://www.linkedin.com/in/jagdish-amin-68a74212/",
   },
- 
+
   {
     name: "Jai Shankar",
     designation: "Advisory, Advisory Cloud",
@@ -627,17 +628,15 @@ export default function OurLeaders() {
       {/* Section Header */}
       <div className="flex flex-col xl:flex-row w-full 3xl:items-center lg:items-stretch gap-6">
         <div className="flex flex-col justify-between xl:w-1/2 w-full">
-        <div className="title-content-gap">
-          <h2 className="fl1 mb-2">
-            Tsecond Leadership
-          </h2>
-          <h3 className="">
-            {" "}
-            <span className="fl2 md:w-[90%] w-full">
-              Driving Innovation. Shaping the Future.
-            </span>
-          </h3>
-        </div>
+          <div className="title-content-gap">
+            <h2 className="fl1 mb-2">Tsecond Leadership</h2>
+            <h3 className="">
+              {" "}
+              <span className="fl2 md:w-[90%] w-full">
+                Driving Innovation. Shaping the Future.
+              </span>
+            </h3>
+          </div>
           <p className="fl4 leading-relaxed md:w-[90%] w-full">
             Tsecond’s leadership team blends decades of industry expertise with
             a bold vision for AI-powered transformation. United by a passion for
@@ -706,9 +705,7 @@ export default function OurLeaders() {
                       <h4 className="fl3 truncate transition-colors">
                         {member.name}
                       </h4>
-                      <p className="fl4">
-                        {member.designation}
-                      </p>
+                      <p className="fl4">{member.designation}</p>
                     </div>
 
                     {/* Department + Socials */}
