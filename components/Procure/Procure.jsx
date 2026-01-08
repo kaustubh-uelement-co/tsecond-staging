@@ -222,7 +222,7 @@ const CategorySection = ({ category, products, bg = "gray" }) => {
 
   return (
     <div
-      className={`p-10 bg-white ${
+      className={`md:p-10 px-10 py-5 bg-white ${
         bg === "white" ? "md:bg-white" : "md:bg-[#F6F6F6]"
       }`}
     >
