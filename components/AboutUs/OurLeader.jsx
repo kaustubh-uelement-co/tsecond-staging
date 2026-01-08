@@ -64,7 +64,7 @@ const leadershipTeam_IN = [
   },
   {
     name: "Ishan Kakar",
-    designation: "Senior Manager (Government Programs)",
+    designation: "Senior Manager (Govt Programs)",
     departments: ["Sales", "Development"],
     avatar: "/aboutimages/optimise/ish.webp",
     linkedin: "https://www.linkedin.com/in/ishaan-kakar/",
