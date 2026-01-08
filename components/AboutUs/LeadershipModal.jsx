@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { FaLinkedin } from "react-icons/fa";
 import { IoMdClose } from "react-icons/io";
 
-export default function LeadershipModal({ isOpen, onClose, teams }) {
+export default function LeadershipModal({ isOpen, onClose, teams, country }) {
   const [activeTab, setActiveTab] = useState("Leadership");
 
   // Prevent body scroll when modal is open
@@ -46,6 +46,8 @@ export default function LeadershipModal({ isOpen, onClose, teams }) {
 
   const activeTeam = teams.find((team) => team.title === activeTab);
 
+  const showAllTabs = country === "IN";
+
   return (
     <div
       className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm p-4"
@@ -79,26 +81,28 @@ export default function LeadershipModal({ isOpen, onClose, teams }) {
         </div>
 
         {/* Tabs */}
-        <div className="mb-4 md:mb-6 md:px-10">
-          <div className="flex justify-around md:justify-between gap-2 md:gap-4">
-            {teams.map((team) => (
-              <button
-                key={team.title}
-                onClick={() => setActiveTab(team.title)}
-                className={`py-2 mb-2 fl2-1 relative whitespace-nowrap px-2 ${
-                  activeTab === team.title
-                    ? "text-[var(--foreground)]"
-                    : "text-[var(--muted)]"
-                }`}
-              >
-                {team.title}
-                {activeTab === team.title && (
-                  <div className="absolute bottom-0 left-0 right-0 h-[4px] bg-gradient-to-r from-purple-500 to-blue-500 " />
-                )}
-              </button>
-            ))}
+        {showAllTabs && (
+          <div className="mb-4 md:mb-6 md:px-10">
+            <div className="flex justify-around md:justify-between gap-2 md:gap-4">
+              {teams.map((team) => (
+                <button
+                  key={team.title}
+                  onClick={() => setActiveTab(team.title)}
+                  className={`py-2 mb-2 fl2-1 relative whitespace-nowrap px-2 ${
+                    activeTab === team.title
+                      ? "text-[var(--foreground)]"
+                      : "text-[var(--muted)]"
+                  }`}
+                >
+                  {team.title}
+                  {activeTab === team.title && (
+                    <div className="absolute bottom-0 left-0 right-0 h-[4px] bg-gradient-to-r from-purple-500 to-blue-500 " />
+                  )}
+                </button>
+              ))}
+            </div>
           </div>
-        </div>
+        )}
 
         {/* Modal Content - Scrollable */}
         <div className="flex-1 overflow-y-auto">

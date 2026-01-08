@@ -20,20 +20,20 @@ const leadershipTeam_IN = [
     avatar: "/aboutimages/optimise/tsec-team-2-mana.webp",
     linkedin: "https://www.linkedin.com/in/manavalan-krishnan-9a17a26/",
   },
-  {
-    name: "Ramesh Singh",
-    designation: "Co-Founder and Board member",
-    departments: ["Leadership", "Business"],
-    avatar: "/aboutimages/optimise/rameshsingh.webp",
-    linkedin: "https://www.linkedin.com/in/ramesh-singh-158321/",
-  },
-  {
-    name: "Jay Chopde",
-    designation: "Chief Growth Officer and Board member",
-    departments: ["Leadership", "Business"],
-    avatar: "/aboutimages/optimise/tsec-team-3-jay.webp",
-    linkedin: "https://www.linkedin.com/in/jaychopde/",
-  },
+  // {
+  //   name: "Ramesh Singh",
+  //   designation: "Co-Founder and Board member",
+  //   departments: ["Leadership", "Business"],
+  //   avatar: "/aboutimages/optimise/rameshsingh.webp",
+  //   linkedin: "https://www.linkedin.com/in/ramesh-singh-158321/",
+  // },
+  // {
+  //   name: "Jay Chopde",
+  //   designation: "Chief Growth Officer and Board member",
+  //   departments: ["Leadership", "Business"],
+  //   avatar: "/aboutimages/optimise/tsec-team-3-jay.webp",
+  //   linkedin: "https://www.linkedin.com/in/jaychopde/",
+  // },
   {
     name: "Rajesh Mehta",
     designation: " Chairman & Director (India)",
@@ -41,27 +41,27 @@ const leadershipTeam_IN = [
     avatar: "/aboutimages/optimise/rajesh.webp",
     linkedin: "https://www.linkedin.com/in/rajesh-mehta-3950aa32/",
   },
-  // {
-  //   name: "Pranav Joshi",
-  //   designation: "Head of Finance & Business Strategy",
-  //   departments: ["Leadership", "Sales"],
-  //   avatar: "/aboutimages/optimise/pranavjoshi.webp",
-  //   linkedin: "https://www.linkedin.com/in/capranavjoshi/",
-  // },
-  // {
-  //   name: "Shahid Ansari",
-  //   designation: "Chief Business Analyst",
-  //   departments: ["Business and Management"],
-  //   avatar: "/aboutimages/optimise/shahid-ansari.webp",
-  //   linkedin: "https://linkedin.com/in/shahid-ansari-010a48a8",
-  // },
-  // {
-  //   name: "Nikita Pal",
-  //   designation: "VP (Sales Operations)",
-  //   departments: ["Leadership"],
-  //   avatar: "/aboutimages/optimise/shadowman.jpeg",
-  //   linkedin: "linkedin.com/in/palnikita",
-  // },
+  {
+    name: "Pranav Joshi",
+    designation: "Head of Finance & Business Strategy",
+    departments: ["Leadership", "Sales"],
+    avatar: "/aboutimages/optimise/pranavjoshi.webp",
+    linkedin: "https://www.linkedin.com/in/capranavjoshi/",
+  },
+  {
+    name: "Shahid Ansari",
+    designation: "Chief Business Analyst",
+    departments: ["Business and Management"],
+    avatar: "/aboutimages/optimise/shahid-ansari.webp",
+    linkedin: "https://linkedin.com/in/shahid-ansari-010a48a8",
+  },
+  {
+    name: "Nikita Pal",
+    designation: "VP (Sales Operations)",
+    departments: ["Leadership"],
+    avatar: "/aboutimages/optimise/shadowman.jpeg",
+    linkedin: "linkedin.com/in/palnikita",
+  },
   {
     name: "Ishan Kakar",
     designation: "Senior Manager (Government Programs)",
@@ -72,13 +72,13 @@ const leadershipTeam_IN = [
 ];
 
 const businessTeam_IN = [
-  {
-    name: "Manavalan Krishnan",
-    designation: "Co-Founder and CTO",
-    departments: ["Leadership", "R&D"],
-    avatar: "/aboutimages/optimise/tsec-team-2-mana.webp",
-    linkedin: "https://www.linkedin.com/in/manavalan-krishnan-9a17a26/",
-  },
+  // {
+  //   name: "Manavalan Krishnan",
+  //   designation: "Co-Founder and CTO",
+  //   departments: ["Leadership", "R&D"],
+  //   avatar: "/aboutimages/optimise/tsec-team-2-mana.webp",
+  //   linkedin: "https://www.linkedin.com/in/manavalan-krishnan-9a17a26/",
+  // },
   {
     name: "Tomy Cheru",
     designation: "VP (Solutions Engineering)",
@@ -107,65 +107,72 @@ const businessTeam_IN = [
     avatar: "/aboutimages/optimise/mohanraj.webp",
     linkedin: "https://www.linkedin.com/in/mohan-r-841aa4a/",
   },
+  {
+    name: "Bharat Mishra",
+    designation: "VP (Operation)",
+    departments: ["Business", "Support"],
+    avatar: "/aboutimages/optimise/shadowman.jpeg",
+    linkedin: "https://www.linkedin.com/in/bharat-mishra-80b70577/",
+  },
 ];
 
 const salesTeam_IN = [
-  {
-    name: "Raj Iyer, Ph.D.",
-    designation: "President (Public Sector USA)",
-    departments: ["Leadership", "Business"],
-    avatar: "/aboutimages/optimise/tsec-team-4-raj.webp",
-    linkedin: "https://www.linkedin.com/in/drrajiyer/",
-  },
-  {
-    name: "John Williams",
-    designation: "Director (Government Programs USA)",
-    departments: ["Leadership", "Sales"],
-    avatar: "/aboutimages/optimise/tsec-team-5-john.webp",
-    linkedin: "https://www.linkedin.com/in/john-williams-09a3461/",
-  },
-  {
-    name: "Jordon Bushong",
-    designation: "VP (Business Development)",
-    departments: ["Business and Management"],
-    avatar: "/aboutimages/optimise/jordan.webp",
-    linkedin: "https://www.linkedin.com/in/jordan-bushong-b0204590",
-  },
-  {
-    name: "Jimmy Fusil",
-    designation: "Strategic Media Consultant",
-    departments: ["Business and Management"],
-    avatar: "/aboutimages/optimise/jimmy.webp",
-    linkedin: "https://www.linkedin.com/in/jimmyfusil",
-  },
-  {
-    name: "Phil Oatley",
-    designation: "Strategic Media Consultant",
-    departments: ["Business and Management"],
-    avatar: "/aboutimages/optimise/phil.webp",
-    linkedin: "https://uk.linkedin.com/in/philoatley",
-  },
-  {
-    name: "John Wrobel",
-    designation: "CRO (Menlo Security)",
-    departments: ["Sales", "Revenue"],
-    avatar: "/aboutimages/optimise/john.webp",
-    linkedin: "https://www.linkedin.com/in/john-wrobel-6825248/",
-  },
-  {
-    name: "Vince Pizzica",
-    designation: "C-Suite Executive and Board Advisor",
-    departments: ["Sales", "Enterprise"],
-    avatar: "/aboutimages/optimise/vince.webp",
-    linkedin: "https://www.linkedin.com/in/vince-pizzica-746874/",
-  },
-  {
-    name: "Claude Gagnon",
-    designation: "Advisor and Strategic Consultant (M&E)",
-    departments: ["Sales", "Regional"],
-    avatar: "/aboutimages/optimise/claude.webp",
-    linkedin: "https://www.linkedin.com/in/claude-gagnon-29b6542b/",
-  },
+  // {
+  //   name: "Raj Iyer, Ph.D.",
+  //   designation: "President (Public Sector USA)",
+  //   departments: ["Leadership", "Business"],
+  //   avatar: "/aboutimages/optimise/tsec-team-4-raj.webp",
+  //   linkedin: "https://www.linkedin.com/in/drrajiyer/",
+  // },
+  // {
+  //   name: "John Williams",
+  //   designation: "Director (Government Programs USA)",
+  //   departments: ["Leadership", "Sales"],
+  //   avatar: "/aboutimages/optimise/tsec-team-5-john.webp",
+  //   linkedin: "https://www.linkedin.com/in/john-williams-09a3461/",
+  // },
+  // {
+  //   name: "Jordon Bushong",
+  //   designation: "VP (Business Development)",
+  //   departments: ["Business and Management"],
+  //   avatar: "/aboutimages/optimise/jordan.webp",
+  //   linkedin: "https://www.linkedin.com/in/jordan-bushong-b0204590",
+  // },
+  // {
+  //   name: "Jimmy Fusil",
+  //   designation: "Strategic Media Consultant",
+  //   departments: ["Business and Management"],
+  //   avatar: "/aboutimages/optimise/jimmy.webp",
+  //   linkedin: "https://www.linkedin.com/in/jimmyfusil",
+  // },
+  // {
+  //   name: "Phil Oatley",
+  //   designation: "Strategic Media Consultant",
+  //   departments: ["Business and Management"],
+  //   avatar: "/aboutimages/optimise/phil.webp",
+  //   linkedin: "https://uk.linkedin.com/in/philoatley",
+  // },
+  // {
+  //   name: "John Wrobel",
+  //   designation: "CRO (Menlo Security)",
+  //   departments: ["Sales", "Revenue"],
+  //   avatar: "/aboutimages/optimise/john.webp",
+  //   linkedin: "https://www.linkedin.com/in/john-wrobel-6825248/",
+  // },
+  // {
+  //   name: "Vince Pizzica",
+  //   designation: "C-Suite Executive and Board Advisor",
+  //   departments: ["Sales", "Enterprise"],
+  //   avatar: "/aboutimages/optimise/vince.webp",
+  //   linkedin: "https://www.linkedin.com/in/vince-pizzica-746874/",
+  // },
+  // {
+  //   name: "Claude Gagnon",
+  //   designation: "Advisor and Strategic Consultant (M&E)",
+  //   departments: ["Sales", "Regional"],
+  //   avatar: "/aboutimages/optimise/claude.webp",
+  //   linkedin: "https://www.linkedin.com/in/claude-gagnon-29b6542b/",
+  // },
   // {
   //   name: "Jagdish Amin",
   //   designation: "Global Alliances and Partnerships Executive",
@@ -212,13 +219,13 @@ const leadershipTeam_US = [
     avatar: "/aboutimages/optimise/tsec-team-2-mana.webp",
     linkedin: "https://www.linkedin.com/in/manavalan-krishnan-9a17a26/",
   },
-  {
-    name: "Ramesh Singh",
-    designation: "Co-Founder and Board member",
-    departments: ["Leadership", "Business"],
-    avatar: "/aboutimages/optimise/rameshsingh.webp",
-    linkedin: "https://www.linkedin.com/in/ramesh-singh-158321/",
-  },
+  // {
+  //   name: "Ramesh Singh",
+  //   designation: "Co-Founder and Board member",
+  //   departments: ["Leadership", "Business"],
+  //   avatar: "/aboutimages/optimise/rameshsingh.webp",
+  //   linkedin: "https://www.linkedin.com/in/ramesh-singh-158321/",
+  // },
   {
     name: "Jay Chopde",
     designation: "Chief Growth Officer and Board member",
@@ -268,20 +275,20 @@ const leadershipTeam_US = [
     avatar: "/aboutimages/optimise/jordan.webp",
     linkedin: "https://www.linkedin.com/in/jordan-bushong-b0204590",
   },
-  {
-    name: "Jimmy Fusil",
-    designation: "Strategic Media Consultant",
-    departments: ["Business and Management"],
-    avatar: "/aboutimages/optimise/jimmy.webp",
-    linkedin: "https://www.linkedin.com/in/jimmyfusil",
-  },
-  {
-    name: "Phil Oatley",
-    designation: "Strategic Media Consultant",
-    departments: ["Business and Management"],
-    avatar: "/aboutimages/optimise/phil.webp",
-    linkedin: "https://uk.linkedin.com/in/philoatley",
-  },
+  // {
+  //   name: "Jimmy Fusil",
+  //   designation: "Strategic Media Consultant",
+  //   departments: ["Business and Management"],
+  //   avatar: "/aboutimages/optimise/jimmy.webp",
+  //   linkedin: "https://www.linkedin.com/in/jimmyfusil",
+  // },
+  // {
+  //   name: "Phil Oatley",
+  //   designation: "Strategic Media Consultant",
+  //   departments: ["Business and Management"],
+  //   avatar: "/aboutimages/optimise/phil.webp",
+  //   linkedin: "https://uk.linkedin.com/in/philoatley",
+  // },
 ];
 
 const businessTeam_US = [
@@ -405,13 +412,13 @@ const leadershipTeam_GB = [
     avatar: "/aboutimages/optimise/tsec-team-2-mana.webp",
     linkedin: "https://www.linkedin.com/in/manavalan-krishnan-9a17a26/",
   },
-  {
-    name: "Ramesh Singh",
-    designation: "Co-Founder and Board member",
-    departments: ["Leadership", "Business"],
-    avatar: "/aboutimages/optimise/rameshsingh.webp",
-    linkedin: "https://www.linkedin.com/in/ramesh-singh-158321/",
-  },
+  // {
+  //   name: "Ramesh Singh",
+  //   designation: "Co-Founder and Board member",
+  //   departments: ["Leadership", "Business"],
+  //   avatar: "/aboutimages/optimise/rameshsingh.webp",
+  //   linkedin: "https://www.linkedin.com/in/ramesh-singh-158321/",
+  // },
   {
     name: "Jay Chopde",
     designation: "Chief Growth Officer and Board member",
@@ -461,20 +468,20 @@ const leadershipTeam_GB = [
     avatar: "/aboutimages/optimise/jordan.webp",
     linkedin: "https://www.linkedin.com/in/jordan-bushong-b0204590",
   },
-  {
-    name: "Jimmy Fusil",
-    designation: "Strategic Media Consultant",
-    departments: ["Business and Management"],
-    avatar: "/aboutimages/optimise/jimmy.webp",
-    linkedin: "https://www.linkedin.com/in/jimmyfusil",
-  },
-  {
-    name: "Phil Oatley",
-    designation: "Strategic Media Consultant",
-    departments: ["Business and Management"],
-    avatar: "/aboutimages/optimise/phil.webp",
-    linkedin: "https://uk.linkedin.com/in/philoatley",
-  },
+  // {
+  //   name: "Jimmy Fusil",
+  //   designation: "Strategic Media Consultant",
+  //   departments: ["Business and Management"],
+  //   avatar: "/aboutimages/optimise/jimmy.webp",
+  //   linkedin: "https://www.linkedin.com/in/jimmyfusil",
+  // },
+  // {
+  //   name: "Phil Oatley",
+  //   designation: "Strategic Media Consultant",
+  //   departments: ["Business and Management"],
+  //   avatar: "/aboutimages/optimise/phil.webp",
+  //   linkedin: "https://uk.linkedin.com/in/philoatley",
+  // },
 ];
 
 const businessTeam_GB = [
@@ -614,55 +621,40 @@ export default function OurLeaders() {
   }, [country]); // Re-run when country changes
 
   return (
-    <div className="w-full">
+    <div className="w-full ">
       {/* Section Header */}
-      <div className="flex flex-col xl:flex-row w-full 3xl:items-center lg:items-stretch gap-6">
-        <div className="flex flex-col justify-between xl:w-1/2 w-full">
-          <div className="title-content-gap">
-            <h2 className="fl1 mb-2">Tsecond Leadership</h2>
-            <h3>
-              <span className="fl2 md:w-[90%] w-full">
-                Driving Innovation. Shaping the Future.
-              </span>
-            </h3>
-          </div>
-          <p className="fl4 leading-relaxed md:w-[90%] w-full">
-            Tsecond's leadership team blends decades of industry expertise with
+
+      <div className="text-center">
+        <div className="title-content-gap">
+          <h2 className="fl1 mb-2 gradient-text w-fit mx-auto">
+            Tsecond Leadership
+          </h2>
+          <h3>
+            <span className="fl2">Driving Innovation. Shaping the Future.</span>
+          </h3>
+        </div>
+
+        <div className="rounded-[8px] bg-white p-10">
+          <p className="fl4 leading-relaxed mx-auto">
+            Tsecond’s leadership team blends decades of industry expertise with
             a bold vision for AI-powered transformation. United by a passion for
             cutting-edge technology and strategic foresight, they lead
             initiatives that push boundaries, ignite collaboration and deliver
-            lasting impact.
-            <br />
-            <br />
-            With deep roots in engineering, business strategy and research, our
-            leaders set new benchmarks in innovation guiding teams to build
-            resilient, scalable solutions that redefine what's possible at the
-            edge. Their commitment to excellence, mentorship and
+            lasting impact.With deep roots in engineering, business strategy and
+            research, our leaders set new benchmarks in innovation guiding teams
+            to build resilient, scalable solutions that redefine what’s possible
+            at the edge. Their commitment to excellence, mentorship and
             forward-thinking leadership fuels our mission to empower industries
             across the globe.
           </p>
 
-          <div className="flex w-full justify-center lg:justify-start">
+          <div className="flex w-full justify-center">
             <button
               onClick={() => setIsModalOpen(true)}
               className="gradient-bg-btn mt-4 !min-w-[200px] !font-poppins text-[14px] sm:text-[16px] md:text-[18px]"
             >
               See Profile
             </button>
-          </div>
-        </div>
-
-        <div className="relative group xl:w-1/2 w-full">
-          <div className="relative w-full aspect-video overflow-hidden rounded-[10px]">
-            <Image
-              src="/aboutimages/optimise/tsec-our-leaders-web.webp"
-              alt="Tsecond leadership team driving innovation and strategy"
-              fill
-              className="object-cover group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
-              sizes="(max-width: 1024px) 100vw, 50vw"
-              quality={75}
-            />
           </div>
         </div>
       </div>
@@ -672,6 +664,7 @@ export default function OurLeaders() {
         isOpen={isModalOpen}
         onClose={() => setIsModalOpen(false)}
         teams={teams}
+        country={country} 
       />
     </div>
   );
