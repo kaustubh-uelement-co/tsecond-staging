@@ -79,9 +79,10 @@ export default function AboutUs() {
             </div>
 
             {/* Right side - Images Grid (65%) */}
-            <div className="w-full min-w-0 bg-[#f3f3f3] p-8 rounded-[8px]">
+            <div className="w-full min-w-0 bg-[#f3f3f3] p-4 md:p-8 rounded-[8px]">
+              {/* Desktop: Fancy Grid Layout */}
               <div
-                className="grid gap-4 h-[400px] md:h-[500px]"
+                className="hidden lg:grid gap-4 h-[400px] md:h-[500px]"
                 style={{ gridTemplateColumns: "minmax(0, 2fr) minmax(0, 1fr)" }}
               >
                 {/* Large image on the left (takes 2fr) */}
@@ -127,6 +128,51 @@ export default function AboutUs() {
                       quality={75}
                     />
                   </div>
+                </div>
+              </div>
+
+              {/* Mobile: Simple Vertical Stack */}
+              <div className="flex flex-col gap-4 lg:hidden">
+                {/* First image */}
+                <div className="relative w-full h-64 overflow-hidden rounded-[8px]">
+                  <Image
+                    src="/aboutimages/optimise/tsec-team-2-web.webp"
+                    alt="Innovation meeting discussing defense technology"
+                    fill
+                    className="object-cover transition-transform duration-300 hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                    sizes="100vw"
+                    quality={75}
+                  />
+                </div>
+
+                {/* Second image */}
+                <div className="relative w-full h-64 overflow-hidden rounded-[8px]">
+                  <Image
+                    src="/aboutimages/optimise/tsec-team1-web.webp"
+                    alt="Team collaboration on edge AI solutions"
+                    fill
+                    className="object-cover transition-transform duration-300 hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                    sizes="100vw"
+                    quality={75}
+                  />
+                </div>
+
+                {/* Third image */}
+                <div className="relative w-full h-64 overflow-hidden rounded-[8px]">
+                  <Image
+                    src="/aboutimages/optimise/tsecond-award-web.webp"
+                    alt="Strategic discussion and team achievements"
+                    fill
+                    className="object-cover transition-transform duration-300 hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                    sizes="100vw"
+                    quality={75}
+                  />
                 </div>
               </div>
             </div>
