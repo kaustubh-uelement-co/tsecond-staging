@@ -12,197 +12,97 @@ import Link from "next/link";
 import Breadcrumb from "@components/global/Breadcrumb";
 
 const Procure = ({ data }) => {
-  const categories = [
-    "Our Distributors",
-    "Our Resellers",
-    "Our Partners",
-    "Market Place",
-  ];
-
   const defaultData = {
     distributors: [
       {
         id: 1,
-        name: "Distributor 1",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "distributor-1",
+        name: "Immix Group",
+        image: "/Procure/distributor/immix-logo.jpg",
+        text: "Immix Group",
+        slug: "https://www.arrow.com/globalecs/immixgroup/contact-us/",
       },
       {
         id: 2,
-        name: "Distributor 2",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "distributor-2",
+        name: "XMA",
+        image: "/Procure/distributor/xma-logo.png",
+        text: "XMA",
+        slug: "https://www.xma.co.uk/contact/",
       },
       {
         id: 3,
-        name: "Distributor 3",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "distributor-3",
+        name: "Carasoft",
+        image: "/Procure/distributor/carahsoft-logo.png",
+        text: "Carasoft",
+        slug: "https://www.carahsoft.com/tsecond",
       },
       {
         id: 4,
-        name: "Distributor 4",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "distributor-4",
-      },
-      {
-        id: 5,
-        name: "Distributor 5",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "distributor-5",
+        name: "TD Synnex",
+        image: "/Procure/distributor/td-synnex-logo.png",
+        text: "TD Synnex",
+        slug: "https://www.tdsynnex.com/us/en/contact-us.html",
       },
     ],
     resellers: [
       {
         id: 1,
-        name: "Reseller 1",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "reseller-1",
+        name: "Alt Systems",
+        image: "/Procure/reseller/alt-systems-logo.png",
+        text: "Alt Systems",
+        slug: "https://altsystems.com/about-us/",
       },
       {
         id: 2,
-        name: "Reseller 2",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "reseller-2",
+        name: "CASE Consulting LLC",
+        image: "/Procure/reseller/case-logo.png",
+        text: "CASE Consulting LLC",
+        slug: " https://www.consultwithcase.com/",
       },
       {
         id: 3,
-        name: "Reseller 3",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "reseller-3",
+        name: "Flywheel Data",
+        image: "/Procure/reseller/flywheel-logo.png",
+        text: "Flywheel Data",
+        slug: "https://flywheeldata.com/contact-us/",
       },
       {
         id: 4,
-        name: "Reseller 4",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "reseller-4",
-      },
-      {
-        id: 5,
-        name: "Reseller 5",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "reseller-5",
+        name: "GSN360",
+        image: "/Procure/reseller/gsn360-logo.png",
+        text: "GSN360",
+        slug: "https://www.gsn360.com/contact",
       },
     ],
     partners: [
       {
         id: 1,
-        name: "Partner 1",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
+        name: "Bigbear.ai",
+        image: "/Procure/partners/bigbear-ai-logo.png",
+        text: "Bigbear.ai",
         slug: "partner-1",
       },
       {
         id: 2,
-        name: "Partner 2",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "partner-2",
-      },
-      {
-        id: 3,
-        name: "Partner 3",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "partner-3",
-      },
-      {
-        id: 4,
-        name: "Partner 4",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "partner-4",
-      },
-      {
-        id: 5,
-        name: "Partner 5",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "partner-5",
+        name: "NextGen Technology Solutions Group",
+        image: "/Procure/partners/nextgen-logo.png",
+        text: "NextGen Technology Solutions Group",
+        slug: "https://www.ngtsgroup.com/contact",
       },
     ],
     marketplace: [
       {
         id: 1,
-        name: "Marketplace 1",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "marketplace-1",
+        name: "Tradewindsai",
+        image: "/Procure/market/tradewinds-logo.png",
+        text: "Tradewindsai",
+        slug: "https://www.tradewindai.com/tw-marketplace",
       },
       {
         id: 2,
-        name: "Marketplace 2",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "marketplace-2",
-      },
-      {
-        id: 3,
-        name: "Marketplace 3",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "marketplace-3",
-      },
-      {
-        id: 4,
-        name: "Marketplace 4",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "marketplace-4",
-      },
-      {
-        id: 5,
-        name: "Marketplace 5",
-        image: "/nvidia_logo.png",
-        text: " This is dummy text",
-        slug: "marketplace-5",
-      },
-    ],
-    throughTsecond: [
-      {
-        id: 1,
-        name: "Direct Purchase",
-        image: "/nvidia_logo.png",
-        text: "This is dummy text",
-        slug: "direct-purchase",
-      },
-      {
-        id: 2,
-        name: "Enterprise Sales",
-        image: "/nvidia_logo.png",
-        text: "This is dummy text",
-        slug: "enterprise-sales",
-      },
-      {
-        id: 3,
-        name: "Custom Engagement",
-        image: "/nvidia_logo.png",
-        text: "This is dummy text",
-        slug: "custom-engagement",
-      },
-      {
-        id: 4,
-        name: "Enterprise Sales",
-        image: "/nvidia_logo.png",
-        text: "This is dummy text",
-        slug: "enterprise-sales",
-      },
-      {
-        id: 5,
-        name: "Custom Engagement",
-        image: "/nvidia_logo.png",
-        text: "This is dummy text",
-        slug: "custom-engagement",
+        name: "AWS Market Place",
+        image: "/Procure/market/aws-market-logo.png",
+        text: "AWS Market Place",
+        slug: "https://aws.amazon.com/marketplace/pp/prodview-3f24dqzdnng34?sr=0-1&ref_=beagle&applicationId=AWSMPContessa",
       },
     ],
   };
@@ -266,51 +166,49 @@ const Procure = ({ data }) => {
       <section className="block md:hidden text-center container-padding my-8">
         <h1 className="fl1 mb-4">How to Procure</h1>
 
-              <p className="fl3">
-                Tsecond products are accessible through multiple channels,
-                ensuring flexibility in procurement.
-              </p>
+        <p className="fl3">
+          Tsecond products are accessible through multiple channels, ensuring
+          flexibility in procurement.
+        </p>
       </section>
 
       <section className="bg-white">
         <CategorySection
           category="Our Distributors"
           products={procureData.distributors}
-          linkPrefix="/distributors"
         />
         <CategorySection
           category="Our Resellers"
           products={procureData.resellers}
-          linkPrefix="/resellers"
           bg="white"
         />
         <CategorySection
           category="Our Partners"
           products={procureData.partners}
-          linkPrefix="/partners"
         />
         <CategorySection
           category="Market Place"
           products={procureData.marketplace}
-          linkPrefix="/marketplace"
           bg="white"
         />
-        <CategorySection
-          category="Through Tsecond"
-          products={procureData.throughTsecond}
-          linkPrefix="/through-tsecond"
-        />
+      </section>
+      <section>
+        <p className="fl3 pb-10 flex justify-center items-center gap-1">
+          <span>Feel free to reach out to us</span>
+          <Link
+            href="/contact"
+            className="text-blue-500 underline"
+            aria-label="Contact us"
+          >
+            {" directly"}
+          </Link>
+        </p>
       </section>
     </div>
   );
 };
 
-const CategorySection = ({
-  category,
-  products,
-  linkPrefix = "/",
-  bg = "gray",
-}) => {
+const CategorySection = ({ category, products, bg = "gray" }) => {
   const prevRefDesktop = useRef(null);
   const nextRefDesktop = useRef(null);
   const prevRefMobile = useRef(null);
@@ -324,18 +222,15 @@ const CategorySection = ({
 
   return (
     <div
-  className={`p-10 my-6 bg-white ${
-    bg === "white"
-      ? "md:bg-white"
-      : "md:bg-[#F6F6F6]"
-  }`}
->
+      className={`p-10 my-6 bg-white ${
+        bg === "white" ? "md:bg-white" : "md:bg-[#F6F6F6]"
+      }`}
+    >
       <div className="flex items-center justify-between text-center md:text-start">
         <h2 className="font-poppins-semibold md:text-[26px] w-full text-center md:text-left text-[20px] pb-4 gradient-text">
           {category}
         </h2>
 
-        {/* Desktop Navigation Buttons */}
         {needsDesktopNavigation && (
           <div className="hidden md:flex gap-2">
             <button
@@ -454,7 +349,6 @@ const CategorySection = ({
             >
               <ProcureCard
                 product={product}
-                linkPrefix={linkPrefix}
                 cardBg={bg === "white" ? "gray" : "default"}
               />
             </SwiperSlide>
@@ -465,7 +359,7 @@ const CategorySection = ({
   );
 };
 
-const ProcureCard = ({ product, linkPrefix = "/", cardBg = "default" }) => {
+const ProcureCard = ({ product, cardBg = "default" }) => {
   return (
     <>
       <div
@@ -474,13 +368,8 @@ const ProcureCard = ({ product, linkPrefix = "/", cardBg = "default" }) => {
   transition-all duration-300 hover:shadow-lg
   mb-6 cursor-pointer hover:scale-[1.01]
   bg-[#F6F6F6]
-  ${
-    cardBg === "gray"
-      ? "md:bg-[#F6F6F6]"
-      : "md:bg-white"
-  }
+  ${cardBg === "gray" ? "md:bg-[#F6F6F6]" : "md:bg-white"}
 `}
-
       >
         <div className="flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
           <div className="relative w-full h-[100px] ">
@@ -496,7 +385,7 @@ const ProcureCard = ({ product, linkPrefix = "/", cardBg = "default" }) => {
         </div>
       </div>
       <p className="fl3 text-center mb-4 md:block hidden">{product?.text}</p>
-      <Link href={`${linkPrefix}/${product.slug || product.id}`}>
+      <Link href={`${product.slug}`} target="_blank" rel="noopener noreferrer">
         <button className="w-full mx-auto transition-colors fl4-1 !font-bold whitespace-nowrap">
           Visit Now →
         </button>
