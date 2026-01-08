@@ -13,22 +13,6 @@ export default function AboutUs() {
     about: "/about-us",
   };
 
-  // const stats = [
-  //   { number: "10K+", label: "Completed Projects", icon: FaTrophy },
-  //   { number: "12K+", label: "Satisfied Customers", icon: FaStar },
-  //   { number: "10+", label: "Years of Mastery", icon: FaAward },
-  //   { number: "6K+", label: "Worldwide Honor", icon: FaStar },
-  // ];
-
-  // const timelineData = [
-  //   { year: "2007", label: "Foundation", desc: "Company established" },
-  //   { year: "2010", label: "Certificate", desc: "First major certification" },
-  //   { year: "2013", label: "Completed Projects", desc: "1000+ projects milestone" },
-  //   { year: "2016", label: "Expansion", desc: "Global market entry" },
-  //   { year: "2019", label: "Innovation", desc: "AI technology integration" },
-  //   { year: "2022", label: "Global Reach", desc: "Worldwide presence" },
-  // ];
-
   return (
     <div className="w-full bg-[var(--background)] text-[var(--foreground)] transition-colors duration-300">
       <div className="md:pt-10 md:mb-16">
