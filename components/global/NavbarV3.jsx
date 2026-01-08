@@ -231,23 +231,23 @@ const NavbarV3 = () => {
           desc: "Real-time autonomous management of unmanned systems.",
         },
         {
-          id: "safeguard-national-security-data",
-          name: "Safeguarding National Security Data",
+          id: "public-safety",
+          name: "Public Safety",
           desc: "Air-gapped protection for sensitive information.",
         },
         {
-          id: "contested-logistics",
-          name: "Contested Logistics",
+          id: "intelligent-logistics",
+          name: "Intelligent Logistics",
           desc: "Autonomous UGV navigation with adaptive pathfinding & terrain analysis.",
         },
         {
-          id: "gis-data-mapping",
-          name: "GIS Data Mapping",
+          id: "field-parts-manufacturing",
+          name: "Field Parts Manufacturing",
           desc: "AI-powered detection, tagging & redaction of sensitive data in documents.",
         },
         {
-          id: "object-detection-using-computer-vision",
-          name: "Object Detection",
+          id: "real-time-threat-identification",
+          name: "Real time threat Identification",
           desc: "Edge AI application using Computer Vision for real-time, localized Object Detection.",
         },
         {
