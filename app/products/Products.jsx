@@ -360,9 +360,9 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
                   <div className="mb-4 flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-0">
                     <span className="fl1 !text-white">{product.category}</span>
                     <div className="hidden md:block w-[1px] h-12 bg-gray-500 dark:bg-gray-400 mx-4"></div>
-                    <div className="mb-4 md:mb-8 h-10 flex items-center">
+                    <div className="mb-4 md:mb-8 h-10 flex items-center w-full md:flex-1">
                       {product.logoImg ? (
-                        <div className="relative h-full w-32">
+                        <div className="relative flex justify-center items-center h-full w-full">
                           <Image
                             src={product.logoImg}
                             alt={product.displayName}
@@ -591,11 +591,7 @@ const StandardCard = ({ product, index }) => {
         <div className="mb-4 h-10 flex justify-center items-center flex-shrink-0">
           {product.logoImg ? (
             <div
-              className={`relative flex justify-center items-center ${
-                product.name === "bryck-ai-mini"
-                  ? "h-full w-42 "
-                  : "h-full w-42 "
-              }`}
+              className={`relative flex justify-center items-center h-full w-full`}
             >
               <Image
                 src={product.logoImg}
@@ -650,12 +646,14 @@ const DriveCard = ({ product }) => {
       <div className="p-6 flex-1 flex flex-col bg-[#EFEFEF] dark:bg-[#252525] justify-between transition-colors">
         <div className="mb-6 h-10 flex justify-center items-center flex-shrink-0">
           {product.logoImg ? (
-            <div className="relative h-full w-32">
+            <div
+              className={`relative flex justify-center items-center h-full w-full`}
+            >
               <Image
                 src={product.logoImg}
                 alt={product.displayName}
                 fill
-                className="object-contain object-left"
+                className="object-contain"
               />
             </div>
           ) : (
