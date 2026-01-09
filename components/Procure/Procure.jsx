@@ -345,7 +345,7 @@ const CategorySection = ({ category, products, bg = "gray" }) => {
           {products.map((product, index) => (
             <SwiperSlide
               key={index}
-              className="p-2 pr-0"
+              className="p-2 pr-4"
               style={{
                 width: "min(400px, 90vw)",
               }}
