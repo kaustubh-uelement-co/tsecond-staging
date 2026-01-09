@@ -180,7 +180,7 @@ export const blogData = {
       slug: "tsecond-carahsoft-public-sector-partnership",
       description:
         "Tsecond, a growth stage portfolio company of AeroEquity HorizonX and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced a partnership to make Tsecond’s flagship BRYCK® Platform available to the Public Sector.",
-      image: "/blogOPT/tsecondcarahsoft1.jpg",
+      image: "/blogOPT/blog-image.webp",
       tags: ["Government", "Defense", "Carahsoft", "BRYCK", "Public Sector"],
       readTime: "10 min",
       date: "Jun 25, 2024",
