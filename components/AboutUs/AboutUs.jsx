@@ -86,7 +86,7 @@ export default function AboutUs() {
                 {/* Large image on the left (takes 2fr) */}
                 <div className="relative w-full h-full overflow-hidden rounded-[8px]">
                   <Image
-                    src="/aboutimages/optimise/tsec-team-2-web.webp"
+                    src="/aboutimages/optimise/tsec-team-2-web.png"
                     alt="Innovation meeting discussing defense technology"
                     fill
                     className="object-cover transition-transform duration-300 hover:scale-105"
@@ -102,7 +102,7 @@ export default function AboutUs() {
                   {/* Top image */}
                   <div className="relative w-full h-full overflow-hidden rounded-[8px]">
                     <Image
-                      src="/aboutimages/optimise/tsec-team1-web.webp"
+                      src="/aboutimages/optimise/tsec-team1-web.png"
                       alt="Team collaboration on edge AI solutions"
                       fill
                       className="object-cover transition-transform duration-300 hover:scale-105"
@@ -116,7 +116,7 @@ export default function AboutUs() {
                   {/* Bottom image */}
                   <div className="relative w-full h-full overflow-hidden rounded-[8px]">
                     <Image
-                      src="/aboutimages/optimise/tsecond-award-web.webp"
+                      src="/aboutimages/optimise/tsecond-award-web.png"
                       alt="Strategic discussion and team achievements"
                       fill
                       className="object-cover transition-transform duration-300 hover:scale-105"
@@ -134,7 +134,7 @@ export default function AboutUs() {
                 {/* First image */}
                 <div className="relative w-full h-64 overflow-hidden rounded-[8px]">
                   <Image
-                    src="/aboutimages/optimise/tsec-team-2-web.webp"
+                    src="/aboutimages/optimise/tsec-team-2-web.png"
                     alt="Innovation meeting discussing defense technology"
                     fill
                     className="object-cover transition-transform duration-300 hover:scale-105"
@@ -148,7 +148,7 @@ export default function AboutUs() {
                 {/* Second image */}
                 <div className="relative w-full h-64 overflow-hidden rounded-[8px]">
                   <Image
-                    src="/aboutimages/optimise/tsec-team1-web.webp"
+                    src="/aboutimages/optimise/tsec-team1-web.png"
                     alt="Team collaboration on edge AI solutions"
                     fill
                     className="object-cover transition-transform duration-300 hover:scale-105"
@@ -162,7 +162,7 @@ export default function AboutUs() {
                 {/* Third image */}
                 <div className="relative w-full h-64 overflow-hidden rounded-[8px]">
                   <Image
-                    src="/aboutimages/optimise/tsecond-award-web.webp"
+                    src="/aboutimages/optimise/tsecond-award-web.png"
                     alt="Strategic discussion and team achievements"
                     fill
                     className="object-cover transition-transform duration-300 hover:scale-105"

@@ -131,7 +131,7 @@ export default function ContactUs() {
         <Breadcrumb breadObj={breadObj} />
       </div>
       <main className="">
-        <div className="w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-2 md:pb-6 3xl:pb-10 pt-8 md:pt-4 container-padding">
+        <div className="w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-4 md:pb-10 3xl:pb-12 pt-8 md:pt-4 container-padding ">
           <div className="title-content-gap">
             <h2 className="text-center fl1 mb-2">Connect with Us</h2>
             <h2 className="text-center fl3">
@@ -156,8 +156,8 @@ export default function ContactUs() {
             {locationsData.map((loc, i) => (
               <div
                 key={i}
-                style={{ boxShadow: "var(--shadow-neomorphism--white-bg)" }}
-                className="group hover:scale-[1.02] bg-[var(--background)] transition-all duration-500 overflow-hidden rounded-[10px]"
+                // style={{ boxShadow: "var(--shadow-neomorphism--white-bg)" }}
+                className="group hover:scale-[1.02] bg-[var(--background)] transition-all duration-500 overflow-hidden rounded-[10px] shadow-global"
               >
                 {/* Card Header */}
                 <div className="relative p-6 pb-4">
@@ -190,22 +190,28 @@ export default function ContactUs() {
                 <div className="p-6">
                   {/* Contact Info */}
                   <div className="space-y-3 mb-6">
-                    <div className="flex items-center gap-3 group/item">
+                    {/* Address */}
+                    <div className="flex items-center gap-3 group/item h-16 sm:h-20">
                       <div className="w-8 h-8 bg-black dark:bg-green-900/30 flex-shrink-0 rounded-[10px] flex items-center justify-center group-hover/item:scale-105 transition-transform">
                         <MapPin size={16} className="text-white" />
                       </div>
+
                       <a
-                        // href={`tel:${loc.phone}`}
-                        className="fl5 hover:text-purple-600 transition-colors"
+                        href={loc.mapLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="fl5 hover:text-purple-600 transition-colors line-clamp-3"
                       >
                         {loc.address}
                       </a>
                     </div>
 
+                    {/* Email */}
                     <div className="flex items-center gap-3 group/item">
                       <div className="w-8 h-8 bg-black dark:bg-blue-900/30 rounded-[10px] flex items-center justify-center group-hover/item:scale-110 transition-transform">
                         <Mail size={16} className="text-white" />
                       </div>
+
                       <a
                         href={`mailto:${loc.email}`}
                         className="fl5 hover:text-purple-600 transition-colors truncate"

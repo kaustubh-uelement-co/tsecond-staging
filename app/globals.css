@@ -1065,7 +1065,7 @@ body {
 
 /* Hero Swiper */
 .hero-swiper {
-  padding: 10px 0 25px 0 !important;
+  padding: 10px 0 0px 0 ;
 }
 
 .hero-swiper .swiper-pagination {

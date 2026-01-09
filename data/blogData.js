@@ -818,7 +818,7 @@ export const blogData = {
       slug: "tsecond-devcom-crada-agreement",
       description:
         "Tsecond Inc. enters into a Cooperative Research & Development Agreement (CRADA) with the U.S. Army Combat Capabilities Development Command C5ISR Center to evaluate reduced-SWaP AI computing systems for Army-relevant missions.",
-      image: "/usecaseOPT/tsecond-press-release.jpg",
+      image: "/usecaseOPT/tsecond-press-release-rounded.png",
       tags: ["DEVCOM", "Defense", "CRADA", "AI Computing", "C5ISR", "Edge AI"],
       readTime: "10 min",
       date: "Nov 24, 2025",

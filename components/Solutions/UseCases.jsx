@@ -29,7 +29,7 @@ const UseCases = ({ heading = "Real-World Use Cases", cases = [] }) => {
           touchEventsTarget="container"
           simulateTouch={true}
           allowTouchMove={true}
-          className="overflow-hidden hero-swiper "
+          className="overflow-hidden hero-swiper !pb-[25px] !p-4 "
         >
           {cases.map((item, index) => (
             <SwiperSlide
