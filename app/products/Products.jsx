@@ -539,7 +539,7 @@ const CategorySection = ({ category, products }) => {
             bulletActiveClass:
               "swiper-pagination-bullet-active hero-bullet-active",
           }}
-          className="hero-swiper category-swiper-mobile"
+          className="hero-swiper category-swiper-mobile !pb-[25px]"
         >
           {products.map((product, index) => (
             <SwiperSlide

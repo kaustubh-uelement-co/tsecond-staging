@@ -399,7 +399,7 @@ const OtherUseCasesSection = ({ useCases, router }) => {
             //   768: { slidesPerView: 2.4 },
             //   1024: { slidesPerView: 3.4 },
             // }}
-            className="overflow-hidden hero-swiper"
+            className="overflow-hidden hero-swiper !pb-[25px] !p-4"
           >
             {useCases.map((useCase, index) => (
               <SwiperSlide

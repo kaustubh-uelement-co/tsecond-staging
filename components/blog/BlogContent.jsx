@@ -599,7 +599,7 @@ export default function BlogContent({ data }) {
               bulletActiveClass:
                 "swiper-pagination-bullet-active hero-bullet-active",
             }}
-            className="hero-swiper category-swiper-mobile py-20"
+            className="hero-swiper category-swiper-mobile py-20 !pb-[25px]"
           >
             {data.articles.map((article) => (
               <SwiperSlide
