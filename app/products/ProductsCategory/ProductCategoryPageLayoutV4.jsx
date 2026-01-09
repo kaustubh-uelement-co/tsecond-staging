@@ -88,7 +88,7 @@ const ProductsCategoryPageLayoutV4 = ({
               >
                 <div className="text-left lg:w-[55%] w-full">
                   <div className="flex w-fit items-center justify-between mx-auto lg:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 pl-6 pr-3 min-h-[64px]">
-                    <h1 className="fl3 !text-white">
+                    <h1 className="fl3 !text-white whitespace-nowrap">
                       {tabContent[activeTab?.label]?.category}
                     </h1>
 
@@ -97,13 +97,16 @@ const ProductsCategoryPageLayoutV4 = ({
                     <div className="relative" ref={dropdownRef}>
                       <div
                         onClick={() => setOpenDropdown(!openDropdown)}
-                        className="cursor-pointer p-2 rounded-[4px] border-2 border-transparent bg-clip-padding hover:opacity-90 flex items-center gap-3 relative"
+                        className="cursor-pointer p-2 rounded-[4px] border-2 border-transparent bg-clip-padding hover:opacity-90 flex items-center gap-3"
                       >
-                        <img
-                          src={tabContent[activeTab?.label]?.logoimage}
-                          alt=""
-                          className="lg:max-w-[200px] lg:h-[50px] max-w-[100px] w-auto h-[30px] object-contain"
-                        />
+                        {/* LOGO WRAPPER */}
+                        <div className="relative h-10 w-fit flex items-center justify-center">
+                          <img
+                            src={tabContent[activeTab?.label]?.logoimage}
+                            alt=""
+                            className="w-full h-full object-contain"
+                          />
+                        </div>
 
                         {/* Arrow Icon */}
                         <FaChevronDown

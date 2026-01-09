@@ -360,7 +360,7 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
                   <div className="mb-4 flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-0">
                     <span className="fl1 !text-white">{product.category}</span>
                     <div className="hidden md:block w-[1px] h-12 bg-gray-500 dark:bg-gray-400 mx-4"></div>
-                    <div className="mb-4 md:mb-8 h-10 flex items-center w-full md:flex-1">
+                    <div className="mb-4 md:mb-8 h-10 flex items-center w-fit md:flex-1">
                       {product.logoImg ? (
                         <div className="relative flex justify-center items-center h-full w-full">
                           <Image
