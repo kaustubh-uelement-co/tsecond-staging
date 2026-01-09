@@ -257,6 +257,7 @@ const CategorySection = ({ category, products, bg = "gray" }) => {
         )}
       </div>
 
+
       <div className="relative">
         {needsMobileNavigation && (
           <div className="md:hidden">

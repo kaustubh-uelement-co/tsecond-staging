@@ -64,7 +64,7 @@ const leadershipTeam_IN = [
   },
   {
     name: "Ishan Kakar",
-    designation: "Senior Manager (Government Programs)",
+    designation: "Senior Manager (Govt Programs)",
     departments: ["Sales", "Development"],
     avatar: "/aboutimages/optimise/ish.webp",
     linkedin: "https://www.linkedin.com/in/ishaan-kakar/",
@@ -648,7 +648,7 @@ export default function OurLeaders() {
             across the globe.
           </p>
 
-          <div className="flex w-full justify-center">
+          <div className="flex w-full justify-center mt-6">
             <button
               onClick={() => setIsModalOpen(true)}
               className="gradient-bg-btn mt-4 !min-w-[200px] !font-poppins text-[14px] sm:text-[16px] md:text-[18px]"
