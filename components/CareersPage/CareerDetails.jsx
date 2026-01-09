@@ -421,20 +421,22 @@ const CareerDetails = () => {
               </div>
 
               {/* Reporting To */}
-              <div className="flex items-start gap-2">
-                <FaUser className="w-5 h-5 text-gray-700 dark:text-gray-200" />
-                <div className="ml-2 w-full flex gap-3 items-center">
-                  <div className="flex gap-1 items-center md:w-auto">
-                    <span className="flex-shrink-0 fl3-1 md:min-w-[110px] min-w-[80px]">
-                      Reporting to
-                    </span>
-                    <span className="mx-2">—</span>
-                  </div>
-                  <div className="md:w-auto break-words ml-2 md:ml-0 fl3-1">
-                    {jobData.reporting}
+              {jobData.reporting && (
+                <div className="flex items-start gap-2">
+                  <FaUser className="w-5 h-5 text-gray-700 dark:text-gray-200" />
+                  <div className="ml-2 w-full flex gap-3 items-center">
+                    <div className="flex gap-1 items-center md:w-auto">
+                      <span className="flex-shrink-0 fl3-1 md:min-w-[110px] min-w-[80px]">
+                        Reporting to
+                      </span>
+                      <span className="mx-2">—</span>
+                    </div>
+                    <div className="md:w-auto break-words ml-2 md:ml-0 fl3-1">
+                      {jobData.reporting}
+                    </div>
                   </div>
                 </div>
-              </div>
+              )}
 
               {/* Job Type */}
               <div className="flex items-start gap-2">
