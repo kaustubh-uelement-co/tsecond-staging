@@ -3,11 +3,7 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import PageLoader from "../../../components/global/PageLoder";
 import { blogData } from "../../../data/blogData";
-
-const BlogDetail = dynamic(
-  () => import("../../../components/blog/BlogDetails"),
-  { ssr: false }
-);
+import BlogDetail from "@components/blog/BlogDetails";
 
 const siteUrl = "https://tsecond.ai"; // change if different
 

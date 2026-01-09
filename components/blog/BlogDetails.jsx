@@ -9,7 +9,6 @@ import Breadcrumb from "@components/global/Breadcrumb";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
 import { useEffect, useRef, useState } from "react";
-import { FiPause, FiPlay } from "react-icons/fi";
 import { IoPause, IoPlay } from "react-icons/io5";
 
 import "swiper/css";
@@ -20,8 +19,10 @@ export default function BlogDetail() {
   const [isPlaying, setIsPlaying] = useState(true);
   const [isMounted, setIsMounted] = useState(false);
   const [showControls, setShowControls] = useState(true);
+  const [cardHeight, setCardHeight] = useState(null);
   const swiperRef = useRef(null);
   const paginationRef = useRef(null);
+  const cardRefs = useRef([]);
 
   const checkIfPaginationNeeded = (swiper) => {
     if (swiper && swiper.slides) {
@@ -35,6 +36,48 @@ export default function BlogDetail() {
       const needsPagination = totalSlidesWidth > containerWidth;
       setShowControls(needsPagination);
     }
+  };
+
+  const calculateMaxHeight = () => {
+    if (cardRefs.current.length === 0) return;
+
+    // Reset all heights to auto
+    cardRefs.current.forEach((card) => {
+      if (card) {
+        card.style.height = "auto";
+        card.style.minHeight = "auto";
+      }
+    });
+
+    // Force reflow
+    void cardRefs.current[0]?.offsetHeight;
+
+    // Use multiple animation frames for accurate measurement
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        const heights = cardRefs.current
+          .filter((card) => card !== null)
+          .map((card) => {
+            // Get the actual rendered height including padding
+            const rect = card.getBoundingClientRect();
+            return rect.height;
+          });
+
+        if (heights.length > 0) {
+          const maxHeight = Math.max(...heights);
+          console.log("Calculated heights:", heights, "Max:", maxHeight);
+          setCardHeight(maxHeight);
+
+          // Apply the height immediately to prevent flash
+          cardRefs.current.forEach((card) => {
+            if (card) {
+              card.style.height = `${maxHeight}px`;
+              card.style.minHeight = `${maxHeight}px`;
+            }
+          });
+        }
+      });
+    });
   };
 
   const toggleAutoplay = () => {
@@ -73,7 +116,6 @@ export default function BlogDetail() {
     ...blogData.blogmain,
     ...blogData.articles,
     ...blogData.topBlogs,
-    // ...blogData.recommendations,
   ];
   const blog = allBlogs.find((b) => b.slug === slug);
 
@@ -90,6 +132,7 @@ export default function BlogDetail() {
       </div>
     );
   }
+
   const breadObj = {
     home: "/",
     Blog: "/blog",
@@ -100,9 +143,26 @@ export default function BlogDetail() {
     setIsMounted(true);
   }, []);
 
+  useEffect(() => {
+    if (isMounted && blog?.content?.keyAdvantages) {
+      // Initial calculation with multiple delays to catch all rendering
+      setTimeout(calculateMaxHeight, 100);
+      setTimeout(calculateMaxHeight, 300);
+      setTimeout(calculateMaxHeight, 600);
+
+      // Recalculate on window resize
+      const handleResize = () => {
+        calculateMaxHeight();
+      };
+
+      window.addEventListener("resize", handleResize);
+      return () => window.removeEventListener("resize", handleResize);
+    }
+  }, [isMounted, blog?.content?.keyAdvantages]);
+
   return (
     <div className="min-h-screen bg-[var(--background)] transition-colors">
-      <div className="pt-6 ">
+      <div className="pt-6">
         <Breadcrumb breadObj={breadObj} />
       </div>
 
@@ -171,7 +231,7 @@ export default function BlogDetail() {
         {/* Article Content */}
         <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none">
           {blog.content?.introduction?.map((paragraph, index) => (
-            <p key={index} className="fl4 mb-4 sm:mb-6 ">
+            <p key={index} className="fl4 mb-4 sm:mb-6">
               {paragraph}
             </p>
           ))}
@@ -220,6 +280,10 @@ export default function BlogDetail() {
                     swiper.pagination.render();
                     swiper.pagination.update();
                   }
+
+                  // Multiple delayed calculations
+                  setTimeout(calculateMaxHeight, 200);
+                  setTimeout(calculateMaxHeight, 500);
                 }}
                 onInit={(swiper) => {
                   checkIfPaginationNeeded(swiper);
@@ -231,17 +295,35 @@ export default function BlogDetail() {
                     swiper.pagination.update();
                   }
                 }}
-                onResize={(swiper) => checkIfPaginationNeeded(swiper)}
+                onResize={(swiper) => {
+                  checkIfPaginationNeeded(swiper);
+                  calculateMaxHeight();
+                }}
+                onSlideChange={() => {
+                  // Recalculate on slide change to ensure consistency
+                  calculateMaxHeight();
+                }}
                 className="overflow-hidden hero-swiper has-custom-pagination"
               >
                 {blog?.content?.keyAdvantages?.points.map((point, index) => (
                   <SwiperSlide
                     key={index}
-                    className="!h-auto p-4 pr-0"
-                    style={{ width: "min(400px, 90vw)" }}
+                    className="p-4 pr-0 "
+                    style={{ 
+                      width: "min(400px, 90vw)",
+                      height: "auto"
+                    }}
                   >
-                    <div className="rounded-[10px] overflow-hidden shadow-global min-h-[150px] md:min-h-[375px] 3xl:min-h-[275px] bg-[var(--card-bg)] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 p-4 w-full h-full">
-                      <div>
+                    <div
+                      ref={(el) => (cardRefs.current[index] = el)}
+                      className="rounded-[10px] overflow-hidden shadow-global bg-[var(--card-bg)] border border-[#e0e0e0] dark:border-[#404040] transition-all duration-300 p-4 w-full flex flex-col"
+                      style={{
+                        height: cardHeight ? `${cardHeight}px` : "auto",
+                        minHeight: cardHeight ? `${cardHeight}px` : "auto",
+                        boxSizing: "border-box"
+                      }}
+                    >
+                      <div className="flex-shrink-0 pb-6">
                         <p className="fl3 mb-2 md:mb-4">{point.title}</p>
                         <p className="fl5">{point.description}</p>
                       </div>
@@ -252,7 +334,7 @@ export default function BlogDetail() {
 
               {/* Play/Pause + Pagination Controls */}
               {showControls && (
-                <div className="w-full flex justify-center items-center ">
+                <div className="w-full flex justify-center items-center">
                   <div className="flex justify-center items-center gap-0">
                     <button
                       onClick={toggleAutoplay}
@@ -283,7 +365,6 @@ export default function BlogDetail() {
       <div className="mx-auto">
         {blog.content?.continuation && (
           <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none container-padding section-block-padding">
-            {/* Continuation Paragraphs */}
             {blog.content?.continuation?.map((paragraph, index) => (
               <p key={index} className="fl4 md:text-left mb-4 sm:mb-6">
                 {paragraph}
@@ -291,7 +372,7 @@ export default function BlogDetail() {
             ))}
           </article>
         )}
-        <section className="w-full ">
+        <section className="w-full">
           <div className="flex flex-col md:flex-row items-center md:justify-between gap-8">
             <div className="bg-[#EDEDED] dark:bg-[#1a1a1a] rounded-[10px] p-8 md:p-13 flex-1">
               <h2 className="fl2">
