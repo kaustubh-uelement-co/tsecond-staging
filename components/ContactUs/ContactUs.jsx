@@ -131,7 +131,7 @@ export default function ContactUs() {
         <Breadcrumb breadObj={breadObj} />
       </div>
       <main className="">
-        <div className="w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-2 md:pb-6 3xl:pb-10 pt-8 md:pt-4 container-padding">
+        <div className="w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-4 md:pb-10 3xl:pb-12 pt-8 md:pt-4 container-padding ">
           <div className="title-content-gap">
             <h2 className="text-center fl1 mb-2">Connect with Us</h2>
             <h2 className="text-center fl3">
@@ -156,8 +156,8 @@ export default function ContactUs() {
             {locationsData.map((loc, i) => (
               <div
                 key={i}
-                style={{ boxShadow: "var(--shadow-neomorphism--white-bg)" }}
-                className="group hover:scale-[1.02] bg-[var(--background)] transition-all duration-500 overflow-hidden rounded-[10px]"
+                // style={{ boxShadow: "var(--shadow-neomorphism--white-bg)" }}
+                className="group hover:scale-[1.02] bg-[var(--background)] transition-all duration-500 overflow-hidden rounded-[10px] shadow-global"
               >
                 {/* Card Header */}
                 <div className="relative p-6 pb-4">
