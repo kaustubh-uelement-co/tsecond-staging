@@ -190,22 +190,28 @@ export default function ContactUs() {
                 <div className="p-6">
                   {/* Contact Info */}
                   <div className="space-y-3 mb-6">
-                    <div className="flex items-center gap-3 group/item">
+                    {/* Address */}
+                    <div className="flex items-center gap-3 group/item h-16 sm:h-20">
                       <div className="w-8 h-8 bg-black dark:bg-green-900/30 flex-shrink-0 rounded-[10px] flex items-center justify-center group-hover/item:scale-105 transition-transform">
                         <MapPin size={16} className="text-white" />
                       </div>
+
                       <a
-                        // href={`tel:${loc.phone}`}
-                        className="fl5 hover:text-purple-600 transition-colors"
+                        href={loc.mapLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="fl5 hover:text-purple-600 transition-colors line-clamp-3"
                       >
                         {loc.address}
                       </a>
                     </div>
 
+                    {/* Email */}
                     <div className="flex items-center gap-3 group/item">
                       <div className="w-8 h-8 bg-black dark:bg-blue-900/30 rounded-[10px] flex items-center justify-center group-hover/item:scale-110 transition-transform">
                         <Mail size={16} className="text-white" />
                       </div>
+
                       <a
                         href={`mailto:${loc.email}`}
                         className="fl5 hover:text-purple-600 transition-colors truncate"
