@@ -175,12 +175,14 @@ const DashboardDemoV3 = () => {
                     <div className="flex-1 flex flex-col justify-between gap-6 md:gap-8 lg:w-1/2">
                       {/* Logo */}
                       <div className="w-full flex lg:block justify-center lg:justify-start">
-                        <div className="relative h-10 md:h-12 w-40 md:w-52">
+                        <div className="relative h-10 md:h-12 w-40 md:w-52 flex items-center justify-center md:justify-start">
                           <Image
                             src={slide.title}
                             alt={slide.subtitle}
-                            fill
-                            className="object-contain md:object-left"
+                            height={0}
+                            width={0}
+                            sizes="100vw"
+                            className="h-full w-auto"
                             loading="lazy"
                             quality={85}
                           />
