@@ -365,7 +365,7 @@ const ProcureCard = ({ product, cardBg = "default" }) => {
   return (
     <>
       <div
-        className={`px-10 md:px-12 md:py-4 rounded-[6px]
+        className={`px-10 md:px-12 md:py-4 mt-5 md:mt-0 rounded-[6px]
   overflow-hidden flex flex-col
   transition-all duration-300 shadow-global
   mb-6 cursor-pointer hover:scale-[1.01]
