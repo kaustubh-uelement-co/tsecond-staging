@@ -1,6 +1,93 @@
 export const jobsData = [
   {
-    id: 0,
+  id: 0,
+  title: "Sales Operations Analyst",
+  location: "Bangalore, India",
+  sitting: "office",
+  country: "India",
+  experience: "3+ Years",
+  jobType: "Full Time",
+  Department: "Sales",
+  reporting: "",
+
+  summary: `The Sales Operations Analyst will be responsible for providing analytical and operational support to the sales team. This role ensures that sales processes, tools, and data are optimized to enable the team to perform at its best. The analyst will assist in managing CRM systems, reporting, forecasting, and cross-functional coordination to drive sales efficiency and productivity.`,
+
+  responsibilities: [
+    "Maintain and update CRM systems to ensure data accuracy.",
+    "Generate sales performance reports and dashboards for leadership.",
+    "Support sales forecasting, pipeline analysis, target tracking, provide insights, monitors funnel, main loss regions, conversion of MQLs to SQLs.",
+    "Assist in developing and optimizing sales processes (SLAs defining proper handoff process) and playbooks.",
+    "Coordinate with marketing, finance, legal, logistics and customer success for sales-related operations.",
+    "Ensure CRM accounts are created or closed during customer onboarding and offboarding.",
+    "Maintain a discount approval matrix or policy. Record applied discounts in CRM or sales tools. Assist sales reps with pricing configurations and tracking.",
+    "Manage quote-to-cash process, including generation of quotes, contracts, and POs, coordinate final approvals, oversee signature collection and compliance checks.",
+    "Preparing Response to RFPs.",
+    "Market research.",
+    "Organise and manage sales content in a centralised repository in collaboration with Sales and marketing team (e.g., battle cards, pitch decks, playbooks, case studies, reseller agreements, NDAs, Business Development Agreements, latest pricing)."
+  ],
+
+  requiredSkills: [
+    "3+ years of experience in sales operations, business analysis, or related roles.",
+    "Strong proficiency in Excel Sheets; CRM systems , JIRA.",
+    "Analytical and detail-oriented, with good problem-solving skills.",
+    "Use, configure, and operationalize AI to build models and reports.",
+    "Ability to manage multiple priorities in a fast-paced environment.",
+    "Strong communication and collaboration skills.",
+    "Graduation in IT Engineering or a related technical field. A combination of technical and business education is preferred."
+  ],
+
+  whyJoin: [
+    "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+    "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+    "Exposure to global clients and Government organizations.",
+    "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global)."
+  ]
+},
+  {
+  id: 1,
+  title: "Sales Operations & Enablement Executive",
+  location: "Bangalore, India",
+  sitting: "office",
+  country: "India",
+  experience: "3 Years",
+  jobType: "Full Time",
+  Department: "Sales",
+  reporting: "",
+
+  summary: `The Sales Operations & Enablement Executive is responsible for end-to-end sales operations execution, deal enablement, CRM governance, and analytical support to ensure sales teams operate efficiently, compliantly, and with f­ull visibility. This role bridges transactional execution and operational intelligence, supporting sales leadership, solution engineering, legal, finance, and partners across domestic and international markets.`,
+
+  responsibilities: [
+    "Serve as the single point of contact for cross-functional enablement initiatives to equip sales team (sales owners, marketing, product, legal and operations teams ).",
+    "Review NDAs, BPAs, Reseller Agreements, Partner Agreements, and other commercial documents. Ensure all deviations from standard templates are identified, documented, and routed to Legal for review and approval. Own the contract execution workflow and map it to accurate CRM accounts.",
+    "Ensure implementation of sales enablement strategy with a proper handoff process.",
+    "Own onboarding processes for resellers, distributors, strategic partners and certifications for the sales team.",
+    "Prepare and manage customer quotes, including pricing validation, BOM analysis, margin checks and maintain records.",
+    "Support Sales owners and Solution Engineers in preparing RFIs and RFPs.",
+    "Own end-to-end CRM operations and governance.",
+    "Handle special project requests like integrating marketplace portals.",
+    "Lead technology adoption, AI integration in day-to-day tasks and coordinate demonstrations and meetings.",
+    "Collaborate with product and marketing teams to ensure messaging consistency and up-to-date collateral.",
+    "Use sales performance data and feedback to identify gaps and optimize enablement programs.",
+    "Support sales forecasting, pipeline analysis, target tracking, provide insights, monitors funnel, main loss regions, conversion of MQLs to SQLs.",
+    "Support change management and communication efforts during product launches or process changes."
+  ],
+
+  requiredSkills: [
+    "3 years of experience in sales enablement, sales operations, or related fields.",
+    "Graduation in IT Engineering or a related technical field. A combination of technical and business education is preferred.",
+    "Strong understanding of sales processes, methodologies, and tools.",
+    "Excellent project management and communication skills."
+  ],
+
+  whyJoin: [
+    "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+    "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+    "Exposure to global clients and Government organizations.",
+    "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global)."
+  ]
+},
+  {
+    id: 2,
     title: "Logistics Operations Specialist",
     location: "Texas or Midwest, USA",
     sitting: "office",
@@ -55,7 +142,7 @@ shipments and coordination with global teams. `,
     ],
   },
   {
-    id: 1,
+    id: 3,
     title: "Forward Deployed Engineer",
     location: "Washington, D.C. Metro Area",
     sitting: "Hybrid",
@@ -124,8 +211,7 @@ driving successful solution adoption and ensuring customer missions are supporte
     ],
   },
   {
-    id: 2,
-    id: 2,
+    id: 4,
     title: "Federal Account Executive",
     location: "Washington, D.C. Metro Area ",
     sitting: "Hybrid",
@@ -172,7 +258,7 @@ and a proven track record of selling advanced technology solutions to government
     ],
   },
   {
-    id: 3,
+    id: 5,
     title: "Federal Marketing Lead",
     location: "Washington, D.C. Metro Area ",
     sitting: "Hybrid",
@@ -220,7 +306,7 @@ and a proven track record of selling advanced technology solutions to government
     ],
   },
   {
-    id: 4,
+    id: 6,
     title: "AI/ML Software Engineer",
     location: "Bangalore, India ",
     sitting: "office",
@@ -273,7 +359,7 @@ high-performance systems such as storage, servers and embedded platforms.<br/>
     ],
   },
   {
-    id: 5,
+    id: 7,
     title: "Software Development Engineer – C++ Developer",
     location: "Bangalore, India",
     sitting: "office",
@@ -317,7 +403,7 @@ high-performance systems such as storage, servers and embedded platforms.<br/>
     ],
   },
   {
-    id: 6,
+    id: 8,
     title: "Software Development Engineer – Backend Engineering",
     location: "Bangalore, India",
     sitting: "office",
@@ -356,7 +442,7 @@ high-performance systems such as storage, servers and embedded platforms.<br/>
     ],
   },
   {
-    id: 7,
+    id: 9,
     title: "Executive Assistant",
     location: "Bangalore, India ",
     sitting: "office",
@@ -426,7 +512,7 @@ The ideal candidate should have strong organizational skills, attention to detai
     ],
   },
   {
-    id: 8,
+    id: 10,
     title: "Finance Executive",
     location: "Bangalore, India ",
     sitting: "office",
@@ -482,7 +568,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 9,
+    id: 11,
     title: "Mechanical Design Engineer – Enclosure Systems",
     location: "Bangalore, India",
     sitting: "office",
@@ -536,7 +622,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 10,
+    id: 12,
     title: "PCB Design Engineer",
     location: "Bangalore, India",
     sitting: "office",
@@ -584,7 +670,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 11,
+    id: 13,
     title: "Software Development Engineer: Automation & Tooling",
     location: "Bangalore, India ",
     sitting: "office",
@@ -622,7 +708,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 12,
+    id: 14,
     title: "Sales Enablement Lead",
     location: "Bangalore, India ",
     sitting: "office",
@@ -678,7 +764,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 13,
+    id: 15,
     title: "Solution Engineer – Pre-Sales (Server/Storage & AI Solutions)",
     location: "Bangalore, India ",
     sitting: "office",
@@ -725,7 +811,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 14,
+    id: 16,
     title: "Tech Intern – Storage Development",
     location: "Bangalore, India ",
     sitting: "office",
@@ -768,7 +854,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 15,
+    id: 17,
     title: "Sales Manager – Enterprise Sales",
     location: "Bangalore, India ",
     sitting: "office",
@@ -806,7 +892,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 16,
+    id: 18,
     title: "Sales Manager – Government & Defence Sales",
     location: "Bangalore, India ",
     sitting: "office",
