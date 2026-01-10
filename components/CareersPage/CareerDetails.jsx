@@ -429,7 +429,6 @@ const CareerDetails = () => {
                       <span className="flex-shrink-0 fl3-1 md:min-w-[110px] min-w-[80px]">
                         Reporting to
                       </span>
-                      
                       <span className="mx-2">—</span>
                     </div>
                     <div className="md:w-auto break-words ml-2 md:ml-0 fl3-1">
