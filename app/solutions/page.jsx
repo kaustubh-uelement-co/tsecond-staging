@@ -18,7 +18,7 @@ export const metadata = {
     siteName: "Tsecond",
     images: [
       {
-        url: "https://tsecond.ai/applications/Autonomousguidanceandnavi.png",
+        url: "https://tsecond.ai/applications/Autonomousguidanceandnavi.webp",
         width: 1200,
         height: 630,
         alt: "Tsecond Defense and AI Applications",
@@ -32,7 +32,7 @@ export const metadata = {
     title: "Defense & Intelligence Applications | Tsecond Use Cases",
     description:
       "Explore how Tsecond's AI-driven platforms power distributed command, autonomous navigation and mission-critical intelligence at the edge.",
-    images: ["https://tsecond.ai/applications/Autonomousguidanceandnavi.png"],
+    images: ["https://tsecond.ai/applications/Autonomousguidanceandnavi.webp"],
   },
 };
 

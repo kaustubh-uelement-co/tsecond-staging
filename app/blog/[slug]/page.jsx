@@ -44,7 +44,7 @@ function buildJsonLd(post) {
       name: "Tsecond",
       logo: {
         "@type": "ImageObject",
-        url: `${siteUrl}/contact/tsecond-office-1.jpg`,
+        url: `${siteUrl}/contact/tsecond-office-1.webp`,
       },
     },
     datePublished: new Date(post.date).toISOString(),

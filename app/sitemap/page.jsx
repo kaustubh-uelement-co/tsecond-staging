@@ -15,7 +15,7 @@ export const metadata = {
     siteName: "Tsecond",
     images: [
       {
-        url: "https://tsecond.ai/landing/fnd2.jpeg",
+        url: "https://tsecond.ai/landing/metadata-layout.jpg",
         width: 1200,
         height: 630,
         alt: "Tsecond Sitemap - Products, Solutions & Services",
@@ -29,7 +29,7 @@ export const metadata = {
     title: "Sitemap | Tsecond - Products, Solutions & Services",
     description:
       "Explore Tsecond's complete sitemap. Browse our Edge AI products, industry solutions, services and support resources. Find everything you need in one place.",
-    images: ["https://tsecond.ai/sitemap/landing/fnd2.jpeg"],
+    images: ["https://tsecond.ai/sitemap/landing/metadata-layout.jpg"],
   },
 };
 

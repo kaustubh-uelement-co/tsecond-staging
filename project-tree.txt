@@ -29746,7 +29746,7 @@ C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\aboutimages\v
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\aboutimages\wearehiring.png
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\aboutimages\whatwedo.png
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\applications\Autonomousguidance.png
-C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\applications\Autonomousguidanceandnavi.png
+C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\applications\Autonomousguidanceandnavi.webp
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\applications\criticalinfrastructure protection.png
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\applications\generated-image.png
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\applications\Gisdatamapping.png
@@ -29803,7 +29803,7 @@ C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\certificates\
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\contact\bg-image.jpg
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\contact\reception.jpg
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\contact\reception01.jpg
-C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\contact\tsecond-office-1.jpg
+C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\contact\tsecond-office-1.webp
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\dashboarddemo\bronto-stor (2).png
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\dashboarddemo\bronto-stor (2)v2.jpg
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\dashboarddemo\bryck-os.png
@@ -29910,7 +29910,7 @@ C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\landing\energ
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\landing\energynew.jpg
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\landing\enterprise.jpg
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\landing\fnd.jpeg
-C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\landing\fnd2.jpeg
+C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\landing\metadata-layout.jpg
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\landing\fnd2.jpg
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\landing\fnd3.jpg
 C:\Users\Sunil Gurjar\OneDrive\Desktop\tsecond-website-next\public\landing\footer.jpeg

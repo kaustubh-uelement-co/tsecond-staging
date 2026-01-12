@@ -18,7 +18,7 @@ export const metadata = {
     siteName: "Tsecond",
     images: [
       {
-        url: "https://tsecond.ai/aboutimages/tsec-team-main.jpg",
+        url: "https://tsecond.ai/aboutimages/optimise/tsec-team-main-web.webp",
         width: 1200,
         height: 630,
         alt: "About Tsecond",
@@ -31,7 +31,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "About Us | Tsecond",
     description: "Know More about Tsecond, our mission and our team.",
-    images: ["https://tsecond.ai/aboutimages/tsec-team-main.jpg"],
+    images: ["https://tsecond.ai/aboutimages/optimise/tsec-team-main-web.webp"],
   },
 };
 
