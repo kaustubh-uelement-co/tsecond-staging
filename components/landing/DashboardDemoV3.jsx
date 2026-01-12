@@ -232,16 +232,16 @@ const DashboardDemoV3 = () => {
                       <div className="flex flex-col md:flex-row lg:justify-start justify-center items-center gap-4 pt-2 md:pt-4">
                         {slide.id !== 3 && (
                           <button
-                            className="gradient-bg-btn w-[250px]"
+                            className="gradient-bg-btn w-[200px]"
                             onClick={() => handleKnowMore(slide)}
                           >
                             {slide.primaryBtn}
                           </button>
                         )}
 
-                        <div className="gradient-btn-wrapper min-w-[250px]">
+                        <div className="gradient-btn-wrapper ">
                           <button
-                            className="gradient-btn min-w-[250px]"
+                            className="gradient-btn w-[200px]"
                             onClick={() => router.push("/contact#footer")}
                           >
                             Schedule a Demo

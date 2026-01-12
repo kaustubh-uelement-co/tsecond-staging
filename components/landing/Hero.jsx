@@ -219,14 +219,14 @@ export default function Hero() {
 
           <div className="flex flex-wrap gap-4 justify-center md:justify-start items-center w-full md:mt-10 mt-4">
             <button
-              className="gradient-bg-btn min-w-[170px]"
+              className="gradient-bg-btn w-[200px]"
               onClick={() => router.push("/products")}
             >
               Explore Products
             </button>
-            <div className="gradient-btn-wrapper min-w-[170px]">
+            <div className="gradient-btn-wrapper ">
               <button
-                className="gradient-btn min-w-[170px]"
+                className="gradient-btn w-[200px]"
                 onClick={() => router.push("/contact#footer")}
               >
                 Schedule a Demo

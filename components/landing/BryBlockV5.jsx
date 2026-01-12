@@ -315,15 +315,15 @@ const BryBlockV5 = () => {
                     </ul>
 
                     {/* Buttons */}
-                    <div className="flex flex-row sm:flex-row gap-4 pt-6">
+                    <div className="flex flex-row justify-center gap-4 pt-6">
                       <button
-                        className="flex-1 py-2 rounded-[6px] bg-gradient-to-r from-[#aa00f8] to-[#2080f9] text-white text-sm font-semibold"
+                        className=" py-2 rounded-[6px] bg-gradient-to-r from-[#aa00f8] to-[#2080f9] text-white text-sm font-semibold w-[200px]"
                         onClick={() => router.push(tab.activelink)}
                       >
-                        Know More
+                        Know Moreee
                       </button>
                       <a
-                        className="flex-1 py-2 rounded-[6px]  text-white text-sm font-medium flex items-center justify-center gap-2 bg-[#323232] hover:bg-[#323232]/90 transition"
+                        className=" py-2 rounded-[6px]  text-white text-sm font-medium flex items-center justify-center gap-2 bg-[#323232] hover:bg-[#323232]/90 transition w-[200px]"
                         href={tab.datasheet}
                         download
                       >
@@ -443,14 +443,14 @@ const BryBlockV5 = () => {
 
                       <div className="flex gap-4">
                         <button
-                          className="gradient-bg-btn min-w-[190px]"
+                          className="gradient-bg-btn w-[200px]"
                           onClick={() => router.push(tab.activelink)}
                         >
                           Know More
                         </button>
-                        <div className="gradient-btn-wrapper min-w-[190px]">
+                        <div className="gradient-btn-wrapper">
                           <a
-                            className="gradient-btn min-w-[190px] flex gap-2 items-center justify-center"
+                            className="gradient-btn w-[200px] flex gap-2 items-center justify-center"
                             href={tab.datasheet}
                             download
                           >

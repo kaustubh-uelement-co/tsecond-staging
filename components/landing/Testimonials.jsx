@@ -144,7 +144,7 @@ export default function Testimonials() {
             {testimonials.map((t) => (
               <SwiperSlide
                 key={t.id}
-                className="!h-auto p-4 pt-0 pr-0 pb-6"
+                className="!h-auto p-4 pr-0 pb-6"
                 style={{ width: "min(480px, 90vw)" }}
               >
                 <div className="bg-[var(--white-black)] rounded-[10px] p-6 flex flex-col gap-6 w-full h-full md:min-h-[300px] transition-all transform shadow-global">
