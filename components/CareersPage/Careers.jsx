@@ -326,7 +326,9 @@ export default function Careers() {
                     key={job.id}
                     className="bg-white dark:bg-[#555] dark:text-[var(--foreground)] hover:scale-102 transition ease-in-out relative p-8 rounded-[10px] shadow-global hover:shadow-md transition-all ease-in-out duration-500 cursor-pointer"
                     onClick={() => {
-                      router.push(`/careers/details?id=${job.id}&page=${currentPage + 1}`);
+                      router.push(
+                        `/careers/details?id=${job.id}&page=${currentPage + 1}`
+                      );
                     }}
                   >
                     <div className="inline-block">
@@ -383,7 +385,12 @@ export default function Careers() {
 
                     {/* Apply Now Button */}
                     <div className="w-full flex md:justify-end justify-center">
-                      <span className="gradient-bg-btn">Apply Now</span>
+                      <button
+                        className="card-btn"
+                        onClick={() => router.push(product.link)}
+                      >
+                        Apply Now
+                      </button>
                     </div>
                   </div>
                 ))

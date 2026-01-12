@@ -195,7 +195,7 @@ const CertificatesAndAwards = () => {
         {/* Header */}
           <h2 className="fl1 title-content-gap">Accolades & Media Coverage</h2>
 
-        <p className="fl3 text-[var(--muted)] mb-6 md:mb-12 md:w-[70%] w-full">
+        <p className="fl3 text-[var(--muted)] mb-6 md:mb-12 w-full">
           Tsecond is proud to be recognized with industry-leading certifications
           and prestigious awards, reflecting our unwavering commitment to
           technological excellence, innovation and impact at the edge.
