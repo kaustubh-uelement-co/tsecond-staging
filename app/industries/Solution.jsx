@@ -210,7 +210,7 @@ export default function Solution() {
         </div>
       </section>
 
-      <section className="relative w-full flex items-center justify-center text-white px-6 md:px-20 bg-cover bg-center bg-[url(/publicOPT/cloud-bg.webp)] py-10 border-b border-[#2d2d2d]">
+      {/* <section className="relative w-full flex items-center justify-center text-white px-6 md:px-20 bg-cover bg-center bg-[url(/publicOPT/cloud-bg.webp)] py-10 border-b border-[#2d2d2d]">
         <div className="absolute inset-0 bg-black/60"></div>
         <div className="relative z-10 max-w-6xl w-full flex flex-col items-start gap-8">
           <div className="title">
@@ -237,7 +237,7 @@ export default function Solution() {
             Know More
           </button>
         </div>
-      </section>
+      </section> */}
 
       {/* <NewsletterSection /> */}
     </main>
