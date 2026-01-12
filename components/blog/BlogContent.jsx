@@ -230,6 +230,7 @@ export default function BlogContent({ data }) {
                         <p className="fl4 mb-4">{blog.description}</p>
                       </div>
 
+
                       {/* IMAGE  */}
                       <div className="px-4 sm:px-6 pb-4 flex-1 flex flex-col">
                         <div className="relative w-full flex-1 overflow-hidden rounded-[10px] bg-gray-100 dark:bg-gray-800">

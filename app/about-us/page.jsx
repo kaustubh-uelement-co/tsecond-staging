@@ -2,7 +2,7 @@
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import PageLoader from "@components/global/PageLoader2";
-import AboutUs from "@components/AboutUs/AboutUs";
+import AboutUs from "@components/AboutUs/AboutUs2";
 
 
 export const metadata = {
