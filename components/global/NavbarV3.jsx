@@ -766,7 +766,7 @@ left-1/2 -translate-x-1/2 z-50`}
 
         {/* Right Buttons */}
         <div className="flex items-center gap-3 md:gap-6">
-          <div className="relative">
+          {/* <div className="relative">
             <button
               onClick={() => setShowLangDesktop(!showLangDesktop)}
               className="flex items-center gap-1 h-[28px] w-[76px] hover:cursor-pointer px-2 text-xs font-medium rounded-full bg-[var(--indicator-background)] text-[var(--gray-white)] justify-center"
@@ -816,8 +816,8 @@ left-1/2 -translate-x-1/2 z-50`}
                 ))}
               </div>
             )}
-          </div>
-          {/* <DarkModeToggle /> */}
+          </div> */}
+          
           <button
             onClick={() => setMobileMenu(true)}
             className="text-2xl xl:hidden"
