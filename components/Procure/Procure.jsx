@@ -183,15 +183,12 @@ const Procure = ({ data }) => {
         />
       </section>
       <section>
-       
-
-        <p className="pb-10 flex justify-center items-center gap-2 text-[24px]">
-          <span className="gradient-text">Feel free to reach out to us</span>
+        <p className="pb-10 flex justify-center items-center gap-2 text-[26px] font-poppins-semibold">
+          <span className="text-black">Feel free to reach out to us</span>
 
           <Link
             href="#footer"
-            className="font-mont-bold text-blue-600 hover:underline scroll-mt-[var(--navbar-height)]"
-            aria-label="Contact us"
+            className="gradient-text-hover scroll-mt-[var(--navbar-height)]"
           >
             directly
           </Link>
