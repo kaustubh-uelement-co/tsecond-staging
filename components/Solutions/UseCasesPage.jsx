@@ -75,7 +75,7 @@ const applicationData = {
       },
       {
         imgTitle: "Field Parts Manufacturing",
-        img: "/applicationsOPT/Field-Parts-Manufacturing1.webp",
+        img: "/applicationsOPT/Field-Parts-Manufacturing.jpg",
         title: "AI-Driven Precision for Mission-Critical Components",
         text: "Enable on-site, real-time quality inspections via image analysis for defect detection, predictive maintenance through continuous sensor monitoring to prevent equipment failures during high-volume assembly, and supply chain optimization by fusing production and logistics data for just-in-time inventory ensuring rapid, reliable delivery of field-deployable defense parts in secure, disconnected environments.",
         btn: "Book A Demo",

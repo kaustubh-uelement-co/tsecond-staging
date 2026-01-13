@@ -92,16 +92,16 @@ const Procure = ({ data }) => {
     marketplace: [
       {
         id: 1,
-        name: "Tradewindsai",
+        name: "Tradewinds: The CDAO's Acquisition Ecosystem",
         image: "/Procure/market/tradewinds-logo.png",
-        text: "Tradewindsai",
+        text: "Tradewinds: The CDAO's Acquisition Ecosystem",
         slug: "https://www.tradewindai.com/tw-marketplace",
       },
       {
         id: 2,
-        name: "AWS Market Place",
+        name: "AWS Marketplace",
         image: "/Procure/market/aws-market-logo.png",
-        text: "AWS Market Place",
+        text: "AWS Marketplace",
         slug: "https://aws.amazon.com/marketplace/pp/prodview-3f24dqzdnng34?sr=0-1&ref_=beagle&applicationId=AWSMPContessa",
       },
     ],
