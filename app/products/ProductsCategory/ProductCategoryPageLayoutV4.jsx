@@ -282,7 +282,7 @@ const ProductsCategoryPageLayoutV4 = ({
                     {deploymentPlatforms.map((data, idx) => (
                       <SwiperSlide
                         key={idx}
-                        className="!h-auto p-4 pr-0 pb-6 "
+                        className="!h-auto p-4 pr-0 pb-6 mb-6 "
                         style={{
                           width: "min(400px, 90vw)",
                         }}
