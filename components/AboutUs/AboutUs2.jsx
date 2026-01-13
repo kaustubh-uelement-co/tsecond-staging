@@ -59,20 +59,17 @@ export default function AboutUs() {
           <div className="grid grid-cols-1 lg:grid-cols-[35%_65%] gap-8 lg:gap-12 items-center mx">
             {/* Left side - Text Content (35%) */}
             <div className="flex flex-col justify-center">
-              <h2 className="fl1 mb-6">Our Story</h2>
+              <h2 className="fl1 mb-6">Our Philosophy</h2>
               <p className="fl4 leading-relaxed">
-                Founded on innovation and driven by purpose, what began as a
-                small team with a big idea in a home office has grown into a
-                focused mission to redesign how organizations see, secure, and
-                act on data at the edge. The team saw frontline users struggling
-                with opaque, fragmented systems and realized that without
-                visibility and trust, edge data remained an underused asset
-                rather than a strategic advantage. Instead of waiting for legacy
-                vendors to evolve, the founders chose to build a platform that
-                brings real-time insight, accountability, and control to where
-                decisions actually happen, addressing the market’s need for
-                greater transparency and efficiency in every interaction with
-                data.
+                At Tsecond, we build rugged, portable tech that protects
+                critical data and delivers instant insights at the Edge
+                empowering defense, aerospace, manufacturing, and data-driven
+                enterprises to operate securely and decisively in the toughest
+                environments.
+                <br />
+                <br />
+                With solutions like BRYCK and a global network of partners, we
+                make moving massive data simple, secure, and mission-ready.
               </p>
             </div>
 
@@ -80,7 +77,7 @@ export default function AboutUs() {
             <div className="w-full min-w-0 bg-[#f3f3f3] p-4 md:p-8 rounded-[8px] ">
               {/* Desktop: Fancy Grid Layout */}
               <div
-                className="hidden lg:grid gap-4 h-[400px] md:h-[500px]"
+                className="hidden lg:grid gap-4 h-[350px] md:h-[400px]"
                 style={{ gridTemplateColumns: "minmax(0, 2fr) minmax(0, 1fr)" }}
               >
                 {/* Large image on the left (takes 2fr) */}

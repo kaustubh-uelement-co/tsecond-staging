@@ -144,16 +144,16 @@ const Procure = ({ data }) => {
             </div>
 
             {/* IMAGE BLOCK */}
-            <div className="flex justify-center order-1 md:order-2  md:justify-end">
-              <div
-                className="p-4 border-[0.5px] border-white/60 
-                      bg-black/10 backdrop-blur-[1px] glass-box w-full rounded-[8px]"
-              >
-                <div className="relative w-full">
-                  <img
+            <div className="flex-1 flex justify-center order-1 md:order-2 w-full ">
+              <div className="relative w-full sm:w-[560px] xl:w-[616px] rounded-[10px] border-[0.5px] border-white/60 bg-[rgba(212,212,212,0.08)] backdrop-blur-[40px] shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center overflow-hidden">
+                <div className="relative w-full aspect-[16/9] rounded-[8px] overflow-hidden">
+                  <Image
                     src="/Procure/procure-hero.webp"
                     alt="Procurement Platforms"
-                    className="object-contain"
+                    fill
+                    loading="lazy"
+                    className="object-cover"
+                    sizes="(max-width: 640px) 90vw, (max-width: 1024px) 50vw, 616px"
                   />
                 </div>
               </div>
@@ -256,7 +256,6 @@ const CategorySection = ({ category, products, bg = "gray" }) => {
           </div>
         )}
       </div>
-
 
       <div className="relative">
         {needsMobileNavigation && (

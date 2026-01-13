@@ -49,6 +49,13 @@ const leadershipTeam_IN = [
     linkedin: "https://www.linkedin.com/in/capranavjoshi/",
   },
   {
+    name: "Bharat Mishra",
+    designation: "VP (Operation)",
+    departments: ["Business", "Support"],
+    avatar: "/aboutimages/optimise/shadowman.jpeg",
+    linkedin: "https://www.linkedin.com/in/bharat-mishra-80b70577/",
+  },
+  {
     name: "Shahid Ansari",
     designation: "Chief Business Analyst",
     departments: ["Business and Management"],
@@ -106,13 +113,6 @@ const businessTeam_IN = [
     departments: ["Business", "Support"],
     avatar: "/aboutimages/optimise/mohanraj.webp",
     linkedin: "https://www.linkedin.com/in/mohan-r-841aa4a/",
-  },
-  {
-    name: "Bharat Mishra",
-    designation: "VP (Operation)",
-    departments: ["Business", "Support"],
-    avatar: "/aboutimages/optimise/shadowman.jpeg",
-    linkedin: "https://www.linkedin.com/in/bharat-mishra-80b70577/",
   },
 ];
 
@@ -636,24 +636,16 @@ export default function OurLeaders() {
 
         <div className="rounded-[8px] bg-white p-10">
           <p className="fl4 leading-relaxed mx-auto">
-            Tsecond’s leadership team blends decades of industry expertise with
-            a bold vision for AI-powered transformation. United by a passion for
-            cutting-edge technology and strategic foresight, they lead
-            initiatives that push boundaries, ignite collaboration and deliver
-            lasting impact.With deep roots in engineering, business strategy and
-            research, our leaders set new benchmarks in innovation guiding teams
-            to build resilient, scalable solutions that redefine what’s possible
-            at the edge. Their commitment to excellence, mentorship and
-            forward-thinking leadership fuels our mission to empower industries
-            across the globe.
+            Tsecond’s leadership team combines decades of expertise with a bold
+            vision for AI-driven transformation to push boundaries, spark
+            collaboration, and deliver resilient solutions at the Edge. Their
+            commitment to innovation, mentorship, and excellence drives our
+            mission to empower industries worldwide.
           </p>
 
           <div className="flex w-full justify-center mt-6">
-            <button
-              onClick={() => setIsModalOpen(true)}
-              className="gradient-bg-btn mt-4 !min-w-[200px] !font-poppins text-[14px] sm:text-[16px] md:text-[18px]"
-            >
-              See Profile
+            <button onClick={() => setIsModalOpen(true)} className="card-btn">
+              See Our Leadership
             </button>
           </div>
         </div>

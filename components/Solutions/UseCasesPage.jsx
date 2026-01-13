@@ -68,14 +68,14 @@ const applicationData = {
       },
       {
         imgTitle: "Real time threat Identification",
-        img: "/applicationsOPT/objectDetection1.webp",
+        img: "/applicationsOPT/objectDetection2.webp",
         title: "Air-gapped Protection for Sensitive Information",
         text: `Our AI-powered data protection ensures the security of classified and sensitive information through air-gapped systems. By combining real-time monitoring, advanced encryption and anomaly detection, we defend against evolving cyber threats. This application safeguards mission-critical operations and reinforces national ${defenceText()} strategies with zero network connectivity.`,
         btn: "Book A Demo",
       },
       {
         imgTitle: "Field Parts Manufacturing",
-        img: "/applicationsOPT/Field-Parts-Manufacturing.webp",
+        img: "/applicationsOPT/Field-Parts-Manufacturing1.webp",
         title: "AI-Driven Precision for Mission-Critical Components",
         text: "Enable on-site, real-time quality inspections via image analysis for defect detection, predictive maintenance through continuous sensor monitoring to prevent equipment failures during high-volume assembly, and supply chain optimization by fusing production and logistics data for just-in-time inventory ensuring rapid, reliable delivery of field-deployable defense parts in secure, disconnected environments.",
         btn: "Book A Demo",
