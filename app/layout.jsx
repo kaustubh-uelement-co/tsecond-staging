@@ -11,6 +11,7 @@ import CookieBanner from "@components/global/CookieBanner";
 import NavbarV3 from "@components/global/NavbarV3";
 import LayoutPaddingController from "@components/global/LayoutPaddingController";
 import { CountryProvider } from "utils/CountryContext";
+import LandingLoader from "@components/global/LandingLoader";
 
 const DEFAULT_SITE_URL = "https://tsecond.ai";
 
@@ -233,6 +234,7 @@ export default function RootLayout({ children }) {
         <RecaptchaProvider>
           <CountryProvider>
             <ClientLayoutWrapper>
+              <LandingLoader />
               <Suspense fallback={<div style={{ height: "64px" }}></div>}>
                 <NavbarV3 />
               </Suspense>
