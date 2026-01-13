@@ -53,7 +53,7 @@ export default function LeadershipModal({ isOpen, onClose, teams, country }) {
       className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm p-4"
       onClick={handleBackdropClick}
     >
-      <div className="bg-[var(--background)] rounded-[8px] w-full max-w-7xl h-[90vh] overflow-hidden flex flex-col py-4 md:py-8 px-4 md:px-6 lg:px-8">
+      <div className="bg-[var(--background)] rounded-[8px] w-full max-w-7xl h-[90vh] flex flex-col py-4 md:py-8 px-4 md:px-6 lg:px-8">
         {/* Modal Header */}
         <div className="flex items-center justify-between shrink-0 pb-4">
           <div>
@@ -99,7 +99,7 @@ export default function LeadershipModal({ isOpen, onClose, teams, country }) {
         </div>
 
         {/* Main Content - Two Column Layout */}
-        <div className="flex flex-col md:flex-row flex-1 gap-6 md:gap-8 overflow-hidden">
+        <div className="flex flex-col md:flex-row flex-1 gap-6 md:gap-8 min-h-0">
           {/* Left Side - Title (Vertically Centered) */}
           <div className="flex flex-col justify-center gap-1 md:gap-2 shrink-0 w-full md:w-[250px] text-center md:text-left">
             <h2 className="fl1">Leadership</h2>
@@ -107,7 +107,7 @@ export default function LeadershipModal({ isOpen, onClose, teams, country }) {
           </div>
 
           {/* Right Side - Tabs + Cards (Scrollable) */}
-          <div className="flex flex-col flex-1 min-w-0">
+          <div className="flex flex-col flex-1 min-h-0 min-w-0">
             {/* Tabs */}
             {showAllTabs && (
               <div className=" shrink-0 block md:hidden pb-4">
@@ -133,7 +133,7 @@ export default function LeadershipModal({ isOpen, onClose, teams, country }) {
             )}
             {/* Cards Grid - Scrollable */}
             <div className="flex-1 overflow-y-auto overflow-x-hidden pr-2 md:pr-4 min-h-0">
-              <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 pb-4">
+              <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6 pb-4">
                 {activeTeam?.members.map((member, idx) => (
                   <div
                     key={idx}
