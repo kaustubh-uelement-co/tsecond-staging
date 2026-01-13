@@ -8,6 +8,13 @@ export default function LeadershipModal({ isOpen, onClose, teams, country }) {
   const [activeTab, setActiveTab] = useState("Leadership");
 
   // Prevent body scroll when modal is open
+
+  useEffect(() => {
+    if (!isOpen) {
+      setActiveTab("Leadership");
+    }
+  }, [isOpen]);
+
   useEffect(() => {
     if (isOpen) {
       document.body.style.overflow = "hidden";

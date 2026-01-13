@@ -177,22 +177,23 @@ const Procure = ({ data }) => {
           products={procureData.partners}
         />
         <CategorySection
-          category="Market Place"
+          category="Marketplaces"
           products={procureData.marketplace}
           bg="white"
         />
       </section>
       <section>
-        <p className="pb-10 flex  justify-center items-center gap-6">
-          <span className="gradient-text w-fit fl2 ">
-            Feel free to reach out to us
-          </span>
+       
+
+        <p className="pb-10 flex justify-center items-center gap-2 text-[24px]">
+          <span className="gradient-text">Feel free to reach out to us</span>
+
           <Link
             href="#footer"
-            className="gradient-bg-btn scroll-mt-[var(--navbar-height)]"
+            className="font-mont-bold text-blue-600 hover:underline scroll-mt-[var(--navbar-height)]"
             aria-label="Contact us"
           >
-            Contact us
+            directly
           </Link>
         </p>
       </section>
