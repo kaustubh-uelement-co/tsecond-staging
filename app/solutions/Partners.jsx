@@ -211,7 +211,7 @@ export default function Partners() {
         <div className="container-padding">
           {/* Full-width Heading */}
           <h2
-            className="fl1 leading-[1.15] w-full md:w-[100%] mb-10 text-center"
+            className="fl1 leading-[1.15] mx-auto mb-10 text-center w-fit"
             style={{
               background:
                 "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -316,7 +316,7 @@ export default function Partners() {
         <div className="container-padding">
           {/* Full-width Heading with Gradient */}
           <h2
-            className="fl1 mb-10"
+            className="fl1 mb-10 w-fit"
             style={{
               background:
                 "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",
@@ -445,7 +445,7 @@ relentless throughput in disconnected or high-intensity conditions. */}
       <div className="md:py-10 py-8 rounded-b-[10px] content-threesixty ">
         <div className="container-padding">
           <h2
-            className="fl1 mb-6"
+            className="fl1 mb-6 w-fit"
             style={{
               background:
                 "linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%)",

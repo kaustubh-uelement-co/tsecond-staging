@@ -104,7 +104,7 @@ const BigBearPress = () => {
         {/* Joint Value Proposition */}
         <div className="md:py-8 py-6 content-threesixty">
           <div className="container-padding">
-            <h2 className="fl1 mb-6 gradient-text">Joint value proposition</h2>
+            <h2 className="fl1 mb-6 gradient-text w-fit">Joint value proposition</h2>
 
             {/* Joint Value Proposition Image */}
             <figure className="mb-8">
@@ -137,7 +137,7 @@ const BigBearPress = () => {
         {/* Technology Highlights */}
         <div className="md:py-8 py-6 content-threesixty">
           <div className="container-padding">
-            <h2 className="fl1 mb-6 gradient-text">Technology highlights</h2>
+            <h2 className="fl1 mb-6 gradient-text w-fit">Technology highlights</h2>
 
             <p className="mb-4 text-[#232323] dark:text-[#fff]">
               Conductor OS (BigBear.ai): A distributed AI and sensor
@@ -159,7 +159,7 @@ const BigBearPress = () => {
         {/* Conclusion */}
         <div className="md:py-8 py-6 rounded-b-[10px] content-threesixty">
           <div className="container-padding">
-            <h2 className="fl1 mb-6 gradient-text">Conclusion</h2>
+            <h2 className="fl1 mb-6 gradient-text w-fit">Conclusion</h2>
 
             <p className="mb-6 text-[#232323] dark:text-[#fff]">
               Tseconds BRYCK AI Mini.GPU, powered by NVIDIA BlueField DPU

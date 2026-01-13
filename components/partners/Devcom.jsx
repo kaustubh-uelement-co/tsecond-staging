@@ -148,7 +148,7 @@ const Devcom = () => {
         <div className="md:py-10 py-8 content-threesixty">
           <div className="container-padding">
             {/* Full-width Heading with Gradient */}
-            <h2 className="fl1 w-full md:w-[100%] mb-10 text-center gradient-text">
+            <h2 className="fl1  mb-10 text-center gradient-text w-fit mx-auto">
               Devcom-Enabled AI for Mission Intelligence
             </h2>
 
@@ -203,7 +203,7 @@ const Devcom = () => {
         {/* Section 4 - Strategic Benefits */}
         <div className="md:py-10 py-8 content-threesixty">
           <div className="container-padding">
-            <h2 className="fl1 leading-[1.15] mb-10 gradient-text">
+            <h2 className="fl1 leading-[1.15] mb-10 gradient-text w-fit">
               Strategic Benefits and Future Development
             </h2>
 
@@ -237,7 +237,7 @@ const Devcom = () => {
         {/* Section 5 - About Tsecond */}
         <div className="md:py-10 py-8 rounded-b-[10px] content-threesixty">
           <div className="container-padding">
-            <h2 className="fl1 mb-6 gradient-text">About Tsecond</h2>
+            <h2 className="fl1 mb-6 gradient-text w-fit">About Tsecond</h2>
 
             <p className="mb-6 leading-relaxed text-[#232323] dark:text-[#fff]">
               Tsecond is a {defenceText()} tech company specializing in
