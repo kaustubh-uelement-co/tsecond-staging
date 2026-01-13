@@ -52,7 +52,7 @@ const leadershipTeam_IN = [
     name: "Bharat Mishra",
     designation: "VP (Operation)",
     departments: ["Business", "Support"],
-    avatar: "/aboutimages/optimise/shadowman.jpeg",
+    avatar: "/aboutimages/optimise/bharatmishra.jpg",
     linkedin: "https://www.linkedin.com/in/bharat-mishra-80b70577/",
   },
   {
