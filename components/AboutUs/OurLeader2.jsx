@@ -271,9 +271,16 @@ const leadershipTeam_US = [
   {
     name: "Jordon Bushong",
     designation: "VP (Business Development)",
-    departments: ["Business and Management"],
+    departments: ["Leadership", "Business and Management"],
     avatar: "/aboutimages/optimise/jordan.webp",
     linkedin: "https://www.linkedin.com/in/jordan-bushong-b0204590",
+  },
+  {
+    name: "Nicole Sikorski",
+    designation: "Federal Marketing Executive",
+    departments: ["Leadership", "Business and Management"],
+    avatar: "/aboutimages/optimise/nicole.webp",
+    linkedin: "https://www.linkedin.com/in/nicole-sikorski-57906aa0",
   },
   // {
   //   name: "Jimmy Fusil",
@@ -467,6 +474,13 @@ const leadershipTeam_GB = [
     departments: ["Business and Management"],
     avatar: "/aboutimages/optimise/jordan.webp",
     linkedin: "https://www.linkedin.com/in/jordan-bushong-b0204590",
+  },
+  {
+    name: "Nicole Sikorski",
+    designation: "Federal Marketing Executive",
+    departments: ["Leadership", "Business and Management"],
+    avatar: "/aboutimages/optimise/nicole.webp",
+    linkedin: "https://www.linkedin.com/in/nicole-sikorski-57906aa0",
   },
   // {
   //   name: "Jimmy Fusil",
