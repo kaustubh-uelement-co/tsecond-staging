@@ -38,9 +38,9 @@ export default function HomePage() {
       <Hero />
       <OurMission />
       <PioneerAI />
-      {/* <VideoDemoSection /> */}
-      {/* <BryBlockV4 /> */}
-      {/* <DashboardDemo /> */}
+      <VideoDemoSection />
+      <BryBlockV4 />
+      <DashboardDemo />
       {/* <CaseStudy /> */}
       <TrustedBy />
       <Testimonials />
