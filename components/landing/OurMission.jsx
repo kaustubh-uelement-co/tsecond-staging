@@ -50,7 +50,7 @@ const OurMission = () => {
             <div className="w-full border-t-[3px] border-dotted border-[#808080]/20 mx-6 md:mx-0" />
           </div>
           <h2 className="fl3 mb-4 text-center text-[#232323] dark:text-white w-full">
-            Engineered for mission-critical operations in disconnected, power
+            BRYCK is engineered for mission-critical operations in disconnected, power
             and communication denied environments
           </h2>
         </div>
