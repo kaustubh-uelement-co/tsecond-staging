@@ -228,7 +228,7 @@ const leadershipTeam_US = [
   // },
   {
     name: "Jay Chopde",
-    designation: "Chief Growth Officer and Board member",
+    designation: "Chief Growth Officer and Board Member",
     departments: ["Leadership", "Business"],
     avatar: "/aboutimages/optimise/tsec-team-3-jay.webp",
     linkedin: "https://www.linkedin.com/in/jaychopde/",
@@ -428,7 +428,7 @@ const leadershipTeam_GB = [
   // },
   {
     name: "Jay Chopde",
-    designation: "Chief Growth Officer and Board member",
+    designation: "Chief Growth Officer and Board Member",
     departments: ["Leadership", "Business"],
     avatar: "/aboutimages/optimise/tsec-team-3-jay.webp",
     linkedin: "https://www.linkedin.com/in/jaychopde/",

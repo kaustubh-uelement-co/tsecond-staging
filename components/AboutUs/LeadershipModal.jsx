@@ -140,7 +140,7 @@ export default function LeadershipModal({ isOpen, onClose, teams, country }) {
             )}
             {/* Cards Grid - Scrollable */}
             <div className="flex-1 overflow-y-auto overflow-x-hidden pr-2 md:pr-4 min-h-0">
-              <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6 pb-4">
+              <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-4 md:gap-6 pb-4">
                 {activeTeam?.members.map((member, idx) => (
                   <div
                     key={idx}
@@ -165,7 +165,7 @@ export default function LeadershipModal({ isOpen, onClose, teams, country }) {
                         <h4 className="font-poppins md:text-[16px] text-[12px] text-[#232323] mb-1">
                           {member.name}
                         </h4>
-                        <p className="font-poppins md:text-[10px] text-[8px] text-[#232323] line-clamp-2 pr-8 md:pr-10">
+                        <p className="font-poppins md:text-[10px] text-[8px] text-[#232323] line-clamp-3 ">
                           {member.designation}
                         </p>
                       </div>
