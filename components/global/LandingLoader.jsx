@@ -7,7 +7,7 @@ export default function LandingLoader() {
   const isLanding = pathname === "/";
   const [show, setShow] = useState(false);
 
-  const text = "AI . Data . Unbounded";
+  const text = "Edge. AI. Compute";
   const [visibleCount, setVisibleCount] = useState(0);
   const [startTyping, setStartTyping] = useState(false);
 
