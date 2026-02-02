@@ -10,6 +10,7 @@ const tabs = [
   { label: "BRYCK AI Mini", value: "bryck-ai-mini" },
   { label: "BRYCK AI Mini GPU", value: "bryck-ai-mini-gpu" },
   { label: "BRYCK AI", value: "bryck-ai" },
+  { label: "BRYCK Edge HPC", value: "bryck-edge-hpc" },
 ];
 
 const ProductsEdgeAi = () => {
@@ -343,6 +344,109 @@ const ProductsEdgeAi = () => {
         },
       ],
       deploymentReadyPlatforms: [],
+    },
+
+    "BRYCK Edge HPC": {
+      category: "Edge AI",
+      to: "/products/edge-ai?tab=bryck-edge-hpc",
+      image: "/publicOPT/BRYCK_Edge_HPC.webp",
+      logoimage: "/productsNewOPT/BRYCK_Edge_HPC_logo.webp",
+      isAi: false,
+      isCube: false,
+      datasheet: "/Tsecond_BRYCK-Edge-HPC_datasheet.pdf",
+      description:
+        "Built to push AI to the very edge of the battlespace, BRYCK Edge HPC turns raw sensor data into real-time intelligence where it’s collected. It delivers datacenter-class compute, scalable storage, and security in a compact, mission-ready node optimized for mounted formations.",
+      accordionData: [
+        {
+          title: "CPU",
+          content: "Up to 144 Intel® Xeon® cores",
+        },
+        {
+          title: "GPU",
+          content: "NVIDIA L4 GPU or NVIDIA RTX 4000",
+        },
+        {
+          title: "System Memory",
+          content: "Up to 2 TB",
+        },
+        {
+          title: "Internal Storage",
+          content: "Up to 4x BRYCK Blocks, 512 TB total NVMe",
+        },
+        {
+          title: "Storage Features",
+          content:
+            "Fault-tolerant design, scalable to half a petabyte, toolless BRYCK Block removal",
+        },
+        {
+          title: "Network Interfaces",
+          content: "2 × 10 Gb/s",
+        },
+        {
+          title: "Security Hardware",
+          content: "TPM 2.0, AES-256-bit encryption (platform-managed)",
+        },
+        {
+          title: "Form Factor",
+          content: "SWaP-optimized, single SAVE-compliant chassis node",
+        },
+        {
+          title: "Dimensions (W × H × D)",
+          content: "8.5” × 4.5” × 14.5”",
+        },
+        {
+          title: "Weight",
+          content: "13 lbs",
+        },
+        {
+          title: "Power",
+          content: "Up to 500 W, 28 VDC ± 5 V with external AC-DC adapter",
+        },
+      ],
+      sections: [
+        {
+          heading: "Tactical Edge AI Powerhouse",
+          subDesc:
+            "Half-petabyte, fault-tolerant storage enabled directly at the tactical edge.",
+          paragraphs: [
+            "Modern missions generate massive data at the tactical edge, but limited bandwidth, unreliable links, and harsh environments make it impossible to ship everything back to the cloud for processing. BRYCK Edge HPC solves this by bringing high-performance CPUs, GPUs, and up to half a petabyte of fault-tolerant NVMe storage directly into vehicles, shelters, and airborne platforms enabling on-site AI inferencing, faster decisions, and resilient operations even when disconnected.",
+          ],
+        },
+      ],
+      keycapabilities: [
+        {
+          title: "Tactical edge node for denied environments",
+          desc: "Engineered as a compact edge node for forward, mobile, and airborne missions where power and connectivity are limited, enabling on-site AI inferencing and decision-making at the point of collection.",
+        },
+        {
+          title: "HPC-class CPU and GPU performance",
+          desc: "Combines up to 144 Intel Xeon cores with NVIDIA L4 or RTX 4000 GPUs to run demanding AI/ML, sensor fusion, and real-time analytics workloads at the tactical edge.",
+        },
+        {
+          title: "Scalable storage for the modern battlefield",
+          desc: "Scalable storage—one of the only products in the market that can bring half a petabyte of fault-tolerant storage to the edge of the battlefield—enables full-fidelity data capture, replay, and long-duration missions without sacrificing resolution.",
+        },
+        {
+          title: "SWaP-optimized for Mounted Mission Command",
+          desc: "Engineered to fit seamlessly in a single SAVE-compliant chassis node, allowing easy integration into existing vehicle architectures without compromising space, weight, or power budgets.",
+        },
+        {
+          title: "Toolless storage removal for Soldier-friendly maintenance",
+          desc: "Enabling easy operations and maintenance by soldiers on the battlefield, simplifying module swaps, logistics, and sustainment under time-critical conditions.",
+        },
+        {
+          title: "Ruggedized platform with integrated edge AI stack",
+          desc: "Qualified to military environmental and EMC standards and shipped with an integrated edge AI software stack, providing multi-protocol data access, AI frameworks like PyTorch and TensorFlow, and secure data movement to and from the cloud.",
+        },
+      ],
+      hero: {
+        title: "Tactical Edge AI Powerhouse",
+        desc: "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge.",
+        desc2:
+          "Built to push AI to the very edge of the battlespace, BRYCK Edge HPC turns raw sensor data into real-time intelligence where it’s collected. It delivers datacenter-class compute, scalable storage, and security in a compact, mission-ready node optimized for mounted formations.",
+        desc3:
+          "Modern missions generate massive data at the tactical edge, but limited bandwidth, unreliable links, and harsh environments makeit impossible to ship everything back to the cloud for processing. BRYCK Edge HPC solves this by bringing high-performance CPUs, GPUs, and up to half a petabyte of fault-tolerant NVMestorage directly into vehicles, shelters, and airborne platforms enabling on-site AI inferencing, faster decisions, and resilient operations even when disconnected.",
+      },
     },
 
     "BRYCK AI Mini GPU": {

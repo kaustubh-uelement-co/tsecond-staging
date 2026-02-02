@@ -114,6 +114,11 @@ const NavbarV3 = () => {
               name: "BRYCK AI",
               desc: "Enterprise AI solution",
             },
+            {
+              id: "bryck-edge-hpc",
+              name: "BRYCK Edge HPC",
+              desc: "Tactical Edge AI Powerhouse",
+            },
           ],
         },
         {

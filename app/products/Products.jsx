@@ -69,6 +69,17 @@ const allProducts = [
     logoImg: "/productsNewOPT/BRYCKAI_Logo.webp",
     link: "/products/edge-ai?tab=bryck-ai",
   },
+  {
+    name: "bryck-edge-hpc",
+    displayName: "BRYCK Edge HPC",
+    title: "Tactical Edge AI Powerhouse",
+    category: "Edge AI",
+    description:
+      "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge",
+    img: "/publicOPT/BRYCK_Edge_HPC.webp",
+    logoImg: "/productsNewOPT/BRYCK_Edge_HPC_logo.webp",
+    link: "/products/edge-ai?tab=bryck-edge-hpc",
+  },
 
   // EDGE STORAGE
   {
