@@ -76,7 +76,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge",
-    img: "/publicOPT/BRYCK_Edge_HPC.webp",
+    img: "/publicOPT/BRYCK_Edge_HPC1.webp",
     logoImg: "/productsNewOPT/BRYCK_Edge_HPC_logo.webp",
     link: "/products/edge-ai?tab=bryck-edge-hpc",
   },
