@@ -80,7 +80,7 @@ const ProductsCategoryPageLayoutV4 = ({
                     : "items-start"
                 } container-padding flex-col gap-10 lg:gap-2 lg:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60`}
                 style={{
-                  background: "rgba(255, 255, 255, 0.1)",
+                  background: "rgba(255, 255, 255, 0.15)",
                   backdropFilter: "blur(12px)",
                   WebkitBackdropFilter: "blur(12px)",
                   boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",

@@ -349,7 +349,7 @@ const ProductsEdgeAi = () => {
     "BRYCK Edge HPC": {
       category: "Edge AI",
       to: "/products/edge-ai?tab=bryck-edge-hpc",
-      image: "/publicOPT/BRYCK_Edge_HPC1.webp",
+      image: "/publicOPT/BRYCK_Edge_HPC.webp",
       logoimage: "/productsNewOPT/BRYCK_Edge_HPC_logo.webp",
       isAi: false,
       isCube: false,
