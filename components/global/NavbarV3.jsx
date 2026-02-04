@@ -46,7 +46,7 @@ const NavbarV3 = () => {
   // Initialize currentLang from localStorage on mount
   useEffect(() => {
     const params = new URLSearchParams(
-      Array.from(searchParams?.entries ? searchParams.entries() : [])
+      Array.from(searchParams?.entries ? searchParams.entries() : []),
     );
     const langParam = params.get("lang");
     if (langParam === "IN" || langParam === "US" || langParam === "GB") {
@@ -117,7 +117,7 @@ const NavbarV3 = () => {
             {
               id: "bryck-edge-hpc",
               name: "BRYCK Edge HPC",
-              desc: "Tactical Edge AI Powerhouse",
+              desc: "Tactical Edge AI and Compute Powerhouse",
             },
           ],
         },
@@ -377,13 +377,13 @@ const NavbarV3 = () => {
     changeCountry(langCode);
 
     const params = new URLSearchParams(
-      Array.from(searchParams?.entries ? searchParams.entries() : [])
+      Array.from(searchParams?.entries ? searchParams.entries() : []),
     );
     params.set("lang", langCode);
     router.push(`${pathname}?${params.toString()}`);
 
     window.dispatchEvent(
-      new CustomEvent("countryChange", { detail: langCode })
+      new CustomEvent("countryChange", { detail: langCode }),
     );
     setShowLangDesktop(false);
     setShowLangMobile(false);
@@ -436,7 +436,7 @@ const NavbarV3 = () => {
             <div
               onClick={() =>
                 setHoveredItem((prev) =>
-                  prev === item.name ? null : item.name
+                  prev === item.name ? null : item.name,
                 )
               }
               key={item.name}
@@ -514,7 +514,7 @@ left-1/2 -translate-x-1/2 z-50`}
                       <div className="h-[1px] w-[71%] bg-white/50 mt-2 mx-6"></div>
                       <div className="grid grid-cols-4 w-full min-w-[1200px] ">
                         {/* Column 1 */}
-                        <div className="flex flex-col text-nowrap p-6 pt-5">
+                        <div className="flex flex-col text-nowrap p-6 pt-5 pb-22">
                           <Link
                             href="/products/edge-ai"
                             className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
@@ -533,7 +533,7 @@ left-1/2 -translate-x-1/2 z-50`}
                                   {subItem.name}
                                 </div>
                                 {subItem.desc && (
-                                  <div className="text-[13px] 3xl:text-[14px] text-gray-300">
+                                  <div className="text-[13px] 3xl:text-[14px] text-gray-300 whitespace-normal break-words w-full">
                                     {subItem.desc}
                                   </div>
                                 )}
@@ -722,15 +722,15 @@ left-1/2 -translate-x-1/2 z-50`}
                                           ? subItem.href
                                             ? subItem.href
                                             : subItem.id
-                                            ? `/solutions#${subItem.id}`
-                                            : `/solutions`
+                                              ? `/solutions#${subItem.id}`
+                                              : `/solutions`
                                           : subItem.id
-                                          ? `/${item.name
-                                              .replace(/\s+/g, "-")
-                                              .toLowerCase()}/${subItem.id}`
-                                          : `/${item.name
-                                              .replace(/\s+/g, "-")
-                                              .toLowerCase()}`
+                                            ? `/${item.name
+                                                .replace(/\s+/g, "-")
+                                                .toLowerCase()}/${subItem.id}`
+                                            : `/${item.name
+                                                .replace(/\s+/g, "-")
+                                                .toLowerCase()}`
                                       }
                                       scroll={item.name === "Solutions"}
                                       className="p-3 rounded-md hover:bg-white/10 font-mont h-full w-full flex flex-col"
@@ -746,7 +746,7 @@ left-1/2 -translate-x-1/2 z-50`}
                                     </Link>
                                   )}
                                 </div>
-                              )
+                              ),
                             )}
                           </div>
                         </div>
@@ -822,7 +822,7 @@ left-1/2 -translate-x-1/2 z-50`}
               </div>
             )}
           </div> */}
-          
+
           <button
             onClick={() => setMobileMenu(true)}
             className="text-2xl xl:hidden"
@@ -959,7 +959,7 @@ left-1/2 -translate-x-1/2 z-50`}
                                 ))}
                               </div>
                             </div>
-                          )
+                          ),
                         )}
                       </div>
                     </>
@@ -1006,15 +1006,15 @@ left-1/2 -translate-x-1/2 z-50`}
                                     ? subItem.href
                                       ? subItem.href
                                       : subItem.id
-                                      ? `/solutions#${subItem.id}`
-                                      : `/solutions`
+                                        ? `/solutions#${subItem.id}`
+                                        : `/solutions`
                                     : subItem.id
-                                    ? `/${item.name
-                                        .replace(/\s+/g, "-")
-                                        .toLowerCase()}/${subItem.id}`
-                                    : `/${item.name
-                                        .replace(/\s+/g, "-")
-                                        .toLowerCase()}`
+                                      ? `/${item.name
+                                          .replace(/\s+/g, "-")
+                                          .toLowerCase()}/${subItem.id}`
+                                      : `/${item.name
+                                          .replace(/\s+/g, "-")
+                                          .toLowerCase()}`
                                 }
                                 scroll={item.name === "Solutions"}
                                 onClick={() => setMobileMenu(false)}
