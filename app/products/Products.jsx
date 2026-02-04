@@ -72,7 +72,7 @@ const allProducts = [
   {
     name: "bryck-edge-hpc",
     displayName: "BRYCK Edge HPC",
-    title: "Tactical Edge AI Powerhouse",
+    title: "Tactical Edge AI and Compute Powerhouse",
     category: "Edge AI",
     description:
       "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge",

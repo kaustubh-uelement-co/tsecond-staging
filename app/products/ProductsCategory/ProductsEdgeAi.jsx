@@ -405,7 +405,7 @@ const ProductsEdgeAi = () => {
       ],
       sections: [
         {
-          heading: "Tactical Edge AI Powerhouse",
+          heading: "Tactical Edge AI and Compute Powerhouse",
           subDesc:
             "Half-petabyte, fault-tolerant storage enabled directly at the tactical edge.",
           paragraphs: [
@@ -440,8 +440,8 @@ const ProductsEdgeAi = () => {
         },
       ],
       hero: {
-        title: "Tactical Edge AI Powerhouse",
-        desc: "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge.",
+        title: "Tactical Edge AI and Compute Powerhouse",
+        desc: "Scalable, fault tolerant storage and compute built rugged specially for mounted platforms.",
         desc2:
           "Built to push AI to the very edge of the battlespace, BRYCK Edge HPC turns raw sensor data into real-time intelligence where it’s collected. It delivers datacenter-class compute, scalable storage, and security in a compact, mission-ready node optimized for mounted formations.",
         desc3:
