@@ -409,7 +409,7 @@ const ProductsEdgeAi = () => {
           subDesc:
             "Half-petabyte, fault-tolerant storage enabled directly at the tactical edge.",
           paragraphs: [
-            "Modern missions generate massive data at the tactical edge, but limited bandwidth, unreliable links and harsh environments make it impossible to ship everything back to the cloud for processing. BRYCK Edge HPC solves this by bringing high-performance CPUs, GPUs and up to half a petabyte of fault-tolerant NVMe storage directly into vehicles, shelters and airborne platforms enabling on-site AI inferencing, faster decisions and resilient operations even when disconnected.",
+            "Modern missions generate massive data at the tactical edge, but limited bandwidth, unreliable links, and harsh environments make it impossible to ship everything back to the cloud for processing. BRYCK Edge HPC solves this by bringing high-performance CPUs, GPUs, and up to half a petabyte of fault-tolerant NVMe storage directly to vehicles, shelters, and airborne platforms enabling air-gapped AI inferencing, faster decisions, and resilient operations even when disconnected.",
           ],
         },
       ],
@@ -445,7 +445,7 @@ const ProductsEdgeAi = () => {
         desc2:
           "Built to push AI to the very edge of the battlespace, BRYCK Edge HPC turns raw sensor data into real-time intelligence where it’s collected. It delivers datacenter-class compute, scalable storage and security in a compact, mission-ready node optimized for mounted formations.",
         desc3:
-          "Modern missions generate massive data at the tactical edge, but limited bandwidth, unreliable links and harsh environments make it impossible to ship everything back to the cloud for processing. BRYCK Edge HPC solves this by bringing high-performance CPUs, GPUs and up to half a petabyte of fault-tolerant NVMe storage directly into vehicles, shelters and airborne platforms enabling on-site AI inferencing, faster decisions and resilient operations even when disconnected.",
+          "Modern missions generate massive data at the tactical edge, but limited bandwidth, unreliable links, and harsh environments make it impossible to ship everything back to the cloud for processing. BRYCK Edge HPC solves this by bringing high-performance CPUs, GPUs, and up to half a petabyte of fault-tolerant NVMe storage directly to vehicles, shelters, and airborne platforms enabling air-gapped AI inferencing, faster decisions, and resilient operations even when disconnected.",
       },
     },
 
