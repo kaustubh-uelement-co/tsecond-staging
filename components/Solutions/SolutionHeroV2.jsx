@@ -10,7 +10,7 @@ function SolutionHeroV2({
   breadObj,
 }) {
   return (
-    <div className="relative w-full h-[500px] lg:h-[600px] overflow-hidden">
+    <div className="relative w-full h-[600px] lg:h-[600px] overflow-hidden">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <Image
