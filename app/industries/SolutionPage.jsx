@@ -205,9 +205,9 @@ const SolutionPage = () => {
       heading: "Secure, Reliable, Mission-Critical",
       iswhitepaper: false,
       content: {
-        title: `${defenceText({ capitalize: true })}-Grade Data Solutions`,
+        title: `Rugged Edge AI and High-Performance Storage for Mission-Critical Operations`,
         description:
-          `In high-stakes environments, data integrity and speed are paramount. Our Federal & ${defenceText()} solutions provide military-grade security, reliable storage and AI-powered decision support directly at the edge. Designed to withstand harsh environments, our platforms ensure uninterrupted mission success.`,
+          `BRYCK delivers secure, ruggedized AI inferencing and high-throughput NVMe storage to capture, process, and physically move mission-critical data in DDIL environments.`,
         image: "/landingOPT/fnd3.webp",
       },
       intro: {

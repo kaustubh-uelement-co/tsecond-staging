@@ -358,7 +358,7 @@ const NavbarV3 = () => {
     // { name: "Company", href: "/company", disabled: true },
     { name: "About us", href: "/about-us" },
     { name: "Careers", href: "/careers" },
-    { name: "Contact", href: "/contact" },
+    // { name: "Contact", href: "/contact" },
     { name: "Blog", href: "/blog", external: false },
   ];
 

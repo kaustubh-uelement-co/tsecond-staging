@@ -83,7 +83,7 @@ const applicationData = {
       {
         imgTitle: "Test and Evaluation Analytics",
         img: "/applicationsOPT/Test-and-Evaluation-Analytics.webp",
-        title: "Precision T&E Analytics for Defense Excellence",
+        title: "Data for Defense Excellence",
         text: "Process & analyze vast test datasets from sensors, simulations, and field trials to deliver instant performance insights, anomaly detection, and compliance verification for weapons systems, aircraft, and munitions, enabling faster certification cycles and reduced evaluation costs in demanding defense scenarios.",
         btn: "Book A Demo",
       },
@@ -224,7 +224,7 @@ const HeroSection = ({ showBreadcrumb = false, breadObj }) => {
         }}
       >
         <h1 className="fl1 !text-white mb-4">
-          No Cloud Dependency. No Compromise.
+          Process, Store, and Move Data Where the Mission Demands
         </h1>
         <p className="fl3 !text-white max-w-3xl mx-auto">
           Empowering real-time intelligence at the Edge—secure, air-gapped and
@@ -339,7 +339,7 @@ const UseCaseSection = ({ section, index, router }) => {
             </div>
           </div>
 
-          <div className="flex-1 text-center lg:text-left justify-between flex flex-col">
+          <div className="flex-1 text-center lg:text-left justify-center flex flex-col">
             <h2 className="fl1 mb-3 w-[90%] lg:w-full mx-auto text-center lg:text-left">
               {section.imgTitle}
             </h2>
@@ -349,7 +349,7 @@ const UseCaseSection = ({ section, index, router }) => {
                 {section.text}
               </p>
             </div>
-            <div className="flex justify-center lg:justify-start lg:mt-12">
+            {/* <div className="flex justify-center lg:justify-start lg:mt-12">
               <div className="card-btn flex justify-center">
                 <button
                   className={`dark:text-white dark:bg-none`}
@@ -358,7 +358,7 @@ const UseCaseSection = ({ section, index, router }) => {
                   {section.btn}
                 </button>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>
@@ -443,7 +443,7 @@ const OtherUseCaseCard = ({ useCase, router }) => {
           {useCase.text}
         </p>
 
-        <div className="flex justify-center">
+        {/* <div className="flex justify-center">
           <div className="card-btn flex dark:!hover:bg-black justify-center">
             <button
               className={`dark:text-white dark:bg-none`}
@@ -452,7 +452,7 @@ const OtherUseCaseCard = ({ useCase, router }) => {
               {useCase.btn}
             </button>
           </div>
-        </div>
+        </div> */}
       </div>
     </div>
   );

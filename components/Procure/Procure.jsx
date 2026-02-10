@@ -14,13 +14,13 @@ import Breadcrumb from "@components/global/Breadcrumb";
 const Procure = ({ data }) => {
   const defaultData = {
     distributors: [
-      {
-        id: 1,
-        name: "Immix Group",
-        image: "/Procure/distributor/immix-logo.png",
-        text: "Immix Group",
-        slug: "https://www.arrow.com/globalecs/immixgroup/contact-us/",
-      },
+      // {
+      //   id: 1,
+      //   name: "Immix Group",
+      //   image: "/Procure/distributor/immix-logo.png",
+      //   text: "Immix Group",
+      //   slug: "https://www.arrow.com/globalecs/immixgroup/contact-us/",
+      // },
       {
         id: 2,
         name: "XMA",
@@ -35,13 +35,13 @@ const Procure = ({ data }) => {
         text: "Carasoft",
         slug: "https://www.carahsoft.com/tsecond",
       },
-      {
-        id: 4,
-        name: "TD Synnex",
-        image: "/Procure/distributor/td-synnex-logo.png",
-        text: "TD Synnex",
-        slug: "https://www.tdsynnex.com/us/en/contact-us.html",
-      },
+      // {
+      //   id: 4,
+      //   name: "TD Synnex",
+      //   image: "/Procure/distributor/td-synnex-logo.png",
+      //   text: "TD Synnex",
+      //   slug: "https://www.tdsynnex.com/us/en/contact-us.html",
+      // },
     ],
     resellers: [
       {
@@ -167,7 +167,7 @@ const Procure = ({ data }) => {
           category="Our Distributors"
           products={procureData.distributors}
         />
-        <CategorySection
+        {/* <CategorySection
           category="Our Resellers"
           products={procureData.resellers}
           bg="white"
@@ -175,7 +175,7 @@ const Procure = ({ data }) => {
         <CategorySection
           category="Our Partners"
           products={procureData.partners}
-        />
+        /> */}
         <CategorySection
           category="Marketplaces"
           products={procureData.marketplace}

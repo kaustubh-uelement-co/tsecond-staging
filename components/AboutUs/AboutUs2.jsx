@@ -4,12 +4,36 @@ import OurLeaders from "@components/AboutUs/OurLeader2";
 import Breadcrumb from "@components/global/Breadcrumb";
 import CertificatesAndAwards from "@components/AboutUs/CertificatesandAwards";
 import TrustedBy from "@components/landing/TrustedByV2";
+import { Mail, MapPin } from "lucide-react";
 
 export default function AboutUs() {
   const breadObj = {
     home: "/",
     about: "/about-us",
   };
+
+  const locationsData = [
+    {
+      city: "San Jose, USA",
+      address: "Suite# 110, 1735, N 1st St, San Jose, CA - 95112 (USA)",
+      map: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3170.901588996827!2d-121.9179914!3d37.3685054!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fcb52df48cb45%3A0x646f16a6e6a90b88!2sTsecond%20Inc.!5e0!3m2!1sen!2sin!4v1758184772930!5m2!1sen!2sin",
+      mapLink:
+        "https://www.google.com/maps/place/Tsecond+Inc./@37.3685054,-121.9154165,17z/data=!3m2!4b1!5s0x808fcb8dd6c83583:0x37d0e684ca875cf4!4m6!3m5!1s0x808fcb52df48cb45:0x646f16a6e6a90b88!8m2!3d37.3685054!4d-121.9154165!16s%2Fg%2F11hxk9s6x6?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+      phone: "+1 6123 4567",
+      email: "info@tsecond.ai",
+    },
+
+    {
+      city: "Bangalore, India",
+      address:
+        "Tsecond · 3rd Floor, B, Wing 20, Salarpuria Sattva Knowledge Court, 21, 7th Cross Rd, Green Domain Layout, EPIP Zone, Brookefield, Bengaluru, Karnataka - 560048 (India)",
+      map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9617024876807!2d77.70724007793858!3d12.974301354701662!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae11a0b649f9c7%3A0xba96fc48b712399f!2sTsecond!5e0!3m2!1sen!2sin!4v1758184911369!5m2!1sen!2sin",
+      mapLink:
+        "https://www.google.com/maps/place/Tsecond/@12.9743066,77.7072455,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae11a0b649f9c7:0xba96fc48b712399f!8m2!3d12.9743014!4d77.712111!16s%2Fg%2F11vr570bln?entry=tts&g_ep=EgoyMDI1MTIwOS4wIPu8ASoASAFQAw%3D%3D&skid=6e2108bd-29e3-4bb4-8193-bccf0d6c33a8",
+      phone: "+91 11-2345-6789",
+      email: "info@tsecond.ai",
+    },
+  ];
 
   return (
     <div className="w-full bg-[var(--background)] text-[var(--foreground)] transition-colors duration-300">
@@ -23,15 +47,18 @@ export default function AboutUs() {
         <div className="title-content-gap">
           <h2 className="text-center fl1 mb-4 ">About Tsecond</h2>
           <h2 className="text-center fl3">
-            Empowering organizations to act faster, think smarter and operate
-            anywhere
+            Low-SWaP Edge Al and Storage for Mission-Critical Warfighting
+            Operations
           </h2>
         </div>
         <div className="text-center fl4 md:w-[80%] w-full">
-          We believe the most powerful decisions happen at the edge—where speed,
-          resilience and intelligence converge. Whether you’re defending
-          nations, securing infrastructure, or driving innovation, Tsecond is
-          your force multiplier at the tactical edge.
+          Tsecond is a defense technology company delivering low-SWaP edge Al
+          and high-performance storage for mission-critical operations in
+          contested environments. Its BRYCK platform integrates on-device Al
+          inferencing, petabyte-scale storage, and high-performance compute into
+          a rugged system engineered for air-gapped and DDIL operations,
+          enabling secure, autonomous data processing in power and
+          communications-denied conditions.
         </div>
       </div>
 
@@ -58,19 +85,24 @@ export default function AboutUs() {
         <div className="w-full pr-0 md:pr-10 2xl:pr-12 3xl:pr-16 ">
           <div className="grid grid-cols-1 lg:grid-cols-[35%_65%] gap-8 lg:gap-12 items-center mx">
             {/* Left side - Text Content (35%) */}
-            <div className="flex flex-col justify-center">
-              <h2 className="fl1 mb-6">Our Philosophy</h2>
-              <p className="fl4 leading-relaxed">
-                At Tsecond, we build rugged, portable tech that protects
-                critical data and delivers instant insights at the Edge
-                empowering defense, aerospace, manufacturing, and data-driven
-                enterprises to operate securely and decisively in the toughest
-                environments.
-                <br />
-                <br />
-                With solutions like BRYCK and a global network of partners, we
-                make moving massive data simple, secure, and mission-ready.
-              </p>
+            <div className="flex flex-col justify-center gap-8">
+              <div>
+                <h2 className="fl1 mb-4">Mission:</h2>
+                <p className="fl4 leading-relaxed">
+                  To empower organizations to capture, move, and process massive
+                  data at the edge securely, reliably, and without compromise.
+                </p>
+              </div>
+
+              <div>
+                <h2 className="fl1 mb-4">Vision:</h2>
+                <p className="fl4 leading-relaxed">
+                  A world where mission-critical environments have instant,
+                  resilient access to their data, enabling faster decisions,
+                  safer operations, and smarter Al anywhere data is created and
+                  stored.
+                </p>
+              </div>
             </div>
 
             {/* Right side - Images Grid (65%) */}
@@ -183,12 +215,101 @@ export default function AboutUs() {
       </section>
 
       {/* Certificates */}
-      <CertificatesAndAwards />
+      {/* <CertificatesAndAwards /> */}
 
       {/* Testimonials */}
       <section className="">
         <div className="">
           <TrustedBy />
+        </div>
+      </section>
+
+      <section>
+        <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-6 md:10 container-padding bg-[#EEE] dark:bg-black ">
+          <div className="text-center title-content-gap">
+            <div className="flex items-center flex-col justify-center mb-2">
+              <h2 className="fl1">Our Locations</h2>
+            </div>
+          </div>
+
+          {/* Enhanced Location Cards */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 ">
+            {locationsData.map((loc, i) => (
+              <div
+                key={i}
+                // style={{ boxShadow: "var(--shadow-neomorphism--white-bg)" }}
+                className="group hover:scale-[1.02] bg-[var(--background)] transition-all duration-500 overflow-hidden rounded-[10px] shadow-global"
+              >
+                {/* Card Header */}
+                <div className="relative p-6 pb-4">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-blue-500 rounded-[10px] flex items-center justify-center flex-shrink-0">
+                      <MapPin size={20} className="text-white" />
+                    </div>
+                    <div className="flex-1">
+                      <h3 className="fl3 mb-1">{loc.city}</h3>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Map Section */}
+                <div
+                  className="relative mx-6 mb-4 rounded-[10px] overflow-hidden group-hover:shadow-lg transition-shadow cursor-pointer"
+                  onClick={() => window.open(loc.mapLink, "_blank")}
+                >
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent z-10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                  <iframe
+                    src={loc.map}
+                    className="w-full h-40 sm:h-48 transition-transform duration-500 group-hover:scale-105 pointer-events-none"
+                    loading="lazy"
+                    allowFullScreen
+                    title={`Map of ${loc.city}`}
+                  ></iframe>
+                </div>
+
+                {/* Content Section */}
+                <div className="p-6">
+                  {/* Contact Info */}
+                  <div className="space-y-3 mb-6">
+                    {/* Address */}
+                    <div className="flex items-center gap-3 group/item h-16 sm:h-20">
+                      <div className="w-8 h-8 bg-black dark:bg-green-900/30 flex-shrink-0 rounded-[10px] flex items-center justify-center group-hover/item:scale-105 transition-transform">
+                        <MapPin size={16} className="text-white" />
+                      </div>
+
+                      <a
+                        href={loc.mapLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="fl5 hover:text-purple-600 transition-colors line-clamp-3"
+                      >
+                        {loc.address}
+                      </a>
+                    </div>
+
+                    {/* Email */}
+                    <div className="flex items-center gap-3 group/item">
+                      <div className="w-8 h-8 bg-black dark:bg-blue-900/30 rounded-[10px] flex items-center justify-center group-hover/item:scale-110 transition-transform">
+                        <Mail size={16} className="text-white" />
+                      </div>
+
+                      <a
+                        href={`mailto:${loc.email}`}
+                        className="fl5 hover:text-purple-600 transition-colors truncate"
+                      >
+                        {loc.email}
+                      </a>
+                    </div>
+                  </div>
+
+                  {/* Action Buttons */}
+                </div>
+
+                {/* Hover Effect Overlay */}
+                {/* <div className="absolute inset-0 bg-gradient-to-t from-purple-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div> */}
+              </div>
+            ))}
+          </div>
         </div>
       </section>
     </div>

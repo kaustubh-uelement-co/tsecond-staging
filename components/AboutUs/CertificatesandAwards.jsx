@@ -190,7 +190,7 @@ const CertificatesAndAwards = () => {
   }, []);
 
   return (
-    <section className="pt-10 md:pt-16 3xl:pt-20 container-padding !bg-[var(--eee-gray)] relative overflow-hidden">
+    <section className="section-block-padding container-padding !bg-[var(--eee-gray)] relative overflow-hidden">
       <div className="pb-4">
         {/* Header */}
           <h2 className="fl1 title-content-gap">Accolades & Media Coverage</h2>
