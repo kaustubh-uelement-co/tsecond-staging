@@ -106,6 +106,18 @@ const allProducts = [
     link: "/products/software?tab=bronto-stor",
   },
 
+  // Edge HPC
+  {
+    name: "bryck-fxr",
+    displayName: "BRYCK-FXR",
+    title: "RUGGEDIZED HIGH PERFORMANCE EDGE AI FLYAWAY KIT",
+    category: "Edge HPC",
+    description: "PETABYTE-SCALE STORAGE AND AI THAT MEETS TSA CABIN BAG SPECS",
+    img: "/landingOPT/T2-FXR.webp",
+    logoImg: "/productsNewOPT/T2-FXR.webp",
+    link: "/products/edge-hpc?tab=bryck-fxr",
+  },
+
   // EDGE STORAGE
   {
     name: "bryck-block",

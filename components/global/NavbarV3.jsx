@@ -90,7 +90,7 @@ const NavbarV3 = () => {
           id: "edge-hpc",
           items: [
             {
-              id: "bruck-fxr",
+              id: "bryck-fxr",
               name: "BRYCK-FXR",
               desc: "Ruggedized Edge AI Kit",
             },

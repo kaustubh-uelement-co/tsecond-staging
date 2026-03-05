@@ -1,0 +1,66 @@
+import dynamic from "next/dynamic";
+import { Suspense } from "react";
+import PageLoader from "@components/global/PageLoader2";
+import ErrorBoundary from "@components/ErrorBoundary";
+
+const ProductsEdgeHPC = dynamic(
+  () => import("@app/products/ProductsCategory/ProductsEdgeHPC"),
+  {
+    ssr: false,
+    loading: () => <PageLoader />,
+  },
+);
+
+const productsData = {
+  "bryck-fxr": {
+    title: "BRYCK-FXR | Tsecond",
+    description: "RUGGEDIZED HIGH PERFORMANCE EDGE AI   FLYAWAY KIT",
+    image: "https://tsecond.ai/landing/bronto-stor11.png",
+    url: "https://tsecond.ai/products/edge-hpc?tab=bryck-fxr",
+  },
+};
+
+export async function generateMetadata({ searchParams }) {
+  const tabKey = searchParams.tab;
+  const product = productsData[tabKey];
+
+  return {
+    title: product?.title,
+    description: product.description,
+    alternates: {
+      canonical: product.url,
+    },
+    openGraph: {
+      title: product.title,
+      description: product.description,
+      url: product.url,
+      siteName: "Tsecond",
+      images: [
+        {
+          url: product.image,
+          width: 1200,
+          height: 630,
+          alt: product.title,
+        },
+      ],
+      locale: "en_US",
+      type: "website",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: product.title,
+      description: product.description,
+      images: [product.image],
+    },
+  };
+}
+
+export default function Page() {
+  return (
+    <Suspense fallback={<PageLoader />}>
+      <ErrorBoundary fallback={<div>Error loading product page</div>}>
+        <ProductsEdgeHPC />
+      </ErrorBoundary>
+    </Suspense>
+  );
+}
