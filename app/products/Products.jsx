@@ -23,7 +23,7 @@ const allProducts = [
       "BRYCK Mini: rugged, portable storage up to 512TB with low power use and seamless data transfer",
     img: "/publicOPT/BRYCK-Mini.webp",
     logoImg: "/productsNewOPT/BRYCKMini_Logo.webp",
-    link: "/products/edge-storage?tab=bryck-mini",
+    link: "/products/edge-ai?tab=bryck-mini",
   },
   {
     name: "bryck-ai-mini",
@@ -174,7 +174,7 @@ const allProducts = [
       "Scalable petabyte-class edge storage for air-gapped and DDIL environments",
     img: "/publicOPT/BRYCK_isolated.webp",
     logoImg: "/productsNewOPT/BRYCK-Logo.webp",
-    link: "/products/edge-storage?tab=bryck",
+    link: "/products/data-center?tab=bryck",
   },
   {
     name: "bryck-fx",
@@ -185,7 +185,7 @@ const allProducts = [
       "High-density compute node optimized for performance, energy efficiency and enterprise-grade reliability",
     img: "/landingOPT/bronto-stor11.webp",
     logoImg: "/productsNewOPT/T2-FX.webp",
-    link: "/products/data-center?tab=t2-fx",
+    link: "/products/data-center?tab=bryck-fx",
   },
   // {
   //   name: "ai-rack",
@@ -275,7 +275,7 @@ const Products = () => {
     products: "/products",
   };
 
-  const categories = ["Edge AI", "Edge Storage", "Data Center", "Drive"];
+  const categories = ["Edge AI", "Edge Storage", "Edge HPC", "Software", "Data Center"];
   const productsByCategory = categories.reduce((acc, category) => {
     acc[category] = allProducts.filter((p) => p.category === category);
     return acc;
@@ -620,8 +620,9 @@ const CategorySection = ({ category, products }) => {
               }}
             >
               {isDrive ? (
-                <DriveCard product={product} />
+                <></>
               ) : (
+                // <DriveCard product={product} />
                 <StandardCard product={product} index={index} />
               )}
             </SwiperSlide>

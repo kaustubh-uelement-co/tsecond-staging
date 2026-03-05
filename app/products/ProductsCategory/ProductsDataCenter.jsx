@@ -31,8 +31,8 @@ const ProductsDataCenter = () => {
 
   const tabContent = {
     BRYCK: {
-      category: "Edge Storage",
-      to: "/products/edge-storage?tab=bryck",
+      category: "Data Center",
+      to: "/products/data-center?tab=bryck",
       image: "/publicOPT/BRYCK_isolated.webp",
       logoimage: "/productsNewOPT/BRYCK-Logo.webp",
       isCube: false,
@@ -181,7 +181,7 @@ const ProductsDataCenter = () => {
     "BRYCK-FX": {
       category: "Data Center",
       id: "t2fx",
-      to: "/products/data-center?tab=t2-fx",
+      to: "/products/data-center?tab=bryck-fx",
       image: "/landingOPT/bronto-stor11.webp",
       logoimage: "/productsNewOPT/T2-FX.webp",
       datasheet: "/Tsecond_T2-FX_datasheet.pdf",

@@ -24,7 +24,7 @@ const ProductsSoftware = () => {
   const tabContent = {
     "BRONTO STOR": {
       category: "Software",
-      to: "/products/data-center?tab=bronto-stor",
+      to: "/products/software?tab=bronto-stor",
       image: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
       logoimage: "/productsNewOPT/BRONTO_STORlogo.webp",
       datasheet: "/Tsecond_BRONTO-STOR_datasheet.pdf",
