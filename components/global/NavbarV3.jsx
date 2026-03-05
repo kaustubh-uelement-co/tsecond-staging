@@ -359,7 +359,7 @@ const NavbarV3 = () => {
     { name: "About us", href: "/about-us" },
     { name: "Careers", href: "/careers" },
     // { name: "Contact", href: "/contact" },
-    { name: "Blog", href: "/blog", external: false },
+    { name: "News", href: "/blog", external: false },
   ];
 
   const languages = [
@@ -511,8 +511,8 @@ left-1/2 -translate-x-1/2 z-50`}
                           View All Products <FiArrowRight />
                         </div>
                       </div>
-                      <div className="h-[1px] w-[71%] bg-white/50 mt-2 mx-6"></div>
-                      <div className="grid grid-cols-4 w-full min-w-[1200px] ">
+                      <div className="h-[1px]  bg-white/50 mt-2 mx-6"></div>
+                      <div className="grid grid-cols-3 w-full min-w-[1200px] ">
                         {/* Column 1 */}
                         <div className="flex flex-col text-nowrap p-6 pt-5 pb-22">
                           <Link
@@ -657,16 +657,16 @@ left-1/2 -translate-x-1/2 z-50`}
                               </a>
                             ))}
                         </div>
-                        <NavbarImageDropdown
+                        {/* <NavbarImageDropdown
                           {...defaultImageData}
                           marginClass="-mt-16"
-                        />
+                        /> */}
                       </div>
                     </>
                   ) : (
-                    <div className="flex min-w-[1100px]">
+                    <div className="flex min-w-[900px]">
                       {/* Left Column */}
-                      <div className="w-2/3 flex-shrink-0 flex flex-col p-6 pb-0 pe-6">
+                      <div className="w-full flex-shrink-0 flex flex-col p-6 pb-0 pe-6">
                         {/* Section Title */}
                         <div className="col-span-2 text-[17px] 3xl:text-[18px] font-mont font-semibold pb-2 border-b border-white/50 text-left">
                           {dropdownData[item.name]?.title}
@@ -753,14 +753,14 @@ left-1/2 -translate-x-1/2 z-50`}
                       </div>
 
                       {/* Right Column with Images */}
-                      <NavbarImageDropdown
+                      {/* <NavbarImageDropdown
                         {...(item.name === "Solutions"
                           ? {
                               ...solutionsImageData,
                               link: "/solutions/partners",
                             }
                           : defaultImageData)}
-                      />
+                      /> */}
                     </div>
                   )}
                 </div>
@@ -1038,7 +1038,7 @@ left-1/2 -translate-x-1/2 z-50`}
                 </div>
               </div>
             ))}
-            <NavbarImageDropdown {...defaultImageData} />
+            {/* <NavbarImageDropdown {...defaultImageData} /> */}
           </div>
         </div>
       </div>

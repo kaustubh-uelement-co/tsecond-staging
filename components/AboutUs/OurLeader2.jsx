@@ -653,7 +653,7 @@ export default function OurLeaders() {
             Tsecond’s leadership team combines decades of expertise with a bold
             vision for AI-driven transformation to push boundaries, spark
             collaboration, and deliver resilient solutions at the Edge. Their
-            commitment to innovation, mentorship, and excellence drives our
+            commitment to innovation and excellence drives our
             mission to empower industries worldwide.
           </p>
 

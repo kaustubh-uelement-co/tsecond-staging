@@ -227,7 +227,7 @@ const HeroSection = ({ showBreadcrumb = false, breadObj }) => {
           Process, Store, and Move Data Where the Mission Demands
         </h1>
         <p className="fl3 !text-white max-w-3xl mx-auto">
-          Empowering real-time intelligence at the Edge—secure, air-gapped and
+          Empowering real time intelligence at the Edge secure, air gapped and
           built for the world's toughest environments.
         </p>
       </div>
