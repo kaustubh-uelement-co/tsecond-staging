@@ -114,7 +114,7 @@ const allProducts = [
     category: "Edge HPC",
     description: "PETABYTE-SCALE STORAGE AND AI THAT MEETS TSA CABIN BAG SPECS",
     img: "/landingOPT/T2-FXR.webp",
-    logoImg: "/productsNewOPT/T2-FXR.webp",
+    logoImg: "/productsNewOPT/BRYCK-FXR.png",
     link: "/products/edge-hpc?tab=bryck-fxr",
   },
 
@@ -184,7 +184,7 @@ const allProducts = [
     description:
       "High-density compute node optimized for performance, energy efficiency and enterprise-grade reliability",
     img: "/landingOPT/bronto-stor11.webp",
-    logoImg: "/productsNewOPT/T2-FX.webp",
+    logoImg: "/productsNewOPT/BRYCK-FX.png",
     link: "/products/data-center?tab=bryck-fx",
   },
   // {

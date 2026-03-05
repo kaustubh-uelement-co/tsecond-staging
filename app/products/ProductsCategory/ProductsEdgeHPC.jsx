@@ -27,7 +27,7 @@ const ProductsEdgeHPC = () => {
       id: "bryck-fxr",
       to: "/products/edge-hpc?tab=bryck-fxr",
       image: "/landingOPT/T2-FXR.webp",
-      logoimage: "/productsNewOPT/T2-FXR.webp",
+      logoimage: "/productsNewOPT/BRYCK-FXR.png",
       datasheet: "/Tsecond_T2-FXR_datasheet.pdf",
       description:
         "PETABYTE-SCALE STORAGE AND AI THAT MEETS TSA CABIN BAG SPECS",
