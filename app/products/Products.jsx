@@ -15,26 +15,15 @@ import { IoPause, IoPlay } from "react-icons/io5";
 const allProducts = [
   // EDGE AI
   {
-    name: "ai-drive",
-    displayName: "AI Drive",
-    title: "COMPACT. INTELLIGENT. FAST.",
+    name: "bryck-mini",
+    displayName: "BRYCK Mini",
+    title: "Capture and Transport Massive Data Securely at the Edge",
     category: "Edge AI",
     description:
-      "AI Drive's U.2 form factor brings AI and storage together for seamless edge operations",
-    img: "/publicOPT/ai-drive-front.webp",
-    logoImg: "/productsNewOPT/ai-drive-logo.webp",
-    link: "/products/edge-ai?tab=ai-drive",
-  },
-  {
-    name: "bryck-ai-cube",
-    displayName: "BRYCK AI CUBE",
-    title: "COMPACT. RUGGED. MISSION-READY.",
-    category: "Edge AI",
-    description:
-      "Delivering unmatched AI compute and storage at the tactical edge",
-    img: "/productsOPT/Bryck Ai Cube.webp",
-    logoImg: "/productsNewOPT/Bryck-Ai-Cube.webp",
-    link: "/products/edge-ai?tab=bryck-ai-cube",
+      "BRYCK Mini: rugged, portable storage up to 512TB with low power use and seamless data transfer",
+    img: "/publicOPT/BRYCK-Mini.webp",
+    logoImg: "/productsNewOPT/BRYCKMini_Logo.webp",
+    link: "/products/edge-storage?tab=bryck-mini",
   },
   {
     name: "bryck-ai-mini",
@@ -47,39 +36,61 @@ const allProducts = [
     logoImg: "/productsNewOPT/BRYCKAIMini_Logo.webp",
     link: "/products/edge-ai?tab=bryck-ai-mini",
   },
-  {
-    name: "bryck-ai-mini-gpu",
-    displayName: "BRYCK AI Mini GPU",
-    title: "BRING AI TO YOUR DATA",
-    category: "Edge AI",
-    description:
-      "High-performance GPU server optimized for real-time AI inferencing at the tactical edge",
-    img: "/productsOPT/BRYCK-AI-Mini-GPU.webp",
-    logoImg: "/productsNewOPT/BRYCK-AI-Gpu-logo.webp",
-    link: "/products/edge-ai?tab=bryck-ai-mini-gpu",
-  },
-  {
-    name: "bryck-ai",
-    displayName: "BRYCK AI",
-    title: "AI. Storage. Anywhere.",
-    category: "Edge AI",
-    description:
-      "High-speed, rugged storage solution built for AI pipelines and edge data capture",
-    img: "/publicOPT/BRYCK_isolated.webp",
-    logoImg: "/productsNewOPT/BRYCKAI_Logo.webp",
-    link: "/products/edge-ai?tab=bryck-ai",
-  },
-  {
-    name: "bryck-edge-hpc",
-    displayName: "BRYCK Edge HPC",
-    title: "Tactical Edge AI and Compute Powerhouse",
-    category: "Edge AI",
-    description:
-      "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge",
-    img: "/publicOPT/BRYCK_Edge_HPC.webp",
-    logoImg: "/productsNewOPT/BRYCK_Edge_HPC_logo.webp",
-    link: "/products/edge-ai?tab=bryck-edge-hpc",
-  },
+  // {
+  //   name: "ai-drive",
+  //   displayName: "AI Drive",
+  //   title: "COMPACT. INTELLIGENT. FAST.",
+  //   category: "Edge AI",
+  //   description:
+  //     "AI Drive's U.2 form factor brings AI and storage together for seamless edge operations",
+  //   img: "/publicOPT/ai-drive-front.webp",
+  //   logoImg: "/productsNewOPT/ai-drive-logo.webp",
+  //   link: "/products/edge-ai?tab=ai-drive",
+  // },
+  // {
+  //   name: "bryck-ai-cube",
+  //   displayName: "BRYCK AI CUBE",
+  //   title: "COMPACT. RUGGED. MISSION-READY.",
+  //   category: "Edge AI",
+  //   description:
+  //     "Delivering unmatched AI compute and storage at the tactical edge",
+  //   img: "/productsOPT/Bryck Ai Cube.webp",
+  //   logoImg: "/productsNewOPT/Bryck-Ai-Cube.webp",
+  //   link: "/products/edge-ai?tab=bryck-ai-cube",
+  // },
+  // {
+  //   name: "bryck-ai-mini-gpu",
+  //   displayName: "BRYCK AI Mini GPU",
+  //   title: "BRING AI TO YOUR DATA",
+  //   category: "Edge AI",
+  //   description:
+  //     "High-performance GPU server optimized for real-time AI inferencing at the tactical edge",
+  //   img: "/productsOPT/BRYCK-AI-Mini-GPU.webp",
+  //   logoImg: "/productsNewOPT/BRYCK-AI-Gpu-logo.webp",
+  //   link: "/products/edge-ai?tab=bryck-ai-mini-gpu",
+  // },
+  // {
+  //   name: "bryck-ai",
+  //   displayName: "BRYCK AI",
+  //   title: "AI. Storage. Anywhere.",
+  //   category: "Edge AI",
+  //   description:
+  //     "High-speed, rugged storage solution built for AI pipelines and edge data capture",
+  //   img: "/publicOPT/BRYCK_isolated.webp",
+  //   logoImg: "/productsNewOPT/BRYCKAI_Logo.webp",
+  //   link: "/products/edge-ai?tab=bryck-ai",
+  // },
+  // {
+  //   name: "bryck-edge-hpc",
+  //   displayName: "BRYCK Edge HPC",
+  //   title: "Tactical Edge AI and Compute Powerhouse",
+  //   category: "Edge AI",
+  //   description:
+  //     "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge",
+  //   img: "/publicOPT/BRYCK_Edge_HPC.webp",
+  //   logoImg: "/productsNewOPT/BRYCK_Edge_HPC_logo.webp",
+  //   link: "/products/edge-ai?tab=bryck-edge-hpc",
+  // },
 
   // EDGE STORAGE
   {
@@ -104,57 +115,45 @@ const allProducts = [
     logoImg: "/productsNewOPT/Bryck-Cubelogo.webp",
     link: "/products/edge-storage?tab=bryck-cube",
   },
-  {
-    name: "bryck-mini",
-    displayName: "BRYCK Mini",
-    title: "Capture and Transport Massive Data Securely at the Edge",
-    category: "Edge Storage",
-    description:
-      "BRYCK Mini: rugged, portable storage up to 512TB with low power use and seamless data transfer",
-    img: "/publicOPT/BRYCK-Mini.webp",
-    logoImg: "/productsNewOPT/BRYCKMini_Logo.webp",
-    link: "/products/edge-storage?tab=bryck-mini",
-  },
+  // {
+  //   name: "bryck-mini",
+  //   displayName: "BRYCK Mini",
+  //   title: "Capture and Transport Massive Data Securely at the Edge",
+  //   category: "Edge Storage",
+  //   description:
+  //     "BRYCK Mini: rugged, portable storage up to 512TB with low power use and seamless data transfer",
+  //   img: "/publicOPT/BRYCK-Mini.webp",
+  //   logoImg: "/productsNewOPT/BRYCKMini_Logo.webp",
+  //   link: "/products/edge-storage?tab=bryck-mini",
+  // },
+  // {
+  //   name: "bryck",
+  //   displayName: "BRYCK",
+  //   title: "PETABYTE-CLASS STORAGE, EDGE-READY",
+  //   category: "Edge Storage",
+  //   description:
+  //     "Scalable petabyte-class edge storage for air-gapped and DDIL environments",
+  //   img: "/publicOPT/BRYCK_isolated.webp",
+  //   logoImg: "/productsNewOPT/BRYCK-Logo.webp",
+  //   link: "/products/edge-storage?tab=bryck",
+  // },
+
+  // DATA CENTER
   {
     name: "bryck",
     displayName: "BRYCK",
     title: "PETABYTE-CLASS STORAGE, EDGE-READY",
-    category: "Edge Storage",
+    category: "Data Center",
     description:
       "Scalable petabyte-class edge storage for air-gapped and DDIL environments",
     img: "/publicOPT/BRYCK_isolated.webp",
     logoImg: "/productsNewOPT/BRYCK-Logo.webp",
     link: "/products/edge-storage?tab=bryck",
   },
-
-  // DATA CENTER
   {
-    name: "ai-rack",
-    displayName: "AI Rack",
-    title: "Enterprise to Edge AI Powerhouse",
-    category: "Data Center",
-    description:
-      "Enterprise-grade AI rack servers designed for scalable, high-performance inferencing and model training",
-    img: "/landing/ai-rack.png",
-    logoImg: "/productsNewOPT/Ai-racklogo.webp",
-    link: "/products/data-center?tab=ai-rack",
-  },
-  {
-    name: "bronto-stor",
-    displayName: "BRONTO STOR",
-    title:
-      "Scale Exabyte, Ignite AI: BRONTOSTOR – Unified Storage for the Edge Revolution",
-    category: "Data Center",
-    description:
-      "Massive-capacity storage system engineered for enterprise data centers and petabyte-scale workloads",
-    img: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
-    logoImg: "/productsNewOPT/BRONTO_STORlogo.webp",
-    link: "/products/data-center?tab=bronto-stor",
-  },
-  {
-    name: "t2-fx",
-    displayName: "T2-FX",
-    title: "T2-FX: Unified NVMe Storage for Mission-Critical Environments",
+    name: "bryck-fx",
+    displayName: "BRYCK-FX",
+    title: "BRYCK-FX: Unified NVMe Storage for Mission-Critical Environments",
     category: "Data Center",
     description:
       "High-density compute node optimized for performance, energy efficiency and enterprise-grade reliability",
@@ -162,27 +161,61 @@ const allProducts = [
     logoImg: "/productsNewOPT/T2-FX.webp",
     link: "/products/data-center?tab=t2-fx",
   },
-  {
-    name: "t2-fxr",
-    displayName: "T2-FXR",
-    title: "RUGGEDIZED HIGH PERFORMANCE EDGE AI FLYAWAY KIT",
-    category: "Data Center",
-    description: "PETABYTE-SCALE STORAGE AND AI THAT MEETS TSA CABIN BAG SPECS",
-    img: "/landingOPT/T2-FXR.webp",
-    logoImg: "/productsNewOPT/T2-FXR.webp",
-    link: "/products/data-center?tab=t2-fxr",
-  },
-  {
-    name: "t2-hx",
-    displayName: "T2-HX",
-    title: "Cost-Optimized, Universally Compatible File & Object Storage",
-    category: "Data Center",
-    description:
-      "Powerful hybrid compute node for data center AI and HPC workloads, supporting GPU acceleration and scalability",
-    img: "/productsOPT/t2hx.webp",
-    logoImg: "/productsNewOPT/T2-HX.webp",
-    link: "/products/data-center?tab=t2-hx",
-  },
+  // {
+  //   name: "ai-rack",
+  //   displayName: "AI Rack",
+  //   title: "Enterprise to Edge AI Powerhouse",
+  //   category: "Data Center",
+  //   description:
+  //     "Enterprise-grade AI rack servers designed for scalable, high-performance inferencing and model training",
+  //   img: "/landing/ai-rack.png",
+  //   logoImg: "/productsNewOPT/Ai-racklogo.webp",
+  //   link: "/products/data-center?tab=ai-rack",
+  // },
+  // {
+  //   name: "bronto-stor",
+  //   displayName: "BRONTO STOR",
+  //   title:
+  //     "Scale Exabyte, Ignite AI: BRONTOSTOR – Unified Storage for the Edge Revolution",
+  //   category: "Data Center",
+  //   description:
+  //     "Massive-capacity storage system engineered for enterprise data centers and petabyte-scale workloads",
+  //   img: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
+  //   logoImg: "/productsNewOPT/BRONTO_STORlogo.webp",
+  //   link: "/products/data-center?tab=bronto-stor",
+  // },
+  // {
+  //   name: "t2-fx",
+  //   displayName: "T2-FX",
+  //   title: "T2-FX: Unified NVMe Storage for Mission-Critical Environments",
+  //   category: "Data Center",
+  //   description:
+  //     "High-density compute node optimized for performance, energy efficiency and enterprise-grade reliability",
+  //   img: "/landingOPT/bronto-stor11.webp",
+  //   logoImg: "/productsNewOPT/T2-FX.webp",
+  //   link: "/products/data-center?tab=t2-fx",
+  // },
+  // {
+  //   name: "t2-fxr",
+  //   displayName: "T2-FXR",
+  //   title: "RUGGEDIZED HIGH PERFORMANCE EDGE AI FLYAWAY KIT",
+  //   category: "Data Center",
+  //   description: "PETABYTE-SCALE STORAGE AND AI THAT MEETS TSA CABIN BAG SPECS",
+  //   img: "/landingOPT/T2-FXR.webp",
+  //   logoImg: "/productsNewOPT/T2-FXR.webp",
+  //   link: "/products/data-center?tab=t2-fxr",
+  // },
+  // {
+  //   name: "t2-hx",
+  //   displayName: "T2-HX",
+  //   title: "Cost-Optimized, Universally Compatible File & Object Storage",
+  //   category: "Data Center",
+  //   description:
+  //     "Powerful hybrid compute node for data center AI and HPC workloads, supporting GPU acceleration and scalability",
+  //   img: "/productsOPT/t2hx.webp",
+  //   logoImg: "/productsNewOPT/T2-HX.webp",
+  //   link: "/products/data-center?tab=t2-hx",
+  // },
 
   // DRIVE
   {
