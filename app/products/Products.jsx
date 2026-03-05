@@ -92,6 +92,20 @@ const allProducts = [
   //   link: "/products/edge-ai?tab=bryck-edge-hpc",
   // },
 
+  // Software
+  {
+    name: "bronto-stor",
+    displayName: "BRONTO STOR",
+    title:
+      "Scale Exabyte, Ignite AI: BRONTOSTOR – Unified Storage for the Edge Revolution",
+    category: "Software",
+    description:
+      "Massive-capacity storage system engineered for enterprise data centers and petabyte-scale workloads",
+    img: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
+    logoImg: "/productsNewOPT/BRONTO_STORlogo.webp",
+    link: "/products/software?tab=bronto-stor",
+  },
+
   // EDGE STORAGE
   {
     name: "bryck-block",
