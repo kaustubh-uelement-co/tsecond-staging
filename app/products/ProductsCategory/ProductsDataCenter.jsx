@@ -185,7 +185,7 @@ const ProductsDataCenter = () => {
       image: "/landingOPT/bronto-stor11.webp",
       logoimage: "/productsNewOPT/BRYCK-FX.png",
       datasheet: "/Tsecond_T2-FX_datasheet.pdf",
-      description: `T2-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments. It delivers exceptional performance, reliability and security for demanding workflows across Media, Aerospace and ${defenceText()} sectors.`,
+      description: `BRYCK-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments. It delivers exceptional performance, reliability and security for demanding workflows across Media, Aerospace and ${defenceText()} sectors.`,
       accordionData: [
         {
           title: "Model",
@@ -228,7 +228,7 @@ const ProductsDataCenter = () => {
         {
           image: "/productsOPT/subpage/t2fx-block1.webp",
           heading: "Unified Storage Solution for the Modern Edge",
-          subDesc: `"T2-FX redefines edge-to-core data infrastructure with hyperconverged, self-healing storage that ensures data availability, consistency and performance—anywhere you deploy."`,
+          subDesc: `"BRYCK-FX redefines edge-to-core data infrastructure with hyperconverged, self-healing storage that ensures data availability, consistency and performance—anywhere you deploy."`,
           texts: [
             {
               title: "High Throughput Architecture",
@@ -250,11 +250,11 @@ const ProductsDataCenter = () => {
         {
           image: "/productsOPT/subpage/t2fx-block2.webp",
           heading: "Seamless Cloud and Edge Integration",
-          subDesc: `"Designed to bridge cloud and edge workloads effortlessly, T2-FX ensures consistent performance and management across distributed environments."`,
+          subDesc: `"Designed to bridge cloud and edge workloads effortlessly, BRYCK-FX ensures consistent performance and management across distributed environments."`,
           paragraphs: [
-            "With native support for AWS S3, Azure Blob and Google Cloud Object Storage, T2-FX simplifies hybrid cloud deployment while maintaining control and security of mission-critical data.",
+            "With native support for AWS S3, Azure Blob and Google Cloud Object Storage, BRYCK-FX simplifies hybrid cloud deployment while maintaining control and security of mission-critical data.",
             "The BRONTO STOR management interface offers comprehensive performance monitoring, system health tracking and data access management through web and REST APIs.",
-            "Deployable anywhere—from enterprise data centers to tactical edge missions—T2-FX accelerates data capture, processing and analysis while maintaining rugged reliability and operational flexibility.",
+            "Deployable anywhere—from enterprise data centers to tactical edge missions—BRYCK-FX accelerates data capture, processing and analysis while maintaining rugged reliability and operational flexibility.",
           ],
           items: [
             {
@@ -281,11 +281,11 @@ const ProductsDataCenter = () => {
         },
       ],
       hero: {
-        title: "T2-FX: Unified NVMe Storage for Mission-Critical Environments",
-        desc: "T2-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments.",
+        title: "BRYCK-FX: Unified NVMe Storage for Mission-Critical Environments",
+        desc: "BRYCK-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments.",
         desc2: `It delivers exceptional performance, reliability and security for demanding workflows across Media, Aerospace and ${defenceText()} sectors.`,
         desc3:
-          "T2-FX redefines edge-to-core data infrastructure with hyperconverged, self-healing storage that ensures data availability, consistency and performance—anywhere you deploy.",
+          "BRYCK-FX redefines edge-to-core data infrastructure with hyperconverged, self-healing storage that ensures data availability, consistency and performance—anywhere you deploy.",
       },
 
       sectionTwo: [
@@ -303,7 +303,7 @@ const ProductsDataCenter = () => {
         },
         {
           title: "Seamless Cloud and Edge Integration",
-          desc: "Designed to bridge cloud and edge workloads effortlessly, T2-FX ensures consistent performance and management across distributed environments. Native support for AWS S3, Azure Blob and Google Cloud Object Storage simplifies hybrid cloud deployment while maintaining control and security of mission-critical data.",
+          desc: "Designed to bridge cloud and edge workloads effortlessly, BRYCK-FX ensures consistent performance and management across distributed environments. Native support for AWS S3, Azure Blob and Google Cloud Object Storage simplifies hybrid cloud deployment while maintaining control and security of mission-critical data.",
         },
       ],
 
