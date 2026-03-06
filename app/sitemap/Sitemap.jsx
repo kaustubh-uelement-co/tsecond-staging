@@ -149,7 +149,7 @@ export const Sitemap = () => {
     { title: "About Us", redirect: "/about-us" },
     { title: "Contact", redirect: "/contact" },
     { title: "Careers", redirect: "/careers" },
-    { title: "Blogs", redirect: "/blog" },
+    { title: "News", redirect: "/blog" },
     { title: "Help Center", redirect: "/contact" },
     { title: "Terms of Use", redirect: "/terms" },
     { title: "Legal", redirect: "/legal" },
