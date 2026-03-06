@@ -83,7 +83,7 @@ export default function AboutUs() {
 
       <section className="relative h-[225px] sm:h-[400px] lg:h-[600px] 3xl:h-[700px] flex items-center justify-center bg-cover bg-center">
         <Image
-          src="/aboutimages/optimise/aboutus-hero.png"
+          src="/aboutimages/optimise/aboutus-hero.webp"
           alt="Tsecond team working on edge AI infrastructure"
           fill
           className="md:object-cover"
@@ -231,69 +231,71 @@ export default function AboutUs() {
           </div>
 
           {/* Location Cards */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+          <div className="flex flex-col items-center justify-center gap-8 lg:gap-12 pb-8">
             {filteredLocations.map((loc, i) => (
               <div
                 key={i}
-                className="group hover:scale-[1.02] bg-[var(--background)] transition-all duration-500 overflow-hidden rounded-[10px] shadow-global"
+                className="w-full max-w-2xl" // Max width for centering + consistency
               >
-                {/* Card Header */}
-                <div className="relative p-6 pb-4">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-blue-500 rounded-[10px] flex items-center justify-center flex-shrink-0">
-                      <MapPin size={20} className="text-white" />
-                    </div>
-                    <div className="flex-1">
-                      <h3 className="fl3 mb-1">{loc.city}</h3>
+                <div className="group hover:scale-[1.02] bg-[var(--background)] transition-all duration-500 overflow-hidden rounded-[10px] shadow-global">
+                  {/* Card Header */}
+                  <div className="relative p-6 pb-4">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-blue-500 rounded-[10px] flex items-center justify-center flex-shrink-0">
+                        <MapPin size={20} className="text-white" />
+                      </div>
+                      <div className="flex-1">
+                        <h3 className="fl3 mb-1">{loc.city}</h3>
+                      </div>
                     </div>
                   </div>
-                </div>
 
-                {/* Map Section */}
-                <div
-                  className="relative mx-6 mb-4 rounded-[10px] overflow-hidden group-hover:shadow-lg transition-shadow cursor-pointer"
-                  onClick={() => window.open(loc.mapLink, "_blank")}
-                >
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent z-10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                  <iframe
-                    src={loc.map}
-                    className="w-full h-40 sm:h-48 transition-transform duration-500 group-hover:scale-105 pointer-events-none"
-                    loading="lazy"
-                    allowFullScreen
-                    title={`Map of ${loc.city}`}
-                  ></iframe>
-                </div>
+                  {/* Map Section */}
+                  <div
+                    className="relative mx-6 mb-4 rounded-[10px] overflow-hidden group-hover:shadow-lg transition-shadow cursor-pointer"
+                    onClick={() => window.open(loc.mapLink, "_blank")}
+                  >
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent z-10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <iframe
+                      src={loc.map}
+                      className="w-full h-40 sm:h-48 transition-transform duration-500 group-hover:scale-105 pointer-events-none"
+                      loading="lazy"
+                      allowFullScreen
+                      title={`Map of ${loc.city}`}
+                    />
+                  </div>
 
-                {/* Content Section */}
-                <div className="p-6">
-                  {/* Contact Info */}
-                  <div className="space-y-3 mb-6">
-                    {/* Address */}
-                    <div className="flex items-center gap-3 group/item h-16 sm:h-20">
-                      <div className="w-8 h-8 bg-black dark:bg-green-900/30 flex-shrink-0 rounded-[10px] flex items-center justify-center group-hover/item:scale-105 transition-transform">
-                        <MapPin size={16} className="text-white" />
+                  {/* Content Section */}
+                  <div className="p-6">
+                    {/* Contact Info */}
+                    <div className="space-y-3 mb-6">
+                      {/* Address */}
+                      <div className="flex items-center gap-3 group/item h-16 sm:h-20">
+                        <div className="w-8 h-8 bg-black dark:bg-green-900/30 flex-shrink-0 rounded-[10px] flex items-center justify-center group-hover/item:scale-105 transition-transform">
+                          <MapPin size={16} className="text-white" />
+                        </div>
+                        <a
+                          href={loc.mapLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="fl5 hover:text-purple-600 transition-colors line-clamp-3"
+                        >
+                          {loc.address}
+                        </a>
                       </div>
-                      <a
-                        href={loc.mapLink}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="fl5 hover:text-purple-600 transition-colors line-clamp-3"
-                      >
-                        {loc.address}
-                      </a>
-                    </div>
 
-                    {/* Email */}
-                    <div className="flex items-center gap-3 group/item">
-                      <div className="w-8 h-8 bg-black dark:bg-blue-900/30 rounded-[10px] flex items-center justify-center group-hover/item:scale-110 transition-transform">
-                        <Mail size={16} className="text-white" />
+                      {/* Email */}
+                      <div className="flex items-center gap-3 group/item">
+                        <div className="w-8 h-8 bg-black dark:bg-blue-900/30 rounded-[10px] flex items-center justify-center group-hover/item:scale-110 transition-transform">
+                          <Mail size={16} className="text-white" />
+                        </div>
+                        <a
+                          href={`mailto:${loc.email}`}
+                          className="fl5 hover:text-purple-600 transition-colors truncate"
+                        >
+                          {loc.email}
+                        </a>
                       </div>
-                      <a
-                        href={`mailto:${loc.email}`}
-                        className="fl5 hover:text-purple-600 transition-colors truncate"
-                      >
-                        {loc.email}
-                      </a>
                     </div>
                   </div>
                 </div>

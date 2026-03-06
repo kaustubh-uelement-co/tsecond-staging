@@ -17,7 +17,8 @@ const SolutionPage = () => {
     {
       id: "media-entertainment",
       title: "Media & Entertainment",
-      subtitle: "Tsecond delivers high-performance edge storage and AI that enables media and entertainment teams to capture, process, and move massive volumes of high-resolution content at the edge for real-time production, editing, and distribution.",
+      subtitle:
+        "Tsecond delivers high-performance edge storage and AI that enables media and entertainment teams to capture, process, and move massive volumes of high-resolution content at the edge for real-time production, editing, and distribution.",
       heroImage: "/industriesOPT/media-banner2.webp",
       features: [
         "Ultra-fast media ingest",
@@ -118,7 +119,8 @@ const SolutionPage = () => {
     {
       id: "enterprise",
       title: "Enterprise",
-      subtitle: "Tsecond delivers scalable edge AI and high-performance storage that enables enterprises to process, secure, and transport large volumes of data at the edge for real-time analytics, operations, and decision-making.",
+      subtitle:
+        "Tsecond delivers scalable edge AI and high-performance storage that enables enterprises to process, secure, and transport large volumes of data at the edge for real-time analytics, operations, and decision-making.",
       heroImage: "/industriesOPT/enterprise-banner.webp",
       features: [
         "Hybrid cloud data acceleration",
@@ -195,8 +197,9 @@ const SolutionPage = () => {
     {
       id: "federal-defence",
       title: `Federal & ${defenceText({ capitalize: true })}`,
-      subtitle: "Tsecond delivers rugged edge AI and high-performance storage that enables federal and defense teams to securely capture, process, and move mission-critical data in disconnected and bandwidth-constrained environments.",
-      heroImage: "/landingOPT/aircraft2.svg",
+      subtitle:
+        "Tsecond delivers rugged edge AI and high-performance storage that enables federal and defense teams to securely capture, process, and move mission-critical data in disconnected and bandwidth-constrained environments.",
+      heroImage: "/landingOPT/federal-defense-hero.webp",
       features: [
         "Mission-critical data resiliency",
         "Secure edge storage",
@@ -206,16 +209,14 @@ const SolutionPage = () => {
       iswhitepaper: false,
       content: {
         title: `Rugged Edge AI and High-Performance Storage for Mission-Critical Operations`,
-        description:
-          `BRYCK delivers secure, ruggedized AI inferencing and high-throughput NVMe storage to capture, process, and physically move mission-critical data in DDIL environments.`,
+        description: `BRYCK delivers secure, ruggedized AI inferencing and high-throughput NVMe storage to capture, process, and physically move mission-critical data in DDIL environments.`,
         image: "/landingOPT/fnd3.webp",
       },
       intro: {
         title: `Mission-Critical Edge AI for ${defenceText()} operations`,
         subtitle:
           "Ensuring tactical superiority with real-time intelligence in contested environments",
-        description:
-          `Deliver critical intelligence and operational data securely to the edge. Tsecond's ${defenceText()}-grade platforms ensure reliability, speed and tactical AI support in the most demanding environments. Safeguard sensitive data, accelerate mission decision-making and maintain operational superiority under extreme conditions.`,
+        description: `Deliver critical intelligence and operational data securely to the edge. Tsecond's ${defenceText()}-grade platforms ensure reliability, speed and tactical AI support in the most demanding environments. Safeguard sensitive data, accelerate mission decision-making and maintain operational superiority under extreme conditions.`,
         image: "/landingOPT/fnd3.svg",
         features: [
           {
@@ -276,7 +277,8 @@ const SolutionPage = () => {
     {
       id: "manufacturing",
       title: "Manufacturing",
-      subtitle: "Tsecond delivers industrial-grade edge AI and high-performance storage that enables manufacturers to capture, process, and analyze operational and machine data at the edge for real-time quality control, predictive maintenance, and production efficiency.",
+      subtitle:
+        "Tsecond delivers industrial-grade edge AI and high-performance storage that enables manufacturers to capture, process, and analyze operational and machine data at the edge for real-time quality control, predictive maintenance, and production efficiency.",
       heroImage: "/industriesOPT/manufacturing-hero.webp",
       features: [
         "Smart factory IoT integration",
@@ -297,7 +299,7 @@ const SolutionPage = () => {
           "Transforming Industry 4.0 with real-time insights and intelligent automation",
         description:
           "Capture, process and analyze production data in real-time. Our manufacturing solutions provide secure, low-latency insights for factory automation, quality control and predictive maintenance. Enable real-time defect detection, optimize production throughput and maintain operational security with robust, high-performance edge computing platforms.",
-        image: "/landingOPT/manufacturing.webp",
+        image: "/landingOPT/manufacture-below-banner.webp",
         features: [
           {
             title: "Real-Time Quality Control",
@@ -377,7 +379,8 @@ const SolutionPage = () => {
     {
       id: "aerospace",
       title: "Aerospace",
-      subtitle: "Tsecond delivers rugged edge AI and high-performance storage that enables aerospace organizations to capture, process, and securely move mission-critical sensor and flight data at the edge for real-time analysis and operational insight.",
+      subtitle:
+        "Tsecond delivers rugged edge AI and high-performance storage that enables aerospace organizations to capture, process, and securely move mission-critical sensor and flight data at the edge for real-time analysis and operational insight.",
       heroImage: "/industriesOPT/aerohero.webp",
       features: [
         "In-flight sensor data logging",
@@ -458,7 +461,8 @@ const SolutionPage = () => {
     {
       id: "energy",
       title: "Energy",
-      subtitle: "Tsecond delivers rugged edge AI and high-performance storage that enables energy operators to capture, process, and securely move operational and sensor data at the edge for real-time monitoring, predictive maintenance, and improved asset performance across remote and harsh environments.",
+      subtitle:
+        "Tsecond delivers rugged edge AI and high-performance storage that enables energy operators to capture, process, and securely move operational and sensor data at the edge for real-time monitoring, predictive maintenance, and improved asset performance across remote and harsh environments.",
       heroImage: "/landingOPT/energynew.webp",
       features: [
         "Real-time monitoring of grid infrastructure",
@@ -566,12 +570,9 @@ const SolutionPage = () => {
     industries: "/industries",
     [solution?.title]: `/industries/${solution?.id}`,
   };
-  
+
   return (
-    <main
-      className=" flex flex-col"
-     
-    >
+    <main className=" flex flex-col">
       {/* <div className="pt-10 mb-16">
         <Breadcrumb breadObj={breadObj} />
       </div> */}
@@ -581,8 +582,8 @@ const SolutionPage = () => {
         subtitle={solution?.subtitle}
         imageSrc={solution.heroImage}
         features={solution.features}
-        showBreadcrumb={true} 
-        breadObj={breadObj} 
+        showBreadcrumb={true}
+        breadObj={breadObj}
       />
 
       <SolutionIntro
