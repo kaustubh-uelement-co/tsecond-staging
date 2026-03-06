@@ -64,24 +64,24 @@ export default function Footer() {
   });
   const productOptions = [
     // EDGE AI Category
-    { value: "AI Drive (U.2)", label: "AI Drive" },
-    { value: "BRYCK AI CUBE", label: "BRYCK AI CUBE" },
+    { value: "BRYCK Mini", label: "BRYCK Mini" },
     { value: "BRYCK AI Mini", label: "BRYCK AI Mini" },
-    { value: "BRYCK AI Mini GPU", label: "BRYCK AI Mini GPU" },
-    { value: "BRYCK AI", label: "BRYCK AI" },
 
     // EDGE STORAGE Category
-    { value: "BRYCK Block (U.2)", label: "BRYCK Block" },
-    { value: "BRYCK CUBE", label: "BRYCK CUBE" },
-    { value: "BRYCK Mini", label: "BRYCK Mini" },
+    { value: "BRYCK Turbo HPC", label: "BRYCK Turbo HPC" },
+    { value: "BRYCK-FXR", label: "BRYCK-FXR" },
+
+    // EDGE STORAGE Category
     { value: "BRYCK", label: "BRYCK" },
+    { value: "BRYCK CUBE", label: "BRYCK CUBE" },
 
     // DATA CENTER Category
-    { value: "AI Rack", label: "AI Rack" },
+    { value: "BRYCK Block (U.2)", label: "BRYCK Block" },
+    { value: "BRYCK-FX", label: "BRYCK-FX" },
+
+
+    // DATA MOVEMENT Category
     { value: "BRONTO STOR", label: "BRONTO STOR" },
-    { value: "T2-FX", label: "T2-FX" },
-    { value: "T2-FXR", label: "T2-FXR" },
-    { value: "T2-HX", label: "T2-HX" },
 
     // DATA MOVEMENT Category
     { value: "DATA DART", label: "DATA DART" },
