@@ -175,11 +175,11 @@ const teamMembers = [
     ],
   },
   {
-    name: "T2-FX",
+    name: "BRYCK-FX",
     tagline: "Fast AI-Optimized Storage",
-    link: "/products/drive",
+    link: "/products/data-center",
     img: "/productsOPT/mini-gpu.webp",
-    logo: "/productsNewOPT/T2-FX.webp",
+    logo: "/productsNewOPT/BRYCK-FX.png",
     features: [
       "FX Tier Fast Processing",
       "Optimized for AI Training",

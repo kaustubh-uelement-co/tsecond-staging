@@ -12,11 +12,12 @@ import "swiper/css/pagination";
 import { Pagination, Autoplay } from "swiper/modules";
 import ArrowLeft from "../icons/ArrowLeft";
 import ArrowRight from "../icons/ArrowRight";
+import CertificatesAndAwards from "@components/AboutUs/CertificatesandAwards";
 
 export default function BlogContent({ data }) {
   const breadObj = {
     home: "/",
-    Blog: "/blog",
+    News: "/blog",
   };
   const [hoveredArticle, setHoveredArticle] = useState(null);
   const swiperRef = useRef(null);
@@ -198,7 +199,7 @@ export default function BlogContent({ data }) {
         {/* Header */}
         <div className="title-content-gap text-center">
           <h2 className="fl1 !text-center mb-5 md:mb-7">
-            Dive into Our Top Blogs
+            What’s New at Tsecond
           </h2>
           <p className="md:w-[70%] mx-auto fl3 text-center md:pb-[25px] px-[8px] md:px-0">
             Your go-to resource for architecture, implementation and strategy in
@@ -688,6 +689,9 @@ export default function BlogContent({ data }) {
           </Swiper>
         </div>
       </section>
+
+      <CertificatesAndAwards />
+
 
       {/* ===== RECOMMENDED SECTION ===== */}
       {/* <section className="container-padding section-block-padding bg-[#EEEEEE] dark:bg-[var(--background)]">

@@ -86,92 +86,123 @@ const NavbarV3 = () => {
       alignment: "left",
       categories: [
         {
+          category: "Edge HPC",
+          id: "edge-hpc",
+          items: [
+            {
+              id: "bryck-turbo-hpc",
+              name: "BRYCK Turbo HPC",
+              desc: "Tactical Edge AI and Compute Powerhouse",
+            },
+            {
+              id: "bryck-fxr",
+              name: "BRYCK-FXR",
+              desc: "Ruggedized Edge AI Kit",
+            },
+          ],
+        },
+        {
           category: "Edge AI",
           id: "edge-ai",
           items: [
+            // {
+            //   id: "ai-drive",
+            //   name: "AI Drive",
+            //   desc: "High performance AI device",
+            // },
+            // {
+            //   id: "bryck-ai-cube",
+            //   name: "BRYCK AI CUBE",
+            //   desc: "Enterprise Edge AI solution",
+            // },
             {
-              id: "ai-drive",
-              name: "AI Drive",
-              desc: "High performance AI device",
-            },
-            {
-              id: "bryck-ai-cube",
-              name: "BRYCK AI CUBE",
-              desc: "Enterprise Edge AI solution",
+              id: "bryck-mini",
+              name: "BRYCK Mini",
+              desc: "Portable high-speed storage",
             },
             {
               id: "bryck-ai-mini",
               name: "BRYCK AI Mini",
               desc: "Compact AI powerhouse",
             },
-            {
-              id: "bryck-ai-mini-gpu",
-              name: "BRYCK AI Mini GPU",
-              desc: "GPU accelerated edge AI",
-            },
-            {
-              id: "bryck-ai",
-              name: "BRYCK AI",
-              desc: "Enterprise AI solution",
-            },
-            {
-              id: "bryck-edge-hpc",
-              name: "BRYCK Edge HPC",
-              desc: "Tactical Edge AI and Compute Powerhouse",
-            },
+            // {
+            //   id: "bryck-ai-mini-gpu",
+            //   name: "BRYCK AI Mini GPU",
+            //   desc: "GPU accelerated edge AI",
+            // },
+            // {
+            //   id: "bryck-ai",
+            //   name: "BRYCK AI",
+            //   desc: "Enterprise AI solution",
+            // },
+            // {
+            //   id: "bryck-edge-hpc",
+            //   name: "BRYCK Edge HPC",
+            //   desc: "Tactical Edge AI and Compute Powerhouse",
+            // },
           ],
         },
         {
           category: "Edge Storage",
           id: "edge-storage",
           items: [
-            {
-              id: "bryck-block",
-              name: "BRYCK Block",
-              desc: "Modular storage block",
-            },
+            { id: "bryck", name: "BRYCK", desc: "Scalable enterprise storage" },
             {
               id: "bryck-cube",
               name: "BRYCK CUBE",
               desc: "Enterprise storage solution",
             },
-            {
-              id: "bryck-mini",
-              name: "BRYCK Mini",
-              desc: "Portable high-speed storage",
-            },
-            { id: "bryck", name: "BRYCK", desc: "Scalable enterprise storage" },
+
+            // { id: "bryck", name: "BRYCK", desc: "Scalable enterprise storage" },
           ],
         },
-        {
-          category: "Drive",
-          id: "drive",
-          items: [
-            {
-              id: "drive-bryck-block",
-              name: "BRYCK Block",
-              desc: "Secure data transport",
-            },
-            {
-              id: "drive-bryck-ai-block",
-              name: "AI Drive",
-              desc: "AI-powered drive unit",
-            },
-          ],
-        },
+        // {
+        //   category: "Drive",
+        //   id: "drive",
+        //   items: [
+        //     {
+        //       id: "drive-bryck-block",
+        //       name: "BRYCK Block",
+        //       desc: "Secure data transport",
+        //     },
+        //     {
+        //       id: "drive-bryck-ai-block",
+        //       name: "AI Drive",
+        //       desc: "AI-powered drive unit",
+        //     },
+        //   ],
+        // },
         {
           category: "Data Center",
           id: "data-center",
           items: [
-            { id: "ai-rack", name: "AI Rack", desc: "High density AI servers" },
+            {
+              id: "bryck-block",
+              name: "BRYCK Block",
+              desc: "Modular storage block",
+            },
+            { id: "bryck-fx", name: "BRYCK-FX", desc: "Flexible compute node" },
+
+            // { id: "ai-rack", name: "AI Rack", desc: "High density AI servers" },
+            // {
+            //   id: "bronto-stor",
+            //   name: "BRONTO STOR",
+            //   desc: "Massive scale storage",
+            // },
+            // { id: "t2-fx", name: "T2-FX", desc: "Flexible compute node" },
+            // { id: "t2-fxr", name: "T2-FXR", desc: "Ruggedized Edge AI Kit" },
+            // { id: "t2-hx", name: "T2-HX", desc: "High performance compute" },
+          ],
+        },
+        {
+          category: "Software",
+          id: "software",
+          items: [
             {
               id: "bronto-stor",
               name: "BRONTO STOR",
               desc: "Massive scale storage",
             },
-            { id: "t2-fx", name: "T2-FX", desc: "Flexible compute node" },
-            { id: "t2-fxr", name: "T2-FXR", desc: "Ruggedized Edge AI Kit" },
-            { id: "t2-hx", name: "T2-HX", desc: "High performance compute" },
           ],
         },
         {
@@ -358,8 +389,8 @@ const NavbarV3 = () => {
     // { name: "Company", href: "/company", disabled: true },
     { name: "About us", href: "/about-us" },
     { name: "Careers", href: "/careers" },
-    { name: "Contact", href: "/contact" },
-    { name: "Blog", href: "/blog", external: false },
+    // { name: "Contact", href: "/contact" },
+    { name: "News", href: "/blog", external: false },
   ];
 
   const languages = [
@@ -511,10 +542,11 @@ left-1/2 -translate-x-1/2 z-50`}
                           View All Products <FiArrowRight />
                         </div>
                       </div>
-                      <div className="h-[1px] w-[71%] bg-white/50 mt-2 mx-6"></div>
-                      <div className="grid grid-cols-4 w-full min-w-[1200px] ">
+                      <div className="h-[1px]  bg-white/50 mt-2 mx-6"></div>
+                      <div className="grid grid-cols-3 w-full min-w-[1200px] ">
                         {/* Column 1 */}
                         <div className="flex flex-col text-nowrap p-6 pt-5 pb-22">
+                          <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                           <Link
                             href="/products/edge-ai"
                             className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
@@ -527,6 +559,31 @@ left-1/2 -translate-x-1/2 z-50`}
                               <Link
                                 key={subItem.id}
                                 href={`/products/edge-ai?tab=${subItem.id}`}
+                                className="py-2 hover:bg-white/10 rounded-md px-2 block"
+                              >
+                                <div className="text-[15px] 3xl:text-[16px] font-medium font-mont ">
+                                  {subItem.name}
+                                </div>
+                                {subItem.desc && (
+                                  <div className="text-[13px] 3xl:text-[14px] text-gray-300 whitespace-normal break-words w-full">
+                                    {subItem.desc}
+                                  </div>
+                                )}
+                              </Link>
+                            ))}
+
+                          <Link
+                            href="/products/edge-hpc"
+                            className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
+                          >
+                            Edge HPC
+                          </Link>
+                          {dropdownData.Products.categories
+                            .find((cat) => cat.category === "Edge HPC")
+                            ?.items.map((subItem) => (
+                              <Link
+                                key={subItem.id}
+                                href={`/products/edge-hpc?tab=${subItem.id}`}
                                 className="py-2 hover:bg-white/10 rounded-md px-2 block"
                               >
                                 <div className="text-[15px] 3xl:text-[16px] font-medium font-mont ">
@@ -578,17 +635,17 @@ left-1/2 -translate-x-1/2 z-50`}
                             ))}
 
                           <Link
-                            href="/products/drive"
+                            href="/products/software"
                             className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
                           >
-                            Drive
+                            Software
                           </Link>
                           {dropdownData.Products.categories
-                            .find((cat) => cat.category === "Drive")
+                            .find((cat) => cat.category === "Software")
                             ?.items.map((subItem) => (
                               <Link
                                 key={subItem.id}
-                                href={`/products/drive?tab=${subItem.id}`}
+                                href={`/products/software?tab=${subItem.id}`}
                                 className="py-2 hover:bg-white/10 rounded-md px-2 block"
                               >
                                 <div className="text-[15px] 3xl:text-[16px] font-mont font-medium">
@@ -607,7 +664,7 @@ left-1/2 -translate-x-1/2 z-50`}
                         <div className="flex flex-col relative  text-nowrap p-6 pt-5">
                           <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                           <Link
-                            href="/products/data-center?tab=ai-rack"
+                            href="/products/data-center"
                             className="text-[17px] 3xl:text-[18px] font-mont font-semibold mb-2 py-1 border-b border-white/50 uppercase"
                           >
                             Data Center
@@ -657,16 +714,16 @@ left-1/2 -translate-x-1/2 z-50`}
                               </a>
                             ))}
                         </div>
-                        <NavbarImageDropdown
+                        {/* <NavbarImageDropdown
                           {...defaultImageData}
                           marginClass="-mt-16"
-                        />
+                        /> */}
                       </div>
                     </>
                   ) : (
-                    <div className="flex min-w-[1100px]">
+                    <div className="flex min-w-[900px]">
                       {/* Left Column */}
-                      <div className="w-2/3 flex-shrink-0 flex flex-col p-6 pb-0 pe-6">
+                      <div className="w-full flex-shrink-0 flex flex-col p-6 pb-0 pe-6">
                         {/* Section Title */}
                         <div className="col-span-2 text-[17px] 3xl:text-[18px] font-mont font-semibold pb-2 border-b border-white/50 text-left">
                           {dropdownData[item.name]?.title}
@@ -753,14 +810,14 @@ left-1/2 -translate-x-1/2 z-50`}
                       </div>
 
                       {/* Right Column with Images */}
-                      <NavbarImageDropdown
+                      {/* <NavbarImageDropdown
                         {...(item.name === "Solutions"
                           ? {
                               ...solutionsImageData,
                               link: "/solutions/partners",
                             }
                           : defaultImageData)}
-                      />
+                      /> */}
                     </div>
                   )}
                 </div>
@@ -1038,7 +1095,7 @@ left-1/2 -translate-x-1/2 z-50`}
                 </div>
               </div>
             ))}
-            <NavbarImageDropdown {...defaultImageData} />
+            {/* <NavbarImageDropdown {...defaultImageData} /> */}
           </div>
         </div>
       </div>

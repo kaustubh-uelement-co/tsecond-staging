@@ -17,7 +17,8 @@ const SolutionPage = () => {
     {
       id: "media-entertainment",
       title: "Media & Entertainment",
-      subtitle: "Empowering National Security with Intelligent data solutions",
+      subtitle:
+        "Tsecond delivers high-performance edge storage and AI that enables media and entertainment teams to capture, process, and move massive volumes of high-resolution content at the edge for real-time production, editing, and distribution.",
       heroImage: "/industriesOPT/media-banner2.webp",
       features: [
         "Ultra-fast media ingest",
@@ -66,7 +67,7 @@ const SolutionPage = () => {
         {
           title: "On-Site Video Editing & Rendering",
           description:
-            "Deploy BRYCK AI nodes at production sites to process and render high-resolution footage instantly without relying on cloud bandwidth.",
+            "Deploy BRYCK nodes at production sites to process and render high-resolution footage instantly without relying on cloud bandwidth.",
           points: [
             "Instant on-site rendering",
             "Reduced upload dependency",
@@ -118,7 +119,8 @@ const SolutionPage = () => {
     {
       id: "enterprise",
       title: "Enterprise",
-      subtitle: "Empowering National Security with Intelligent data solutions",
+      subtitle:
+        "Tsecond delivers scalable edge AI and high-performance storage that enables enterprises to process, secure, and transport large volumes of data at the edge for real-time analytics, operations, and decision-making.",
       heroImage: "/industriesOPT/enterprise-banner.webp",
       features: [
         "Hybrid cloud data acceleration",
@@ -195,8 +197,9 @@ const SolutionPage = () => {
     {
       id: "federal-defence",
       title: `Federal & ${defenceText({ capitalize: true })}`,
-      subtitle: "Empowering National Security with Intelligent data solutions",
-      heroImage: "/landingOPT/aircraft2.svg",
+      subtitle:
+        "Tsecond delivers rugged edge AI and high-performance storage that enables federal and defense teams to securely capture, process, and move mission-critical data in disconnected and bandwidth-constrained environments.",
+      heroImage: "/landingOPT/federal-defense-hero.webp",
       features: [
         "Mission-critical data resiliency",
         "Secure edge storage",
@@ -205,17 +208,15 @@ const SolutionPage = () => {
       heading: "Secure, Reliable, Mission-Critical",
       iswhitepaper: false,
       content: {
-        title: `${defenceText({ capitalize: true })}-Grade Data Solutions`,
-        description:
-          `In high-stakes environments, data integrity and speed are paramount. Our Federal & ${defenceText()} solutions provide military-grade security, reliable storage and AI-powered decision support directly at the edge. Designed to withstand harsh environments, our platforms ensure uninterrupted mission success.`,
-        image: "/landingOPT/fnd3.webp",
+        title: `Rugged Edge AI and High-Performance Storage for Mission-Critical Operations`,
+        description: `BRYCK delivers secure, ruggedized AI inferencing and high-throughput NVMe storage to capture, process, and physically move mission-critical data in DDIL environments.`,
+        image: "/landingOPT/federal-defense-vehical.webp",
       },
       intro: {
         title: `Mission-Critical Edge AI for ${defenceText()} operations`,
         subtitle:
           "Ensuring tactical superiority with real-time intelligence in contested environments",
-        description:
-          `Deliver critical intelligence and operational data securely to the edge. Tsecond's ${defenceText()}-grade platforms ensure reliability, speed and tactical AI support in the most demanding environments. Safeguard sensitive data, accelerate mission decision-making and maintain operational superiority under extreme conditions.`,
+        description: `Deliver critical intelligence and operational data securely to the edge. Tsecond's ${defenceText()}-grade platforms ensure reliability, speed and tactical AI support in the most demanding environments. Safeguard sensitive data, accelerate mission decision-making and maintain operational superiority under extreme conditions.`,
         image: "/landingOPT/fnd3.svg",
         features: [
           {
@@ -244,7 +245,7 @@ const SolutionPage = () => {
         {
           title: "Forward Operating Base Intelligence",
           description:
-            "Deploy BRYCK AI at remote bases to process surveillance data, identify threats and generate actionable intelligence without relying on satellite connectivity.",
+            "Deploy BRYCK at remote bases to process surveillance data, identify threats and generate actionable intelligence without relying on satellite connectivity.",
           points: [
             "Zero network dependency",
             "Real-time threat detection",
@@ -254,7 +255,7 @@ const SolutionPage = () => {
         {
           title: "Naval Operations Command Center",
           description:
-            "Shipboard BRYCK AI Mini provides real-time maritime domain awareness, processing sonar, radar and communication intercepts for tactical advantage.",
+            "Shipboard BRYCK Mini provides real-time maritime domain awareness, processing sonar, radar and communication intercepts for tactical advantage.",
           points: [
             "Maritime domain awareness",
             "Multi-sensor fusion",
@@ -276,8 +277,9 @@ const SolutionPage = () => {
     {
       id: "manufacturing",
       title: "Manufacturing",
-      subtitle: "Empowering National Security with Intelligent data solutions",
-      heroImage: "/industriesOPT/manufacturing-hero.webp",
+      subtitle:
+        "Tsecond delivers industrial-grade edge AI and high-performance storage that enables manufacturers to capture, process, and analyze operational and machine data at the edge for real-time quality control, predictive maintenance, and production efficiency.",
+      heroImage: "/landingOPT/manufacture-below-banner.webp",
       features: [
         "Smart factory IoT integration",
         "Real-time process optimization",
@@ -325,7 +327,7 @@ const SolutionPage = () => {
         {
           title: "Predictive Maintenance at the Edge",
           description:
-            "Leverage BRYCK AI to monitor machine health in real-time, detect anomalies and predict equipment failures before they cause downtime.",
+            "Leverage BRYCK to monitor machine health in real-time, detect anomalies and predict equipment failures before they cause downtime.",
           points: [
             "Real-time vibration and temperature analytics",
             "Predictive failure alerts",
@@ -377,7 +379,8 @@ const SolutionPage = () => {
     {
       id: "aerospace",
       title: "Aerospace",
-      subtitle: "Empowering National Security with Intelligent data solutions",
+      subtitle:
+        "Tsecond delivers rugged edge AI and high-performance storage that enables aerospace organizations to capture, process, and securely move mission-critical sensor and flight data at the edge for real-time analysis and operational insight.",
       heroImage: "/industriesOPT/aerohero.webp",
       features: [
         "In-flight sensor data logging",
@@ -458,8 +461,9 @@ const SolutionPage = () => {
     {
       id: "energy",
       title: "Energy",
-      subtitle: "Empowering National Security with Intelligent data solutions",
-      heroImage: "/landingOPT/energynew.webp",
+      subtitle:
+        "Tsecond delivers rugged edge AI and high-performance storage that enables energy operators to capture, process, and securely move operational and sensor data at the edge for real-time monitoring, predictive maintenance, and improved asset performance across remote and harsh environments.",
+      heroImage: "/landingOPT/energy-header.webp",
       features: [
         "Real-time monitoring of grid infrastructure",
         "AI-driven predictive maintenance",
@@ -517,7 +521,7 @@ const SolutionPage = () => {
         {
           title: "Renewable Site Monitoring",
           description:
-            "Deploy BRYCK AI at solar and wind farms to analyze performance metrics, detect anomalies and optimize energy yield.",
+            "Deploy BRYCK at solar and wind farms to analyze performance metrics, detect anomalies and optimize energy yield.",
           points: [
             "Predictive anomaly detection",
             "Remote site monitoring",
@@ -566,12 +570,9 @@ const SolutionPage = () => {
     industries: "/industries",
     [solution?.title]: `/industries/${solution?.id}`,
   };
-  
+
   return (
-    <main
-      className=" flex flex-col"
-     
-    >
+    <main className=" flex flex-col">
       {/* <div className="pt-10 mb-16">
         <Breadcrumb breadObj={breadObj} />
       </div> */}
@@ -581,8 +582,8 @@ const SolutionPage = () => {
         subtitle={solution?.subtitle}
         imageSrc={solution.heroImage}
         features={solution.features}
-        showBreadcrumb={true} 
-        breadObj={breadObj} 
+        showBreadcrumb={true}
+        breadObj={breadObj}
       />
 
       <SolutionIntro

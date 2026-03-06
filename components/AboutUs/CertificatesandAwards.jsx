@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from "react";
+import React, { useState, useRef, useEffect, useMemo } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
@@ -21,8 +21,10 @@ const GradientText = ({ children }) => (
 );
 
 const certificates = [
+  // US-focused certificates
   {
     id: 8,
+    country: "US",
     img: "/certificatesOPT/bigbear-ai.webp",
     darkimg: "/certificatesOPT/dark/bigbear-ai-dark.webp",
     desc: (
@@ -35,6 +37,7 @@ const certificates = [
   },
   {
     id: 7,
+    country: "US",
     img: "/certificatesOPT/tsecond-sosa2.webp",
     darkimg: "/certificatesOPT/dark/tsecond-sosa2-dark.webp",
     desc: (
@@ -47,6 +50,7 @@ const certificates = [
   },
   {
     id: 9,
+    country: "US",
     img: "/certificatesOPT/the-open-group-logo.webp",
     darkimg: "/certificatesOPT/dark/the-open-group-logo.webp",
     desc: (
@@ -58,6 +62,7 @@ const certificates = [
   },
   {
     id: 10,
+    country: "US",
     img: "/certificatesOPT/xma.webp",
     darkimg: "/certificatesOPT/dark/xma.webp",
     desc: (
@@ -69,18 +74,8 @@ const certificates = [
     ),
   },
   {
-    id: 1,
-    img: "/certificatesOPT/g20.webp",
-    darkimg: "/certificatesOPT/dark/g20-dark.webp",
-    desc: (
-      <>
-        Tsecond won Best Audience Choice Award at G20 Digital Innovation
-        Alliance Summit 2023 in Secured Digital Infrastructure domain
-      </>
-    ),
-  },
-  {
     id: 2,
+    country: "US",
     img: "/certificatesOPT/sv.webp",
     darkimg: "/certificatesOPT/dark/sv-dark.webp",
     desc: (
@@ -91,7 +86,33 @@ const certificates = [
     ),
   },
   {
+    id: 6,
+    country: "US",
+    img: "/certificatesOPT/crn.webp",
+    darkimg: "/certificatesOPT/dark/crn-dark.webp",
+    desc: (
+      <>
+        Recognized as one of the 10 Hottest Data Storage Startups of 2021 by
+        CRN.Listed amongst top Emerging vendors 2022 by CRN
+      </>
+    ),
+  },
+  // IN-specific certificates
+  {
+    id: 1,
+    country: "IN",
+    img: "/certificatesOPT/g20.webp",
+    darkimg: "/certificatesOPT/dark/g20-dark.webp",
+    desc: (
+      <>
+        Tsecond won Best Audience Choice Award at G20 Digital Innovation
+        Alliance Summit 2023 in Secured Digital Infrastructure domain
+      </>
+    ),
+  },
+  {
     id: 3,
+    country: "IN",
     img: "/certificatesOPT/confederation.webp",
     darkimg: "/certificatesOPT/dark/confederation.webp",
     desc: (
@@ -103,6 +124,7 @@ const certificates = [
   },
   {
     id: 4,
+    country: "IN",
     img: "/certificatesOPT/leaders.webp",
     darkimg: "/certificatesOPT/dark/leaders-dark.webp",
     desc: (
@@ -114,6 +136,7 @@ const certificates = [
   },
   {
     id: 5,
+    country: "IN",
     img: "/certificatesOPT/coffee.webp",
     darkimg: "/certificatesOPT/dark/coffee.webp",
     desc: (
@@ -123,29 +146,35 @@ const certificates = [
       </>
     ),
   },
-  {
-    id: 6,
-    img: "/certificatesOPT/crn.webp",
-    darkimg: "/certificatesOPT/dark/crn-dark.webp",
-    desc: (
-      <>
-        Recognized as one of the 10 Hottest Data Storage Startups of 2021 by
-        CRN.Listed amongst top Emerging vendors 2022 by CRN
-      </>
-    ),
-  },
 ];
 
 const CertificatesAndAwards = () => {
   const [progress, setProgress] = useState(0);
   const [isBeginning, setIsBeginning] = useState(true);
   const [isEnd, setIsEnd] = useState(false);
+  const [countryCode, setCountryCode] = useState("US"); // Default to US
   const prevRef = useRef(null);
   const nextRef = useRef(null);
   const swiperRef = useRef(null);
 
+  // Get country code from localStorage on mount
+  useEffect(() => {
+    const storedCountryCode = localStorage.getItem("selectedCountry");
+    // console.log("Stored country code:", storedCountryCode);
+    if (storedCountryCode === "IN") {
+      setCountryCode("IN");
+    } else {
+      setCountryCode("US"); // Default for non-IN or missing
+    }
+  }, []);
+
+  // Filter certificates based on countryCode
+  const filteredCertificates = useMemo(() => {
+    // IN: only IN certificates | US/default: only US certificates
+    return certificates.filter((cert) => cert.country === countryCode);
+  }, [countryCode]);
+
   const handleSlideChange = (swiper) => {
-    // Calculate progress based on visible slides
     const totalSlides = swiper.slides.length;
     const slidesPerView =
       swiper.params.slidesPerView === "auto"
@@ -155,22 +184,18 @@ const CertificatesAndAwards = () => {
     const currentIndex = swiper.activeIndex;
     const maxIndex = totalSlides - slidesPerView;
 
-    // Calculate percentage
     const progressPercentage =
       maxIndex > 0
         ? Math.min(((currentIndex + 1) / (maxIndex + 1)) * 100, 100)
         : 100;
 
     setProgress(progressPercentage);
-
-    // Update beginning/end states
     setIsBeginning(swiper.isBeginning);
     setIsEnd(swiper.isEnd);
   };
 
   useEffect(() => {
     if (swiperRef.current) {
-      // Set initial progress
       const swiper = swiperRef.current;
       const totalSlides = swiper.slides.length;
       const slidesPerView =
@@ -179,21 +204,19 @@ const CertificatesAndAwards = () => {
           : swiper.params.slidesPerView;
 
       const maxIndex = totalSlides - slidesPerView;
-      // Initial progress shows first segment
       const initialProgress = maxIndex > 0 ? (1 / (maxIndex + 1)) * 100 : 100;
       setProgress(initialProgress);
 
-      // Set initial beginning/end states
       setIsBeginning(swiper.isBeginning);
       setIsEnd(swiper.isEnd);
     }
-  }, []);
+  }, [filteredCertificates]); // Re-init when certificates change
 
   return (
-    <section className="pt-10 md:pt-16 3xl:pt-20 container-padding !bg-[var(--eee-gray)] relative overflow-hidden">
+    <section className="section-block-padding container-padding !bg-[var(--eee-gray)] relative overflow-hidden">
       <div className="pb-4">
         {/* Header */}
-          <h2 className="fl1 title-content-gap">Accolades & Media Coverage</h2>
+        <h2 className="fl1 title-content-gap">Accolades & Media Coverage</h2>
 
         <p className="fl3 text-[var(--muted)] mb-6 md:mb-12 w-full">
           Tsecond is proud to be recognized with industry-leading certifications
@@ -208,20 +231,6 @@ const CertificatesAndAwards = () => {
             spaceBetween={10}
             slidesPerView="auto"
             speed={1400}
-            // breakpoints={{
-            //   0: {
-            //     slidesPerView: 1,
-            //     spaceBetween: 20,
-            //   },
-            //   768: {
-            //     slidesPerView: 2,
-            //     spaceBetween: 25,
-            //   },
-            //   1024: {
-            //     slidesPerView: 3,
-            //     spaceBetween: 30,
-            //   },
-            // }}
             onBeforeInit={(swiper) => {
               swiper.params.navigation.prevEl = prevRef.current;
               swiper.params.navigation.nextEl = nextRef.current;
@@ -240,18 +249,15 @@ const CertificatesAndAwards = () => {
               disabledClass: "opacity-30 pointer-events-none",
             }}
             watchSlidesProgress={true}
-            className="!pb-4 "
+            className="!pb-4"
           >
-            {certificates.map((cert) => (
+            {filteredCertificates.map((cert) => (
               <SwiperSlide
                 key={cert.id}
                 className="p-4 pr-0"
                 style={{ width: "min(480px, 90vw)" }}
               >
-                <div
-                  className="bg-[var(--card-bg)] shadow-global w-full h-[250px] 2xl:h-[300px] md:min-h-[300px] transition-all transform 
-                    !rounded-[10px] p-4 group flex items-center justify-center text-center"
-                >
+                <div className="bg-[var(--card-bg)] shadow-global w-full h-[250px] 2xl:h-[300px] md:min-h-[300px] transition-all transform !rounded-[10px] p-4 group flex items-center justify-center text-center">
                   <div className="flex flex-col items-center justify-start h-full">
                     <div className="md:h-[120px] h-[100px] flex items-center justify-center">
                       <img
@@ -260,7 +266,6 @@ const CertificatesAndAwards = () => {
                         alt="Certificate"
                         className="dark:hidden md:max-h-[120px] max-h-[100px] w-auto object-contain"
                       />
-
                       <img
                         src={cert?.darkimg}
                         loading="lazy"
@@ -279,14 +284,12 @@ const CertificatesAndAwards = () => {
         {/* Progress Bar Section */}
         <div className="mt-6">
           <div className="flex items-center gap-4">
-            {/* Left Arrow - Hidden at start */}
+            {/* Left Arrow */}
             {!isBeginning && (
               <button
                 ref={prevRef}
                 onClick={() => swiperRef.current?.slidePrev()}
-                className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
-                  rounded-full bg-white shadow-lg text-gray-800 text-xl md:text-2xl 
-                  cursor-pointer hover:scale-110 transition flex-shrink-0"
+                className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-white shadow-lg text-gray-800 text-xl md:text-2xl cursor-pointer hover:scale-110 transition flex-shrink-0"
               >
                 <FiChevronLeft />
               </button>
@@ -303,14 +306,12 @@ const CertificatesAndAwards = () => {
               />
             </div>
 
-            {/* Right Arrow - Hidden at end */}
+            {/* Right Arrow */}
             {!isEnd && (
               <button
                 ref={nextRef}
                 onClick={() => swiperRef.current?.slideNext()}
-                className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center 
-                  rounded-full bg-white shadow-lg text-gray-800 text-xl md:text-2xl 
-                  cursor-pointer hover:scale-110 transition flex-shrink-0"
+                className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-white shadow-lg text-gray-800 text-xl md:text-2xl cursor-pointer hover:scale-110 transition flex-shrink-0"
               >
                 <FiChevronRight />
               </button>

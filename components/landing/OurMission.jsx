@@ -31,7 +31,7 @@ const OurMission = () => {
             backgroundClip: "text",
           }}
         >
-          Delivering real-time, secure intelligence at the tactical{" "}
+          Delivering real-time, intelligence at the tactical{" "}
           <br className="hidden md:block" /> edge through{" "}
           <span
             className="font-poppins-semibold"
@@ -50,13 +50,13 @@ const OurMission = () => {
             <div className="w-full border-t-[3px] border-dotted border-[#808080]/20 mx-6 md:mx-0" />
           </div>
           <h2 className="fl3 mb-4 text-center text-[#232323] dark:text-white w-full">
-            BRYCK is engineered for mission-critical operations in disconnected, power
+            BRYCK is engineered for mission-critical operations in power
             and communication denied environments
           </h2>
         </div>
-        <p className="fl4 text-[#232223] bg-[#F4F4F4] dark:bg-[#555] w-fit p-3 rounded-[4px] mx-auto dark:text-white">
+        {/* <p className="fl4 text-[#232223] bg-[#F4F4F4] dark:bg-[#555] w-fit p-3 rounded-[4px] mx-auto dark:text-white">
           Low-SWaP | Petabyte-scale | Air Gapped Compute & Inferencing
-        </p>
+        </p> */}
         <div className="mt-8">
           <button
             className="gradient-bg-btn w-[200px]"

@@ -45,7 +45,7 @@ const SolutionIntro = ({
         </div>
 
         {/* Accordion Section */}
-        <div className="space-y-0">
+        {/* <div className="space-y-0">
           {features &&
             features.length > 0 &&
             features.map((feature, index) => (
@@ -79,7 +79,7 @@ const SolutionIntro = ({
                 </div>
               </div>
             ))}
-        </div>
+        </div> */}
       </div>
     </div>
   );
