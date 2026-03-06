@@ -248,7 +248,7 @@ export default function ContactUs() {
 
         <section className="relative w-full">
           <img
-            src="/products/subpage/block-u.2-device-ad.png"
+            src="/products/subpage/block-u.2-device-ad.webp"
             alt="Product banner"
             className="w-full h-auto object-contain"
           />
