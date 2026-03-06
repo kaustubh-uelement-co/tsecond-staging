@@ -48,8 +48,8 @@ export const Sitemap = () => {
     ],
     "Edge HPC": [
       {
-        name: "BRYCK Edge HPC",
-        redirect: "/products/edge-hpc?tab=bryck-edge-hpc",
+        name: "BRYCK Turbo HPC",
+        redirect: "/products/edge-hpc?tab=bryck-turbo-hpc",
       },
       {
         name: "BRYCK-FXR",

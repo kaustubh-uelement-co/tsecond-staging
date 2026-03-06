@@ -7,7 +7,7 @@ import ProductsCategoryPageLayout from "./ProductCategoryPageLayoutV4";
 import { defenceText } from "utils/localize";
 
 const tabs = [
-  { label: "BRYCK Edge HPC", value: "bryck-edge-hpc" },
+  { label: "BRYCK Turbo HPC", value: "bryck-turbo-hpc" },
   { label: "BRYCK-FXR", value: "bryck-fxr" },
 ];
 
@@ -25,16 +25,16 @@ const ProductsEdgeHPC = () => {
   };
 
   const tabContent = {
-    "BRYCK Edge HPC": {
+    "BRYCK Turbo HPC": {
       category: "Edge HPC",
-      to: "/products/edge-hpc?tab=bryck-edge-hpc",
+      to: "/products/edge-hpc?tab=bryck-turbo-hpc",
       image: "/publicOPT/BRYCK_Edge_HPC.webp",
       logoimage: "/productsNewOPT/BRYCK_Edge_HPC_logo.webp",
       isAi: false,
       isCube: false,
       datasheet: "/Tsecond_BRYCK-Edge-HPC_datasheet.pdf",
       description:
-        "Explore rugged Edge HPC systems from Tsecond built for AI, high-performance compute, and petabyte-scale storage at the tactical edge. Discover BRYCK Edge HPC and BRYCK-FXR flyaway kits designed for defense, enterprise, and remote deployments with datacenter-class performance.",
+        "Explore rugged Edge HPC systems from Tsecond built for AI, high-performance compute, and petabyte-scale storage at the tactical edge. Discover BRYCK Turbo HPC and BRYCK-FXR flyaway kits designed for defense, enterprise, and remote deployments with datacenter-class performance.",
       accordionData: [
         {
           title: "CPU",
@@ -88,7 +88,7 @@ const ProductsEdgeHPC = () => {
           subDesc:
             "Half-petabyte, fault-tolerant storage enabled directly at the tactical edge.",
           paragraphs: [
-            "Modern missions generate massive data at the tactical edge, but limited bandwidth, unreliable links, and harsh environments make it impossible to ship everything back to the cloud for processing. BRYCK Edge HPC solves this by bringing high-performance CPUs, GPUs, and up to half a petabyte of fault-tolerant NVMe storage directly to vehicles, shelters, and airborne platforms enabling air-gapped AI inferencing, faster decisions, and resilient operations even when disconnected.",
+            "Modern missions generate massive data at the tactical edge, but limited bandwidth, unreliable links, and harsh environments make it impossible to ship everything back to the cloud for processing. BRYCK Turbo HPC solves this by bringing high-performance CPUs, GPUs, and up to half a petabyte of fault-tolerant NVMe storage directly to vehicles, shelters, and airborne platforms enabling air-gapped AI inferencing, faster decisions, and resilient operations even when disconnected.",
           ],
         },
       ],
@@ -122,9 +122,9 @@ const ProductsEdgeHPC = () => {
         title: "Tactical Edge AI and Compute Powerhouse",
         desc: "Scalable, fault tolerant storage and compute built rugged specially for mounted platforms.",
         desc2:
-          "Built to push AI to the very edge of the battlespace, BRYCK Edge HPC turns raw sensor data into real-time intelligence where it’s collected. It delivers datacenter-class compute, scalable storage and security in a compact, mission-ready node optimized for mounted formations.",
+          "Built to push AI to the very edge of the battlespace, BRYCK Turbo HPC turns raw sensor data into real-time intelligence where it’s collected. It delivers datacenter-class compute, scalable storage and security in a compact, mission-ready node optimized for mounted formations.",
         desc3:
-          "Modern missions generate massive data at the tactical edge, but limited bandwidth, unreliable links, and harsh environments make it impossible to ship everything back to the cloud for processing. BRYCK Edge HPC solves this by bringing high-performance CPUs, GPUs, and up to half a petabyte of fault-tolerant NVMe storage directly to vehicles, shelters, and airborne platforms enabling air-gapped AI inferencing, faster decisions, and resilient operations even when disconnected.",
+          "Modern missions generate massive data at the tactical edge, but limited bandwidth, unreliable links, and harsh environments make it impossible to ship everything back to the cloud for processing. BRYCK Turbo HPC solves this by bringing high-performance CPUs, GPUs, and up to half a petabyte of fault-tolerant NVMe storage directly to vehicles, shelters, and airborne platforms enabling air-gapped AI inferencing, faster decisions, and resilient operations even when disconnected.",
       },
     },
     "BRYCK-FXR": {

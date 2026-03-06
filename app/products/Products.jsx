@@ -108,15 +108,15 @@ const allProducts = [
 
   // Edge HPC
   {
-    name: "bryck-edge-hpc",
-    displayName: "BRYCK Edge HPC",
+    name: "bryck-turbo-hpc",
+    displayName: "BRYCK Turbo HPC",
     title: "Tactical Edge AI and Compute Powerhouse",
     category: "Edge HPC",
     description:
       "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge",
     img: "/publicOPT/BRYCK_Edge_HPC.webp",
     logoImg: "/productsNewOPT/BRYCK_Edge_HPC_logo.webp",
-    link: "/products/edge-hpc?tab=bryck-edge-hpc",
+    link: "/products/edge-hpc?tab=bryck-turbo-hpc",
   },
   {
     name: "bryck-fxr",

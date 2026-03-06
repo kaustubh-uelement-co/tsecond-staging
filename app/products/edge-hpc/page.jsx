@@ -12,11 +12,11 @@ const ProductsEdgeHPC = dynamic(
 );
 
 const productsData = {
-  "bryck-edge-hpc": {
-    title: "BRYCK Edge HPC | Tsecond",
+  "bryck-turbo-hpc": {
+    title: "BRYCK Turbo HPC | Tsecond",
     description: "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge",
     image: "https://tsecond.ai/publicOPT/BRYCK_Edge_HPC.webp",
-    url: "https://tsecond.ai/products/edge-hpc?tab=bryck-edge-hpc",
+    url: "https://tsecond.ai/products/edge-hpc?tab=bryck-turbo-hpc",
   },
   "bryck-fxr": {
     title: "BRYCK-FXR | Tsecond",
