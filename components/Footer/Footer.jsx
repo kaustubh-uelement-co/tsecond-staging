@@ -31,6 +31,18 @@ export default function Footer() {
   const [theme, setTheme] = useState("light");
   const [isSubmitted, setIsSubmitted] = useState(false);
   const { executeRecaptcha } = useSafeGoogleReCaptcha();
+  const [countryCode, setCountryCode] = useState("US");
+
+  // Add this useEffect after existing useEffects
+  useEffect(() => {
+    const storedCountryCode = localStorage.getItem("selectedCountry");
+    // console.log("Footer - Stored country code:", storedCountryCode);
+    if (storedCountryCode === "IN") {
+      setCountryCode("IN");
+    } else {
+      setCountryCode("US");
+    }
+  }, []);
 
   useEffect(() => {
     if (window.location.hash === "#footer") {
@@ -78,7 +90,6 @@ export default function Footer() {
     // DATA CENTER Category
     { value: "BRYCK Block (U.2)", label: "BRYCK Block" },
     { value: "BRYCK-FX", label: "BRYCK-FX" },
-
 
     // DATA MOVEMENT Category
     { value: "BRONTO STOR", label: "BRONTO STOR" },
@@ -367,9 +378,11 @@ export default function Footer() {
               <div>
                 <h3 className="mb-3 fl3 !text-white">Resources</h3>
                 <ul className="!text-gray-400 space-y-2 fl4">
-                  <li className="hover:text-white cursor-pointer">
-                    <Link href={"/procure"}>How to Procure</Link>
-                  </li>
+                  {countryCode !== "IN" && (
+                    <li className="hover:text-white cursor-pointer">
+                      <Link href={"/procure"}>How to Procure</Link>
+                    </li>
+                  )}
                   {/* <li className="hover:text-white cursor-pointer">
                     <Link href={"/contact"}>Help Center</Link>
                   </li> */}
