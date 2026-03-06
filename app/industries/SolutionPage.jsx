@@ -67,7 +67,7 @@ const SolutionPage = () => {
         {
           title: "On-Site Video Editing & Rendering",
           description:
-            "Deploy BRYCK AI nodes at production sites to process and render high-resolution footage instantly without relying on cloud bandwidth.",
+            "Deploy BRYCK nodes at production sites to process and render high-resolution footage instantly without relying on cloud bandwidth.",
           points: [
             "Instant on-site rendering",
             "Reduced upload dependency",
@@ -245,7 +245,7 @@ const SolutionPage = () => {
         {
           title: "Forward Operating Base Intelligence",
           description:
-            "Deploy BRYCK AI at remote bases to process surveillance data, identify threats and generate actionable intelligence without relying on satellite connectivity.",
+            "Deploy BRYCK at remote bases to process surveillance data, identify threats and generate actionable intelligence without relying on satellite connectivity.",
           points: [
             "Zero network dependency",
             "Real-time threat detection",
@@ -255,7 +255,7 @@ const SolutionPage = () => {
         {
           title: "Naval Operations Command Center",
           description:
-            "Shipboard BRYCK AI Mini provides real-time maritime domain awareness, processing sonar, radar and communication intercepts for tactical advantage.",
+            "Shipboard BRYCK Mini provides real-time maritime domain awareness, processing sonar, radar and communication intercepts for tactical advantage.",
           points: [
             "Maritime domain awareness",
             "Multi-sensor fusion",
@@ -327,7 +327,7 @@ const SolutionPage = () => {
         {
           title: "Predictive Maintenance at the Edge",
           description:
-            "Leverage BRYCK AI to monitor machine health in real-time, detect anomalies and predict equipment failures before they cause downtime.",
+            "Leverage BRYCK to monitor machine health in real-time, detect anomalies and predict equipment failures before they cause downtime.",
           points: [
             "Real-time vibration and temperature analytics",
             "Predictive failure alerts",
@@ -521,7 +521,7 @@ const SolutionPage = () => {
         {
           title: "Renewable Site Monitoring",
           description:
-            "Deploy BRYCK AI at solar and wind farms to analyze performance metrics, detect anomalies and optimize energy yield.",
+            "Deploy BRYCK at solar and wind farms to analyze performance metrics, detect anomalies and optimize energy yield.",
           points: [
             "Predictive anomaly detection",
             "Remote site monitoring",

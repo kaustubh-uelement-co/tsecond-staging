@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { Phone, Mail, MapPin, LocateIcon } from "lucide-react";
 import Breadcrumb from "@components/global/Breadcrumb";
@@ -13,8 +13,22 @@ export default function ContactUs() {
     setOpenFAQIndex(openFAQIndex === index ? null : index);
   };
 
+  const [countryCode, setCountryCode] = useState("US");
+
+  // Get country code from localStorage
+  useEffect(() => {
+    const storedCountryCode = localStorage.getItem("selectedCountry");
+    // console.log("AboutUs - Stored country code:", storedCountryCode);
+    if (storedCountryCode === "IN") {
+      setCountryCode("IN");
+    } else {
+      setCountryCode("US");
+    }
+  }, []);
+
   const locationsData = [
     {
+      country: "US",
       city: "San Jose, USA",
       address: "Suite# 110, 1735, N 1st St, San Jose, CA - 95112 (USA)",
       map: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3170.901588996827!2d-121.9179914!3d37.3685054!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fcb52df48cb45%3A0x646f16a6e6a90b88!2sTsecond%20Inc.!5e0!3m2!1sen!2sin!4v1758184772930!5m2!1sen!2sin",
@@ -23,8 +37,8 @@ export default function ContactUs() {
       phone: "+1 6123 4567",
       email: "info@tsecond.ai",
     },
-
     {
+      country: "IN",
       city: "Bangalore, India",
       address:
         "Tsecond · 3rd Floor, B, Wing 20, Salarpuria Sattva Knowledge Court, 21, 7th Cross Rd, Green Domain Layout, EPIP Zone, Brookefield, Bengaluru, Karnataka - 560048 (India)",
@@ -35,6 +49,11 @@ export default function ContactUs() {
       email: "info@tsecond.ai",
     },
   ];
+
+  // Filter locations by country
+  const filteredLocations = useMemo(() => {
+    return locationsData.filter((loc) => loc.country === countryCode);
+  }, [countryCode]);
 
   const faqData = {
     General: [
@@ -144,92 +163,88 @@ export default function ContactUs() {
           </Link>
         </div>
 
-        <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-6 md:10 container-padding bg-[#EEE] dark:bg-black ">
-          <div className="text-center title-content-gap">
-            <div className="flex items-center flex-col justify-center mb-2">
-              <h2 className="fl1">Our Locations</h2>
+        <section>
+          <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-6 md:pt-10 container-padding bg-[#EEE] dark:bg-black">
+            <div className="text-center title-content-gap">
+              <div className="flex items-center flex-col justify-center mb-2">
+                <h2 className="fl1">Our Locations</h2>
+              </div>
+            </div>
+
+            {/* Location Cards */}
+            <div className="flex flex-col items-center justify-center gap-8 lg:gap-12 pb-8">
+              {filteredLocations.map((loc, i) => (
+                <div
+                  key={i}
+                  className="w-full max-w-7xl" // Max width for centering + consistency
+                >
+                  <div className="group hover:scale-[1.02] bg-[var(--background)] transition-all duration-500 overflow-hidden rounded-[10px] shadow-global">
+                    {/* Card Header */}
+                    <div className="relative p-6 pb-4">
+                      <div className="flex items-center gap-3 mb-4">
+                        <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-blue-500 rounded-[10px] flex items-center justify-center flex-shrink-0">
+                          <MapPin size={20} className="text-white" />
+                        </div>
+                        <div className="flex-1">
+                          <h3 className="fl3 mb-1">{loc.city}</h3>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Map Section */}
+                    <div
+                      className="relative mx-6 mb-4 rounded-[10px] overflow-hidden group-hover:shadow-lg transition-shadow cursor-pointer"
+                      onClick={() => window.open(loc.mapLink, "_blank")}
+                    >
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent z-10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                      <iframe
+                        src={loc.map}
+                        className="w-full h-40 sm:h-48 transition-transform duration-500 group-hover:scale-105 pointer-events-none"
+                        loading="lazy"
+                        allowFullScreen
+                        title={`Map of ${loc.city}`}
+                      />
+                    </div>
+
+                    {/* Content Section */}
+                    <div className="p-6">
+                      {/* Contact Info */}
+                      <div className="space-y-3 mb-6">
+                        {/* Address */}
+                        <div className="flex items-center gap-3 group/item h-16 sm:h-20">
+                          <div className="w-8 h-8 bg-black dark:bg-green-900/30 flex-shrink-0 rounded-[10px] flex items-center justify-center group-hover/item:scale-105 transition-transform">
+                            <MapPin size={16} className="text-white" />
+                          </div>
+                          <a
+                            href={loc.mapLink}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="fl5 hover:text-purple-600 transition-colors line-clamp-3"
+                          >
+                            {loc.address}
+                          </a>
+                        </div>
+
+                        {/* Email */}
+                        <div className="flex items-center gap-3 group/item">
+                          <div className="w-8 h-8 bg-black dark:bg-blue-900/30 rounded-[10px] flex items-center justify-center group-hover/item:scale-110 transition-transform">
+                            <Mail size={16} className="text-white" />
+                          </div>
+                          <a
+                            href={`mailto:${loc.email}`}
+                            className="fl5 hover:text-purple-600 transition-colors truncate"
+                          >
+                            {loc.email}
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
-
-          {/* Enhanced Location Cards */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 ">
-            {locationsData.map((loc, i) => (
-              <div
-                key={i}
-                // style={{ boxShadow: "var(--shadow-neomorphism--white-bg)" }}
-                className="group hover:scale-[1.02] bg-[var(--background)] transition-all duration-500 overflow-hidden rounded-[10px] shadow-global"
-              >
-                {/* Card Header */}
-                <div className="relative p-6 pb-4">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-blue-500 rounded-[10px] flex items-center justify-center flex-shrink-0">
-                      <MapPin size={20} className="text-white" />
-                    </div>
-                    <div className="flex-1">
-                      <h3 className="fl3 mb-1">{loc.city}</h3>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Map Section */}
-                <div
-                  className="relative mx-6 mb-4 rounded-[10px] overflow-hidden group-hover:shadow-lg transition-shadow cursor-pointer"
-                  onClick={() => window.open(loc.mapLink, "_blank")}
-                >
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent z-10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                  <iframe
-                    src={loc.map}
-                    className="w-full h-40 sm:h-48 transition-transform duration-500 group-hover:scale-105 pointer-events-none"
-                    loading="lazy"
-                    allowFullScreen
-                    title={`Map of ${loc.city}`}
-                  ></iframe>
-                </div>
-
-                {/* Content Section */}
-                <div className="p-6">
-                  {/* Contact Info */}
-                  <div className="space-y-3 mb-6">
-                    {/* Address */}
-                    <div className="flex items-center gap-3 group/item h-16 sm:h-20">
-                      <div className="w-8 h-8 bg-black dark:bg-green-900/30 flex-shrink-0 rounded-[10px] flex items-center justify-center group-hover/item:scale-105 transition-transform">
-                        <MapPin size={16} className="text-white" />
-                      </div>
-
-                      <a
-                        href={loc.mapLink}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="fl5 hover:text-purple-600 transition-colors line-clamp-3"
-                      >
-                        {loc.address}
-                      </a>
-                    </div>
-
-                    {/* Email */}
-                    <div className="flex items-center gap-3 group/item">
-                      <div className="w-8 h-8 bg-black dark:bg-blue-900/30 rounded-[10px] flex items-center justify-center group-hover/item:scale-110 transition-transform">
-                        <Mail size={16} className="text-white" />
-                      </div>
-
-                      <a
-                        href={`mailto:${loc.email}`}
-                        className="fl5 hover:text-purple-600 transition-colors truncate"
-                      >
-                        {loc.email}
-                      </a>
-                    </div>
-                  </div>
-
-                  {/* Action Buttons */}
-                </div>
-
-                {/* Hover Effect Overlay */}
-                {/* <div className="absolute inset-0 bg-gradient-to-t from-purple-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div> */}
-              </div>
-            ))}
-          </div>
-        </div>
+        </section>
 
         <section className="relative w-full">
           <img
