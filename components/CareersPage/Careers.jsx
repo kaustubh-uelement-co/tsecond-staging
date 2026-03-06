@@ -148,7 +148,7 @@ export default function Careers() {
 
   const paginatedJobs = filteredJobs.slice(
     currentPage * itemsPerPage,
-    currentPage * itemsPerPage + itemsPerPage
+    currentPage * itemsPerPage + itemsPerPage,
   );
 
   return (
@@ -195,25 +195,16 @@ export default function Careers() {
         </div>
 
         {/* ABOUT SECTION */}
-        <div className="bg-[#EEE] dark:bg-[var(--background)] dark:text-[var(--foreground)] container-padding section-block-padding">
+        <div className="bg-[#EEE] dark:bg-[var(--background)] dark:text-[var(--foreground)] container-padding section-block-padding text-center">
           <h3 className="title title-content-gap">About Tsecond</h3>
           <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-stretch">
-            {/* Image Section */}
-            <div className="flex-1">
-              <img
-                src="/careers/abouttsecond1.png"
-                alt="About"
-                className="rounded-md w-full h-full object-cover min-h-[200px] 3xl:h-[240px] xl:h-[330px] 2xl:h-[270px] lg:h-[370px]"
-              />
-            </div>
-
             {/* Text Section */}
             <div className="flex-1 flex flex-col justify-between bg-transparent p-2 pl-0 md:p-0">
-              <h4 className="fl2 mb-4 lg:mb-10 md:-mt-2 text-left md:!text-left">
+              <h4 className="fl2 mb-4 lg:mb-10 md:-mt-2 ">
                 Empowering organizations to act faster, think smarter and
                 operate anywhere
               </h4>
-              <p className=" leading-snug fl3 text-justify">
+              <p className=" leading-snug fl3 ">
                 We believe the most powerful decisions happen at the edge—where
                 speed, resilience and intelligence converge. Whether you're
                 defending nations, securing infrastructure, or driving
@@ -327,7 +318,7 @@ export default function Careers() {
                     className="bg-white dark:bg-[#555] dark:text-[var(--foreground)] hover:scale-102 transition ease-in-out relative p-8 rounded-[10px] shadow-global hover:shadow-md transition-all ease-in-out duration-500 cursor-pointer"
                     onClick={() => {
                       router.push(
-                        `/careers/details?id=${job.id}&page=${currentPage + 1}`
+                        `/careers/details?id=${job.id}&page=${currentPage + 1}`,
                       );
                     }}
                   >

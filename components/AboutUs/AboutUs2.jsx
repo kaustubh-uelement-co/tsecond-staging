@@ -5,6 +5,7 @@ import Breadcrumb from "@components/global/Breadcrumb";
 import CertificatesAndAwards from "@components/AboutUs/CertificatesandAwards";
 import TrustedBy from "@components/landing/TrustedByV2";
 import { Mail, MapPin } from "lucide-react";
+import { useState, useEffect, useMemo } from "react";
 
 export default function AboutUs() {
   const breadObj = {
@@ -12,8 +13,22 @@ export default function AboutUs() {
     about: "/about-us",
   };
 
+  const [countryCode, setCountryCode] = useState("US");
+
+  // Get country code from localStorage
+  useEffect(() => {
+    const storedCountryCode = localStorage.getItem("selectedCountry");
+    // console.log("AboutUs - Stored country code:", storedCountryCode);
+    if (storedCountryCode === "IN") {
+      setCountryCode("IN");
+    } else {
+      setCountryCode("US");
+    }
+  }, []);
+
   const locationsData = [
     {
+      country: "US",
       city: "San Jose, USA",
       address: "Suite# 110, 1735, N 1st St, San Jose, CA - 95112 (USA)",
       map: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3170.901588996827!2d-121.9179914!3d37.3685054!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fcb52df48cb45%3A0x646f16a6e6a90b88!2sTsecond%20Inc.!5e0!3m2!1sen!2sin!4v1758184772930!5m2!1sen!2sin",
@@ -22,8 +37,8 @@ export default function AboutUs() {
       phone: "+1 6123 4567",
       email: "info@tsecond.ai",
     },
-
     {
+      country: "IN",
       city: "Bangalore, India",
       address:
         "Tsecond · 3rd Floor, B, Wing 20, Salarpuria Sattva Knowledge Court, 21, 7th Cross Rd, Green Domain Layout, EPIP Zone, Brookefield, Bengaluru, Karnataka - 560048 (India)",
@@ -35,6 +50,11 @@ export default function AboutUs() {
     },
   ];
 
+  // Filter locations by country
+  const filteredLocations = useMemo(() => {
+    return locationsData.filter((loc) => loc.country === countryCode);
+  }, [countryCode]);
+
   return (
     <div className="w-full bg-[var(--background)] text-[var(--foreground)] transition-colors duration-300">
       <div className="md:pt-10 md:mb-16">
@@ -42,10 +62,9 @@ export default function AboutUs() {
       </div>
 
       {/* Hero Section */}
-
-      <div className=" w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-10 md:pb-16 3xl:pb-20 pt-8 md:pt-0 container-padding">
+      <div className="w-full flex flex-col items-center justify-center g-[var(--white-black)] pb-10 md:pb-16 3xl:pb-20 pt-8 md:pt-0 container-padding">
         <div className="title-content-gap">
-          <h2 className="text-center fl1 mb-4 ">About Tsecond</h2>
+          <h2 className="text-center fl1 mb-4">About Tsecond</h2>
           <h2 className="text-center fl3">
             Low-SWaP Edge Al and Storage for Mission-Critical Warfighting
             Operations
@@ -62,10 +81,7 @@ export default function AboutUs() {
         </div>
       </div>
 
-      <section
-        className="relative h-[225px] sm:h-[400px] lg:h-[600px] 3xl:h-[700px] flex items-center justify-center bg-cover bg-center"
-        // style={{ backgroundImage: `url('/aboutimages/optimise/tsec-team-main-web.webp')` }}
-      >
+      <section className="relative h-[225px] sm:h-[400px] lg:h-[600px] 3xl:h-[700px] flex items-center justify-center bg-cover bg-center">
         <Image
           src="/aboutimages/optimise/aboutus-hero.png"
           alt="Tsecond team working on edge AI infrastructure"
@@ -76,15 +92,14 @@ export default function AboutUs() {
           sizes="(max-width:640px) 100vw, (max-width:1024px) 100vw, 1200px"
           quality={75}
         />
-        {/* <div className="absolute inset-0 bg-black/20"></div> */}
         <div className="relative z-10 text-center container-padding"></div>
       </section>
 
       {/* Our Story */}
-      <section className="section-block-padding container-padding ">
-        <div className="w-full pr-0 md:pr-10 2xl:pr-12 3xl:pr-16 ">
+      <section className="section-block-padding container-padding">
+        <div className="w-full pr-0 md:pr-10 2xl:pr-12 3xl:pr-16">
           <div className="grid grid-cols-1 lg:grid-cols-[35%_65%] gap-8 lg:gap-12 items-center mx">
-            {/* Left side - Text Content (35%) */}
+            {/* Left side - Text Content */}
             <div className="flex flex-col justify-center gap-8">
               <div>
                 <h2 className="fl1 mb-4">Mission:</h2>
@@ -93,7 +108,6 @@ export default function AboutUs() {
                   data at the edge securely, reliably, and without compromise.
                 </p>
               </div>
-
               <div>
                 <h2 className="fl1 mb-4">Vision:</h2>
                 <p className="fl4 leading-relaxed">
@@ -105,14 +119,13 @@ export default function AboutUs() {
               </div>
             </div>
 
-            {/* Right side - Images Grid (65%) */}
-            <div className="w-full min-w-0 bg-[#f3f3f3] p-4 md:p-8 rounded-[8px] ">
-              {/* Desktop: Fancy Grid Layout */}
+            {/* Right side - Images Grid */}
+            <div className="w-full min-w-0 bg-[#f3f3f3] p-4 md:p-8 rounded-[8px]">
+              {/* Desktop Grid */}
               <div
                 className="hidden lg:grid gap-4 h-[350px] md:h-[400px]"
                 style={{ gridTemplateColumns: "minmax(0, 2fr) minmax(0, 1fr)" }}
               >
-                {/* Large image on the left (takes 2fr) */}
                 <div className="relative w-full h-full overflow-hidden rounded-[8px]">
                   <Image
                     src="/aboutimages/optimise/tsec-team-2-web.png"
@@ -120,15 +133,11 @@ export default function AboutUs() {
                     fill
                     className="object-cover transition-transform duration-300 hover:scale-105"
                     loading="lazy"
-                    decoding="async"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 66vw, 45vw"
                     quality={75}
                   />
                 </div>
-
-                {/* Two smaller images stacked on the right (1fr) */}
                 <div className="flex flex-col gap-4 min-w-0">
-                  {/* Top image */}
                   <div className="relative w-full h-full overflow-hidden rounded-[8px]">
                     <Image
                       src="/aboutimages/optimise/tsec-team1-web.png"
@@ -136,13 +145,10 @@ export default function AboutUs() {
                       fill
                       className="object-cover transition-transform duration-300 hover:scale-105"
                       loading="lazy"
-                      decoding="async"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 33vw, 22vw"
                       quality={75}
                     />
                   </div>
-
-                  {/* Bottom image */}
                   <div className="relative w-full h-full overflow-hidden rounded-[8px]">
                     <Image
                       src="/aboutimages/optimise/tsecond-award-web.png"
@@ -150,7 +156,6 @@ export default function AboutUs() {
                       fill
                       className="object-cover transition-transform duration-300 hover:scale-105"
                       loading="lazy"
-                      decoding="async"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 33vw, 22vw"
                       quality={75}
                     />
@@ -158,9 +163,8 @@ export default function AboutUs() {
                 </div>
               </div>
 
-              {/* Mobile: Simple Vertical Stack */}
+              {/* Mobile Stack */}
               <div className="flex flex-col gap-4 lg:hidden">
-                {/* First image */}
                 <div className="relative w-full h-64 overflow-hidden rounded-[8px]">
                   <Image
                     src="/aboutimages/optimise/tsec-team-2-web.png"
@@ -168,13 +172,10 @@ export default function AboutUs() {
                     fill
                     className="object-cover transition-transform duration-300 hover:scale-105"
                     loading="lazy"
-                    decoding="async"
                     sizes="100vw"
                     quality={75}
                   />
                 </div>
-
-                {/* Second image */}
                 <div className="relative w-full h-64 overflow-hidden rounded-[8px]">
                   <Image
                     src="/aboutimages/optimise/tsec-team1-web.png"
@@ -182,13 +183,10 @@ export default function AboutUs() {
                     fill
                     className="object-cover transition-transform duration-300 hover:scale-105"
                     loading="lazy"
-                    decoding="async"
                     sizes="100vw"
                     quality={75}
                   />
                 </div>
-
-                {/* Third image */}
                 <div className="relative w-full h-64 overflow-hidden rounded-[8px]">
                   <Image
                     src="/aboutimages/optimise/tsecond-award-web.png"
@@ -196,7 +194,6 @@ export default function AboutUs() {
                     fill
                     className="object-cover transition-transform duration-300 hover:scale-105"
                     loading="lazy"
-                    decoding="async"
                     sizes="100vw"
                     quality={75}
                   />
@@ -208,14 +205,14 @@ export default function AboutUs() {
       </section>
 
       {/* Our Leaders */}
-      <section className=" container-padding !bg-[var(--eee-gray)] section-block-padding">
+      <section className="container-padding !bg-[var(--eee-gray)] section-block-padding">
         <div className="">
           <OurLeaders />
         </div>
       </section>
 
       {/* Certificates */}
-      {/* <CertificatesAndAwards /> */}
+      <CertificatesAndAwards />
 
       {/* Testimonials */}
       <section className="">
@@ -224,20 +221,20 @@ export default function AboutUs() {
         </div>
       </section>
 
+      {/* Our Locations */}
       <section>
-        <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-6 md:10 container-padding bg-[#EEE] dark:bg-black ">
+        <div className="w-full pb-10 md:pb-16 3xl:pb-20 pt-6 md:pt-10 container-padding bg-[#EEE] dark:bg-black">
           <div className="text-center title-content-gap">
             <div className="flex items-center flex-col justify-center mb-2">
               <h2 className="fl1">Our Locations</h2>
             </div>
           </div>
 
-          {/* Enhanced Location Cards */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 ">
-            {locationsData.map((loc, i) => (
+          {/* Location Cards */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+            {filteredLocations.map((loc, i) => (
               <div
                 key={i}
-                // style={{ boxShadow: "var(--shadow-neomorphism--white-bg)" }}
                 className="group hover:scale-[1.02] bg-[var(--background)] transition-all duration-500 overflow-hidden rounded-[10px] shadow-global"
               >
                 {/* Card Header */}
@@ -276,7 +273,6 @@ export default function AboutUs() {
                       <div className="w-8 h-8 bg-black dark:bg-green-900/30 flex-shrink-0 rounded-[10px] flex items-center justify-center group-hover/item:scale-105 transition-transform">
                         <MapPin size={16} className="text-white" />
                       </div>
-
                       <a
                         href={loc.mapLink}
                         target="_blank"
@@ -292,7 +288,6 @@ export default function AboutUs() {
                       <div className="w-8 h-8 bg-black dark:bg-blue-900/30 rounded-[10px] flex items-center justify-center group-hover/item:scale-110 transition-transform">
                         <Mail size={16} className="text-white" />
                       </div>
-
                       <a
                         href={`mailto:${loc.email}`}
                         className="fl5 hover:text-purple-600 transition-colors truncate"
@@ -301,12 +296,7 @@ export default function AboutUs() {
                       </a>
                     </div>
                   </div>
-
-                  {/* Action Buttons */}
                 </div>
-
-                {/* Hover Effect Overlay */}
-                {/* <div className="absolute inset-0 bg-gradient-to-t from-purple-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div> */}
               </div>
             ))}
           </div>
