@@ -30,20 +30,27 @@ export const Sitemap = () => {
 
   const products = {
     "Edge AI": [
-      { name: "AI Drive", redirect: "/products/edge-ai?tab=ai-drive" },
-      {
-        name: "BRYCK AI CUBE",
-        redirect: "/products/edge-ai?tab=bryck-ai-cube",
-      },
+      { name: "BRYCK Mini", redirect: "/products/edge-ai?tab=bryck-mini" },
       {
         name: "BRYCK AI Mini",
         redirect: "/products/edge-ai?tab=bryck-ai-mini",
       },
+      // { name: "AI Drive", redirect: "/products/edge-ai?tab=ai-drive" },
+      // {
+      //   name: "BRYCK AI CUBE",
+      //   redirect: "/products/edge-ai?tab=bryck-ai-cube",
+      // },
+      // {
+      //   name: "BRYCK AI Mini GPU",
+      //   redirect: "/products/edge-ai?tab=bryck-ai-mini-gpu",
+      // },
+      // { name: "BRYCK AI", redirect: "/products/edge-ai?tab=bryck-ai" },
+    ],
+    "Edge HPC": [
       {
-        name: "BRYCK AI Mini GPU",
-        redirect: "/products/edge-ai?tab=bryck-ai-mini-gpu",
+        name: "BRYCK-FXR",
+        redirect: "/products/bryck-hpc?tab=bryck-fxr",
       },
-      { name: "BRYCK AI", redirect: "/products/edge-ai?tab=bryck-ai" },
     ],
     "Edge Storage": [
       {
@@ -51,28 +58,34 @@ export const Sitemap = () => {
         redirect: "/products/edge-storage?tab=bryck-block",
       },
       { name: "BRYCK CUBE", redirect: "/products/edge-storage?tab=bryck-cube" },
-      { name: "BRYCK Mini", redirect: "/products/edge-storage?tab=bryck-mini" },
-      { name: "BRYCK", redirect: "/products/edge-storage?tab=bryck" },
+      // { name: "BRYCK Mini", redirect: "/products/edge-storage?tab=bryck-mini" },
+      // { name: "BRYCK", redirect: "/products/edge-storage?tab=bryck" },
     ],
-    Drive: [
-      {
-        name: "BRYCK Block",
-        redirect: "/products/drive?tab=drive-bryck-block",
-      },
-      {
-        name: "AI Drive",
-        redirect: "/products/drive?tab=drive-bryck-ai-block",
-      },
-    ],
-    "Data Center": [
-      { name: "AI Rack", redirect: "/products/data-center?tab=ai-rack" },
+    Software: [
       {
         name: "BRONTO STOR",
-        redirect: "/products/data-center?tab=bronto-stor",
+        redirect: "/products/software?tab=bronto-stor",
       },
-      { name: "T2-FX", redirect: "/products/data-center?tab=t2-fx" },
-      { name: "T2-FXR", redirect: "/products/data-center?tab=t2-fxr" },
-      { name: "T2-HX", redirect: "/products/data-center?tab=t2-hx" },
+      // {
+      //   name: "BRYCK Block",
+      //   redirect: "/products/drive?tab=drive-bryck-block",
+      // },
+      // {
+      //   name: "AI Drive",
+      //   redirect: "/products/drive?tab=drive-bryck-ai-block",
+      // },
+    ],
+    "Data Center": [
+      { name: "BRYCK", redirect: "/products/data-center?tab=bryck" },
+      { name: "BRYCK-FX", redirect: "/products/data-center?tab=bryck-fx" },
+      // { name: "AI Rack", redirect: "/products/data-center?tab=ai-rack" },
+      // {
+      //   name: "BRONTO STOR",
+      //   redirect: "/products/data-center?tab=bronto-stor",
+      // },
+      // { name: "T2-FX", redirect: "/products/data-center?tab=t2-fx" },
+      // { name: "T2-FXR", redirect: "/products/data-center?tab=t2-fxr" },
+      // { name: "T2-HX", redirect: "/products/data-center?tab=t2-hx" },
     ],
     "Data Movement": [
       { name: "DATA DART", redirect: "https://datadart.services/" },
