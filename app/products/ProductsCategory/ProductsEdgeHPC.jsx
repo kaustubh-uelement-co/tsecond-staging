@@ -34,7 +34,7 @@ const ProductsEdgeHPC = () => {
       isCube: false,
       datasheet: "/Tsecond_BRYCK-Edge-HPC_datasheet.pdf",
       description:
-        "Built to push AI to the very edge of the battlespace, BRYCK Edge HPC turns raw sensor data into real-time intelligence where it’s collected. It delivers datacenter-class compute, scalable storage and security in a compact, mission-ready node optimized for mounted formations.",
+        "Explore rugged Edge HPC systems from Tsecond built for AI, high-performance compute, and petabyte-scale storage at the tactical edge. Discover BRYCK Edge HPC and BRYCK-FXR flyaway kits designed for defense, enterprise, and remote deployments with datacenter-class performance.",
       accordionData: [
         {
           title: "CPU",

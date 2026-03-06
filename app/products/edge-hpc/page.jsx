@@ -12,6 +12,12 @@ const ProductsEdgeHPC = dynamic(
 );
 
 const productsData = {
+  "bryck-edge-hpc": {
+    title: "BRYCK Edge HPC | Tsecond",
+    description: "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge",
+    image: "https://tsecond.ai/publicOPT/BRYCK_Edge_HPC.webp",
+    url: "https://tsecond.ai/products/edge-hpc?tab=bryck-edge-hpc",
+  },
   "bryck-fxr": {
     title: "BRYCK-FXR | Tsecond",
     description: "RUGGEDIZED HIGH PERFORMANCE EDGE AI   FLYAWAY KIT",
