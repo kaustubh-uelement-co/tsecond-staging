@@ -20,9 +20,17 @@ const productsData = {
   },
 };
 
+const defaultMeta = {
+  title: "Edge HPC Products | Tsecond",
+  description:
+    "Rugged Edge HPC systems for high-performance compute, storage, and AI at the edge. Explore BRYCK-FXR flyaway kits built for tactical, enterprise, and remote deployments.",
+  image: "https://tsecond.ai/ai-drive-front.png",
+  url: "https://tsecond.ai/products/edge-ai",
+};
+
 export async function generateMetadata({ searchParams }) {
   const tabKey = searchParams.tab;
-  const product = productsData[tabKey];
+  const product = productsData[tabKey] || defaultMeta;
 
   return {
     title: product?.title,

@@ -21,9 +21,17 @@ const productsData = {
   },
 };
 
+const defaultMeta = {
+  title: "Software Products | Tsecond",
+  description:
+    "Software-defined storage platform built for AI, cloud, and edge workloads. Explore BRONTOSTOR scalable storage with high performance, security, and exabyte-scale capacity.",
+  image: "https://tsecond.ai/dashboarddemo/bronto-stor (2)v2.jpg",
+  url: "https://tsecond.ai/products/software",
+};
+
 export async function generateMetadata({ searchParams }) {
   const tabKey = searchParams.tab;
-  const product = productsData[tabKey];
+  const product = productsData[tabKey] || defaultMeta;
 
   return {
     title: product?.title,

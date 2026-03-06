@@ -68,9 +68,17 @@ const productsData = {
   // },
 };
 
+const defaultMeta = {
+  title: "Data center Products | Tsecond",
+  description:
+    "Rugged edge AI devices for real-time inferencing. Explore AI Drive, BRYCK AI Cube, BRYCK AI Mini and more.",
+  image: "https://tsecond.ai/BRYCK_isolated.png",
+  url: "https://tsecond.ai/products/data-center",
+};
+
 export async function generateMetadata({ searchParams }) {
   const tabKey = searchParams.tab;
-  const product = productsData[tabKey];
+  const product = productsData[tabKey] || defaultMeta;
 
   return {
     title: product?.title,

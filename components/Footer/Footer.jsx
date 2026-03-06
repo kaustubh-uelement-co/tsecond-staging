@@ -313,13 +313,16 @@ export default function Footer() {
                     <Link href={"/products/edge-ai"}>EdgeAI</Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
+                    <Link href={"/products/edge-hpc"}>Edge HPC</Link>
+                  </li>
+                  <li className="hover:text-white cursor-pointer">
                     <Link href={"/products/edge-storage"}>Edge Storage</Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
-                    <Link href={"/products/drive"}> Drives</Link>
+                    <Link href={"/products/software"}> Software</Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
-                    <Link href={"/products/data-center?tab=ai-rack"}>Data Center</Link>
+                    <Link href={"/products/data-center"}>Data Center</Link>
                   </li>
                   <li className="hover:text-white cursor-pointer">
                     <a
@@ -364,7 +367,7 @@ export default function Footer() {
               <div>
                 <h3 className="mb-3 fl3 !text-white">Resources</h3>
                 <ul className="!text-gray-400 space-y-2 fl4">
-                   <li className="hover:text-white cursor-pointer">
+                  <li className="hover:text-white cursor-pointer">
                     <Link href={"/procure"}>How to Procure</Link>
                   </li>
                   {/* <li className="hover:text-white cursor-pointer">
@@ -487,7 +490,7 @@ export default function Footer() {
                 aria-label="LinkedIn"
                 className="size-[38px] 3xl:size-[50px] bg-black grid place-content-center hover:bg-gray-900 transition-all duration-300 ease-in-out"
               >
-                <FaLinkedin  />
+                <FaLinkedin />
               </a>
             </div>
 
@@ -668,7 +671,7 @@ export default function Footer() {
                       options={productOptions}
                       value={
                         productOptions.find(
-                          (opt) => opt.value === formData.product
+                          (opt) => opt.value === formData.product,
                         ) || null
                       }
                       onChange={handleProductChange}

@@ -659,7 +659,7 @@ left-1/2 -translate-x-1/2 z-50`}
                         <div className="flex flex-col relative  text-nowrap p-6 pt-5">
                           <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                           <Link
-                            href="/products/data-center?tab=ai-rack"
+                            href="/products/data-center"
                             className="text-[17px] 3xl:text-[18px] font-mont font-semibold mb-2 py-1 border-b border-white/50 uppercase"
                           >
                             Data Center
