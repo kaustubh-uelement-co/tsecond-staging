@@ -288,12 +288,16 @@ const NavbarV3 = () => {
           name: "Real time threat Identification",
           desc: "Edge AI application using Computer Vision for real-time, localized Object Detection.",
         },
-        {
-          name: "How to Procure",
-          desc: "Explore other Edge AI applications here ...",
-          href: "/procure",
-          isButton: true,
-        },
+        ...(currentLang !== "IN"
+          ? [
+              {
+                name: "How to Procure",
+                desc: "Explore other Edge AI applications here ...",
+                href: "/procure",
+                isButton: true,
+              },
+            ]
+          : []),
         {
           id: "partners",
           name: "Tsecond-NVIDIA",
@@ -596,14 +600,16 @@ left-1/2 -translate-x-1/2 z-50`}
                                 )}
                               </Link>
                             ))}
-                          <Link
-                            href={"/procure"}
-                            className="md:ml-2 absolute bottom-8"
-                          >
-                            <button class="gradient-bg-btn">
-                              How to Procure
-                            </button>
-                          </Link>
+                          {currentLang !== "IN" && (
+                            <Link
+                              href={"/procure"}
+                              className="md:ml-2 absolute bottom-8"
+                            >
+                              <button class="gradient-bg-btn">
+                                How to Procure
+                              </button>
+                            </Link>
+                          )}
                         </div>
 
                         {/* Column 2 */}
@@ -956,12 +962,16 @@ left-1/2 -translate-x-1/2 z-50`}
                       >
                         View All Products <FiArrowRight />
                       </div>
-                      <Link
-                        href={"/procure"}
-                        className="py-4 !mt-4 2xl:py-1 ml-4"
-                      >
-                        <button class="gradient-bg-btn">How to Procure</button>
-                      </Link>
+                      {currentLang !== "IN" && (
+                        <Link
+                          href={"/procure"}
+                          className="py-4 !mt-4 2xl:py-1 ml-4"
+                        >
+                          <button class="gradient-bg-btn">
+                            How to Procure
+                          </button>
+                        </Link>
+                      )}
                       <div>
                         {dropdownData[item.name]?.categories?.map(
                           (category) => (

@@ -150,17 +150,24 @@ export default function ContactUs() {
         <Breadcrumb breadObj={breadObj} />
       </div>
       <main className="">
-        <div className="w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-4 md:pb-10 3xl:pb-12 pt-8 md:pt-4 container-padding ">
-          <div className="title-content-gap">
+        <div className="w-full flex flex-col items-center justify-center bg-[var(--white-black)] pb-4 md:pb-10 3xl:pb-12 pt-8 md:pt-4 container-padding">
+          <div className="title-content-gap flex flex-col items-center">
             <h2 className="text-center fl1 mb-2">Connect with Us</h2>
-            <h2 className="text-center fl3">
+            <h2 className="text-center fl3 max-w-5xl">
+              {" "}
+              {/* Added max-w for long text */}
               Ready to accelerate your journey into hyperconverged, intelligent
               data ecosystems?
             </h2>
+            {/* Centered button - only for non-IN */}
+            {countryCode !== "IN" && (
+              <div className="flex justify-center mt-6 w-full">
+                <Link href={"/procure"} className="py-4 2xl:py-1">
+                  <button className="gradient-bg-btn">How to Procure</button>
+                </Link>
+              </div>
+            )}
           </div>
-          <Link href={"/procure"} className="py-4 2xl:py-1">
-            <button class="gradient-bg-btn">How to Procure</button>
-          </Link>
         </div>
 
         <section>
@@ -248,7 +255,7 @@ export default function ContactUs() {
 
         <section className="relative w-full">
           <img
-            src="/products/subpage/block-u.2-device-ad.png"
+            src="/products/subpage/block-u.2-device-ad.webp"
             alt="Product banner"
             className="w-full h-auto object-contain"
           />

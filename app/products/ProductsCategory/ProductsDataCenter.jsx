@@ -36,7 +36,7 @@ const ProductsDataCenter = () => {
       image: "/publicOPT/block-image.webp",
       logoimage: "/productsNewOPT/BRYCKBlock_Logo.webp",
       isCube: false,
-      datasheet: "/Tsecond_BRYCK-block2_datasheet.pdf",
+      datasheet: "/Tsecond_BRYCK Block_Datasheet.pdf",
       description:
         "BRYCK Block U.2 is a modular, high-capacity and fault-tolerant NVMe SSD storage solution specifically designed for AI-driven workloads at the edge. It features a compact U.2 form factor that allows easy integration with existing edge deployments and seamless scalability to meet growing data and processing requirements. Equipped with eight independently managed modular NVMe controllers, BRYCK Block U.2 delivers flexible, high-performance storage optimized for demanding real-time AI applications.",
       accordionData: [
@@ -185,7 +185,7 @@ const ProductsDataCenter = () => {
       to: "/products/data-center?tab=bryck-fx",
       image: "/landingOPT/bronto-stor11.webp",
       logoimage: "/productsNewOPT/BRYCK-FX.png",
-      datasheet: "/Tsecond_T2-FX_datasheet.pdf",
+      datasheet: "/Tsecond_BRYCK FX_Datasheet.pdf",
       description: `BRYCK-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments. It delivers exceptional performance, reliability and security for demanding workflows across Media, Aerospace and ${defenceText()} sectors.`,
       accordionData: [
         {

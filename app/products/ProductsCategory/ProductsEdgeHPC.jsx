@@ -32,7 +32,7 @@ const ProductsEdgeHPC = () => {
       logoimage: "/productsNewOPT/BRYCK_Edge_HPC_logo.webp",
       isAi: false,
       isCube: false,
-      datasheet: "/Tsecond_BRYCK-Edge-HPC_datasheet.pdf",
+      datasheet: "/Tsecond_BRYCK Turbo HPC.pdf",
       description:
         "Explore rugged Edge HPC systems from Tsecond built for AI, high-performance compute, and petabyte-scale storage at the tactical edge. Discover BRYCK Turbo HPC and BRYCK-FXR flyaway kits designed for defense, enterprise, and remote deployments with datacenter-class performance.",
       accordionData: [
@@ -133,7 +133,7 @@ const ProductsEdgeHPC = () => {
       to: "/products/edge-hpc?tab=bryck-fxr",
       image: "/landingOPT/T2-FXR.webp",
       logoimage: "/productsNewOPT/BRYCK-FXR.png",
-      datasheet: "/Tsecond_T2-FXR_datasheet.pdf",
+      datasheet: "/Tsecond_BRYCK FXR_Datasheet.pdf",
       description:
         "PETABYTE-SCALE STORAGE AND AI THAT MEETS TSA CABIN BAG SPECS",
       accordionData: [
