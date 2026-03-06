@@ -17,7 +17,7 @@ import CertificatesAndAwards from "@components/AboutUs/CertificatesandAwards";
 export default function BlogContent({ data }) {
   const breadObj = {
     home: "/",
-    Blog: "/blog",
+    News: "/blog",
   };
   const [hoveredArticle, setHoveredArticle] = useState(null);
   const swiperRef = useRef(null);

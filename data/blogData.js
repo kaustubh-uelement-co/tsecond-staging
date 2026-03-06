@@ -886,7 +886,7 @@ export const blogData = {
       slug: "bigbear-ai-tsecond-partnership-us-military",
       description:
         "BigBear.ai and Tsecond partner to deliver AI-enabled infrastructure for mission-critical U.S. military operations by combining BigBear.ai's ConductorOS with Tsecond's BRYCK platform.",
-      image: "/blogOPT/bigbear1.jpg",
+      image: "/usecaseOPT/bbai1.webp",
       tags: ["BigBear.ai", "Partnership", "U.S. Military", "Edge AI", "BRYCK"],
       readTime: "5 min",
       date: "Oct 13, 2025",
