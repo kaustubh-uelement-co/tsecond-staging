@@ -108,6 +108,17 @@ const allProducts = [
 
   // Edge HPC
   {
+    name: "bryck-edge-hpc",
+    displayName: "BRYCK Edge HPC",
+    title: "Tactical Edge AI and Compute Powerhouse",
+    category: "Edge HPC",
+    description:
+      "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge",
+    img: "/publicOPT/BRYCK_Edge_HPC.webp",
+    logoImg: "/productsNewOPT/BRYCK_Edge_HPC_logo.webp",
+    link: "/products/edge-hpc?tab=bryck-edge-hpc",
+  },
+  {
     name: "bryck-fxr",
     displayName: "BRYCK-FXR",
     title: "RUGGEDIZED HIGH PERFORMANCE EDGE AI FLYAWAY KIT",
@@ -275,7 +286,13 @@ const Products = () => {
     products: "/products",
   };
 
-  const categories = ["Edge AI", "Edge Storage", "Edge HPC", "Software", "Data Center"];
+  const categories = [
+    "Edge AI",
+    "Edge Storage",
+    "Edge HPC",
+    "Software",
+    "Data Center",
+  ];
   const productsByCategory = categories.reduce((acc, category) => {
     acc[category] = allProducts.filter((p) => p.category === category);
     return acc;

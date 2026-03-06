@@ -90,6 +90,11 @@ const NavbarV3 = () => {
           id: "edge-hpc",
           items: [
             {
+              id: "bryck-edge-hpc",
+              name: "BRYCK Edge HPC",
+              desc: "Tactical Edge AI and Compute Powerhouse",
+            },
+            {
               id: "bryck-fxr",
               name: "BRYCK-FXR",
               desc: "Ruggedized Edge AI Kit",
