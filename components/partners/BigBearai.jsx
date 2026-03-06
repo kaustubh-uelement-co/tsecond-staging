@@ -74,7 +74,7 @@ const BigBearPress = () => {
             <figure className="mb-4">
               <img
                 loading="lazy"
-                src="/usecaseOPT/bigbear-press-hero.png"
+                src="/usecaseOPT/bbai1.webp"
                 alt="Tsecond and BigBear partnership introduction"
                 className="w-full h-auto rounded-[10px]"
               />
@@ -104,13 +104,15 @@ const BigBearPress = () => {
         {/* Joint Value Proposition */}
         <div className="md:py-8 py-6 content-threesixty">
           <div className="container-padding">
-            <h2 className="fl1 mb-6 gradient-text w-fit">Joint value proposition</h2>
+            <h2 className="fl1 mb-6 gradient-text w-fit">
+              Joint value proposition
+            </h2>
 
             {/* Joint Value Proposition Image */}
             <figure className="mb-8">
               <img
                 loading="lazy"
-                src="/blogOPT/bigbear1.jpg"
+                src="/usecaseOPT/bbai2.webp"
                 alt="Joint value proposition between Tsecond and BigBear.ai"
                 className="w-full h-auto rounded-[10px]"
               />
@@ -137,7 +139,9 @@ const BigBearPress = () => {
         {/* Technology Highlights */}
         <div className="md:py-8 py-6 content-threesixty">
           <div className="container-padding">
-            <h2 className="fl1 mb-6 gradient-text w-fit">Technology highlights</h2>
+            <h2 className="fl1 mb-6 gradient-text w-fit">
+              Technology highlights
+            </h2>
 
             <p className="mb-4 text-[#232323] dark:text-[#fff]">
               Conductor OS (BigBear.ai): A distributed AI and sensor

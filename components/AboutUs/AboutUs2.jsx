@@ -235,7 +235,7 @@ export default function AboutUs() {
             {filteredLocations.map((loc, i) => (
               <div
                 key={i}
-                className="w-full max-w-2xl" // Max width for centering + consistency
+                className="w-full " // Max width for centering + consistency
               >
                 <div className="group hover:scale-[1.02] bg-[var(--background)] transition-all duration-500 overflow-hidden rounded-[10px] shadow-global">
                   {/* Card Header */}

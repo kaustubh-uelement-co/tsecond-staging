@@ -210,7 +210,7 @@ const SolutionPage = () => {
       content: {
         title: `Rugged Edge AI and High-Performance Storage for Mission-Critical Operations`,
         description: `BRYCK delivers secure, ruggedized AI inferencing and high-throughput NVMe storage to capture, process, and physically move mission-critical data in DDIL environments.`,
-        image: "/landingOPT/fnd3.webp",
+        image: "/landingOPT/federal-defense-vehical.webp",
       },
       intro: {
         title: `Mission-Critical Edge AI for ${defenceText()} operations`,
@@ -279,7 +279,7 @@ const SolutionPage = () => {
       title: "Manufacturing",
       subtitle:
         "Tsecond delivers industrial-grade edge AI and high-performance storage that enables manufacturers to capture, process, and analyze operational and machine data at the edge for real-time quality control, predictive maintenance, and production efficiency.",
-      heroImage: "/industriesOPT/manufacturing-hero.webp",
+      heroImage: "/landingOPT/manufacture-below-banner.webp",
       features: [
         "Smart factory IoT integration",
         "Real-time process optimization",
@@ -299,7 +299,7 @@ const SolutionPage = () => {
           "Transforming Industry 4.0 with real-time insights and intelligent automation",
         description:
           "Capture, process and analyze production data in real-time. Our manufacturing solutions provide secure, low-latency insights for factory automation, quality control and predictive maintenance. Enable real-time defect detection, optimize production throughput and maintain operational security with robust, high-performance edge computing platforms.",
-        image: "/landingOPT/manufacture-below-banner.webp",
+        image: "/landingOPT/manufacturing.webp",
         features: [
           {
             title: "Real-Time Quality Control",
@@ -463,7 +463,7 @@ const SolutionPage = () => {
       title: "Energy",
       subtitle:
         "Tsecond delivers rugged edge AI and high-performance storage that enables energy operators to capture, process, and securely move operational and sensor data at the edge for real-time monitoring, predictive maintenance, and improved asset performance across remote and harsh environments.",
-      heroImage: "/landingOPT/energynew.webp",
+      heroImage: "/landingOPT/energy-header.webp",
       features: [
         "Real-time monitoring of grid infrastructure",
         "AI-driven predictive maintenance",
