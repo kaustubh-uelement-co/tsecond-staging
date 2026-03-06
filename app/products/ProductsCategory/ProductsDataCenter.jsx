@@ -185,7 +185,7 @@ const ProductsDataCenter = () => {
       to: "/products/data-center?tab=bryck-fx",
       image: "/landingOPT/bronto-stor11.webp",
       logoimage: "/productsNewOPT/BRYCK-FX.png",
-      datasheet: "/Tsecond_T2-FX_datasheet.pdf",
+      datasheet: "/Tsecond_BRYCK FX_Datasheet.pdf",
       description: `BRYCK-FX is a 2U rack-mountable, NVMe all-flash storage system engineered for high-throughput, mission-critical environments. It delivers exceptional performance, reliability and security for demanding workflows across Media, Aerospace and ${defenceText()} sectors.`,
       accordionData: [
         {
