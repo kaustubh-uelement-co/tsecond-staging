@@ -146,11 +146,7 @@ const NavbarV3 = () => {
           category: "Edge Storage",
           id: "edge-storage",
           items: [
-            {
-              id: "bryck-block",
-              name: "BRYCK Block",
-              desc: "Modular storage block",
-            },
+            { id: "bryck", name: "BRYCK", desc: "Scalable enterprise storage" },
             {
               id: "bryck-cube",
               name: "BRYCK CUBE",
@@ -180,7 +176,11 @@ const NavbarV3 = () => {
           category: "Data Center",
           id: "data-center",
           items: [
-            { id: "bryck", name: "BRYCK", desc: "Scalable enterprise storage" },
+            {
+              id: "bryck-block",
+              name: "BRYCK Block",
+              desc: "Modular storage block",
+            },
             { id: "bryck-fx", name: "BRYCK-FX", desc: "Flexible compute node" },
 
             // { id: "ai-rack", name: "AI Rack", desc: "High density AI servers" },

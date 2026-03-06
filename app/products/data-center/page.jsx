@@ -12,12 +12,12 @@ const ProductsDataCenter = dynamic(
 );
 
 const productsData = {
-  bryck: {
-    title: "BRYCK | Tsecond",
+  "bryck-block": {
+    title: "BRYCK Block (U.2) | Tsecond",
     description:
-      "Scalable petabyte-class edge storage for air-gapped and DDIL environments.",
-    image: "https://tsecond.ai/BRYCK_isolated.png",
-    url: "https://tsecond.ai/products/edge-storage?tab=bryck",
+      "Rugged U.2 form-factor storage device built for mission-critical edge data operations.",
+    image: "https://tsecond.ai/block-image.png",
+    url: "https://tsecond.ai/products/data-center?tab=bryck-block",
   },
   "bryck-fx": {
     title: "BRYCK-FX | Tsecond",

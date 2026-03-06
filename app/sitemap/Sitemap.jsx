@@ -57,10 +57,7 @@ export const Sitemap = () => {
       },
     ],
     "Edge Storage": [
-      {
-        name: "BRYCK Block",
-        redirect: "/products/edge-storage?tab=bryck-block",
-      },
+      { name: "BRYCK", redirect: "/products/edge-storage?tab=bryck" },
       { name: "BRYCK CUBE", redirect: "/products/edge-storage?tab=bryck-cube" },
       // { name: "BRYCK Mini", redirect: "/products/edge-storage?tab=bryck-mini" },
       // { name: "BRYCK", redirect: "/products/edge-storage?tab=bryck" },
@@ -80,7 +77,10 @@ export const Sitemap = () => {
       // },
     ],
     "Data Center": [
-      { name: "BRYCK", redirect: "/products/data-center?tab=bryck" },
+      {
+        name: "BRYCK Block",
+        redirect: "/products/data-center?tab=bryck-block",
+      },
       { name: "BRYCK-FX", redirect: "/products/data-center?tab=bryck-fx" },
       // { name: "AI Rack", redirect: "/products/data-center?tab=ai-rack" },
       // {

@@ -131,15 +131,15 @@ const allProducts = [
 
   // EDGE STORAGE
   {
-    name: "bryck-block",
-    displayName: "BRYCK Block",
-    title: "EDGE-READY 128TB NVMe SSD",
+    name: "bryck",
+    displayName: "BRYCK",
+    title: "PETABYTE-CLASS STORAGE, EDGE-READY",
     category: "Edge Storage",
     description:
-      "In the demanding world of mission-critical operations, where data integrity define success",
-    img: "/publicOPT/block-image.webp",
-    logoImg: "/productsNewOPT/BRYCKBlock_Logo.webp",
-    link: "/products/edge-storage?tab=bryck-block",
+      "Scalable petabyte-class edge storage for air-gapped and DDIL environments",
+    img: "/publicOPT/BRYCK_isolated.webp",
+    logoImg: "/productsNewOPT/BRYCK-Logo.webp",
+    link: "/products/edge-storage?tab=bryck",
   },
   {
     name: "bryck-cube",
@@ -177,15 +177,15 @@ const allProducts = [
 
   // DATA CENTER
   {
-    name: "bryck",
-    displayName: "BRYCK",
-    title: "PETABYTE-CLASS STORAGE, EDGE-READY",
+    name: "bryck-block",
+    displayName: "BRYCK Block",
+    title: "EDGE-READY 128TB NVMe SSD",
     category: "Data Center",
     description:
-      "Scalable petabyte-class edge storage for air-gapped and DDIL environments",
-    img: "/publicOPT/BRYCK_isolated.webp",
-    logoImg: "/productsNewOPT/BRYCK-Logo.webp",
-    link: "/products/data-center?tab=bryck",
+      "In the demanding world of mission-critical operations, where data integrity define success",
+    img: "/publicOPT/block-image.webp",
+    logoImg: "/productsNewOPT/BRYCKBlock_Logo.webp",
+    link: "/products/data-center?tab=bryck-block",
   },
   {
     name: "bryck-fx",
