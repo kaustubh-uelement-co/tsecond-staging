@@ -224,12 +224,6 @@ const CertificatesAndAwards = () => {
           technological excellence, innovation and impact at the edge.
         </p>
 
-        {/* Debug info - remove in production */}
-        <p className="text-xs text-gray-500 mb-4">
-          Showing <strong>{filteredCertificates.length}</strong> accolades for{" "}
-          <strong>{countryCode}</strong>
-        </p>
-
         {/* Swiper Section */}
         <div className="relative">
           <Swiper
