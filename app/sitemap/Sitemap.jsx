@@ -1,9 +1,16 @@
 "use client";
 import Breadcrumb from "@components/global/Breadcrumb";
 import Link from "next/link";
-import { useEffect } from "react";
+import { useEffect, useState, useMemo } from "react";
 
 export const Sitemap = () => {
+  const [countryCode, setCountryCode] = useState("US");
+
+  useEffect(() => {
+    const stored = localStorage.getItem("selectedCountry");
+    setCountryCode(stored === "IN" ? "IN" : "US");
+  }, []);
+
   useEffect(() => {
     const hash = window.location.hash;
     if (hash) {
@@ -23,7 +30,6 @@ export const Sitemap = () => {
     { label: "Use Cases", redirect: "/#videodemo" },
     { label: "Hardware Showcase", redirect: "/#product" },
     { label: "Software Showcase", redirect: "/#dashboard" },
-    // { label: "Case Studies", redirect: "/#case-study" },
     { label: "Partnerships", redirect: "/#partners" },
     { label: "Testimonials", redirect: "/#testimonials" },
   ];
@@ -35,17 +41,6 @@ export const Sitemap = () => {
         name: "BRYCK AI Mini GPU",
         redirect: "/products/edge-ai?tab=bryck-ai-mini-gpu",
       },
-      // {
-      //   name: "BRYCK AI Mini",
-      //   redirect: "/products/edge-ai?tab=bryck-ai-mini",
-      // },
-      // { name: "AI Drive", redirect: "/products/edge-ai?tab=ai-drive" },
-      // {
-      //   name: "BRYCK AI CUBE",
-      //   redirect: "/products/edge-ai?tab=bryck-ai-cube",
-      // },
-
-      // { name: "BRYCK AI", redirect: "/products/edge-ai?tab=bryck-ai" },
     ],
     "Edge HPC": [
       {
@@ -64,39 +59,34 @@ export const Sitemap = () => {
         name: "BRYCK Block",
         redirect: "/products/edge-storage?tab=bryck-block",
       },
-
-      // { name: "BRYCK Mini", redirect: "/products/edge-storage?tab=bryck-mini" },
-      // { name: "BRYCK", redirect: "/products/edge-storage?tab=bryck" },
     ],
+    // IN-only categories
     Software: [
       {
         name: "BRONTO STOR",
         redirect: "/products/software?tab=bronto-stor",
       },
-      // {
-      //   name: "BRYCK Block",
-      //   redirect: "/products/drive?tab=drive-bryck-block",
-      // },
-      // {
-      //   name: "AI Drive",
-      //   redirect: "/products/drive?tab=drive-bryck-ai-block",
-      // },
     ],
     "Data Center": [
       { name: "BRYCK-FX", redirect: "/products/data-center?tab=bryck-fx" },
-      // { name: "AI Rack", redirect: "/products/data-center?tab=ai-rack" },
-      // {
-      //   name: "BRONTO STOR",
-      //   redirect: "/products/data-center?tab=bronto-stor",
-      // },
-      // { name: "T2-FX", redirect: "/products/data-center?tab=t2-fx" },
-      // { name: "T2-FXR", redirect: "/products/data-center?tab=t2-fxr" },
-      // { name: "T2-HX", redirect: "/products/data-center?tab=t2-hx" },
     ],
     "Data Movement": [
       { name: "DATA DART", redirect: "https://datadart.services/" },
     ],
   };
+
+  // Filter out Software + Data Center for non-IN users
+  const filteredProducts = useMemo(() => {
+    const inOnlyCategories = ["Software", "Data Center"];
+    return Object.fromEntries(
+      Object.entries(products).filter(([category]) => {
+        if (inOnlyCategories.includes(category)) {
+          return countryCode === "IN";
+        }
+        return true;
+      }),
+    );
+  }, [countryCode]);
 
   const industries = [
     { name: "Federal & Defence", redirect: "/industries/federal-defence" },
@@ -170,6 +160,7 @@ export const Sitemap = () => {
       <div className="mx-auto container-padding">
         <h1 className="fl1 mb-12 text-center">Sitemap</h1>
 
+        {/* Home Section */}
         <section className="mb-16">
           <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] mb-6 pb-4 border-b border-gray-300 gradient-text">
             Home
@@ -196,7 +187,7 @@ export const Sitemap = () => {
             Products
           </h2>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 md:gap-10">
-            {Object.entries(products).map(([category, items]) => (
+            {Object.entries(filteredProducts).map(([category, items]) => (
               <div key={category}>
                 <h3 className="fl3 font-semibold mb-4">{category}</h3>
                 <ul className="space-y-2">
@@ -242,14 +233,12 @@ export const Sitemap = () => {
           <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] mb-6 pb-4 border-b border-gray-300 gradient-text">
             Solutions
           </h2>
-
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 md:gap-8">
             {solutions.map((solution, idx) => (
               <div key={idx}>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
                     <span className="text-black">●</span>
-
                     {solution.redirect ? (
                       <Link
                         href={solution.redirect}
@@ -262,7 +251,6 @@ export const Sitemap = () => {
                       <span className="fl4">{solution.title}</span>
                     )}
                   </li>
-
                   {solution.subtitle && (
                     <li className="flex items-start gap-2">
                       <span className="text-black">●</span>
@@ -280,14 +268,12 @@ export const Sitemap = () => {
           <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] mb-6 pb-4 border-b border-gray-300 gradient-text">
             Partners
           </h2>
-
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 md:gap-8">
             {partners.map((item, idx) => (
               <div key={idx}>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
                     <span className="text-black">●</span>
-
                     <Link
                       href={item.redirect}
                       scroll={false}
@@ -307,14 +293,12 @@ export const Sitemap = () => {
           <h2 className="font-poppins-semibold md:text-[26px] w-fit text-[16px] mb-6 pb-4 border-b border-gray-300 gradient-text">
             Support & Legal
           </h2>
-
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 md:gap-8">
             {supportLegal.map((item, idx) => (
               <div key={idx}>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
                     <span className="text-black">●</span>
-
                     <Link
                       href={item.redirect}
                       scroll={false}
