@@ -32,18 +32,19 @@ export const Sitemap = () => {
     "Edge AI": [
       { name: "BRYCK Mini", redirect: "/products/edge-ai?tab=bryck-mini" },
       {
-        name: "BRYCK AI Mini",
-        redirect: "/products/edge-ai?tab=bryck-ai-mini",
+        name: "BRYCK AI Mini GPU",
+        redirect: "/products/edge-ai?tab=bryck-ai-mini-gpu",
       },
+      // {
+      //   name: "BRYCK AI Mini",
+      //   redirect: "/products/edge-ai?tab=bryck-ai-mini",
+      // },
       // { name: "AI Drive", redirect: "/products/edge-ai?tab=ai-drive" },
       // {
       //   name: "BRYCK AI CUBE",
       //   redirect: "/products/edge-ai?tab=bryck-ai-cube",
       // },
-      // {
-      //   name: "BRYCK AI Mini GPU",
-      //   redirect: "/products/edge-ai?tab=bryck-ai-mini-gpu",
-      // },
+
       // { name: "BRYCK AI", redirect: "/products/edge-ai?tab=bryck-ai" },
     ],
     "Edge HPC": [
@@ -55,10 +56,15 @@ export const Sitemap = () => {
         name: "BRYCK-FXR",
         redirect: "/products/edge-hpc?tab=bryck-fxr",
       },
+      { name: "BRYCK CUBE", redirect: "/products/edge-hpc?tab=bryck-cube" },
     ],
     "Edge Storage": [
       { name: "BRYCK", redirect: "/products/edge-storage?tab=bryck" },
-      { name: "BRYCK CUBE", redirect: "/products/edge-storage?tab=bryck-cube" },
+      {
+        name: "BRYCK Block",
+        redirect: "/products/edge-storage?tab=bryck-block",
+      },
+
       // { name: "BRYCK Mini", redirect: "/products/edge-storage?tab=bryck-mini" },
       // { name: "BRYCK", redirect: "/products/edge-storage?tab=bryck" },
     ],
@@ -77,10 +83,6 @@ export const Sitemap = () => {
       // },
     ],
     "Data Center": [
-      {
-        name: "BRYCK Block",
-        redirect: "/products/data-center?tab=bryck-block",
-      },
       { name: "BRYCK-FX", redirect: "/products/data-center?tab=bryck-fx" },
       // { name: "AI Rack", redirect: "/products/data-center?tab=ai-rack" },
       // {

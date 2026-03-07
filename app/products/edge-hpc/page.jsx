@@ -14,7 +14,8 @@ const ProductsEdgeHPC = dynamic(
 const productsData = {
   "bryck-turbo-hpc": {
     title: "BRYCK Turbo HPC | Tsecond",
-    description: "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge",
+    description:
+      "Half-petabyte, fault-tolerant storage elabled directly at the tactical edge",
     image: "https://tsecond.ai/publicOPT/BRYCK_Edge_HPC.webp",
     url: "https://tsecond.ai/products/edge-hpc?tab=bryck-turbo-hpc",
   },
@@ -23,6 +24,13 @@ const productsData = {
     description: "RUGGEDIZED HIGH PERFORMANCE EDGE AI   FLYAWAY KIT",
     image: "https://tsecond.ai/landing/bronto-stor11.png",
     url: "https://tsecond.ai/products/edge-hpc?tab=bryck-fxr",
+  },
+  "bryck-cube": {
+    title: "BRYCK Cube | Tsecond",
+    description:
+      "High-density edge storage system engineered for secure, deployable data centers.",
+    image: "https://tsecond.ai/products/bryck-ai-cube.png",
+    url: "https://tsecond.ai/products/edge-hpc?tab=bryck-cube",
   },
 };
 

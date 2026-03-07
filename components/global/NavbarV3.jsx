@@ -99,6 +99,11 @@ const NavbarV3 = () => {
               name: "BRYCK-FXR",
               desc: "Ruggedized Edge AI Kit",
             },
+            {
+              id: "bryck-cube",
+              name: "BRYCK CUBE",
+              desc: "Enterprise storage solution",
+            },
           ],
         },
         {
@@ -121,14 +126,14 @@ const NavbarV3 = () => {
               desc: "Portable high-speed storage",
             },
             {
-              id: "bryck-ai-mini",
-              name: "BRYCK AI Mini",
-              desc: "Compact AI powerhouse",
+              id: "bryck-ai-mini-gpu",
+              name: "BRYCK AI Mini GPU",
+              desc: "GPU accelerated edge AI",
             },
             // {
-            //   id: "bryck-ai-mini-gpu",
-            //   name: "BRYCK AI Mini GPU",
-            //   desc: "GPU accelerated edge AI",
+            //   id: "bryck-ai-mini",
+            //   name: "BRYCK AI Mini",
+            //   desc: "Compact AI powerhouse",
             // },
             // {
             //   id: "bryck-ai",
@@ -148,11 +153,10 @@ const NavbarV3 = () => {
           items: [
             { id: "bryck", name: "BRYCK", desc: "Scalable enterprise storage" },
             {
-              id: "bryck-cube",
-              name: "BRYCK CUBE",
-              desc: "Enterprise storage solution",
+              id: "bryck-block",
+              name: "BRYCK Block",
+              desc: "Modular storage block",
             },
-
             // { id: "bryck", name: "BRYCK", desc: "Scalable enterprise storage" },
           ],
         },
@@ -176,11 +180,6 @@ const NavbarV3 = () => {
           category: "Data Center",
           id: "data-center",
           items: [
-            {
-              id: "bryck-block",
-              name: "BRYCK Block",
-              desc: "Modular storage block",
-            },
             { id: "bryck-fx", name: "BRYCK-FX", desc: "Flexible compute node" },
 
             // { id: "ai-rack", name: "AI Rack", desc: "High density AI servers" },

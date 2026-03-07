@@ -26,16 +26,27 @@ const allProducts = [
     link: "/products/edge-ai?tab=bryck-mini",
   },
   {
-    name: "bryck-ai-mini",
-    displayName: "BRYCK AI Mini",
-    title: "RUGGED. PORTABLE. INTELLIGENT.",
+    name: "bryck-ai-mini-gpu",
+    displayName: "BRYCK AI Mini GPU",
+    title: "BRING AI TO YOUR DATA",
     category: "Edge AI",
     description:
-      "Real-time AI inferencing and massive local storage - engineered for edge environments",
-    img: "/publicOPT/BRYCK-Mini.webp",
-    logoImg: "/productsNewOPT/BRYCKAIMini_Logo.webp",
-    link: "/products/edge-ai?tab=bryck-ai-mini",
+      "High-performance GPU server optimized for real-time AI inferencing at the tactical edge",
+    img: "/productsOPT/BRYCK-AI-Mini-GPU.webp",
+    logoImg: "/productsNewOPT/BRYCK-AI-Gpu-logo.webp",
+    link: "/products/edge-ai?tab=bryck-ai-mini-gpu",
   },
+  // {
+  //   name: "bryck-ai-mini",
+  //   displayName: "BRYCK AI Mini",
+  //   title: "RUGGED. PORTABLE. INTELLIGENT.",
+  //   category: "Edge AI",
+  //   description:
+  //     "Real-time AI inferencing and massive local storage - engineered for edge environments",
+  //   img: "/publicOPT/BRYCK-Mini.webp",
+  //   logoImg: "/productsNewOPT/BRYCKAIMini_Logo.webp",
+  //   link: "/products/edge-ai?tab=bryck-ai-mini",
+  // },
   // {
   //   name: "ai-drive",
   //   displayName: "AI Drive",
@@ -57,17 +68,6 @@ const allProducts = [
   //   img: "/productsOPT/Bryck Ai Cube.webp",
   //   logoImg: "/productsNewOPT/Bryck-Ai-Cube.webp",
   //   link: "/products/edge-ai?tab=bryck-ai-cube",
-  // },
-  // {
-  //   name: "bryck-ai-mini-gpu",
-  //   displayName: "BRYCK AI Mini GPU",
-  //   title: "BRING AI TO YOUR DATA",
-  //   category: "Edge AI",
-  //   description:
-  //     "High-performance GPU server optimized for real-time AI inferencing at the tactical edge",
-  //   img: "/productsOPT/BRYCK-AI-Mini-GPU.webp",
-  //   logoImg: "/productsNewOPT/BRYCK-AI-Gpu-logo.webp",
-  //   link: "/products/edge-ai?tab=bryck-ai-mini-gpu",
   // },
   // {
   //   name: "bryck-ai",
@@ -128,6 +128,17 @@ const allProducts = [
     logoImg: "/productsNewOPT/BRYCK-FXR.png",
     link: "/products/edge-hpc?tab=bryck-fxr",
   },
+  {
+    name: "bryck-cube",
+    displayName: "BRYCK CUBE",
+    title: "Rugged Edge Storage: 256 TB Unbreakable in the Heat of Battle",
+    category: "Edge HPC",
+    description:
+      "High-density edge storage system engineered for secure, deployable data centers",
+    img: "/productsNewOPT/Bryck-Cubelogo.webp",
+    logoImg: "/productsNewOPT/Bryck-Cubelogo.webp",
+    link: "/products/edge-hpc?tab=bryck-cube",
+  },
 
   // EDGE STORAGE
   {
@@ -142,15 +153,15 @@ const allProducts = [
     link: "/products/edge-storage?tab=bryck",
   },
   {
-    name: "bryck-cube",
-    displayName: "BRYCK CUBE",
-    title: "Rugged Edge Storage: 256 TB Unbreakable in the Heat of Battle",
+    name: "bryck-block",
+    displayName: "BRYCK Block",
+    title: "EDGE-READY 128TB NVMe SSD",
     category: "Edge Storage",
     description:
-      "High-density edge storage system engineered for secure, deployable data centers",
-    img: "/productsNewOPT/Bryck-Cubelogo.webp",
-    logoImg: "/productsNewOPT/Bryck-Cubelogo.webp",
-    link: "/products/edge-storage?tab=bryck-cube",
+      "In the demanding world of mission-critical operations, where data integrity define success",
+    img: "/publicOPT/block-image.webp",
+    logoImg: "/productsNewOPT/BRYCKBlock_Logo.webp",
+    link: "/products/edge-storage?tab=bryck-block",
   },
   // {
   //   name: "bryck-mini",
@@ -176,17 +187,6 @@ const allProducts = [
   // },
 
   // DATA CENTER
-  {
-    name: "bryck-block",
-    displayName: "BRYCK Block",
-    title: "EDGE-READY 128TB NVMe SSD",
-    category: "Data Center",
-    description:
-      "In the demanding world of mission-critical operations, where data integrity define success",
-    img: "/publicOPT/block-image.webp",
-    logoImg: "/productsNewOPT/BRYCKBlock_Logo.webp",
-    link: "/products/data-center?tab=bryck-block",
-  },
   {
     name: "bryck-fx",
     displayName: "BRYCK-FX",

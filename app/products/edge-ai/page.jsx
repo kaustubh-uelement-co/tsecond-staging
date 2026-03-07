@@ -12,13 +12,20 @@ const productsData = {
     image: "https://tsecond.ai/BRYCK-Mini.png",
     url: "https://tsecond.ai/products/edge-storage?tab=bryck-mini",
   },
-  "bryck-ai-mini": {
-    title: "BRYCK AI Mini | Tsecond",
+  "bryck-ai-mini-gpu": {
+    title: "BRYCK AI Mini GPU | Tsecond",
     description:
-      "Compact and energy-efficient AI compute system for autonomous edge devices.",
-    image: "https://tsecond.ai/BRYCK-Mini.png",
-    url: "https://tsecond.ai/products/edge-ai?tab=bryck-ai-mini",
+      "High-performance GPU server optimized for real-time AI inferencing at the tactical edge.",
+    image: "https://tsecond.ai/products/BRYCK-AI-Mini-GPU.png",
+    url: "https://tsecond.ai/products/edge-ai?tab=bryck-ai-mini-gpu",
   },
+  // "bryck-ai-mini": {
+  //   title: "BRYCK AI Mini | Tsecond",
+  //   description:
+  //     "Compact and energy-efficient AI compute system for autonomous edge devices.",
+  //   image: "https://tsecond.ai/BRYCK-Mini.png",
+  //   url: "https://tsecond.ai/products/edge-ai?tab=bryck-ai-mini",
+  // },
   // "ai-drive": {
   //   title: "AI Drive | Tsecond",
   //   description:
@@ -32,14 +39,6 @@ const productsData = {
   //     "Ruggedized GPU compute platform for mission-critical edge AI workloads.",
   //   image: "https://tsecond.ai/products/bryck-ai-cube.jpeg",
   //   url: "https://tsecond.ai/products/edge-ai?tab=bryck-ai-cube",
-  // },
-
-  // "bryck-ai-mini-gpu": {
-  //   title: "BRYCK AI Mini GPU | Tsecond",
-  //   description:
-  //     "High-performance GPU server optimized for real-time AI inferencing at the tactical edge.",
-  //   image: "https://tsecond.ai/products/BRYCK-AI-Mini-GPU.png",
-  //   url: "https://tsecond.ai/products/edge-ai?tab=bryck-ai-mini-gpu",
   // },
   // "bryck-ai": {
   //   title: "BRYCK AI | Tsecond",
