@@ -550,34 +550,10 @@ left-1/2 -translate-x-1/2 z-50`}
                         {/* Column 1 */}
                         <div className="flex flex-col text-nowrap p-6 pt-5 pb-22">
                           <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
-                          <Link
-                            href="/products/edge-ai"
-                            className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
-                          >
-                            Edge AI
-                          </Link>
-                          {dropdownData.Products.categories
-                            .find((cat) => cat.category === "Edge AI")
-                            ?.items.map((subItem) => (
-                              <Link
-                                key={subItem.id}
-                                href={`/products/edge-ai?tab=${subItem.id}`}
-                                className="py-2 hover:bg-white/10 rounded-md px-2 block"
-                              >
-                                <div className="text-[15px] 3xl:text-[16px] font-medium font-mont ">
-                                  {subItem.name}
-                                </div>
-                                {subItem.desc && (
-                                  <div className="text-[13px] 3xl:text-[14px] text-gray-300 whitespace-normal break-words w-full">
-                                    {subItem.desc}
-                                  </div>
-                                )}
-                              </Link>
-                            ))}
 
                           <Link
                             href="/products/edge-hpc"
-                            className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
+                            className="text-[17px] 3xl:text-[18px] font-mont font-semibold mb-2 py-1 border-b border-white/50 uppercase"
                           >
                             Edge HPC
                           </Link>
@@ -599,6 +575,36 @@ left-1/2 -translate-x-1/2 z-50`}
                                 )}
                               </Link>
                             ))}
+
+                          {currentLang === "IN" && (
+                            <>
+                              <Link
+                                href="/products/data-center"
+                                className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
+                              >
+                                Data Center
+                              </Link>
+                              {dropdownData.Products.categories
+                                .find((cat) => cat.category === "Data Center")
+                                ?.items.map((subItem) => (
+                                  <Link
+                                    key={subItem.id}
+                                    href={`/products/data-center?tab=${subItem.id}`}
+                                    className="py-2 hover:bg-white/10 rounded-md px-2 block"
+                                  >
+                                    <div className="text-[15px] 3xl:text-[16px] font-mont font-medium">
+                                      {subItem.name}
+                                    </div>
+                                    {subItem.desc && (
+                                      <div className="text-[13px] 3xl:text-[14px] text-gray-300">
+                                        {subItem.desc}
+                                      </div>
+                                    )}
+                                  </Link>
+                                ))}
+                            </>
+                          )}
+
                           {currentLang !== "IN" && (
                             <Link
                               href={"/procure"}
@@ -615,24 +621,24 @@ left-1/2 -translate-x-1/2 z-50`}
                         <div className="flex flex-col relative text-nowrap p-6 pt-5">
                           <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                           <Link
-                            href="/products/edge-storage"
+                            href="/products/edge-ai"
                             className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
                           >
-                            Edge Storage
+                            Edge AI
                           </Link>
                           {dropdownData.Products.categories
-                            .find((cat) => cat.category === "Edge Storage")
+                            .find((cat) => cat.category === "Edge AI")
                             ?.items.map((subItem) => (
                               <Link
                                 key={subItem.id}
-                                href={`/products/edge-storage?tab=${subItem.id}`}
+                                href={`/products/edge-ai?tab=${subItem.id}`}
                                 className="py-2 hover:bg-white/10 rounded-md px-2 block"
                               >
-                                <div className="text-[15px] 3xl:text-[16px] font-medium font-mont">
+                                <div className="text-[15px] 3xl:text-[16px] font-medium font-mont ">
                                   {subItem.name}
                                 </div>
                                 {subItem.desc && (
-                                  <div className="text-[13px] 3xl:text-[14px] text-gray-300">
+                                  <div className="text-[13px] 3xl:text-[14px] text-gray-300 whitespace-normal break-words w-full">
                                     {subItem.desc}
                                   </div>
                                 )}
@@ -674,8 +680,32 @@ left-1/2 -translate-x-1/2 z-50`}
                           <div className="flex flex-col relative  text-nowrap p-6 pt-5">
                             <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                             <Link
+                              href="/products/edge-storage"
+                              className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
+                            >
+                              Edge Storage
+                            </Link>
+                            {dropdownData.Products.categories
+                              .find((cat) => cat.category === "Edge Storage")
+                              ?.items.map((subItem) => (
+                                <Link
+                                  key={subItem.id}
+                                  href={`/products/edge-storage?tab=${subItem.id}`}
+                                  className="py-2 hover:bg-white/10 rounded-md px-2 block"
+                                >
+                                  <div className="text-[15px] 3xl:text-[16px] font-medium font-mont">
+                                    {subItem.name}
+                                  </div>
+                                  {subItem.desc && (
+                                    <div className="text-[13px] 3xl:text-[14px] text-gray-300">
+                                      {subItem.desc}
+                                    </div>
+                                  )}
+                                </Link>
+                              ))}
+                            <Link
                               href="https://datadart.services/"
-                              className="text-[17px] 3xl:text-[18px] font-mont font-semibold mb-2 py-1 border-b border-white/50 uppercase"
+                              className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
                             >
                               Data Movement
                             </Link>
@@ -698,35 +728,6 @@ left-1/2 -translate-x-1/2 z-50`}
                                   )}
                                 </a>
                               ))}
-
-                            {currentLang === "IN" && (
-                              <>
-                                <Link
-                                  href="/products/data-center"
-                                  className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
-                                >
-                                  Data Center
-                                </Link>
-                                {dropdownData.Products.categories
-                                  .find((cat) => cat.category === "Data Center")
-                                  ?.items.map((subItem) => (
-                                    <Link
-                                      key={subItem.id}
-                                      href={`/products/data-center?tab=${subItem.id}`}
-                                      className="py-2 hover:bg-white/10 rounded-md px-2 block"
-                                    >
-                                      <div className="text-[15px] 3xl:text-[16px] font-mont font-medium">
-                                        {subItem.name}
-                                      </div>
-                                      {subItem.desc && (
-                                        <div className="text-[13px] 3xl:text-[14px] text-gray-300">
-                                          {subItem.desc}
-                                        </div>
-                                      )}
-                                    </Link>
-                                  ))}
-                              </>
-                            )}
                           </div>
                         }
                         {/* <NavbarImageDropdown
