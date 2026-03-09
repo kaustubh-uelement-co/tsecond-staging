@@ -9,6 +9,7 @@ import { defenceText } from "utils/localize";
 const tabs = [
   { label: "BRYCK Turbo HPC", value: "bryck-turbo-hpc" },
   { label: "BRYCK-FXR", value: "bryck-fxr" },
+  { label: "BRYCK CUBE", value: "bryck-cube" },
 ];
 
 const ProductsEdgeHPC = () => {
@@ -298,6 +299,156 @@ const ProductsEdgeHPC = () => {
           desc: "Generative AI model training/inference without cloud dependency",
         },
       ],
+    },
+    "BRYCK CUBE": {
+      category: "Edge HPC",
+      to: "/products/edge-hpc?tab=bryck-cube",
+      image: "/productsNewOPT/Bryck-Cubelogo.webp",
+      // logoimage: "/landingOPT/cube-logos.webp",
+      logoimage: "/productsNewOPT/Bryck-Cubelogo.webp",
+      iscube: true,
+      isCubeimage: "/sosa.webp",
+      datasheet: "/Tsecond_BRYCK-CUBE_datasheet.pdf",
+      description:
+        "The Bryck Cube is a high-performance edge AI storage and compute device integrating advanced NVMe SSD storage with AI processing capabilities. It offers ultra-fast data throughput of up to 20 GB/s, supporting up to 512 TB of high-speed NVMe SSD storage. Designed for rugged edge environments, it combines high capacity, low latency and high-speed AI inferencing within a compact, portable design. The Bryck Cube’s advanced data de-duplication technology can multiply effective storage capacity by up to 8 times while ensuring high performance and reliability.",
+      accordionData: [
+        {
+          title: "Storage",
+          content: "Up to 256 TB storage",
+        },
+        {
+          title: "CPU | Memory",
+          content: "20 cores (x86 architecture) | 64 GB",
+        },
+        {
+          title: "Network",
+          content: "10 Gbps",
+        },
+        {
+          title: "Interface",
+          content: "MIL-grade Circular connectors",
+        },
+        {
+          title: "Ports",
+          content: "2x 10GbE | 2x 1GbE",
+        },
+        {
+          title: "Dimensions (W x H x D)*",
+          content: '6.00" x 7.62" x 7.00"',
+        },
+        {
+          title: "Weight",
+          content: "Up to 15 lbs",
+        },
+        {
+          title: "Encryption",
+          content: "256 Bit, FIPS-140-3",
+        },
+        {
+          title: "Power",
+          content:
+            "28 VDC nominal (22-33 VDC continuous) 200 W 28 VDC power supply compliant to MIL-STD-704F & MIL-STD-1275",
+        },
+      ],
+      sections: [
+        {
+          image: "/productsOPT/subpage/block-image.webp",
+          heading: "Next-Generation Edge AI Computing and Storage",
+          subDesc: `"Integrated AI Compute and NVMe Storage for Low-Latency Data Processing."`,
+          texts: [
+            {
+              title: "AI Performance",
+              content: "Up to 1,664 TOPS delivering ultra-fast AI inferencing.",
+            },
+            {
+              title: "Storage Capacity",
+              content: "Supports up to 512 TB NVMe SSD with 20 GB/s throughput",
+            },
+            {
+              title: "Latency",
+              content:
+                "Less than 4.7 milliseconds for real-time decision-making",
+            },
+            {
+              title: "Energy Efficiency",
+              content: "10.4 TOPS/W, optimized for sustainable edge operations",
+            },
+          ],
+        },
+        {
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
+          heading:
+            "High-Performance, Rugged and Portable Solution for Real-Time AI Processing",
+          subDesc:
+            '"Secure, Scalable and Energy-Efficient Edge AI Platform for Harsh Environments."',
+          paragraphs: [
+            "The BRYCK Cube represents a revolution in edge AI computing by seamlessly combining high-performance AI processing with massive, ultra-fast NVMe storage in a rugged, portable form factor. Designed for environments where low latency, high throughput and robust data security are critical, it delivers up to 1,664 TOPS of AI performance alongside storage capacities reaching 512 TB with data throughput peaking at 20 GB/s. This integration allows AI models to access and process data locally, reducing dependency on cloud processing and network bandwidth, thus enabling immediate, real-time insights. Its robust design withstands harsh environmental conditions, while advanced AES 256-bit encryption and tamper-resistant hardware secure sensitive data.",
+          ],
+          items: [
+            {
+              title: "Portability",
+              content:
+                "Rugged, shock-resistant, lightweight (14 lbs), compact size.",
+            },
+            {
+              title: "Security",
+              content:
+                "AES 256-bit hardware encryption and tamper-resistant design.",
+            },
+            {
+              title: "Connectivity",
+              content:
+                "Supports PCIe Gen 4.0 with rugged connectors and multi-protocol data access.",
+            },
+          ],
+        },
+      ],
+      hero: {
+        title: "Rugged Edge Storage: 256 TB Unbreakable in the Heat of Battle",
+        desc: `Deploy BRYCK CUBE where data demands invincibility. A compact SWaP-4U powerhouse delivering self-healing, encrypted storage for ${defenceText()} and ground ops in extreme terrains. Bridging what was once fragile between explosive shocks and temperature shifts, it survives and thrives where low-SWaP workloads, mobility and mission-critical agility collide.`,
+        desc2: "Compact Rugged Storage Powerhouse for Mission-Critical Edges",
+        desc3: `BRYCK CUBE is a small form factor (6.5” × 4” × 11”) unit built for ${defenceText()} applications, featuring conduction-cooled OpenVPX and CompactPCI compatibility with high native NVMe throughput at 40 GB/s. Ideal for either raw operational loads like ISR, SIGINT and SATCOM or hybrid edge AI pipelines. It operates on variable 22–33 VDC inputs, sustaining operations at 200W at 28V power supply and dimensions of 6.5” × 4” × 11” at 14.8 lbs. It performs from -40°C to 70°C and withstands 40g shocks.`,
+      },
+
+      sectionTwo: [
+        {
+          title: "Unmatched Durability for Airborne Operations",
+          desc: "Ideal for propeller aircraft and UAVs, BRYCK CUBE’s MIL-STD-810 compliance and altitude tolerance up to 30,000 feet ensure reliable storage in high-vibration, low-oxygen environments, preventing data loss during dynamic missions.",
+        },
+        {
+          title: "Seamless Integration in Ground Vehicles",
+          desc: "Perfect for tactical mobile units, its 10 Gbps networking with 2x 10GbE and 2x 1GbE ports enables real-time data offload and sharing while tamper-resistant hardware safeguards sensitive logistics data against threats.",
+        },
+        {
+          title: "Efficient Power in Denied Environments",
+          desc: "Suited for forward-deployed edge storage, the unit’s compliance with MIL-STD-704F and 1275 standards maintains 256 TB capacity on variable 22–33 VDC inputs, supporting sustained operations without grid reliance.",
+        },
+      ],
+
+      keycapabilities: [
+        {
+          title: "Extreme Capacity in Minimal Footprint",
+          desc: `Delivers up to 256 TB within a compact enclosure, far surpassing standard rugged drives for petabyte-scale needs in space-constrained ${defenceText()} platforms.`,
+        },
+        {
+          title: "Self-Healing Data Protection",
+          desc: "Automatically detects and recovers from corruption or hardware failures, ensuring zero downtime and data availability in harsh, unattended deployments unlike single-drive solutions.",
+        },
+        {
+          title: "Military-Grade Environmental Resilience",
+          desc: "Operates at -40°C to 70°C with 40g shock resistance per MIL-STD-810, outperforming commercial storage by maintaining integrity under physical and thermal stress.",
+        },
+        {
+          title: "Advanced Secure Protocols",
+          desc: "Supports AES-256-bit hardware encryption with automated key management and tamper resistance, providing superior protection for classified and sensitive operations without built-in safeguards.",
+        },
+        {
+          title: "High-Speed Versatile I/O",
+          desc: "Integrates 1GbE and 10GbE MIL-circular connectors and protocols like BRYCKCP/ISR/SIGINT, allowing faster ingestion and export than legacy VFX storage systems limited to slower interfaces.",
+        },
+      ],
+
+      deploymentReadyPlatforms: [],
     },
   };
   useEffect(() => {

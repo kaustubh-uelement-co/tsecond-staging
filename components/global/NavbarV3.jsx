@@ -99,6 +99,11 @@ const NavbarV3 = () => {
               name: "BRYCK-FXR",
               desc: "Ruggedized Edge AI Kit",
             },
+            {
+              id: "bryck-cube",
+              name: "BRYCK CUBE",
+              desc: "Enterprise storage solution",
+            },
           ],
         },
         {
@@ -121,14 +126,14 @@ const NavbarV3 = () => {
               desc: "Portable high-speed storage",
             },
             {
-              id: "bryck-ai-mini",
-              name: "BRYCK AI Mini",
-              desc: "Compact AI powerhouse",
+              id: "bryck-ai-mini-gpu",
+              name: "BRYCK AI Mini GPU",
+              desc: "GPU accelerated edge AI",
             },
             // {
-            //   id: "bryck-ai-mini-gpu",
-            //   name: "BRYCK AI Mini GPU",
-            //   desc: "GPU accelerated edge AI",
+            //   id: "bryck-ai-mini",
+            //   name: "BRYCK AI Mini",
+            //   desc: "Compact AI powerhouse",
             // },
             // {
             //   id: "bryck-ai",
@@ -148,11 +153,10 @@ const NavbarV3 = () => {
           items: [
             { id: "bryck", name: "BRYCK", desc: "Scalable enterprise storage" },
             {
-              id: "bryck-cube",
-              name: "BRYCK CUBE",
-              desc: "Enterprise storage solution",
+              id: "bryck-block",
+              name: "BRYCK Block",
+              desc: "Modular storage block",
             },
-
             // { id: "bryck", name: "BRYCK", desc: "Scalable enterprise storage" },
           ],
         },
@@ -176,11 +180,6 @@ const NavbarV3 = () => {
           category: "Data Center",
           id: "data-center",
           items: [
-            {
-              id: "bryck-block",
-              name: "BRYCK Block",
-              desc: "Modular storage block",
-            },
             { id: "bryck-fx", name: "BRYCK-FX", desc: "Flexible compute node" },
 
             // { id: "ai-rack", name: "AI Rack", desc: "High density AI servers" },
@@ -551,6 +550,76 @@ left-1/2 -translate-x-1/2 z-50`}
                         {/* Column 1 */}
                         <div className="flex flex-col text-nowrap p-6 pt-5 pb-22">
                           <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
+
+                          <Link
+                            href="/products/edge-hpc"
+                            className="text-[17px] 3xl:text-[18px] font-mont font-semibold mb-2 py-1 border-b border-white/50 uppercase"
+                          >
+                            Edge HPC
+                          </Link>
+                          {dropdownData.Products.categories
+                            .find((cat) => cat.category === "Edge HPC")
+                            ?.items.map((subItem) => (
+                              <Link
+                                key={subItem.id}
+                                href={`/products/edge-hpc?tab=${subItem.id}`}
+                                className="py-2 hover:bg-white/10 rounded-md px-2 block"
+                              >
+                                <div className="text-[15px] 3xl:text-[16px] font-medium font-mont ">
+                                  {subItem.name}
+                                </div>
+                                {subItem.desc && (
+                                  <div className="text-[13px] 3xl:text-[14px] text-gray-300 whitespace-normal break-words w-full">
+                                    {subItem.desc}
+                                  </div>
+                                )}
+                              </Link>
+                            ))}
+
+                          {currentLang === "IN" && (
+                            <>
+                              <Link
+                                href="/products/data-center"
+                                className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
+                              >
+                                Data Center
+                              </Link>
+                              {dropdownData.Products.categories
+                                .find((cat) => cat.category === "Data Center")
+                                ?.items.map((subItem) => (
+                                  <Link
+                                    key={subItem.id}
+                                    href={`/products/data-center?tab=${subItem.id}`}
+                                    className="py-2 hover:bg-white/10 rounded-md px-2 block"
+                                  >
+                                    <div className="text-[15px] 3xl:text-[16px] font-mont font-medium">
+                                      {subItem.name}
+                                    </div>
+                                    {subItem.desc && (
+                                      <div className="text-[13px] 3xl:text-[14px] text-gray-300">
+                                        {subItem.desc}
+                                      </div>
+                                    )}
+                                  </Link>
+                                ))}
+                            </>
+                          )}
+
+                          {currentLang !== "IN" && (
+                            <Link
+                              href={"/procure"}
+                              className="md:ml-2 absolute bottom-8"
+                            >
+                              <button class="gradient-bg-btn">
+                                How to Procure
+                              </button>
+                            </Link>
+                          )}
+                        </div>
+
+                        {/* Column 2 */}
+                        <div className="flex flex-col relative text-nowrap p-6 pt-5">
+                          <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
                           <Link
                             href="/products/edge-ai"
                             className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
@@ -576,150 +645,91 @@ left-1/2 -translate-x-1/2 z-50`}
                               </Link>
                             ))}
 
-                          <Link
-                            href="/products/edge-hpc"
-                            className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
-                          >
-                            Edge HPC
-                          </Link>
-                          {dropdownData.Products.categories
-                            .find((cat) => cat.category === "Edge HPC")
-                            ?.items.map((subItem) => (
+                          {currentLang === "IN" && (
+                            <>
                               <Link
-                                key={subItem.id}
-                                href={`/products/edge-hpc?tab=${subItem.id}`}
-                                className="py-2 hover:bg-white/10 rounded-md px-2 block"
+                                href="/products/software"
+                                className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
                               >
-                                <div className="text-[15px] 3xl:text-[16px] font-medium font-mont ">
-                                  {subItem.name}
-                                </div>
-                                {subItem.desc && (
-                                  <div className="text-[13px] 3xl:text-[14px] text-gray-300 whitespace-normal break-words w-full">
-                                    {subItem.desc}
-                                  </div>
-                                )}
+                                Software
                               </Link>
-                            ))}
-                          {currentLang !== "IN" && (
-                            <Link
-                              href={"/procure"}
-                              className="md:ml-2 absolute bottom-8"
-                            >
-                              <button class="gradient-bg-btn">
-                                How to Procure
-                              </button>
-                            </Link>
+                              {dropdownData.Products.categories
+                                .find((cat) => cat.category === "Software")
+                                ?.items.map((subItem) => (
+                                  <Link
+                                    key={subItem.id}
+                                    href={`/products/software?tab=${subItem.id}`}
+                                    className="py-2 hover:bg-white/10 rounded-md px-2 block"
+                                  >
+                                    <div className="text-[15px] 3xl:text-[16px] font-mont font-medium">
+                                      {subItem.name}
+                                    </div>
+                                    {subItem.desc && (
+                                      <div className="text-[13px] 3xl:text-[14px] text-gray-300">
+                                        {subItem.desc}
+                                      </div>
+                                    )}
+                                  </Link>
+                                ))}
+                            </>
                           )}
                         </div>
 
-                        {/* Column 2 */}
-                        <div className="flex flex-col relative text-nowrap p-6 pt-5">
-                          <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
-                          <Link
-                            href="/products/edge-storage"
-                            className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
-                          >
-                            Edge Storage
-                          </Link>
-                          {dropdownData.Products.categories
-                            .find((cat) => cat.category === "Edge Storage")
-                            ?.items.map((subItem) => (
-                              <Link
-                                key={subItem.id}
-                                href={`/products/edge-storage?tab=${subItem.id}`}
-                                className="py-2 hover:bg-white/10 rounded-md px-2 block"
-                              >
-                                <div className="text-[15px] 3xl:text-[16px] font-medium font-mont">
-                                  {subItem.name}
-                                </div>
-                                {subItem.desc && (
-                                  <div className="text-[13px] 3xl:text-[14px] text-gray-300">
-                                    {subItem.desc}
-                                  </div>
-                                )}
-                              </Link>
-                            ))}
-
-                          <Link
-                            href="/products/software"
-                            className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
-                          >
-                            Software
-                          </Link>
-                          {dropdownData.Products.categories
-                            .find((cat) => cat.category === "Software")
-                            ?.items.map((subItem) => (
-                              <Link
-                                key={subItem.id}
-                                href={`/products/software?tab=${subItem.id}`}
-                                className="py-2 hover:bg-white/10 rounded-md px-2 block"
-                              >
-                                <div className="text-[15px] 3xl:text-[16px] font-mont font-medium">
-                                  {subItem.name}
-                                </div>
-                                {subItem.desc && (
-                                  <div className="text-[13px] 3xl:text-[14px] text-gray-300">
-                                    {subItem.desc}
-                                  </div>
-                                )}
-                              </Link>
-                            ))}
-                        </div>
-
                         {/* Column 3 */}
-                        <div className="flex flex-col relative  text-nowrap p-6 pt-5">
-                          <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
-                          <Link
-                            href="/products/data-center"
-                            className="text-[17px] 3xl:text-[18px] font-mont font-semibold mb-2 py-1 border-b border-white/50 uppercase"
-                          >
-                            Data Center
-                          </Link>
-                          {dropdownData.Products.categories
-                            .find((cat) => cat.category === "Data Center")
-                            ?.items.map((subItem) => (
-                              <Link
-                                key={subItem.id}
-                                href={`/products/data-center?tab=${subItem.id}`}
-                                className="py-2 hover:bg-white/10 rounded-md px-2 block"
-                              >
-                                <div className="text-[15px] 3xl:text-[16px] font-mont font-medium">
-                                  {subItem.name}
-                                </div>
-                                {subItem.desc && (
-                                  <div className="text-[13px] 3xl:text-[14px] text-gray-300">
-                                    {subItem.desc}
+                        {
+                          <div className="flex flex-col relative  text-nowrap p-6 pt-5">
+                            <div className="absolute w-[1px] h-[90%] border-l border-white/50 left-0"></div>
+                            <Link
+                              href="/products/edge-storage"
+                              className="text-[17px] 3xl:text-[18px] font-semibold font-mont mb-2 py-1 border-b border-white/50 uppercase"
+                            >
+                              Edge Storage
+                            </Link>
+                            {dropdownData.Products.categories
+                              .find((cat) => cat.category === "Edge Storage")
+                              ?.items.map((subItem) => (
+                                <Link
+                                  key={subItem.id}
+                                  href={`/products/edge-storage?tab=${subItem.id}`}
+                                  className="py-2 hover:bg-white/10 rounded-md px-2 block"
+                                >
+                                  <div className="text-[15px] 3xl:text-[16px] font-medium font-mont">
+                                    {subItem.name}
                                   </div>
-                                )}
-                              </Link>
-                            ))}
-
-                          <Link
-                            href="https://datadart.services/"
-                            className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
-                          >
-                            Data Movement
-                          </Link>
-                          {dropdownData.Products.categories
-                            .find((cat) => cat.category === "Data Movement")
-                            ?.items.map((subItem) => (
-                              <a
-                                key={subItem.id}
-                                href="https://datadart.services/"
-                                target="_blank"
-                                className="py-2 hover:bg-white/10 rounded-md px-2 block"
-                              >
-                                <div className="text-[15px] 3xl:text-[16px] font-mont font-medium">
-                                  {subItem.name}
-                                </div>
-                                {subItem.desc && (
-                                  <div className="text-[13px] 3xl:text-[14px] text-gray-300">
-                                    {subItem.desc}
+                                  {subItem.desc && (
+                                    <div className="text-[13px] 3xl:text-[14px] text-gray-300">
+                                      {subItem.desc}
+                                    </div>
+                                  )}
+                                </Link>
+                              ))}
+                            <Link
+                              href="https://datadart.services/"
+                              className="text-[17px] 3xl:text-[18px] font-mont font-semibold mt-4 mb-2 py-1 border-b border-white/50 uppercase"
+                            >
+                              Data Movement
+                            </Link>
+                            {dropdownData.Products.categories
+                              .find((cat) => cat.category === "Data Movement")
+                              ?.items.map((subItem) => (
+                                <a
+                                  key={subItem.id}
+                                  href="https://datadart.services/"
+                                  target="_blank"
+                                  className="py-2 hover:bg-white/10 rounded-md px-2 block"
+                                >
+                                  <div className="text-[15px] 3xl:text-[16px] font-mont font-medium">
+                                    {subItem.name}
                                   </div>
-                                )}
-                              </a>
-                            ))}
-                        </div>
+                                  {subItem.desc && (
+                                    <div className="text-[13px] 3xl:text-[14px] text-gray-300">
+                                      {subItem.desc}
+                                    </div>
+                                  )}
+                                </a>
+                              ))}
+                          </div>
+                        }
                         {/* <NavbarImageDropdown
                           {...defaultImageData}
                           marginClass="-mt-16"
@@ -974,59 +984,71 @@ left-1/2 -translate-x-1/2 z-50`}
                       )}
                       <div>
                         {dropdownData[item.name]?.categories?.map(
-                          (category) => (
-                            <div className="mt-3 pl-4" key={category.category}>
-                              {category.category === "Data Movement" ? (
-                                <a
-                                  href="https://datadart.services"
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                  className="py-2 text-sm border-b border-white/20 block"
-                                >
-                                  {category.category}
-                                </a>
-                              ) : (
-                                <Link
-                                  href={`/products/${category.id}`}
-                                  onClick={() => setMobileMenu(false)}
-                                  className="py-2 text-sm border-b border-white/20 block"
-                                >
-                                  {category.category}
-                                </Link>
-                              )}
+                          (category) => {
+                            if (
+                              (category.id === "software" ||
+                                category.id === "data-center") &&
+                              currentLang !== "IN"
+                            ) {
+                              return null;
+                            }
+                            return (
+                              <div
+                                className="mt-3 pl-4"
+                                key={category.category}
+                              >
+                                {category.category === "Data Movement" ? (
+                                  <a
+                                    href="https://datadart.services"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="py-2 text-sm border-b border-white/20 block"
+                                  >
+                                    {category.category}
+                                  </a>
+                                ) : (
+                                  <Link
+                                    href={`/products/${category.id}`}
+                                    onClick={() => setMobileMenu(false)}
+                                    className="py-2 text-sm border-b border-white/20 block"
+                                  >
+                                    {category.category}
+                                  </Link>
+                                )}
 
-                              <div className="pl-4 py-2 flex flex-col gap-2 mt-2">
-                                {category.items.map((subItem) => (
-                                  <div key={subItem.id}>
-                                    {category.category === "Data Movement" ? (
-                                      <a
-                                        href="https://datadart.services"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="py-2 text-sm"
-                                      >
-                                        {subItem.name}
-                                      </a>
-                                    ) : (
-                                      <Link
-                                        href={`/products/${category.id}?tab=${subItem.id}`}
-                                        onClick={() => setMobileMenu(false)}
-                                        className="py-2 text-sm"
-                                      >
-                                        {subItem.name}
-                                      </Link>
-                                    )}
+                                <div className="pl-4 py-2 flex flex-col gap-2 mt-2">
+                                  {category.items.map((subItem) => (
+                                    <div key={subItem.id}>
+                                      {category.category === "Data Movement" ? (
+                                        <a
+                                          href="https://datadart.services"
+                                          target="_blank"
+                                          rel="noopener noreferrer"
+                                          className="py-2 text-sm"
+                                        >
+                                          {subItem.name}
+                                        </a>
+                                      ) : (
+                                        <Link
+                                          href={`/products/${category.id}?tab=${subItem.id}`}
+                                          onClick={() => setMobileMenu(false)}
+                                          className="py-2 text-sm"
+                                        >
+                                          {subItem.name}
+                                        </Link>
+                                      )}
 
-                                    {subItem.desc && (
-                                      <div className="text-sm text-gray-300">
-                                        {subItem.desc}
-                                      </div>
-                                    )}
-                                  </div>
-                                ))}
+                                      {subItem.desc && (
+                                        <div className="text-sm text-gray-300">
+                                          {subItem.desc}
+                                        </div>
+                                      )}
+                                    </div>
+                                  ))}
+                                </div>
                               </div>
-                            </div>
-                          ),
+                            );
+                          },
                         )}
                       </div>
                     </>

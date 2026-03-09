@@ -393,7 +393,7 @@ const SolutionPage = () => {
         title: "Next-Gen Aerospace Data Systems",
         description:
           "Our aerospace solutions leverage high-performance platforms to deliver real-time data processing, secure storage and low-latency analytics onboard aircraft, satellites and UAVs. Built for extreme conditions, these systems support mission-critical operations and accelerate decision-making at the edge.",
-        image: "/industriesOPT/aserospace-1.webp",
+        image: "/industriesOPT/next-gen-aerospace.webp",
       },
       intro: {
         title: "Advanced Data Solutions for Aerospace Innovation",

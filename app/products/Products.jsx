@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useRef, useEffect } from "react";
+import React, { useState, useRef, useEffect, useMemo } from "react";
 import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
@@ -26,16 +26,27 @@ const allProducts = [
     link: "/products/edge-ai?tab=bryck-mini",
   },
   {
-    name: "bryck-ai-mini",
-    displayName: "BRYCK AI Mini",
-    title: "RUGGED. PORTABLE. INTELLIGENT.",
+    name: "bryck-ai-mini-gpu",
+    displayName: "BRYCK AI Mini GPU",
+    title: "BRING AI TO YOUR DATA",
     category: "Edge AI",
     description:
-      "Real-time AI inferencing and massive local storage - engineered for edge environments",
-    img: "/publicOPT/BRYCK-Mini.webp",
-    logoImg: "/productsNewOPT/BRYCKAIMini_Logo.webp",
-    link: "/products/edge-ai?tab=bryck-ai-mini",
+      "High-performance GPU server optimized for real-time AI inferencing at the tactical edge",
+    img: "/productsOPT/BRYCK-AI-Mini-GPU.webp",
+    logoImg: "/productsNewOPT/BRYCK-AI-Gpu-logo.webp",
+    link: "/products/edge-ai?tab=bryck-ai-mini-gpu",
   },
+  // {
+  //   name: "bryck-ai-mini",
+  //   displayName: "BRYCK AI Mini",
+  //   title: "RUGGED. PORTABLE. INTELLIGENT.",
+  //   category: "Edge AI",
+  //   description:
+  //     "Real-time AI inferencing and massive local storage - engineered for edge environments",
+  //   img: "/publicOPT/BRYCK-Mini.webp",
+  //   logoImg: "/productsNewOPT/BRYCKAIMini_Logo.webp",
+  //   link: "/products/edge-ai?tab=bryck-ai-mini",
+  // },
   // {
   //   name: "ai-drive",
   //   displayName: "AI Drive",
@@ -57,17 +68,6 @@ const allProducts = [
   //   img: "/productsOPT/Bryck Ai Cube.webp",
   //   logoImg: "/productsNewOPT/Bryck-Ai-Cube.webp",
   //   link: "/products/edge-ai?tab=bryck-ai-cube",
-  // },
-  // {
-  //   name: "bryck-ai-mini-gpu",
-  //   displayName: "BRYCK AI Mini GPU",
-  //   title: "BRING AI TO YOUR DATA",
-  //   category: "Edge AI",
-  //   description:
-  //     "High-performance GPU server optimized for real-time AI inferencing at the tactical edge",
-  //   img: "/productsOPT/BRYCK-AI-Mini-GPU.webp",
-  //   logoImg: "/productsNewOPT/BRYCK-AI-Gpu-logo.webp",
-  //   link: "/products/edge-ai?tab=bryck-ai-mini-gpu",
   // },
   // {
   //   name: "bryck-ai",
@@ -128,6 +128,17 @@ const allProducts = [
     logoImg: "/productsNewOPT/BRYCK-FXR.png",
     link: "/products/edge-hpc?tab=bryck-fxr",
   },
+  {
+    name: "bryck-cube",
+    displayName: "BRYCK CUBE",
+    title: "Rugged Edge Storage: 256 TB Unbreakable in the Heat of Battle",
+    category: "Edge HPC",
+    description:
+      "High-density edge storage system engineered for secure, deployable data centers",
+    img: "/productsNewOPT/Bryck-Cubelogo.webp",
+    logoImg: "/productsNewOPT/Bryck-Cubelogo.webp",
+    link: "/products/edge-hpc?tab=bryck-cube",
+  },
 
   // EDGE STORAGE
   {
@@ -142,15 +153,15 @@ const allProducts = [
     link: "/products/edge-storage?tab=bryck",
   },
   {
-    name: "bryck-cube",
-    displayName: "BRYCK CUBE",
-    title: "Rugged Edge Storage: 256 TB Unbreakable in the Heat of Battle",
+    name: "bryck-block",
+    displayName: "BRYCK Block",
+    title: "EDGE-READY 128TB NVMe SSD",
     category: "Edge Storage",
     description:
-      "High-density edge storage system engineered for secure, deployable data centers",
-    img: "/productsNewOPT/Bryck-Cubelogo.webp",
-    logoImg: "/productsNewOPT/Bryck-Cubelogo.webp",
-    link: "/products/edge-storage?tab=bryck-cube",
+      "In the demanding world of mission-critical operations, where data integrity define success",
+    img: "/publicOPT/block-image.webp",
+    logoImg: "/productsNewOPT/BRYCKBlock_Logo.webp",
+    link: "/products/edge-storage?tab=bryck-block",
   },
   // {
   //   name: "bryck-mini",
@@ -176,17 +187,6 @@ const allProducts = [
   // },
 
   // DATA CENTER
-  {
-    name: "bryck-block",
-    displayName: "BRYCK Block",
-    title: "EDGE-READY 128TB NVMe SSD",
-    category: "Data Center",
-    description:
-      "In the demanding world of mission-critical operations, where data integrity define success",
-    img: "/publicOPT/block-image.webp",
-    logoImg: "/productsNewOPT/BRYCKBlock_Logo.webp",
-    link: "/products/data-center?tab=bryck-block",
-  },
   {
     name: "bryck-fx",
     displayName: "BRYCK-FX",
@@ -279,35 +279,54 @@ const allProducts = [
   },
 ];
 
+// IN-only categories
+const IN_ONLY_CATEGORIES = ["Software", "Data Center"];
+
 const Products = () => {
   const router = useRouter();
+  const [countryCode, setCountryCode] = useState("US");
+
+  useEffect(() => {
+    const stored = localStorage.getItem("selectedCountry");
+    setCountryCode(stored === "IN" ? "IN" : "US");
+  }, []);
+
   const breadObj = {
     home: "/",
     products: "/products",
   };
 
-  const categories = [
+  const allCategories = [
     "Edge AI",
     "Edge Storage",
     "Edge HPC",
     "Software",
     "Data Center",
   ];
-  const productsByCategory = categories.reduce((acc, category) => {
-    acc[category] = allProducts.filter((p) => p.category === category);
-    return acc;
-  }, {});
 
-  const heroProducts = categories
-    .map((cat) => productsByCategory[cat][0])
-    .filter(Boolean);
+  // Filter categories based on country
+  const categories = useMemo(() => {
+    return allCategories.filter((cat) => {
+      if (IN_ONLY_CATEGORIES.includes(cat)) {
+        return countryCode === "IN";
+      }
+      return true;
+    });
+  }, [countryCode]);
+
+  const productsByCategory = useMemo(() => {
+    return categories.reduce((acc, category) => {
+      acc[category] = allProducts.filter((p) => p.category === category);
+      return acc;
+    }, {});
+  }, [categories]);
+
+  const heroProducts = useMemo(() => {
+    return categories.map((cat) => productsByCategory[cat][0]).filter(Boolean);
+  }, [categories, productsByCategory]);
 
   return (
     <div className="bg-[var(--background)] text-[var(--foreground)] min-h-screen transition-colors">
-      {/* <div className="pt-6 mb-12">
-        <Breadcrumb breadObj={breadObj} />
-      </div> */}
-
       {/* Hero Section */}
       <HeroSection
         products={heroProducts}
@@ -316,7 +335,7 @@ const Products = () => {
       />
 
       {/* Category Sections */}
-      <section className=" bg-[#ffffff] dark:bg-[var(--background)]">
+      <section className="bg-[#ffffff] dark:bg-[var(--background)]">
         {categories.map((category) => (
           <CategorySection
             key={category}
@@ -418,8 +437,8 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
                   boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
                 }}
               >
-                {/* Right - Image (First on mobile) */}
-                <div className="flex-1 flex justify-end order-1 md:order-2 w-full ">
+                {/* Right - Image */}
+                <div className="flex-1 flex justify-end order-1 md:order-2 w-full">
                   <div
                     className="relative w-full max-w-md h-[280px] md:h-[300px] rounded-[6px] border-[0.5px] border-white/60 shadow-[0_14px_35px_rgba(0,0,0,0.8)] p-2 flex items-center justify-center"
                     style={{
@@ -442,7 +461,7 @@ const HeroSection = ({ products, showBreadcrumb = false, breadObj }) => {
                   </div>
                 </div>
 
-                {/* Left - Content (Second on mobile) */}
+                {/* Left - Content */}
                 <div className="flex-1 text-center md:text-left pl-2 order-2 md:order-1">
                   <div className="mb-4 flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-0">
                     <span className="fl1 !text-white">{product.category}</span>
@@ -577,13 +596,13 @@ const CategorySection = ({ category, products }) => {
           modules={[Navigation, Pagination]}
           spaceBetween={10}
           slidesPerView="auto"
-          centeredSlides={false} // CHANGED: Set to false for desktop
+          centeredSlides={false}
           loop={false}
           breakpoints={{
             0: {
               slidesPerView: 1.1,
               spaceBetween: 10,
-              centeredSlides: true, // Keep centered for mobile
+              centeredSlides: true,
             },
             640: {
               slidesPerView: isDrive ? 1.5 : 2,
@@ -592,7 +611,7 @@ const CategorySection = ({ category, products }) => {
             },
             1024: {
               slidesPerView: slidesPerView,
-              centeredSlides: false, // Disable centering for desktop
+              centeredSlides: false,
               spaceBetween: 20,
             },
           }}
@@ -632,14 +651,11 @@ const CategorySection = ({ category, products }) => {
             <SwiperSlide
               key={index}
               className="p-2 pr-0"
-              style={{
-                width: "min(400px, 90vw)",
-              }}
+              style={{ width: "min(400px, 90vw)" }}
             >
               {isDrive ? (
                 <></>
               ) : (
-                // <DriveCard product={product} />
                 <StandardCard product={product} index={index} />
               )}
             </SwiperSlide>
@@ -650,7 +666,6 @@ const CategorySection = ({ category, products }) => {
   );
 };
 
-// Standard Card (Edge AI, Edge Storage, Data Center)
 const StandardCard = ({ product, index }) => {
   const router = useRouter();
 
@@ -678,9 +693,7 @@ const StandardCard = ({ product, index }) => {
       <div className="p-6 flex-1 flex flex-col bg-[#EFEFEF] dark:bg-[#2a2a2a] justify-between transition-colors">
         <div className="mb-4 h-10 flex justify-center items-center flex-shrink-0">
           {product.logoImg ? (
-            <div
-              className={`relative flex justify-center items-center h-full w-full`}
-            >
+            <div className="relative flex justify-center items-center h-full w-full">
               <Image
                 src={product.logoImg}
                 alt={product.displayName}
@@ -712,12 +725,11 @@ const StandardCard = ({ product, index }) => {
   );
 };
 
-// Drive Card (Larger format)
 const DriveCard = ({ product }) => {
   const router = useRouter();
 
   return (
-    <div className="bg-white dark:bg-[#1e1e1e] rounded-[10px] overflow-hidden shadow-global h-[600px] flex flex-col transition-colors mb-6">
+    <div className="bg-white dark:bg-[#1e1e1e] rounded-[6px] overflow-hidden shadow-global h-[600px] flex flex-col transition-colors mb-6">
       <div className="p-4 bg-[#EFEFEF] dark:bg-[#252525]">
         <div className="h-72 bg-white dark:bg-[#1e1e1e] flex items-center justify-center p-6 flex-shrink-0 rounded-[4px]">
           <div className="relative w-full h-full">
@@ -734,9 +746,7 @@ const DriveCard = ({ product }) => {
       <div className="p-6 flex-1 flex flex-col bg-[#EFEFEF] dark:bg-[#252525] justify-between transition-colors">
         <div className="mb-6 h-10 flex justify-center items-center flex-shrink-0">
           {product.logoImg ? (
-            <div
-              className={`relative flex justify-center items-center h-full w-full`}
-            >
+            <div className="relative flex justify-center items-center h-full w-full">
               <Image
                 src={product.logoImg}
                 alt={product.displayName}

@@ -75,7 +75,7 @@ const applicationData = {
       },
       {
         imgTitle: "Field Parts Manufacturing",
-        img: "/applicationsOPT/Field-Parts-Manufacturing.jpg",
+        img: "/applicationsOPT/fields-manufacturing.webp",
         title: "AI-Driven Precision for Mission-Critical Components",
         text: "Enable on-site, real-time quality inspections via image analysis for defect detection, predictive maintenance through continuous sensor monitoring to prevent equipment failures during high-volume assembly, and supply chain optimization by fusing production and logistics data for just-in-time inventory ensuring rapid, reliable delivery of field-deployable defense parts in secure, disconnected environments.",
         btn: "Book A Demo",
@@ -289,7 +289,7 @@ const IntroSection = () => {
           <div className="flex-1 w-full">
             <div className="relative w-full aspect-[16/9] rounded-[10px] overflow-hidden bg-gray-200 dark:bg-gray-700">
               <Image
-                src="/applicationsOPT/solutionIntro1.webp"
+                src="/applicationsOPT/solutions-intro.webp"
                 alt="Edge AI Platform"
                 fill
                 className="object-cover"

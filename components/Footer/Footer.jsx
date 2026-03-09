@@ -415,9 +415,11 @@ export default function Footer() {
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/solutions/partners"}>NVIDIA</Link>
                   </li>
-                  <li className="hover:text-white cursor-pointer">
-                    <Link href={"/partners/devcom"}>US Army</Link>
-                  </li>
+                  {countryCode !== "IN" && (
+                    <li className="hover:text-white cursor-pointer">
+                      <Link href={"/partners/devcom"}>US Army</Link>
+                    </li>
+                  )}
                   <li className="hover:text-white cursor-pointer">
                     <Link href={"/partners/bigbear-ai"}>BigBear.ai</Link>
                   </li>

@@ -19,13 +19,7 @@ const productsData = {
     image: "https://tsecond.ai/BRYCK_isolated.png",
     url: "https://tsecond.ai/products/edge-storage?tab=bryck",
   },
-  "bryck-cube": {
-    title: "BRYCK Cube | Tsecond",
-    description:
-      "High-density edge storage system engineered for secure, deployable data centers.",
-    image: "https://tsecond.ai/products/bryck-ai-cube.png",
-    url: "https://tsecond.ai/products/edge-storage?tab=bryck-cube",
-  },
+
   // "bryck-mini": {
   //   title: "BRYCK Mini | Tsecond",
   //   description:
