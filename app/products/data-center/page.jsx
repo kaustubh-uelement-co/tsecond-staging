@@ -12,13 +12,13 @@ const ProductsDataCenter = dynamic(
 );
 
 const productsData = {
-  "bryck-block": {
-    title: "BRYCK Block (U.2) | Tsecond",
-    description:
-      "Rugged U.2 form-factor storage device built for mission-critical edge data operations.",
-    image: "https://tsecond.ai/block-image.png",
-    url: "https://tsecond.ai/products/data-center?tab=bryck-block",
-  },
+  // "bryck-block": {
+  //   title: "BRYCK Block (U.2) | Tsecond",
+  //   description:
+  //     "Rugged U.2 form-factor storage device built for mission-critical edge data operations.",
+  //   image: "https://tsecond.ai/block-image.png",
+  //   url: "https://tsecond.ai/products/data-center?tab=bryck-block",
+  // },
   "bryck-fx": {
     title: "BRYCK-FX | Tsecond",
     description:
