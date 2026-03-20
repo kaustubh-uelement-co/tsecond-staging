@@ -63,6 +63,24 @@ const testimonials = [
     logo: "/logosOPT/be4post.webp",
     darklogo: "/logosOPT/dark/be4post.webp",
   },
+  // {
+  //   id: 7,
+  //   name: "Damien Viel",
+  //   designation: "Chief Digital & Innovation Officer - Banijay Entertainment",
+  //   image: "/publicOPT/director.webp",
+  //   text: "The deployment of BRYCK Mini and DataDart optimized Banijay Entertainment's consolidation of hundreds of terabytes of mission-critical digital media assets while completely avoiding the friction of traditional network upgrades. Tsecond has not only simplified our data logistics but has fundamentally accelerated our ability to derive value from our content. It is a vital asset on our path to digital innovation and operational excellence.",
+  //   logo: "/logosOPT/banijay.webp",
+  //   // darklogo: "/logosOPT/dark/be4post.webp",
+  // },
+  // {
+  //   id: 8,
+  //   name: "Stuart Whitman",
+  //   designation: "Account Director - TransACT Technology Solutions​",
+  //   image: "/publicOPT/director.webp",
+  //   text: "Tsecond’s BRYCK Mini and DataDart provided a highly efficient solution for a national broadcaster’s digital asset restoration project. The performance of the Mini enabled a much faster, parallelized workflow for data retrieval from physical media, and the rugged form factor was ideal for the logistical demands of the project including the upload into the AWS S3.",
+  //   logo: "/logosOPT/transACT.webp",
+  //   // darklogo: "/logosOPT/dark/be4post.webp",
+  // },
 ];
 
 export default function Testimonials() {
@@ -201,7 +219,7 @@ export default function Testimonials() {
               </SwiperSlide>
             ))}
           </Swiper>
-          
+
           <div className="w-full flex justify-center items-center mt-4">
             <div className="flex justify-center items-center gap-0">
               <button
