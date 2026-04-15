@@ -42,6 +42,13 @@ const leadershipTeam_IN = [
     linkedin: "https://www.linkedin.com/in/rajesh-mehta-3950aa32/",
   },
   {
+    name: "Ramesh Singh",
+    designation: "Co-Founder and Board member",
+    departments: ["Leadership", "Business"],
+    avatar: "/aboutimages/optimise/rameshsingh.webp",
+    linkedin: "https://www.linkedin.com/in/ramesh-singh-158321/",
+  },
+  {
     name: "Pranav Joshi",
     designation: "Head of Finance & Business Strategy",
     departments: ["Leadership", "Sales"],
@@ -219,13 +226,13 @@ const leadershipTeam_US = [
     avatar: "/aboutimages/optimise/tsec-team-2-mana.webp",
     linkedin: "https://www.linkedin.com/in/manavalan-krishnan-9a17a26/",
   },
-  // {
-  //   name: "Ramesh Singh",
-  //   designation: "Co-Founder and Board member",
-  //   departments: ["Leadership", "Business"],
-  //   avatar: "/aboutimages/optimise/rameshsingh.webp",
-  //   linkedin: "https://www.linkedin.com/in/ramesh-singh-158321/",
-  // },
+  {
+    name: "Ramesh Singh",
+    designation: "Co-Founder and Board member",
+    departments: ["Leadership", "Business"],
+    avatar: "/aboutimages/optimise/rameshsingh.webp",
+    linkedin: "https://www.linkedin.com/in/ramesh-singh-158321/",
+  },
   {
     name: "Jay Chopde",
     designation: "Chief Growth Officer and Board Member",
@@ -653,8 +660,8 @@ export default function OurLeaders() {
             Tsecond’s leadership team combines decades of expertise with a bold
             vision for AI-driven transformation to push boundaries, spark
             collaboration, and deliver resilient solutions at the Edge. Their
-            commitment to innovation and excellence drives our
-            mission to empower industries worldwide.
+            commitment to innovation and excellence drives our mission to
+            empower industries worldwide.
           </p>
 
           <div className="flex w-full justify-center mt-6">

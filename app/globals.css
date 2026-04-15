@@ -26,20 +26,22 @@
   --seprator-y: linear-gradient(to right, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0));
   --threesixty-content-shadow: 4px 4px 12px #c5c5c5, -5px -5px 6px #ffffff;
   --threesixty-button-shadow: 4px 4px 12px #c5c5c5, -4px -4px 6px #ffffff;
-  --threesixty-button-hover-shadow: inset 4px 4px 12px #c5c5c5,
-    inset -4px -4px 12px #ffffff;
+  --threesixty-button-hover-shadow:
+    inset 4px 4px 12px #c5c5c5, inset -4px -4px 12px #ffffff;
   --threesixty-selected-text: -webkit-linear-gradient(
     135deg,
     #667eea 0%,
     #764ba2 100%
   );
-  --toggle-boxshadow: -8px -4px 8px 0px #e8e8e890, 8px 4px 12px 0px #d1d9e6,
+  --toggle-boxshadow:
+    -8px -4px 8px 0px #e8e8e890, 8px 4px 12px 0px #d1d9e6,
     4px 4px 4px 0px #d1d9e6 inset, -4px -4px 4px 0px #ffffff inset;
   --indicator-boxshadow: -8px -4px 8px 0px #ffffff, 8px 4px 12px 0px #d1d9e6;
   --indicator-background: #ecf0f3;
   --ebeb-gray: #ebebeb;
   --shadow-neomorphism: 5px 5px 15px #cccccc, -5px -5px 15px #ffffff;
-  --shadow-neomorphism--white-bg: 5px 5px 6px #00000060, -5px -5px 6px #e7e7e710;
+  --shadow-neomorphism--white-bg:
+    5px 5px 6px #00000060, -5px -5px 6px #e7e7e710;
 }
 
 .dark {
@@ -69,18 +71,19 @@
   );
   --threesixty-content-shadow: 5px 5px 14px #00000050, -5px -5px 14px #00000050;
   --threesixty-button-shadow: 1px 1px 12px #00000050, -1px -1px 12px #00000005;
-  --threesixty-button-hover-shadow: inset 4px 4px 12px #00000050,
-    inset -4px -4px 12px #00000005;
+  --threesixty-button-hover-shadow:
+    inset 4px 4px 12px #00000050, inset -4px -4px 12px #00000005;
   --threesixty-selected-text: -webkit-linear-gradient(
     135deg,
     #4facfe 0%,
     #00f2fe 100%
   );
-  --toggle-boxshadow: -8px -4px 8px 0px rgb(50, 50, 50),
-    8px 4px 12px 0px rgb(25, 25, 25), 4px 4px 4px 0px rgb(25, 25, 25) inset,
+  --toggle-boxshadow:
+    -8px -4px 8px 0px rgb(50, 50, 50), 8px 4px 12px 0px rgb(25, 25, 25),
+    4px 4px 4px 0px rgb(25, 25, 25) inset,
     -4px -4px 4px 0px rgb(50, 50, 50) inset;
-  --indicator-boxshadow: -8px -4px 8px 0px rgb(25, 25, 25),
-    8px 4px 12px 0px rgb(25, 25, 25);
+  --indicator-boxshadow:
+    -8px -4px 8px 0px rgb(25, 25, 25), 8px 4px 12px 0px rgb(25, 25, 25);
   --indicator-background: #262626;
   --ebeb-gray: #555555;
   --shadow-neomorphism: 5px 5px 15px #262626, -5px -5px 15px #555555;
@@ -319,10 +322,15 @@
 }
 
 .gradient-text-underline {
-  background-image: linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%),
+  background-image:
+    linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%),
     linear-gradient(currentColor, currentColor);
-  background-size: 100% 100%, 100% 2px;
-  background-position: 0 0, 0 100%;
+  background-size:
+    100% 100%,
+    100% 2px;
+  background-position:
+    0 0,
+    0 100%;
   background-repeat: no-repeat;
 }
 
@@ -336,7 +344,9 @@
   font-weight: 400;
   backdrop-filter: blur(6px);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 @media (max-width: 768px) {
@@ -787,8 +797,12 @@
 .threesixt-view-button:active {
   color: #357af0;
   background: #ebebeb;
-  -webkit-box-shadow: inset 5px 5px 15px #cccccc, inset -5px -5px 15px #ffffff;
-  box-shadow: inset 5px 5px 15px #cccccc, inset -5px -5px 15px #ffffff;
+  -webkit-box-shadow:
+    inset 5px 5px 15px #cccccc,
+    inset -5px -5px 15px #ffffff;
+  box-shadow:
+    inset 5px 5px 15px #cccccc,
+    inset -5px -5px 15px #ffffff;
 }
 
 @property --border-angle {
@@ -858,7 +872,8 @@
   border: 2px solid transparent;
   border-radius: 9999px;
   /* fully rounded */
-  background-image: linear-gradient(white, white),
+  background-image:
+    linear-gradient(white, white),
     linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%);
   background-origin: border-box;
   background-clip: padding-box, border-box;
@@ -867,24 +882,29 @@
 }
 
 .dark .gradient-border {
-  background-image: linear-gradient(#121212, #121212),
+  background-image:
+    linear-gradient(#121212, #121212),
     linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%);
 }
 
 .gradient-border:hover {
-  background-image: linear-gradient(#f3f3f3, #f3f3f3),
+  background-image:
+    linear-gradient(#f3f3f3, #f3f3f3),
     linear-gradient(92.9deg, #2080f9 -5.94%, #aa00f8 102.61%);
   transform: translateY(-2px);
 }
 
 .dark .gradient-border:hover {
-  background-image: linear-gradient(#1e1e1e, #1e1e1e),
+  background-image:
+    linear-gradient(#1e1e1e, #1e1e1e),
     linear-gradient(92.9deg, #2080f9 -5.94%, #aa00f8 102.61%);
 }
 
 input:-webkit-autofill,
 input:-webkit-autofill:focus {
-  transition: background-color 0s 600000s, color 0s 600000s !important;
+  transition:
+    background-color 0s 600000s,
+    color 0s 600000s !important;
 }
 
 /* Add to your global.css */
@@ -1350,7 +1370,7 @@ html {
   content: "";
   position: absolute;
   left: 0;
-  bottom: 0px; 
+  bottom: 0px;
   width: 100%;
   height: 2px;
   background: linear-gradient(92.9deg, #aa00f8 -5.94%, #2080f9 102.61%);

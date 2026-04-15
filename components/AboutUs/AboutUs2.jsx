@@ -102,14 +102,14 @@ export default function AboutUs() {
             {/* Left side - Text Content */}
             <div className="flex flex-col justify-center gap-8">
               <div>
-                <h2 className="fl1 mb-4">Mission:</h2>
+                <h2 className="fl1 mb-4">Mission</h2>
                 <p className="fl4 leading-relaxed">
                   To empower organizations to capture, move, and process massive
                   data at the edge securely, reliably, and without compromise.
                 </p>
               </div>
               <div>
-                <h2 className="fl1 mb-4">Vision:</h2>
+                <h2 className="fl1 mb-4">Vision</h2>
                 <p className="fl4 leading-relaxed">
                   A world where mission-critical environments have instant,
                   resilient access to their data, enabling faster decisions,
