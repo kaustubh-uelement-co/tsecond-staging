@@ -303,7 +303,7 @@ const ProductsEdgeHPC = () => {
     "BRYCK CUBE": {
       category: "Edge HPC",
       to: "/products/edge-hpc?tab=bryck-cube",
-      image: "/productsNewOPT/Bryck-Cubelogo.webp",
+      image: "/productsNewOPT/Bryck-Cube.webp",
       // logoimage: "/landingOPT/cube-logos.webp",
       logoimage: "/productsNewOPT/Bryck-Cubelogo.webp",
       iscube: true,

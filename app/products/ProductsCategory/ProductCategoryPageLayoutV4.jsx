@@ -86,7 +86,7 @@ const ProductsCategoryPageLayoutV4 = ({
 
               <section
                 className={`w-full text-center flex lg:flex-row  ${
-                  tabContent[activeTab.label]?.iscube
+                  tabContent[activeTab.label]?.isCubeimage
                     ? "items-center"
                     : "items-start"
                 } container-padding flex-col gap-10 lg:gap-2 lg:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60`}
@@ -156,7 +156,7 @@ const ProductsCategoryPageLayoutV4 = ({
                     </p>
                   </div>
 
-                  {tabContent[activeTab.label]?.iscube && (
+                  {tabContent[activeTab.label]?.isCubeimage && (
                     <img
                       loading="lazy"
                       src={tabContent[activeTab.label]?.isCubeimage}
@@ -174,17 +174,15 @@ const ProductsCategoryPageLayoutV4 = ({
                     src={tabContent[activeTab.label]?.image}
                     alt={activeTab.label}
                     className={`
-                  drop-shadow-md
-                  ${
-                    tabContent[activeTab.label]?.iscube
-                      ? "lg:h-16 h-8 w-auto"
-                      : tabContent[activeTab.label]?.id === "t2fx"
-                        ? "lg:h-[200px] h-[100px] lg:w-[600px] w-[200px]"
-                        : tabContent[activeTab.label]?.id === "airack"
-                          ? "lg:!h-[300px] 3xl:!h-[400px] !h-[250px]"
-                          : "lg:h-[300px] 3xl:h-[350px] h-[150px] sm:h-[225px]"
-                  }
-                `}
+    drop-shadow-md
+    ${
+      tabContent[activeTab.label]?.id === "t2fx"
+        ? "lg:h-[200px] h-[100px] lg:w-[600px] w-[200px]"
+        : tabContent[activeTab.label]?.id === "airack"
+          ? "lg:!h-[300px] 3xl:!h-[400px] !h-[250px]"
+          : "lg:h-[300px] 3xl:h-[350px] h-[150px] sm:h-[225px]"
+    }
+  `}
                   />
 
                   {tabContent[activeTab?.label]?.isAi && (

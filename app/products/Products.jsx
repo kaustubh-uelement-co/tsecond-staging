@@ -135,7 +135,7 @@ const allProducts = [
     category: "Edge HPC",
     description:
       "High-density edge storage system engineered for secure, deployable data centers",
-    img: "/productsNewOPT/Bryck-Cubelogo.webp",
+    img: "/productsNewOPT/Bryck-Cube.webp",
     logoImg: "/productsNewOPT/Bryck-Cubelogo.webp",
     link: "/products/edge-hpc?tab=bryck-cube",
   },
@@ -675,7 +675,7 @@ const StandardCard = ({ product, index }) => {
         <div className="h-48 bg-white dark:bg-[#3b3b3b] flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
           <div
             className={`relative w-full ${
-              product.name === "bryck-ai-cube" || product.name === "bryck-cube"
+              product.name === "bryck-ai-cube"
                 ? "h-[60px]"
                 : "h-full"
             }`}
