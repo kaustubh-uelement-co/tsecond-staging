@@ -23,7 +23,13 @@ const ProductsCategoryPageLayoutV4 = ({
   const [openIndex, setOpenIndex] = useState(null);
   const [openSectionTwo, setOpenSectionTwo] = useState(0);
   const [openDropdown, setOpenDropdown] = useState(false);
+  const [countryCode, setCountryCode] = useState("US");
   const dropdownRef = useRef(null);
+
+  useEffect(() => {
+    const stored = localStorage.getItem("selectedCountry");
+    setCountryCode(stored === "IN" ? "IN" : "US");
+  }, []);
 
   useEffect(() => {
     function handleClickOutside(e) {
@@ -37,6 +43,11 @@ const ProductsCategoryPageLayoutV4 = ({
   }, []);
 
   const router = useRouter();
+
+  const activeContent = tabContent[activeTab.label];
+  const resolvedDatasheet = activeContent?.datasheets
+    ? (activeContent.datasheets[countryCode] ?? activeContent.datasheets["US"])
+    : activeContent?.datasheet;
 
   const tabActiveHandler = (tab) => {
     setActiveTab(tab);
@@ -168,10 +179,10 @@ const ProductsCategoryPageLayoutV4 = ({
                     tabContent[activeTab.label]?.iscube
                       ? "lg:h-16 h-8 w-auto"
                       : tabContent[activeTab.label]?.id === "t2fx"
-                      ? "lg:h-[200px] h-[100px] lg:w-[600px] w-[200px]"
-                      : tabContent[activeTab.label]?.id === "airack"
-                      ? "lg:!h-[300px] 3xl:!h-[400px] !h-[250px]"
-                      : "lg:h-[300px] 3xl:h-[350px] h-[150px] sm:h-[225px]"
+                        ? "lg:h-[200px] h-[100px] lg:w-[600px] w-[200px]"
+                        : tabContent[activeTab.label]?.id === "airack"
+                          ? "lg:!h-[300px] 3xl:!h-[400px] !h-[250px]"
+                          : "lg:h-[300px] 3xl:h-[350px] h-[150px] sm:h-[225px]"
                   }
                 `}
                   />
@@ -211,7 +222,7 @@ const ProductsCategoryPageLayoutV4 = ({
                     <button
                       onClick={() =>
                         setOpenSectionTwo(
-                          openSectionTwo === index ? null : index
+                          openSectionTwo === index ? null : index,
                         )
                       }
                       className="fl2-1 text-[var(--black-white)] flex justify-between items-center w-full bg-white dark:bg-[#323232] py-6 rounded-[10px]"
@@ -351,17 +362,18 @@ const ProductsCategoryPageLayoutV4 = ({
                           {item.content}
                         </div>
                       </div>
-                    )
+                    ),
                   )}
                 </div>
               </section>
             )}
 
-            {tabContent[activeTab.label]?.datasheet && (
+            {/* Datasheet download button */}
+            {resolvedDatasheet && (
               <div className="gradient-btn-wrapper min-w-[170px] mx-auto mb-12 md:min-w-0">
                 <a
                   className="gradient-btn flex items-center justify-center gap-2 w-fit min-w-[170px] md:min-w-0"
-                  href={tabContent[activeTab.label]?.datasheet}
+                  href={resolvedDatasheet}
                   download
                 >
                   <FiDownloadCloud />
