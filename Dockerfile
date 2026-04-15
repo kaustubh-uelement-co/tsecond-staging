@@ -2,8 +2,6 @@
 FROM node:22-bookworm-slim AS deps
 WORKDIR /app
 
-RUN npm install -g npm@latest && npm cache clean --force
-
 COPY package*.json ./
 RUN npm ci
 
