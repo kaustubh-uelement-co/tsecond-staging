@@ -378,6 +378,11 @@ export default function Footer() {
               <div>
                 <h3 className="mb-3 fl3 !text-white">Resources</h3>
                 <ul className="!text-gray-400 space-y-2 fl4">
+                  {countryCode == "IN" && (
+                    <li className="hover:text-white cursor-pointer">
+                      <Link href={"/downloadresources"}>Download Resources</Link>
+                    </li>
+                  )}
                   {countryCode !== "IN" && (
                     <li className="hover:text-white cursor-pointer">
                       <Link href={"/procure"}>How to Procure</Link>
