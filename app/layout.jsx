@@ -88,7 +88,7 @@ export default function RootLayout({ children }) {
   };
 
   const runtimeEnvScript = `window.__ENV__ = Object.assign({}, window.__ENV__, ${JSON.stringify(
-    runtimeEnv
+    runtimeEnv,
   )});`;
 
   return (
@@ -151,7 +151,7 @@ export default function RootLayout({ children }) {
                   address: {
                     "@type": "PostalAddress",
                     streetAddress:
-                      "3rd Floor, B Wing 20, Salarpuria Sattva Knowledge Court, 21, 7th Cross Rd, Green Domain Layout, EPIP Zone, Brookefield",
+                      "Salarpuria Sattva Knowledge Court 3rd Floor, B Wing, 7th Cross Rd, Green Domain Layout, EPIP Zone, Brookefield, Bengaluru, Karnataka - 560048 (IN)",
                     addressLocality: "Bengaluru",
                     addressRegion: "Karnataka",
                     postalCode: "560048",

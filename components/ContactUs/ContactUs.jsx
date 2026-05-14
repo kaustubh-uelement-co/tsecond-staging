@@ -41,7 +41,8 @@ export default function ContactUs() {
       country: "IN",
       city: "Bangalore, India",
       address:
-        "Tsecond · 3rd Floor, B, Wing 20, Salarpuria Sattva Knowledge Court, 21, 7th Cross Rd, Green Domain Layout, EPIP Zone, Brookefield, Bengaluru, Karnataka - 560048 (India)",
+        "Salarpuria Sattva Knowledge Court 3rd Floor, B Wing, 7th Cross Rd, Green Domain Layout, EPIP Zone, Brookefield, Bengaluru, Karnataka - 560048 (IN)",
+      // "Tsecond · 3rd Floor, B, Wing 20, Salarpuria Sattva Knowledge Court, 21, 7th Cross Rd, Green Domain Layout, EPIP Zone, Brookefield, Bengaluru, Karnataka - 560048 (India)",
       map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9617024876807!2d77.70724007793858!3d12.974301354701662!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae11a0b649f9c7%3A0xba96fc48b712399f!2sTsecond!5e0!3m2!1sen!2sin!4v1758184911369!5m2!1sen!2sin",
       mapLink:
         "https://www.google.com/maps/place/Tsecond/@12.9743066,77.7072455,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae11a0b649f9c7:0xba96fc48b712399f!8m2!3d12.9743014!4d77.712111!16s%2Fg%2F11vr570bln?entry=tts&g_ep=EgoyMDI1MTIwOS4wIPu8ASoASAFQAw%3D%3D&skid=6e2108bd-29e3-4bb4-8193-bccf0d6c33a8",
