@@ -30,9 +30,9 @@ const Procure = ({ data }) => {
       },
       {
         id: 3,
-        name: "Carasoft",
+        name: "Carahsoft",
         image: "/Procure/distributor/carahsoft-logo.png",
-        text: "Carasoft",
+        text: "Carahsoft",
         slug: "https://www.carahsoft.com/tsecond",
       },
       // {
