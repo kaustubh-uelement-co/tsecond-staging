@@ -5,16 +5,16 @@ import PageLoader from "../../../components/global/PageLoder";
 import { blogData } from "../../../data/blogData";
 import BlogDetail from "@components/blog/BlogDetails";
 
-const siteUrl = "https://tsecond.ai"; // change if different
+const siteUrl = "https://tsecond.ai";
 
 function getPostBySlug(slug) {
-  // Search in main lists (articles, topBlogs, recommendations)
   const sources = [
     blogData.blogmain,
     blogData.articles,
     blogData.topBlogs,
     blogData.recommendations,
   ].filter(Boolean);
+
   for (const arr of sources) {
     const found = arr.find((p) => p.slug === slug);
     if (found) return found;
@@ -54,9 +54,6 @@ function buildJsonLd(post) {
   };
 }
 
-/**
- * generateMetadata runs on the server and returns metadata object for the App Router.
- */
 export async function generateMetadata({ params }) {
   const { slug } = params;
   const post = getPostBySlug(slug);
@@ -127,13 +124,11 @@ export default function Page({ params }) {
 
   return (
     <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)] transition-colors">
-      {/* JSON-LD is server-rendered so search engines see it */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <Suspense fallback={<PageLoader />}>
-        {/* pass post as prop so client component can use it without refetching */}
         <BlogDetail post={post} />
       </Suspense>
     </main>
