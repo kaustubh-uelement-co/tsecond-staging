@@ -34,7 +34,10 @@ const ProductsEdgeAi = () => {
       image: "/productsOPT/BRYCK-Mini.webp",
       logoimage: "/productsNewOPT/BRYCKMini_Logo.webp",
       isCube: false,
-      datasheet: "/Tsecond_BRYCK-Mini2_datasheet.pdf",
+      datasheets: {
+        IN: "/Tsecond_BRYCK-Mini_datasheet_in.pdf",
+        US: "/Tsecond_BRYCK-Mini_datasheet_us.pdf",
+      },
       description:
         "The BRYCK Mini is a groundbreaking edge AI platform that seamlessly integrates cutting-edge AI computation with high-speed NVMe storage in a rugged, portable package well-suited for diverse and challenging environments. Offering up to 832 TOPS of inferencing performance alongside 128 TB of storage throughput at 20 GB/s, it enables real-time AI processing with ultra-low latency of less than 4.7 milliseconds. The platform includes powerful ARM cores and dedicated AI accelerators, supporting popular AI frameworks for flexible deployment.",
       accordionData: [
@@ -52,7 +55,7 @@ const ProductsEdgeAi = () => {
         },
         {
           title: "Throughput",
-          content: "5+ GB/s",
+          content: "3.5+ GB/s",
         },
         {
           title: "Connector Interface",
