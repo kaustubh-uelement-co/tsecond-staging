@@ -59,7 +59,7 @@ export default function Hero() {
       mobilevideo: "/videos/tsecond-intro-mobile-v3.mp4",
       headingimg: "/landingOPT/block-hero.webp",
       title: [
-        "Enabling the global warfighter with BRYCK",
+        "Enabling Mission-Critical teams with BRYCK",
         "Designed for Tactical Edge.",
         "Air-gapped AI Infrastructure.",
         "Ready for the Mission.",
@@ -76,7 +76,7 @@ export default function Hero() {
       mobilevideo: "/videos/tsecond-intro-mobile-v3.mp4",
       headingimg: "/landingOPT/block-hero.webp",
       title: [
-        "Enabling the global warfighter with BRYCK",
+        "Enabling Mission-Critical teams with BRYCK",
         "Designed for Tactical Edge.",
         "Air-gapped AI Infrastructure.",
         "Ready for the Mission.",
@@ -93,7 +93,7 @@ export default function Hero() {
       mobilevideo: "/videos/tsecond-intro-mobile-v3.mp4",
       headingimg: "/landingOPT/block-hero.webp",
       title: [
-        "Enabling the global warfighter with BRYCK",
+        "Enabling Mission-Critical teams with BRYCK",
         "Designed for Tactical Edge.",
         "Air-gapped AI Infrastructure.",
         "Ready for the Mission.",
