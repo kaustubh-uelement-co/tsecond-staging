@@ -9,6 +9,7 @@ const tabs = [
   // { label: "BRYCK AI CUBE", value: "bryck-ai-cube" },
   { label: "BRYCK Mini", value: "bryck-mini" },
   { label: "BRYCK AI Mini GPU", value: "bryck-ai-mini-gpu" },
+  { label: "BRYCK Micro R", value: "bryck-micro-r" },
   // { label: "BRYCK AI Mini", value: "bryck-ai-mini" },
   // { label: "BRYCK AI", value: "bryck-ai" },
   // { label: "BRYCK Edge HPC", value: "bryck-edge-hpc" },
@@ -331,6 +332,226 @@ const ProductsEdgeAi = () => {
         {
           title: "Advanced AI Software Stack",
           desc: "Includes SDKs for CUDA, TensorFlow, PyTorch and ONNX frameworks, with pre-trained models for FP32/16 and INT8/4 precision, enabling instant processing of edge data.",
+        },
+      ],
+      deploymentReadyPlatforms: [],
+    },
+
+    "BRYCK Micro R": {
+      category: "Edge AI",
+      to: "/products/edge-ai?tab=bryck-micro-r",
+      image: "/productsOPT/BRYCK-Micro-R.png",
+      logoimage: "/productsNewOPT/BRYCK-Micro-R_logo.webp",
+      isCube: false,
+      datasheet: "/Tsecond_BRYCK Micro-R_Datasheet.pdf",
+      description:
+        "Mounted directly on the platform, BRYCK Micro-R turns raw vehicles and sensor data into actionable diagnostics in real time. It delivers embedded AI inferencing, predictive fault detection, and CAN bus-level visibility in a compact, MIL-STD-hardened node built for degraded and contested environments.",
+      accordionData: [
+        {
+          title: "PROCESSOR",
+          content: "INTEL XEON, 4 CORES/ 8 THREADS",
+        },
+        {
+          title: "MEMORY",
+          content: "16GB",
+        },
+        {
+          title: "NETWORK",
+          content: "1 Gbe",
+        },
+        {
+          title: "WIRELESS NETWORK",
+          content: "802.11 WIFI",
+        },
+        {
+          title: "I/O PORTS",
+          content: "1x USB 3.0, 1x RS-232",
+        },
+        {
+          title: "NON-VOLATILE FLASH",
+          content: "60GB",
+        },
+        {
+          title: "CAN BUS",
+          content: "2 CAN Bus",
+        },
+        {
+          title: "SOFTWARE",
+          content: "API BASED PREDICTIVE MAINTENANCE SOFTWARE",
+        },
+        {
+          title: "AI PROCESSING",
+          content: "AI ACCELERATORS",
+        },
+        {
+          title: "POWER",
+          content: "12V",
+        },
+        {
+          title: "DIMENSIONS",
+          content: '5" x 5" x 2.5"',
+        },
+        {
+          title: "WEIGHT",
+          content: "2 lbs",
+        },
+        {
+          title: "OPERATING TEMPERATURE",
+          content: "-40°C to +85°C",
+        },
+        {
+          title: "MIL-STD",
+          content: "MIL-STD-810H, MIL-STD-461E",
+        },
+      ],
+      sections: [
+        {
+          image: "/productsOPT/subpage/block-image.webp",
+          heading: "Telemetry and Health-Monitoring at the Point of Need",
+          subDesc:
+            "Ruggedized edge computing telemetry and health-monitoring platform designed for real-time mission readiness and vehicle diagnostics.",
+          texts: [
+            {
+              title: "Open Architecture & Modern APIs",
+              content:
+                "Standardized interface layer supporting gRPC, MQTT, WebSockets, GraphQL, and MCP, letting third-party military software and command systems pull live or historical telemetry on demand.",
+            },
+            {
+              title: "Continuous, Low-Signature Transmission",
+              content:
+                "Transmits health reports continuously, stationary or in motion, using a low-RF/EM signature profile that protects host platform security.",
+            },
+            {
+              title: "Constrained-Network Optimization",
+              content:
+                "Low-overhead data encapsulation compresses and structures telemetry and alerts to run flawlessly over narrow, low-bandwidth tactical links.",
+            },
+            {
+              title: "Edge AI Inferencing via BRYCK OS",
+              content:
+                "Runs predictive sustainment and ML models locally on high-frequency CAN bus data. Eliminating cloud or reach-back dependency.",
+            },
+          ],
+        },
+        {
+          image: "/productsOPT/subpage/block-u.2-device-ad.webp",
+          heading: "Key Capabilities & Technical Features",
+          subDesc:
+            "BRYCK Micro-R is a ruggedized, edge-computing telemetry and health-monitoring platform designed for real-time mission readiness and vehicle diagnostics.",
+          paragraphs: [
+            "Built specifically for degraded, contested, and operationally complex environments, the BRYCK Micro-R bridges complex on-platform sensor data with the broader tactical network.",
+          ],
+          items: [
+            {
+              title: "Hardware-Level Encapsulation",
+              content:
+                "The Bryck Micro-R's dedicated Intelligent I/O Coprocessor fully offloads serialization and physical transmission from the host OS. The host CPU packs telemetry is packed into compact formats (Protobuf, MessagePack, DDS) and delivered via zero-copy, sub-microsecond handoff straight to memory-mapped registers over a stackable PCIe bus.",
+            },
+            {
+              title: "RF Signature Minimization",
+              content:
+                "Three layers of physical defense keep high-frequency computing noise from ever reaching the outside world.",
+            },
+            {
+              title: "Combat-Rugged Power & Resilience",
+              content:
+                'Engineered to survive directly on unstable tactical vehicle grids, the platform operates flawlessly on "dirty" power with built-in protection against severe voltage fluctuations and abrupt ungraceful shutdowns.',
+            },
+            {
+              title: "MIL-STD-810H Compliance & Structural Ruggedization",
+              content:
+                "Built to meet MIL-STD-810H standards for extreme shock and vibration, the chassis ensures uninterrupted hardware performance and structural integrity when hard-mounted directly to high-impact vehicle frames and hulls.",
+            },
+            {
+              title: "Turnkey Physical & Logical Integration",
+              content:
+                "Delivered as a comprehensive, mission-ready deployment, the solution includes all necessary ruggedized cabling, software drivers, and network bridging components required to interface directly with vehicle communication stacks.",
+            },
+          ],
+        },
+      ],
+      hero: {
+        title: "Telemetry and Health-Monitoring at the Point of Need",
+        desc: "Ruggedized edge computing telemetry and health-monitoring platform designed for real-time mission readiness and vehicle diagnostics.",
+        desc2:
+          "Mounted directly on the platform, BRYCK Micro-R turns raw vehicles and sensor data into actionable diagnostics in real time.",
+        desc3:
+          "Built specifically for degraded, contested, and operationally complex environments, the BRYCK Micro-R bridges complex on-platform sensor data with the broader tactical network.",
+      },
+      sectionTwo: [
+        {
+          title: "Open Architecture & Modern APIs",
+          desc: "Standardized interface layer supporting gRPC, MQTT, WebSockets, GraphQL, and MCP, letting third-party military software and command systems pull live or historical telemetry on demand.",
+        },
+        {
+          title: "Continuous, Low-Signature Transmission",
+          desc: "Transmits health reports continuously, stationary or in motion, using a low-RF/EM signature profile that protects host platform security.",
+        },
+        {
+          title: "Constrained-Network Optimization",
+          desc: "Low-overhead data encapsulation compresses and structures telemetry and alerts to run flawlessly over narrow, low-bandwidth tactical links.",
+        },
+        {
+          title: "Turnkey Physical & Logical Integration",
+          desc: "Delivered as a comprehensive, mission-ready deployment, the solution includes all necessary ruggedized cabling, software drivers, and network bridging components required to interface directly with vehicle communication stacks.",
+        },
+        {
+          title: "Combat-Rugged Power & Resilience",
+          desc: 'Engineered to survive directly on unstable tactical vehicle grids, the platform operates flawlessly on "dirty" power with built-in protection against severe voltage fluctuations and abrupt ungraceful shutdowns.',
+        },
+        {
+          title: "MIL-STD-810H Compliance & Structural Ruggedization",
+          desc: "Built to meet MIL-STD-810H standards for extreme shock and vibration, the chassis ensures uninterrupted hardware performance and structural integrity when hard-mounted directly to high-impact vehicle frames and hulls.",
+        },
+        {
+          title: "Edge AI Inferencing via BRYCK OS",
+          desc: "Powered by the BRYCK OS embedded software stack, the platform features local, low-latency AI inferencing capabilities. This allows the system to run complex predictive sustainment and machine learning models directly at the edge, analyzing high-frequency CAN bus data locally without relying on cloud or reach-back connectivity.",
+        },
+        {
+          title: "Hardware-Level Encapsulation",
+          desc: "The Bryck Micro-R's dedicated Intelligent I/O Coprocessor fully offloads serialization and physical transmission from the host OS. The host CPU packs telemetry is packed into compact formats (Protobuf, MessagePack, DDS) and delivered via zero-copy, sub-microsecond handoff straight to memory-mapped registers over a stackable PCIe bus. This eliminates kernel drivers and completely insulates mission-critical links from OS jitter and thread interrupts.",
+        },
+        {
+          title: "RF Signature Minimization",
+          desc: "Three layers of physical defense keep high-frequency computing noise from ever reaching the outside world. Galvanic isolation and low-slew-rate transceivers smooth every signal transition, stopping external deployment cabling from radiating unwanted RF. A milled aluminum Faraday cage locks the stack down, while multi-stage Pi-filters built into the rugged connector bulkheads scrub out any remaining EMI at the source.",
+        },
+      ],
+      keycapabilities: [
+        {
+          title: "Open Architecture & Modern APIs",
+          desc: "Standardized interface layer supporting gRPC, MQTT, WebSockets, GraphQL, and MCP, letting third-party military software and command systems pull live or historical telemetry on demand.",
+        },
+        {
+          title: "Continuous, Low-Signature Transmission",
+          desc: "Transmits health reports continuously, stationary or in motion, using a low-RF/EM signature profile that protects host platform security.",
+        },
+        {
+          title: "Constrained-Network Optimization",
+          desc: "Low-overhead data encapsulation compresses and structures telemetry and alerts to run flawlessly over narrow, low-bandwidth tactical links.",
+        },
+        {
+          title: "Turnkey Physical & Logical Integration",
+          desc: "Delivered as a comprehensive, mission-ready deployment, the solution includes all necessary ruggedized cabling, software drivers, and network bridging components required to interface directly with vehicle communication stacks.",
+        },
+        {
+          title: "Combat-Rugged Power & Resilience",
+          desc: 'Engineered to survive directly on unstable tactical vehicle grids, the platform operates flawlessly on "dirty" power with built-in protection against severe voltage fluctuations and abrupt ungraceful shutdowns.',
+        },
+        {
+          title: "MIL-STD-810H Compliance & Structural Ruggedization",
+          desc: "Built to meet MIL-STD-810H standards for extreme shock and vibration, the chassis ensures uninterrupted hardware performance and structural integrity when hard-mounted directly to high-impact vehicle frames and hulls.",
+        },
+        {
+          title: "Edge AI Inferencing via BRYCK OS",
+          desc: "Powered by the BRYCK OS embedded software stack, the platform features local, low-latency AI inferencing capabilities. This allows the system to run complex predictive sustainment and machine learning models directly at the edge, analyzing high-frequency CAN bus data locally without relying on cloud or reach-back connectivity.",
+        },
+        {
+          title: "Hardware-Level Encapsulation",
+          desc: "The Bryck Micro-R's dedicated Intelligent I/O Coprocessor fully offloads serialization and physical transmission from the host OS. The host CPU packs telemetry is packed into compact formats (Protobuf, MessagePack, DDS) and delivered via zero-copy, sub-microsecond handoff straight to memory-mapped registers over a stackable PCIe bus. This eliminates kernel drivers and completely insulates mission-critical links from OS jitter and thread interrupts.",
+        },
+        {
+          title: "RF Signature Minimization",
+          desc: "Three layers of physical defense keep high-frequency computing noise from ever reaching the outside world. Galvanic isolation and low-slew-rate transceivers smooth every signal transition, stopping external deployment cabling from radiating unwanted RF. A milled aluminum Faraday cage locks the stack down, while multi-stage Pi-filters built into the rugged connector bulkheads scrub out any remaining EMI at the source.",
         },
       ],
       deploymentReadyPlatforms: [],
