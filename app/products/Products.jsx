@@ -43,7 +43,7 @@ const allProducts = [
     category: "Edge AI",
     description:
       "Ruggedized edge computing telemetry and health-monitoring platform designed for real-time mission readiness and vehicle diagnostics.",
-    img: "/productsOPT/BRYCK-MICRO-R.png",
+    img: "/productsOPT/BRYCK-MICRO-R.webp",
     logoImg: "/productsNewOPT/BRYCK-Micro-R_logo.webp",
     link: "/products/edge-ai?tab=bryck-micro-r",
   },

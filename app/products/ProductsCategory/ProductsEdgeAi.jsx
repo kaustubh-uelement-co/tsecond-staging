@@ -340,7 +340,7 @@ const ProductsEdgeAi = () => {
     "BRYCK Micro R": {
       category: "Edge AI",
       to: "/products/edge-ai?tab=bryck-micro-r",
-      image: "/productsOPT/BRYCK-Micro-R.png",
+      image: "/productsOPT/BRYCK-Micro-R.webp",
       logoimage: "/productsNewOPT/BRYCK-Micro-R_logo.webp",
       isCube: false,
       datasheet: "/Tsecond_BRYCK Micro-R_Datasheet.pdf",
