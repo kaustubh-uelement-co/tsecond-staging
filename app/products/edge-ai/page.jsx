@@ -23,7 +23,7 @@ const productsData = {
     title: "BRYCK Micro-R | Tsecond",
     description:
       "Ruggedized edge computing telemetry and health-monitoring platform designed for real-time mission readiness and vehicle diagnostics.",
-    image: "https://tsecond.ai/productsOPT/BRYCK-MICRO-R.webp",
+    image: "https://tsecond.ai/productsOPT/BRYCK_Micro-R.webp",
     url: "https://tsecond.ai/products/edge-ai?tab=bryck-micro-r",
   },
   // "bryck-ai-mini": {
