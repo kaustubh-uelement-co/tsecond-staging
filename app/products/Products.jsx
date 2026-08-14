@@ -36,6 +36,17 @@ const allProducts = [
     logoImg: "/productsNewOPT/BRYCK-AI-Gpu-logo.webp",
     link: "/products/edge-ai?tab=bryck-ai-mini-gpu",
   },
+  {
+    name: "bryck-micro-r",
+    displayName: "BRYCK Micro-R",
+    title: "Telemetry and Health-Monitoring at the Point of Need",
+    category: "Edge AI",
+    description:
+      "Ruggedized edge computing telemetry and health-monitoring platform designed for real-time mission readiness and vehicle diagnostics.",
+    img: "/productsOPT/BRYCK_Micro-R.webp",
+    logoImg: "/productsNewOPT/BRYCK-Micro-R_logo.webp",
+    link: "/products/edge-ai?tab=bryck-micro-r",
+  },
   // {
   //   name: "bryck-ai-mini",
   //   displayName: "BRYCK AI Mini",
@@ -675,9 +686,7 @@ const StandardCard = ({ product, index }) => {
         <div className="h-48 bg-white dark:bg-[#3b3b3b] flex items-center justify-center p-4 flex-shrink-0 rounded-[4px]">
           <div
             className={`relative w-full ${
-              product.name === "bryck-ai-cube"
-                ? "h-[60px]"
-                : "h-full"
+              product.name === "bryck-ai-cube" ? "h-[60px]" : "h-full"
             }`}
           >
             <Image

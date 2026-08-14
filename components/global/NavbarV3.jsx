@@ -130,6 +130,11 @@ const NavbarV3 = () => {
               name: "BRYCK AI Mini GPU",
               desc: "GPU accelerated edge AI",
             },
+            {
+              id: "bryck-micro-r",
+              name: "BRYCK Micro-R",
+              desc: "Micro edge compute",
+            },
             // {
             //   id: "bryck-ai-mini",
             //   name: "BRYCK AI Mini",

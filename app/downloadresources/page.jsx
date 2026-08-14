@@ -151,8 +151,6 @@ const page = () => {
         <div className="absolute inset-0 bg-black/45" />
 
         <div className="relative z-10 container-padding pt-6 md:pt-8 pb-18 md:pb-24">
-          
-
           <div className="mx-auto mt-12 md:mt-18 max-w-[920px] text-center">
             <div className="mb-5 inline-flex rounded-full border border-white/15 bg-white/10 px-4 py-2 fl4 !text-white/85 backdrop-blur-md">
               Secure access portal
