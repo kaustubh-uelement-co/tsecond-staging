@@ -39,7 +39,8 @@ const allProducts = [
   {
     name: "bryck-micro-r",
     displayName: "BRYCK Micro-R",
-    title: "Telemetry and Health-Monitoring at the Point of Need",
+    title:
+      "Telemetry and health monitoring of tactical trucks for predictive sustainment",
     category: "Edge AI",
     description:
       "Ruggedized edge computing telemetry and health-monitoring platform designed for real-time mission readiness and vehicle diagnostics.",
