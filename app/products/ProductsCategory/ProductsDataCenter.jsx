@@ -492,12 +492,16 @@ const ProductsDataCenter = () => {
     //     {
     //       title: "Performance (All Flash)",
     //       content:
-    //         "30 GB/sec (Scales 10 GB/secs per node addition). Supports up to 10,000 containers with NFS, SMB, RDMA, S3 & POSIX file access protocols",
+    //         "30 GB/sec (Scales 10 GB/secs per node addition). Supports up to 10,000 containers",
     //     },
     //     {
     //       title: "Performance (Spinning Media)",
     //       content:
-    //         "3 GB/sec (Scales 1 GB/sec per node addition). Supports up to 10,000 containers with NFS, SMB, RDMA, S3 & POSIX file access protocols",
+    //         "3 GB/sec (Scales 1 GB/sec per node addition). Supports up to 10,000 containers",
+    //     },
+    //     {
+    //       title: "Protocols",
+    //       content: "NVMe-oF, iSCSI, NFS, SMB, RDMA, S3 & POSIX file access",
     //     },
     //   ],
     //   sections: [
