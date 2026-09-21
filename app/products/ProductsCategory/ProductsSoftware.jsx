@@ -27,7 +27,10 @@ const ProductsSoftware = () => {
       to: "/products/software?tab=bronto-stor",
       image: "/dashboarddemoOPT/bronto-stor (2)v2.webp",
       logoimage: "/productsNewOPT/BRONTO_STORlogo.webp",
-      datasheet: "/Tsecond_BRONTO-STOR_datasheet.pdf",
+      datasheets: {
+        IN: "/Tsecond_BRONTO-STOR_datasheet_in.pdf",
+        US: "/Tsecond_BRONTO-STOR_datasheet_us.pdf",
+      },
       description:
         "BRYCK Bronto Stor is a rugged, compact and high-performance AI inferencing platform integrated with high-speed data storage designed for edge environments such as drones, robotics, autonomous vehicles and video cameras. It provides a small form factor solution delivering unmatched edge AI compute with integrated NVMe storage, enabling real-time inference at the edge where data is generated, reducing dependency on cloud connectivity and data centers.",
       accordionData: [
