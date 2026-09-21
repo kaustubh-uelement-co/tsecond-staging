@@ -86,6 +86,10 @@ export default function Careers() {
     { label: "Sales", value: "Sales" },
     { label: "Marketing", value: "Marketing" },
     { label: "Engineering", value: "Engineering" },
+    { label: "Operations", value: "Operations" },
+    { label: "Finance", value: "Finance" },
+    { label: "Human Resources", value: "Human Resources" },
+    { label: "Legal", value: "Legal" },
   ];
 
   // useEffect(() => {

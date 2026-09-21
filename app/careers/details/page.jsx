@@ -8,9 +8,9 @@ import CareerDetails from "@components/CareersPage/CareerDetails";
 const siteUrl = "https://tsecond.ai"; // change if different
 
 function getJobById(id) {
-  const idx = Number.isFinite(id) ? id : NaN;
-  if (Number.isNaN(idx) || idx < 0 || idx >= jobsData.length) return null;
-  return jobsData[idx];
+  const numId = Number.isFinite(id) ? id : NaN;
+  if (Number.isNaN(numId)) return null;
+  return jobsData.find((j) => j.id === numId) || null;
 }
 
 function buildJsonLd(job, url) {

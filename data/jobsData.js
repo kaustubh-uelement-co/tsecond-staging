@@ -1,6 +1,1076 @@
 export const jobsData = [
   {
-  id: 0,
+    id: 0,
+    title: "Accountant",
+    location: "Nagpur, India",
+    sitting: "office",
+    country: "India",
+    experience: "3+ Years",
+    jobType: "Full Time",
+    Department: "Finance",
+    reporting: "Sr Manager, Finance & Legal",
+
+    summary: `Own day-to-day accounting operations for Tsecond's India entity, ensuring accurate books, timely compliance, and reliable financial reporting. This is a hands-on role for a detail-oriented accountant who can manage core accounting processes independently while working closely with the broader finance team.`,
+
+    responsibilities: [
+      "Own day-to-day bookkeeping, accounts payable, and accounts receivable for the India entity",
+      "Prepare monthly, quarterly, and annual financial statements",
+      "Ensure timely statutory compliance, including GST, TDS, and other India tax filings",
+      "Support budgeting, forecasting, and variance analysis",
+      "Reconcile accounts and resolve discrepancies in a timely manner",
+      "Coordinate with other Team members of all Tsecond locations",
+      "Coordinate with external auditors and consultants during audits and filings",
+      "Maintain accurate financial records and documentation in line with company policy",
+      "Support the Sr Manager, Finance & Legal on ad hoc financial analysis and reporting",
+    ],
+
+    requiredSkills: [
+      "3+ years in an accounting role, ideally in a technology or growing organisation",
+      "Strong knowledge of Indian accounting standards and statutory compliance requirements",
+      "Hands-on experience with accounting software, ZOHO ERP systems",
+      "Proficient experience of MS Excel, Word and Power Point",
+      "Strong attention to detail and accuracy in financial reporting",
+      "Good understanding of GST, TDS, and other India-specific tax requirements",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Accounting, Finance, or a related field; CA-Inter or equivalent a plus",
+    ],
+
+    preferredSkills: [
+      "Experience in a fast-growing technology or engineering company",
+      "Experience supporting statutory or external audits end-to-end",
+      "Familiarity with multi-entity or cross-border accounting",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 1,
+    title: "Accountant",
+    location: "San Jose, CA, USA",
+    sitting: "office",
+    country: "USA",
+    experience: "3+ Years",
+    jobType: "Full Time",
+    Department: "Finance",
+    reporting: "Sr Manager, Finance & Legal",
+
+    summary: `Own day-to-day accounting operations for Tsecond's US entity, ensuring accurate books, timely compliance, and reliable financial reporting. This is a hands-on role for a detail-oriented accountant who can manage core accounting processes independently while working closely with the broader finance team.`,
+
+    responsibilities: [
+      "Own day-to-day bookkeeping, accounts payable, and accounts receivable for the US entity",
+      "Prepare monthly, quarterly, and annual financial statements",
+      "Ensure timely compliance with US tax filings and regulatory requirements",
+      "Support budgeting, forecasting, and variance analysis",
+      "Reconcile accounts and resolve discrepancies in a timely manner",
+      "Coordinate with external auditors and tax consultants during audits and filings",
+      "Coordinate with other Team members of all Tsecond locations",
+      "Maintain accurate financial records and documentation in line with company policy",
+      "Support the Sr Manager, Finance & Legal on ad hoc financial analysis and reporting",
+    ],
+
+    requiredSkills: [
+      "3+ years in an accounting role, ideally in a technology or growing organisation",
+      "Strong knowledge of US GAAP and tax compliance requirements",
+      "Hands-on experience with accounting software, ZOHO and ERP systems",
+      "Strong attention to detail and accuracy in financial reporting",
+      "Excellent written and spoken English",
+      "Proficient experience of MS Excel, Word and Power Point",
+      "Bachelor's degree in Accounting, Finance, or a related field; CPA track a plus",
+    ],
+
+    preferredSkills: [
+      "Experience in a fast-growing technology or engineering company",
+      "Experience supporting statutory or external audits end-to-end",
+      "Familiarity with multi-entity or cross-border accounting alongside India operations",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 2,
+    title: "Admin",
+    location: "Nagpur, India",
+    sitting: "office",
+    country: "India",
+    experience: "2+ Years",
+    jobType: "Full Time",
+    Department: "Human Resources",
+    reporting: "Sr Manager, Sales Ops",
+
+    summary: `Support HR and administrative operations at Tsecond's Nagpur site, keeping personnel records and day-to-day office administration running smoothly for a growing team. This is a hands-on role for someone organised and reliable who can manage HR recordkeeping alongside general office support.`,
+
+    responsibilities: [
+      "Compile, maintain, and update personnel records for employees at the Nagpur site",
+      "Process new-hire, transfer, and documentation paperwork accurately and on time",
+      "Support onboarding logistics for new employees at the site",
+      "Provide employees with information on policies, benefits, and HR processes",
+      "Manage day-to-day office administration, supplies, and facility upkeep",
+      "Coordinate with vendors for office maintenance, supplies, and services",
+      "Maintain administrative and HR records and documentation",
+      "Support scheduling and logistics for internal meetings and events",
+      "Handle courier, mail, and general office correspondence",
+    ],
+
+    requiredSkills: [
+      "2+ years in an HR assistant, HR coordination, or administrative role",
+      "Experience maintaining personnel records and documentation",
+      "Strong organisational skills and attention to detail",
+      "Comfortable managing multiple tasks in a fast-paced environment",
+      "Good communication skills, both written and verbal",
+      "Proficiency with basic office and productivity tools",
+      "Excellent written and spoken English",
+      "Experience with Zoho People or similar HRIS platforms",
+    ],
+
+    preferredSkills: [
+      "Experience in HR administration or office administration at a growing technology company",
+      "Familiarity with vendor and facility management",
+      "Bachelor's degree in any field, or equivalent experience",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 3,
+    title: "Chief Financial Officer",
+    location: "San Jose, CA, USA",
+    sitting: "Hybrid",
+    country: "USA",
+    experience: "15+ Years",
+    jobType: "Full Time",
+    Department: "Finance",
+    reporting: "Chief Executive Officer",
+
+    summary: `Lead Tsecond's global finance function, owning financial strategy, planning, reporting, and compliance across all regions. This is a senior executive role for a finance leader who can build financial discipline and infrastructure to support rapid growth, while partnering closely with the CEO and executive team on strategic and capital decisions.`,
+
+    responsibilities: [
+      "Own global financial strategy, planning, and reporting for Tsecond",
+      "Lead finance, accounting, and legal/compliance teams across all regions",
+      "Own relationships with investors, lenders, and other financial stakeholders",
+      "Drive budgeting, forecasting, and financial performance management company-wide",
+      "Ensure robust financial controls, compliance, and governance across all entities",
+      "Partner with the CEO and executive team on fundraising, M&A, and capital strategy",
+      "Own board-level financial reporting and strategic financial planning",
+      "Build and scale the finance organization as the company grows across regions",
+      "Oversee tax, treasury, and risk management strategy globally",
+    ],
+
+    requiredSkills: [
+      "15+ years in senior finance leadership roles, with experience scaling a finance function globally",
+      "Proven track record owning financial strategy, reporting, and compliance at a growing company",
+      "Strong experience with fundraising, investor relations, or capital markets",
+      "Excellent executive presence and board-level communication skills",
+      "Strong people leadership experience across multi-regional finance teams",
+      "Deep command of corporate financial modeling — P&L, Balance Sheet, and Cash Flow — with hands-on experience driving near and long-term forecasting",
+      "Excellent written and spoken English",
+      "CA+ CPA, or equivalent qualification; MBA or advanced degree preferred",
+    ],
+
+    preferredSkills: [
+      "Experience in a technology, hardware, or deep-tech company",
+      "Experience managing finance across both US and India operations",
+      "Experience supporting defense or government contract compliance requirements",
+      "Prior experience as a CFO or senior finance executive in a scaling company",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defense solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 4,
+    title: "Chief Operating Officer",
+    location: "San Jose, CA, USA",
+    sitting: "office",
+    country: "USA",
+    experience: "12+ Years",
+    jobType: "Full Time",
+    Department: "Operations",
+    reporting: "Chief Executive Officer",
+
+    summary: `Your goal will be to architect and scale the operational backbone of the company, serving as both a strategic partner to the CEO and the driving force behind day-to-day execution. You will be the systems thinker and team builder who thrives in ambiguity, brings structure without bureaucracy, and knows how to move a scaling organization from founder-led operations to repeatable, measurable performance, globally.`,
+
+    responsibilities: [
+      `<strong>Strategic Planning & Executive Partnership</strong>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li>Partner with the CEO on corporate strategy, organizational design, and capital allocation — translating long-term vision into near-term operational priorities and resource plans.</li>
+        <li>Own the analytical output and support the development of materials for Management Reviews, Quarterly Business Reviews, and Board of Directors Meetings.</li>
+      </ul>`,
+      `<strong>Operational Infrastructure & Process Excellence</strong>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li>Design and implement scalable systems, workflows, and policies across order-to-cash, supply chain, fulfillment, and customer delivery that can support the company through its next stage of growth.</li>
+        <li>Evolve operational tools and internal controls to ensure best-in-class discipline, data integrity, and forecast reliability as the organization scales.</li>
+      </ul>`,
+      `<strong>Performance Management & Accountability</strong>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li>Develop and own company-wide operational KPIs, reporting cadence, and business review rhythms — ensuring visibility into performance drivers, capacity constraints and their impact on revenue, margins, and delivery timelines. Partner with the CFO on financial planning and drive cost discipline across the company.</li>
+      </ul>`,
+      `<strong>People & Organization Building</strong>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li>Build, mentor, and scale high-performing teams across operations, logistics, sales, manufacturing, supply chain and support — creating a culture of ownership, execution excellence, and cross-functional collaboration.</li>
+      </ul>`,
+      `<strong>Risk, Compliance & Governance</strong>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li>Develop risk management and business continuity strategies across all operational areas. Ensure governance and regulatory compliance across domestic and international entities, including applicable export controls and certification requirements.</li>
+      </ul>`,
+      `<strong>Market & Ecosystem Intelligence</strong>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li>Evaluate market dynamics, vendor landscapes, and partner ecosystems to identify operational leverage points, recognize emerging threats, and single out remarkable growth opportunities.</li>
+      </ul>`,
+    ],
+
+    requiredSkills: [
+      "12+ years in senior operations leadership roles, with experience scaling a multi-site organization",
+      "Proven track record owning operations across engineering, manufacturing, and supply chain functions",
+      "Strong experience managing cross-border operations, ideally spanning the US and India",
+      "Excellent executive presence and board-level communication skills",
+      "Strong people leadership experience, including managing senior leaders and cross-functional teams",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Business, Engineering, or a related field, or equivalent experience",
+    ],
+
+    preferredSkills: [
+      "Experience in a hardware, deep-tech, or defense-related organization",
+      "Experience scaling operations across both US and India geographies",
+      "MBA or other advanced degree, or equivalent experience",
+      "Prior experience as a COO or senior operations executive in a scaling company",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defense solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 5,
+    title: "Executive Assistant",
+    location: "Nagpur, India",
+    sitting: "office",
+    country: "India",
+    experience: "3+ Years",
+    jobType: "Full Time",
+    Department: "Operations",
+    reporting: "Chief Business Officer",
+
+    summary: `Support Tsecond's leadership with high-quality executive assistance, keeping schedules, communications, and priorities running smoothly. This is a hands-on role for someone highly organised, discreet, and proactive, who can anticipate needs and manage details so leadership can focus on the business. As this role supports a San Francisco Bay Area-based executive, it requires meaningful overlap with US Pacific Time / West Coast working hours.`,
+
+    responsibilities: [
+      "Manage calendars, scheduling, and travel logistics for senior leadership",
+      "Coordinate meetings, prepare agendas, and follow up on action items",
+      "Handle confidential correspondence and communications with professionalism and discretion",
+      "Support preparation of presentations, reports, and leadership communications",
+      "Coordinate logistics for leadership visits, offsites, and internal events",
+      "Track and follow up on key deadlines and priorities on behalf of leadership",
+      "Liaise with internal teams and external stakeholders on leadership's behalf",
+      "Manage expense reporting and administrative processes for leadership",
+    ],
+
+    requiredSkills: [
+      "3+ years supporting senior leadership as an executive assistant or similar role",
+      "Excellent organisational skills and strong attention to detail",
+      "Strong written and verbal communication skills",
+      "High degree of discretion and professionalism handling confidential information",
+      "Comfortable managing multiple priorities in a fast-moving environment",
+      "Strong proficiency with calendar, email, and productivity tools",
+      "Excellent written and spoken English",
+      "Bachelor's degree, or equivalent experience",
+    ],
+
+    preferredSkills: [
+      "Experience supporting leadership in a technology or fast-growing organisation",
+      "Experience coordinating travel and logistics across multiple geographies",
+      "Familiarity with expense management and administrative systems",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organisation at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organisations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 6,
+    title: "Federal Account Executive",
+    location: "Washington, DC, USA",
+    sitting: "office",
+    country: "USA",
+    experience: "6+ Years",
+    jobType: "Full Time",
+    Department: "Sales",
+    reporting: "President, US",
+
+    summary: `Own new business and account growth across Tsecond's federal government customers, navigating complex procurement processes to close mission-critical deals. This is a hands-on, quota-carrying role for a seller experienced in federal sales cycles who can build trusted relationships across government agencies and prime contractors.`,
+
+    responsibilities: [
+      "Own the federal government sales pipeline, from prospecting through close",
+      "Navigate federal procurement processes, including RFPs, contract vehicles, and compliance requirements",
+      "Build and maintain relationships with key federal agency stakeholders and prime contractors",
+      "Partner with presales and technical teams to shape federal-specific solution positioning",
+      "Own accurate forecasting and pipeline reporting for the federal segment",
+      "Represent Tsecond at federal industry events and government engagement forums",
+      "Coordinate with legal and compliance teams on federal contracting requirements",
+      "Provide market feedback on federal customer needs to product and leadership",
+    ],
+
+    requiredSkills: [
+      "6+ years in federal government sales, with a track record of closing complex federal deals",
+      "Strong understanding of federal procurement processes and contract vehicles",
+      "Established relationships within relevant federal agencies or the federal contracting ecosystem",
+      "Proven ability to navigate long, complex sales cycles",
+      "Strong negotiation and stakeholder management skills",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Business or a related field",
+      "Proficiency with Microsoft Office tools (Word, Excel, PowerPoint, Outlook)",
+      "U.S. Citizenship is required for this position due to the nature of federal government contract work",
+    ],
+
+    preferredSkills: [
+      "Experience selling data infrastructure, security, or related deep-tech products to federal customers",
+      "Existing security clearance or eligibility",
+      "Experience working with system integrators or prime contractors on federal deals",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defense solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 7,
+    title: "Head of Manufacturing & Procurement",
+    location: "Nagpur / Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "10+ Years",
+    jobType: "Full Time",
+    Department: "Operations",
+    reporting: "Chief Business Officer",
+
+    summary: `Own manufacturing strategy and procurement operations across Tsecond's production sites, ensuring the company can reliably build and source what it needs to scale. This is a senior leadership role for someone who can balance production execution with strategic supplier relationships, cost management, and supply chain resilience.`,
+
+    responsibilities: [
+      "Ensure supply chain resilience and contingency planning for critical components",
+      "Own overall manufacturing strategy and procurement operations across Tsecond's sites",
+      "Lead and develop production leadership, including the Production Head function",
+      "Build and manage strategic supplier and vendor relationships for components and materials",
+      "Own procurement budgets, cost negotiation, and supply chain risk management",
+      "Drive continuous improvement in manufacturing quality, yield, and efficiency",
+      "Partner with engineering on design-for-manufacturing and new product introduction",
+      "Report on manufacturing and procurement performance to executive leadership",
+      "Plan capacity and infrastructure needs as production scales",
+    ],
+
+    requiredSkills: [
+      "10+ years in manufacturing operations and/or procurement leadership roles",
+      "Proven track record managing production operations and supplier relationships at scale",
+      "Strong negotiation and vendor management skills",
+      "Experience managing procurement budgets and cost optimisation initiatives",
+      "Strong people leadership experience, including managing other managers",
+      "Solid understanding of supply chain risk management in local and global markets",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Engineering, Supply Chain, or a related field or equivalent experience",
+    ],
+
+    preferredSkills: [
+      "Experience in electronics, hardware, or precision manufacturing supply chains",
+      "Experience scaling manufacturing and procurement functions in a growing company",
+      "Familiarity with defence or regulated-sector supply chain requirements",
+      "Advanced degree in Engineering, Supply Chain, or Business",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 8,
+    title: "Human Resource and Admin Assistant",
+    location: "San Jose, CA, USA",
+    sitting: "office",
+    country: "USA",
+    experience: "3+ Years",
+    jobType: "Full Time",
+    Department: "Human Resources",
+    reporting: "Sr Manager, Sales Ops",
+
+    summary: `Support HR and administrative operations for Tsecond's US office, keeping personnel records and onboarding processes accurate and on track while covering day-to-day office administration. This is a hands-on generalist role for someone organised and reliable who can manage HR recordkeeping alongside office administration for the US team.`,
+
+    responsibilities: [
+      "Compile, maintain, and update personnel records and HR databases for US employees",
+      "Process new-hire, transfer, and termination paperwork accurately and on time",
+      "Support recruitment coordination, onboarding, and offboarding for US employees",
+      "Provide employees with information on benefits eligibility, programs, and HR policies",
+      "Support payroll coordination in partnership with the finance team",
+      "Maintain compliance documentation and support benefits administration",
+      "Manage day-to-day office administration, supplies, and facility coordination for the US office",
+      "Coordinate logistics for meetings, events, and leadership visits",
+      "Handle general office correspondence, courier, and vendor coordination",
+    ],
+
+    requiredSkills: [
+      "3+ years in an HR assistant, HR coordination, or administrative role",
+      "Experience maintaining personnel records and HR databases",
+      "Strong organisational skills and attention to detail",
+      "Comfortable managing both HR recordkeeping and office administration tasks",
+      "Good communication skills, both written and verbal",
+      "Proficiency with HRIS, office, and productivity tools",
+      "Excellent written and spoken English",
+      "Experience with Zoho People or similar HRIS platforms",
+    ],
+
+    preferredSkills: [
+      "Experience in HR administration or office administration at a growing technology company",
+      "Familiarity with US HR compliance and benefits administration basics",
+      "Bachelor's degree in Business, HR, or a related field, or equivalent experience",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defense solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 9,
+    title: "Legal & Secretarial Compliance Lead",
+    location: "Nagpur, India",
+    sitting: "office",
+    country: "India",
+    experience: "5+ Years",
+    jobType: "Full Time",
+    Department: "Legal",
+    reporting: "Chief Financial Officer",
+
+    summary: `Own legal and secretarial compliance for Tsecond's India entity, ensuring the company meets all regulatory, corporate governance, and contractual obligations. This is a hands-on role for a legal or compliance professional who can manage corporate filings, contracts, and regulatory requirements independently while partnering closely with finance and leadership.`,
+
+    responsibilities: [
+      "Own corporate secretarial compliance, including statutory filings and board documentation",
+      "Manage contract review, drafting, and negotiation support across the business",
+      "Ensure compliance with applicable Indian corporate, labour, and regulatory laws",
+      "Coordinate with external legal counsel on litigation, disputes, or specialised matters",
+      "Coordinate with practicing Company Secretary for Quarterly & Annual Filings and compliance requirements",
+      "Coordinate with other Team members of all Tsecond locations",
+      "Maintain corporate records, registers, and governance documentation",
+      "Support data privacy, IP, and other regulatory compliance initiatives",
+      "Advise internal stakeholders on legal and compliance risk in business decisions",
+      "Track regulatory changes relevant to the business and update policies accordingly",
+    ],
+
+    requiredSkills: [
+      "5+ years in corporate legal, compliance, or company secretarial roles",
+      "Strong knowledge of Indian corporate law and secretarial compliance requirements",
+      "Experience managing contracts and legal documentation independently",
+      "Proficient experience of MS Word, Excel and Power Point",
+      "Company Secretary qualification or equivalent legal credential",
+      "Strong attention to detail and risk-awareness",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Law or a related field",
+    ],
+
+    preferredSkills: [
+      "Experience in a technology, engineering, or regulated-sector organisation",
+      "Experience supporting cross-border or multi-entity compliance",
+      "Familiarity with data privacy or IP-related regulatory requirements",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 10,
+    title: "Manager, HR",
+    location: "Nagpur, India",
+    sitting: "office",
+    country: "India",
+    experience: "5+ Years",
+    jobType: "Full Time",
+    Department: "Human Resources",
+    reporting: "Sales OPS",
+
+    summary: `Own the HR function for Tsecond's Nagpur site, covering the full employee lifecycle from hiring through onboarding, engagement, and offboarding. This is a hands-on role for an HR generalist who can build people processes and policies from the ground up as the team scales, while ensuring a strong, consistent employee experience.`,
+
+    responsibilities: [
+      "Own end-to-end recruitment coordination and onboarding for the Nagpur site",
+      "Develop and maintain HR policies, employee handbooks, and compliance documentation",
+      "Manage employee relations, grievance handling, and performance management processes",
+      "Own payroll coordination, benefits administration, and statutory compliance for the site",
+      "Design and run employee engagement initiatives and internal culture programs",
+      "Maintain HR systems and records, ensuring data accuracy and confidentiality",
+      "Partner with department managers on hiring plans, role definitions, and org structure",
+      "Support learning and development initiatives for the growing team",
+      "Act as the primary HR point of contact for employees at the Nagpur site",
+    ],
+
+    requiredSkills: [
+      "5+ years in a generalist HR role, ideally in a fast-growing technology or engineering organisation",
+      "Strong knowledge of Indian labour law and statutory compliance requirements",
+      "Proven experience managing recruitment coordination and onboarding end-to-end",
+      "Experience running employee engagement or culture-building initiatives",
+      "Excellent interpersonal and conflict-resolution skills",
+      "Strong organisational skills and comfort managing confidential information",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Human Resources, Business, or a related field",
+    ],
+
+    preferredSkills: [
+      "Experience building HR processes and policies from scratch at a growing company",
+      "Familiarity with HRIS/payroll systems used in India",
+      "Experience supporting a technical or research-oriented team",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organisation at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organisations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 11,
+    title: "Manager, On-site Operations",
+    location: "Nagpur, India",
+    sitting: "office",
+    country: "India",
+    experience: "5+ Years",
+    jobType: "Full Time",
+    Department: "Operations",
+    reporting: "Sr Manager, Sales Ops",
+
+    summary: `Own on-site operations for Tsecond's Nagpur facility, coordinating the day-to-day activities that keep the site running and products moving. This is a hands-on operations role covering facility coordination, product distribution to partners and internal use (POCs, rentals), budget and inventory management, and the movement of goods into and out of the production facility.`,
+
+    responsibilities: [
+      "Coordinate day-to-day on-site operations across the Nagpur facility",
+      "Manage distribution of products to partners and for internal use, including POCs and rentals",
+      "Manage operating budgets and track spend against plan",
+      "Monitor inventory supplies and ensure accurate stock and reorder tracking",
+      "Establish and maintain SOPs for recurring operational processes as the site scales",
+      "Manage the movement of goods into and out of the production facility",
+      "Coordinate with vendors and facility partners on maintenance, security, and services",
+      "Support new office or facility setup and expansion projects as headcount grows",
+      "Ensure compliance with local regulatory, safety, and facility requirements",
+      "Track and report on operational metrics and issues to leadership",
+    ],
+
+    requiredSkills: [
+      "5+ years in operations or general management in a fast-moving organisation",
+      "Experience managing product distribution, inventory, or supply flows",
+      "Proven ability to own budgets and track spend against plan",
+      "Excellent organisational skills and comfort managing multiple concurrent workstreams",
+      "Hands-on, execution-oriented approach to problem solving",
+      "Strong cross-functional communication skills",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Business Administration or a related field, or equivalent experience",
+    ],
+
+    preferredSkills: [
+      "Experience managing movement of goods into and out of a production or manufacturing facility",
+      "Experience supporting office setup, expansion, or fit-out projects",
+      "Familiarity with local Nagpur vendor ecosystems for facilities and procurement",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 12,
+    title: "Manager, Social Media",
+    location: "Nagpur, India",
+    sitting: "office",
+    country: "India",
+    experience: "3+ Years",
+    jobType: "Full Time",
+    Department: "Marketing",
+    reporting: "Chief Business Officer",
+
+    summary: `Own Tsecond's social media presence and content strategy, building the company's voice across platforms as it grows its profile in the deep-tech and enterprise space. This is a hands-on role for a creative, organised communicator who can plan and execute a content calendar, work with internal teams to source stories, and grow engagement across channels.`,
+
+    responsibilities: [
+      "Own Tsecond's social media strategy and content calendar across all platforms",
+      "Create, edit, and schedule content that reflects Tsecond's brand and voice",
+      "Partner with product, sales, and leadership teams to source stories, wins, and updates",
+      "Monitor engagement, growth, and platform performance, adjusting strategy accordingly",
+      "Manage brand consistency across visual and written content",
+      "Coordinate social coverage for events, launches, and company milestones",
+      "Track industry and competitor social activity to inform content decisions",
+      "Support internal communications and employer branding initiatives as needed",
+    ],
+
+    requiredSkills: [
+      "3+ years managing social media for a company or brand, ideally in technology or B2B",
+      "Strong writing and content creation skills across formats (text, image, short video)",
+      "Experience with social media scheduling and analytics tools",
+      "Good eye for design and brand consistency",
+      "Ability to work cross-functionally to source content from technical and non-technical teams",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Marketing, Communications, or a related field",
+    ],
+
+    preferredSkills: [
+      "Experience with B2B or deep-tech brand social strategy",
+      "Basic video editing or graphic design skills",
+      "Experience supporting employer branding or recruitment marketing",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 13,
+    title: "Product Marketing Manager",
+    location: "Washington, DC, USA",
+    sitting: "office",
+    country: "USA",
+    experience: "5+ Years",
+    jobType: "Full Time",
+    Department: "Marketing",
+    reporting: "Chief Executive Officer",
+
+    summary: `As the product marketing leader, you will define the narrative for Tsecond’s product family and bring it to life. You will own how the Tsecond’s product family is positioned, perceived, and adopted across enterprise, defense, and government buyers, while tailoring it for target markets. This is a hands-on role for a strategic communicator who understands that the same core technology requires different positioning, narratives, and enablement depending on the buyer, the procurement environment, and the regulatory context. If you can craft stories for deeply technical products that resonate with the right verticals, enabling teams that carry them into the field, and building the go-to-market playbooks that turn positioning into pipeline, then come build the voice of a company the market hasn't fully heard yet.`,
+
+    responsibilities: [
+      "Own product positioning, messaging, and go-to-market narrative for Tsecond's offerings",
+      "Develop sales enablement content, including pitch decks, battlecards, and case studies",
+      "Partner with product and engineering to translate technical capabilities into market-ready messaging, including certifications and compliance milestones relevant to each geography",
+      "Tailor value propositions for distinct buyer personas - defense and enterprise procurement teams, across different geographies",
+      "Ensure messaging consistency across the Tsecond brand globally while adapting for local market relevance",
+      "Support product launches and go-to-market plans for new offerings and features",
+      "Conduct competitive and market analysis to inform positioning and strategy",
+      "Work with the social media and communications function on external content and campaigns",
+      "Support customer and analyst-facing content, including briefings and presentations",
+      "Track marketing effectiveness and provide feedback to refine positioning over time, enablement, and campaign strategy over time",
+    ],
+
+    requiredSkills: [
+      "5+ years in product marketing, ideally in a B2B or deep-tech environment",
+      "Strong writing and storytelling skills for technical and business audiences",
+      "Experience developing sales enablement content and materials",
+      "Ability to translate complex technical concepts into clear market positioning",
+      "Strong cross-functional collaboration skills across product, sales, and engineering",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Marketing, Communications, Business, or a related field",
+    ],
+
+    preferredSkills: [
+      "Experience marketing data infrastructure, security, or related deep-tech products",
+      "Experience supporting government or defense-sector go-to-market efforts",
+      "Experience supporting product launches from concept through market",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defense solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 14,
+    title: "Production Engineer",
+    location: "Bangalore / Nagpur, India",
+    sitting: "office",
+    country: "India",
+    experience: "2+ Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "Production Manager",
+
+    summary: `Support day-to-day production operations at Tsecond's production facility, working hands-on to build, test, and troubleshoot products to spec. This is a role for a technically strong engineer who enjoys working on the production floor, solving process issues, and contributing to continuous improvement of manufacturing quality and efficiency.`,
+
+    responsibilities: [
+      "Execute production processes to build and assemble products to specification",
+      "Troubleshoot production issues and support root cause analysis and resolution",
+      "Support quality checks and testing throughout the production process",
+      "Maintain accurate production records and documentation",
+      "Support process improvement initiatives to increase yield and efficiency",
+      "Coordinate with the Production Manager on scheduling and priority issues",
+      "Maintain and calibrate production equipment and tooling as needed",
+      "Follow and help enforce safety and quality protocols on the production floor",
+      "Should have experience with ERP tools such as Zoho Books and Inventory",
+    ],
+
+    requiredSkills: [
+      "2+ years in a production, manufacturing, or hardware engineering role",
+      "Hands-on experience with assembly, testing, or troubleshooting technical products",
+      "Strong attention to detail and quality mindset",
+      "Comfortable working on the production floor in a hands-on capacity",
+      "Good problem-solving and root-cause analysis skills",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Engineering or a related technical field or equivalent experience",
+    ],
+
+    preferredSkills: [
+      "Experience in electronics, hardware, or precision manufacturing",
+      "Familiarity with quality standards and testing methodologies",
+      "Experience working in a scaling production environment",
+      "Familiarity with SMT line operations and processes",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 15,
+    title: "Production Manager",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "8+ Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "Head of Manufacturing & Procurement",
+
+    summary: `Own production operations for Tsecond at their production facility, ensuring products are built to spec, on schedule, and with strong quality and safety standards. This is a senior, hands-on role for a production leader who can manage a growing manufacturing operation, build production processes, and lead a team of engineers and operators.`,
+
+    responsibilities: [
+      "Own end-to-end production operations at the production facility",
+      "Build and enforce production processes, quality standards, and safety protocols",
+      "Plan production schedules to meet delivery timelines and customer commitments",
+      "Manage and develop a team of production engineers and operators",
+      "Own production yield, quality metrics, and continuous improvement initiatives",
+      "Coordinate with procurement and supply chain teams on materials and components",
+      "Partner with engineering on design-for-manufacturing feedback and process improvements",
+      "Maintain equipment, tooling, and facility readiness for production needs",
+      "Should have experience with ERP tools such as Zoho Books and Inventory",
+      "Report on production performance, issues, and improvement plans to leadership",
+    ],
+
+    requiredSkills: [
+      "8+ years in production or manufacturing operations, with leadership experience",
+      "Proven track record managing production schedules, quality, and yield in a technical manufacturing environment",
+      "Strong people management and team development skills",
+      "Experience building or scaling production processes and SOPs",
+      "Solid understanding of manufacturing safety and quality standards",
+      "Strong problem-solving skills in a hands-on production environment",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Engineering, Manufacturing, or a related technical field or equivalent experience",
+    ],
+
+    preferredSkills: [
+      "Experience in electronics, hardware, or precision manufacturing",
+      "Experience scaling a production facility through headcount and volume growth",
+      "Familiarity with lean manufacturing or continuous improvement methodologies",
+      "Experience working closely with procurement and supply chain functions",
+      "Familiarity with SMT line operations and processes",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 16,
+    title: "Regional Sales Manager (Government & Defence)",
+    location: "Bangalore & New Delhi, India",
+    sitting: "office",
+    country: "India",
+    experience: "12–15 Years",
+    jobType: "Full Time",
+    Department: "Sales",
+    reporting: "Country Head - Sales",
+
+    summary: `Lead Tsecond's business development efforts across defence, aerospace, and public sector customers in India. This is a senior, field-facing sales role for an operator with deep government procurement experience who can navigate key accounts such as MoD, MHA, DRDO, ISRO, PSUs, and system integrators, and close large, complex deals in highly regulated environments.`,
+
+    responsibilities: [
+      "Drive business growth in defence and public sector verticals for Tsecond's data and AI infrastructure solutions",
+      "Develop relationships with key stakeholders in the Ministry of Defence, MHA, DRDO, ISRO, PSUs, and system integrators",
+      "Lead responses to RFPs/RFIs, government tenders, and compliance documentation",
+      "Partner with presales teams to build customized, defence-compliant solutions",
+      "Monitor government procurement cycles and defence budgets to align business strategy",
+      "Represent Tsecond at defence expos, government forums, and industry conferences",
+      "Deliver sales forecasts, pipeline updates, and competitive insights to leadership",
+    ],
+
+    requiredSkills: [
+      "12-15 years of experience, with the last 5-6 years in defence/government technology sales",
+      "Deep understanding of defence procurement and compliance frameworks",
+      "Proven record of closing large-ticket defence/government IT infrastructure deals",
+      "Strong industry network with defence and PSU decision-makers",
+      "Excellent communication, negotiation, and presentation skills",
+      "Bachelor's degree in Engineering, Technology, or Business; MBA preferred",
+    ],
+
+    preferredSkills: [
+      "Experience selling storage, edge AI, or high-performance computing infrastructure",
+      "Existing empanelment or vendor registration with government procurement portals (GeM, etc.)",
+      "Familiarity with ITAR/export-control considerations in defence technology sales",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 17,
+    title: "Sr Director, DataDart",
+    location: "San Jose, CA, USA",
+    sitting: "Hybrid",
+    country: "USA",
+    experience: "10+ Years",
+    jobType: "Full Time",
+    Department: "Sales",
+    reporting: "Chief Business Officer",
+
+    summary: `DataDart is Tsecond's high-capacity, network-independent data transport service that enables fast, secure data migration between edge, cloud, and data center environments, integrating with existing storage infrastructure to move data seamlessly regardless of location or size. As Senior Director, you will own DataDart's commercial trajectory end-to-end — from go-to-market strategy and revenue ownership to customer acquisition, hyperscaler partnerships, and field enablement. This is a senior leadership role for someone who can combine deep technical credibility with commercial ownership, driving adoption and revenue for one of Tsecond's core offerings across enterprise, public sector, and regulated verticals.`,
+
+    responsibilities: [
+      "Own go-to-market strategy and execution for the DataDart product line",
+      "Lead a cross-functional team spanning sales, customer success, and technical specialists",
+      "Own revenue targets and growth strategy for DataDart across across industry verticals like Energy, Public Sector, and Regulated Enterprises",
+      "Develop vertical-specific narratives tied to bandwidth-constrained, high-volume data environments",
+      "Serve as executive owner of the AWS partnership, including: AWS Partner Network (APN) strategy AWS Marketplace listings (SaaS + ProServ) and Private Offers and co-sell motions",
+      "Secure and operationalize AWS funding programs (DT2 credits, MDF, POC funding)",
+      "Establish non-AWS hyperscaler relationships (Tier-1, Tier-2, Tier-3) including IBM, Oracle, and emerging infrastructure providers. Build repeatable GTM playbooks for Co-selling, Partner enablement and Joint marketing",
+      "Expand Systems Integrators and delivery",
+      "Partner with product and engineering on roadmap priorities based on market feedback",
+      "Build and manage key customer and partner relationships for this product line",
+      "Represent DataDart at executive-level customer and industry engagements",
+      "Own forecasting, pipeline, and performance reporting for the product line",
+      "Develop and mentor the team supporting DataDart go-to-market efforts",
+      "Enable sales, marketing, and technical teams with partner-ready messaging, training, and field guides",
+    ],
+
+    requiredSkills: [
+      "10+ years in senior go-to-market, product, or business leadership roles in technology",
+      "Proven track record owning revenue and growth strategy for a product line or business unit",
+      "Strong technical credibility with data infrastructure or related technology",
+      "Experience building and leading cross-functional teams",
+      "Excellent executive presence and customer-facing communication skills",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Engineering, or a related field, or equivalent experience. MBA preferred",
+    ],
+
+    preferredSkills: [
+      "Experience in data infrastructure, storage, or edge computing product lines",
+      "Experience selling into enterprise, defense, or government customers",
+      "Experience owning a product line or business unit from early stage to scale",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defense solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 18,
+    title: "Sr Manager, Finance & Legal",
+    location: "San Jose, CA, USA",
+    sitting: "office",
+    country: "USA",
+    experience: "8+ Years",
+    jobType: "Full Time",
+    Department: "Finance",
+    reporting: "Chief Financial Officer",
+
+    summary: `Own finance and legal operations for Tsecond's US business, ensuring accurate financial reporting, compliance, and contract management as the company scales. This is a senior hands-on role for a finance and legal generalist who can manage core financial processes while overseeing legal and compliance matters for the US entity.`,
+
+    responsibilities: [
+      "Own financial reporting, budgeting, and forecasting for the US entity",
+      "Manage accounts payable, accounts receivable, and general ledger processes",
+      "Ensure compliance with US tax, regulatory, and corporate governance requirements",
+      "Own contract review, drafting, and negotiation support for the business",
+      "Coordinate with external auditors, legal counsel, and tax advisors as needed",
+      "Coordinate with other Team members of all Tsecond locations",
+      "Support fundraising, board reporting, and other executive financial needs",
+      "Manage and develop finance and admin support staff",
+      "Partner with the CFO on financial strategy and process improvement",
+    ],
+
+    requiredSkills: [
+      "8+ years in finance and/or legal roles, ideally in a growing technology company",
+      "Strong knowledge of US GAAP, tax, and corporate compliance requirements",
+      "Experience managing contracts and legal matters independently",
+      "Proven ability to own financial reporting and compliance end-to-end",
+      "Proficient experience of MS Excel, Word and Power Point",
+      "Strong people management and cross-functional collaboration skills",
+      "Excellent written and spoken English",
+      "CPA, JD, or equivalent qualification preferred; Bachelor's degree required",
+    ],
+
+    preferredSkills: [
+      "Experience in a hardware, deep-tech, or government-facing organisation",
+      "Experience supporting fundraising or investor reporting",
+      "Experience managing cross-border finance and legal matters alongside India operations",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 19,
+    title: "Sr Manager, Supply Chain and Operations",
+    location: "San Jose, CA, USA",
+    sitting: "Hybrid",
+    country: "USA",
+    experience: "8+ Years",
+    jobType: "Full Time",
+    Department: "Operations",
+    reporting: "Chief Operating Officer",
+
+    summary: `As Senior Manager, Supply Chain & Operations, you will own the end-to-end operational chain — from procurement and manufacturing coordination through warehousing, fulfillment, and field delivery — across Tsecond's US and India operations. This is a role for someone who can build logistics infrastructure where little exists today, manage the complexity of shipping ruggedized hardware across international boundaries, and bring operational discipline to a company that is scaling faster than its current systems can support.`,
+
+    responsibilities: [
+      `<strong>Supply Chain & Procurement</strong>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li>Own vendor sourcing, procurement, and supplier relationship management for hardware components and finished goods across US and India.</li>
+        <li>Negotiate contracts, pricing, and SLAs with manufacturing partners, component suppliers, and logistics providers.</li>
+        <li>Build and maintain a demand planning process tied to sales pipeline and forecasting data from the CRM.</li>
+      </ul>`,
+      `<strong>Fulfillment & Logistics</strong>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li>Own the full order-to-delivery cycle — from order confirmation through shipping, customs clearance, and final delivery to customer sites.</li>
+        <li>Manage warehousing, inventory, and distribution operations across both geographies.</li>
+        <li>Ensure all shipments comply with applicable export controls (ITAR/EAR), customs regulations, and destination-country import requirements.</li>
+        <li>Coordinate international freight between US and India entities, including documentation, duty optimization, and carrier management.</li>
+      </ul>`,
+      `<strong>Operations & Process Design</strong>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li>Design and implement scalable operational processes, SOPs, and internal controls for a company transitioning from founder-led execution to repeatable systems.</li>
+        <li>Stand up and manage operational tooling - inventory management, order tracking, and logistics coordination systems.</li>
+        <li>Define and own operational KPIs including fulfillment cycle time, on-time delivery rate, inventory accuracy, and cost-per-shipment.</li>
+      </ul>`,
+      `<strong>Cross-Functional Coordination</strong>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li>Partner with Sales Ops on order processing, deal-to-fulfillment handoff, and delivery scheduling aligned with customer commitments.</li>
+        <li>Work with Finance on landed cost tracking, purchase order management, and inventory valuation.</li>
+        <li>Coordinate with Engineering and Product on hardware readiness, configuration requirements, and product availability timelines.</li>
+        <li>Align with the India entity on manufacturing schedules, local procurement, and inbound/outbound logistics.</li>
+      </ul>`,
+      `<strong>Risk & Compliance</strong>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li>Develop risk mitigation strategies for supply chain disruptions, single-source dependencies, and lead time variability.</li>
+        <li>Ensure compliance with all applicable regulations governing the movement of defense-adjacent and export-controlled hardware.</li>
+      </ul>`,
+    ],
+
+    requiredSkills: [
+      "8+ years in operations, logistics, or supply chain roles, with leadership experience",
+      "Proven track record managing logistics and fulfillment at scale",
+      "Strong vendor management and negotiation skills",
+      "Experience building operational processes and systems in a growing organization",
+      "Solid understanding of relevant shipping, export, and regulatory requirements",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Operations, Supply Chain management, or a related field, or equivalent experience",
+      "Hands-on experience with international logistics including customs, freight forwarding, and cross-border compliance",
+      "Experience with operational tooling — ERP, inventory management, or order management systems",
+    ],
+
+    preferredSkills: [
+      "Experience in hardware, electronics, or technology logistics",
+      "Experience supporting government, ITAR/EAR export controls or defense-sector shipping and export compliance",
+      "Advanced degree in Operations, Supply Chain, or Business",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defense solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+    id: 20,
+    title: "Sr Manager, Sales Ops",
+    location: "San Jose, CA, USA",
+    sitting: "Hybrid",
+    country: "USA",
+    experience: "8+ Years",
+    jobType: "Full Time",
+    Department: "Sales",
+    reporting: "Chief Executive Officer",
+
+    summary: `Own sales operations for Tsecond's US go-to-market organization, bringing structure and rigor to pipeline management, forecasting, and reporting as the team scales. This is a senior operational role for someone who can build scalable sales processes and systems while partnering closely with sales and executive leadership.`,
+
+    responsibilities: [
+      "Own CRM strategy, data quality, and sales reporting for the US go-to-market organization",
+      "Build and maintain forecasting models and performance dashboards for leadership",
+      "Design and scale sales processes across the deal lifecycle, from lead to close",
+      "Own sales compensation tracking, quota setting support, and incentive reporting",
+      "Partner with finance on deal desk, order processing, and revenue recognition support",
+      "Lead evaluation and rollout of sales tooling to improve productivity, including AI-native tools for conversation intelligence, automated data enrichment, lead scoring, and rep productivity",
+      "Support territory planning and account segmentation strategy",
+      "Prepare sales performance reporting for executive and board-level reviews",
+    ],
+
+    requiredSkills: [
+      "8+ years in sales operations or revenue operations, with leadership experience",
+      "Strong hands-on experience with CRM systems and sales analytics tools",
+      "Proven track record building forecasting models and performance reporting at scale",
+      "Strong stakeholder management skills across sales, finance, and leadership",
+      "Excellent analytical and process-design skills",
+      "Excellent written and spoken English",
+      "Bachelor's degree in Business, Analytics, or a related field, or equivalent experience",
+    ],
+
+    preferredSkills: [
+      "Experience in sales operations within a technology or enterprise B2B company",
+      "Experience supporting both commercial and federal/government sales motions",
+      "Experience building a sales operations function from an early stage",
+    ],
+
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defense solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
+  {
+  id: 21,
   title: "Sales Operations Analyst",
   location: "Bangalore, India",
   sitting: "office",
@@ -44,50 +1114,50 @@ export const jobsData = [
   ]
 },
   {
-  id: 1,
-  title: "Sales Operations & Enablement Executive",
-  location: "Bangalore, India",
-  sitting: "office",
-  country: "India",
-  experience: "3 Years",
-  jobType: "Full Time",
-  Department: "Sales",
-  reporting: "",
+    id: 22,
+    title: "Sales Operations & Enablement Executive",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "3 Years",
+    jobType: "Full Time",
+    Department: "Sales",
+    reporting: "",
 
-  summary: `The Sales Operations & Enablement Executive is responsible for end-to-end sales operations execution, deal enablement, CRM governance, and analytical support to ensure sales teams operate efficiently, compliantly, and with f­ull visibility. This role bridges transactional execution and operational intelligence, supporting sales leadership, solution engineering, legal, finance, and partners across domestic and international markets.`,
+    summary: `The Sales Operations & Enablement Executive is responsible for end-to-end sales operations execution, deal enablement, CRM governance, and analytical support to ensure sales teams operate efficiently, compliantly, and with full visibility. This role bridges transactional execution and operational intelligence, supporting sales leadership, solution engineering, legal, finance, and partners across domestic and international markets.`,
 
-  responsibilities: [
-    "Serve as the single point of contact for cross-functional enablement initiatives to equip sales team (sales owners, marketing, product, legal and operations teams ).",
-    "Review NDAs, BPAs, Reseller Agreements, Partner Agreements, and other commercial documents. Ensure all deviations from standard templates are identified, documented, and routed to Legal for review and approval. Own the contract execution workflow and map it to accurate CRM accounts.",
-    "Ensure implementation of sales enablement strategy with a proper handoff process.",
-    "Own onboarding processes for resellers, distributors, strategic partners and certifications for the sales team.",
-    "Prepare and manage customer quotes, including pricing validation, BOM analysis, margin checks and maintain records.",
-    "Support Sales owners and Solution Engineers in preparing RFIs and RFPs.",
-    "Own end-to-end CRM operations and governance.",
-    "Handle special project requests like integrating marketplace portals.",
-    "Lead technology adoption, AI integration in day-to-day tasks and coordinate demonstrations and meetings.",
-    "Collaborate with product and marketing teams to ensure messaging consistency and up-to-date collateral.",
-    "Use sales performance data and feedback to identify gaps and optimize enablement programs.",
-    "Support sales forecasting, pipeline analysis, target tracking, provide insights, monitors funnel, main loss regions, conversion of MQLs to SQLs.",
-    "Support change management and communication efforts during product launches or process changes."
-  ],
+    responsibilities: [
+      "Serve as the single point of contact for cross-functional enablement initiatives to equip sales team (sales owners, marketing, product, legal and operations teams ).",
+      "Review NDAs, BPAs, Reseller Agreements, Partner Agreements, and other commercial documents. Ensure all deviations from standard templates are identified, documented, and routed to Legal for review and approval. Own the contract execution workflow and map it to accurate CRM accounts.",
+      "Ensure implementation of sales enablement strategy with a proper handoff process.",
+      "Own onboarding processes for resellers, distributors, strategic partners and certifications for the sales team.",
+      "Prepare and manage customer quotes, including pricing validation, BOM analysis, margin checks and maintain records.",
+      "Support Sales owners and Solution Engineers in preparing RFIs and RFPs.",
+      "Own end-to-end CRM operations and governance.",
+      "Handle special project requests like integrating marketplace portals.",
+      "Lead technology adoption, AI integration in day-to-day tasks and coordinate demonstrations and meetings.",
+      "Collaborate with product and marketing teams to ensure messaging consistency and up-to-date collateral.",
+      "Use sales performance data and feedback to identify gaps and optimize enablement programs.",
+      "Support sales forecasting, pipeline analysis, target tracking, provide insights, monitors funnel, main loss regions, conversion of MQLs to SQLs.",
+      "Support change management and communication efforts during product launches or process changes.",
+    ],
 
-  requiredSkills: [
-    "3 years of experience in sales enablement, sales operations, or related fields.",
-    "Graduation in IT Engineering or a related technical field. A combination of technical and business education is preferred.",
-    "Strong understanding of sales processes, methodologies, and tools.",
-    "Excellent project management and communication skills."
-  ],
+    requiredSkills: [
+      "3 years of experience in sales enablement, sales operations, or related fields.",
+      "Graduation in IT Engineering or a related technical field. A combination of technical and business education is preferred.",
+      "Strong understanding of sales processes, methodologies, and tools.",
+      "Excellent project management and communication skills.",
+    ],
 
-  whyJoin: [
-    "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
-    "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
-    "Exposure to global clients and Government organizations.",
-    "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global)."
-  ]
-},
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global).",
+    ],
+  },
   {
-    id: 2,
+    id: 23,
     title: "Logistics Operations Specialist",
     location: "Texas or Midwest, USA",
     sitting: "office",
@@ -97,10 +1167,7 @@ export const jobsData = [
     Department: "Sales",
     reporting: "President, Global Public Sector Markets",
 
-    summary: `We are seeking a Logistics Operation Specialist based in Texas or Midwest to manage US
-domestic and international logistics operations for Tsecond hardware products. This
-role requires experience with US customs regulations, international freight, hardware
-shipments and coordination with global teams. `,
+    summary: `We are seeking a Logistics Operation Specialist based in Texas or Midwest to manage US domestic and international logistics operations for Tsecond hardware products. This role requires experience with US customs regulations, international freight, hardware shipments and coordination with global teams.`,
 
     responsibilities: [
       "Manage end-to-end logistics for US, India and EU shipments (inbound & outbound).",
@@ -115,7 +1182,6 @@ shipments and coordination with global teams. `,
       "Maintain accurate shipping logs, compliance documents and warehouse reports.",
       "Troubleshoot shipment delays, customs queries, exceptions and resolve escalations.",
       "Support demo units, RMA/returns and customer deployment logistics.",
-
     ],
 
     requiredSkills: [
@@ -137,12 +1203,10 @@ shipments and coordination with global teams. `,
       "High ownership role with opportunities to scale logistics processes.",
       "Close collaboration with leadership teams across the US and India.",
       "Competitive compensation, bonuses and long - term career growth opportunities.",
-
-
     ],
   },
   {
-    id: 3,
+    id: 24,
     title: "Forward Deployed Engineer",
     location: "Washington, D.C. Metro Area",
     sitting: "Hybrid",
@@ -152,14 +1216,12 @@ shipments and coordination with global teams. `,
     Department: "Engineering",
     reporting: "President, Global Public Sector Markets",
 
-    summary: `
-We are seeking a <strong>Forward Deployed Engineer (FDE)</strong> to join our U.S. team, based in the <strong>Washington, D.C. Metro Area</strong>. 
+    summary: `We are seeking a <strong>Forward Deployed Engineer (FDE)</strong> to join our U.S. team, based in the <strong>Washington, D.C. Metro Area</strong>. 
 This high-impact, customer-facing technical role works closely with sales leadership and customers, acting as the technical expert during 
 <strong>pre-sales engagements, solution deployments and customer success initiatives</strong>.
 <br/><br/>
 As an FDE, you will be the bridge between <strong>sales, engineering and customers</strong> — helping articulate Tsecond’s value proposition, 
-driving successful solution adoption and ensuring customer missions are supported with the right technical solutions.
-  `,
+driving successful solution adoption and ensuring customer missions are supported with the right technical solutions.`,
 
     responsibilities: [
       `<strong>Customer Engagement & Pre-Sales Support</strong>
@@ -169,20 +1231,17 @@ driving successful solution adoption and ensuring customer missions are supporte
         <li>Present Tsecond’s storage, AI and data infrastructure solutions in customer meetings, demos and workshops.</li>
         <li>Support RFP/RFI responses with technical documentation and compliance requirements.</li>
       </ul>`,
-
       `<strong>Solution Deployment & Technical Leadership</strong>
       <ul class="list-disc pl-5 mt-2 space-y-1">
         <li>Lead solution architecture and proof-of-concepts (PoCs) at customer sites.</li>
         <li>Provide hands-on deployment support, troubleshooting and integration with customer infrastructure.</li>
         <li>Act as the technical advisor during the customer lifecycle — from pre-sales through post-deployment.</li>
       </ul>`,
-
       `<strong>Product Feedback & Collaboration</strong>
       <ul class="list-disc pl-5 mt-2 space-y-1">
         <li>Gather insights from customers and field engagements to provide feedback to product and engineering teams.</li>
         <li>Ensure Tsecond solutions evolve with real-world customer needs, particularly in federal and defense environments.</li>
       </ul>`,
-
       `<strong>Training & Knowledge Sharing</strong>
       <ul class="list-disc pl-5 mt-2 space-y-1">
         <li>Train customer teams on best practices for deploying and operating Tsecond solutions.</li>
@@ -211,7 +1270,7 @@ driving successful solution adoption and ensuring customer missions are supporte
     ],
   },
   {
-    id: 4,
+    id: 25,
     title: "Federal Account Executive",
     location: "Washington, D.C. Metro Area ",
     sitting: "Hybrid",
@@ -257,56 +1316,8 @@ and a proven track record of selling advanced technology solutions to government
       "Competitive compensation, performance bonuses and career development support.",
     ],
   },
-  // {
-  //   id: 5,
-  //   title: "Federal Marketing Lead",
-  //   location: "Washington, D.C. Metro Area ",
-  //   sitting: "Hybrid",
-  //   country: "USA",
-  //   experience: "7+ years",
-  //   jobType: "Full Time",
-  //   Department: "Marketing",
-  //   reporting: "President – Global Public Sector Markets",
-
-  //   summary: `We are seeking a <strong>Federal Marketing Lead</strong> to drive strategic, high-impact marketing initiatives targeted at U.S. federal government clients. This role will focus on brand positioning, demand generation and thought leadership that resonates with federal agencies, partners and influencers in the public sector space.
-  //   <br/><br/>
-  //   This role is perfect for someone who understands federal government audiences, procurement cycles, policy influences and the nuances of public sector messaging.`,
-
-  //   responsibilities: [
-  //     "Develop and execute an integrated federal marketing strategy aligned with sales and business goals.",
-  //     "Build and manage campaigns that target federal government decision-makers across agencies such as DoD, DHS, DOE and civilian agencies.",
-  //     "Lead content development (white papers, webinars, blogs, case studies) tailored to federal mission requirements and compliance standards.",
-  //     "Coordinate with the sales team to support account-based marketing (ABM) and influence deals through tailored messaging and collateral.",
-  //     "Plan and execute participation in key industry events, federal tech expos and trade shows.",
-  //     "Establish and grow relationships with federal IT media, analysts and public sector influencers.",
-  //     "Maintain brand consistency across all federal-facing communications.",
-  //     "Track and report on campaign performance and marketing ROI to leadership.",
-  //     "Manage vendor relationships for PR, digital and event execution where applicable.",
-  //     "Stay current on public sector trends, policy shifts and government priorities to ensure message alignment.",
-  //   ],
-
-  //   requiredSkills: [
-  //     "<strong> 7+ years</strong> of experience in B2G (business-to-government) marketing, preferably in enterprise technology, cybersecurity, or cloud/data platforms.",
-  //     "Strong understanding of U.S. federal procurement lifecycle, decision-making processes and agency mission priorities.",
-  //     "Proven success in executing content-led campaigns and event strategies targeted at public sector stakeholders.",
-  //     "Excellent written and verbal communication skills with experience creating tailored messaging for CXOs, IT buyers and influencers.",
-  //     "Experience collaborating with sales, product and executive leadership teams.",
-  //     "Familiarity with platforms like Salesforce, HubSpot, Marketo, or similar.",
-  //     "Bachelor’s degree in marketing, public policy, communications, or a related field.",
-  //     "Master's degree or MBA preferred.",
-  //     "Experience working with defense or intelligence agencies a plus.",
-  //     "Existing relationships with federal marketing associations, media outlets, or analyst firms (e.g., GovExec, FCW, etc.).",
-  //     "Previous experience marketing FedRAMP or NIST-compliant solutions is highly desirable.",
-  //   ],
-
-  //   whyJoin: [
-  //     "Shape the narrative for cutting-edge technologies in one of the most important sectors—federal government.",
-  //     "Be part of a high-growth, global company with deep technical expertise and startup energy.",
-  //     "Competitive salary, performance bonuses and long-term growth opportunities.",
-  //   ],
-  // },
   {
-    id: 6,
+    id: 26,
     title: "AI/ML Software Engineer",
     location: "Bangalore, India ",
     sitting: "office",
@@ -359,7 +1370,7 @@ high-performance systems such as storage, servers and embedded platforms.<br/>
     ],
   },
   {
-    id: 7,
+    id: 27,
     title: "Software Development Engineer – C++ Developer",
     location: "Bangalore, India",
     sitting: "office",
@@ -403,7 +1414,7 @@ high-performance systems such as storage, servers and embedded platforms.<br/>
     ],
   },
   {
-    id: 8,
+    id: 28,
     title: "Software Development Engineer – Backend Engineering",
     location: "Bangalore, India",
     sitting: "office",
@@ -442,14 +1453,14 @@ high-performance systems such as storage, servers and embedded platforms.<br/>
     ],
   },
   {
-    id: 9,
+    id: 29,
     title: "Executive Assistant",
     location: "Bangalore, India ",
     sitting: "office",
     country: "India",
     experience: "3–6 Years",
     jobType: "Full Time",
-    Department: "Sales",
+    Department: "Operations",
     reporting: "CEO",
 
     summary: `
@@ -512,14 +1523,14 @@ The ideal candidate should have strong organizational skills, attention to detai
     ],
   },
   {
-    id: 10,
+    id: 30,
     title: "Finance Executive",
     location: "Bangalore, India ",
     sitting: "office",
     country: "India",
     experience: "3–5 years",
     jobType: "Full Time",
-    Department: "Sales",
+    Department: "Finance",
     reporting: "Chief Financial Officer (CFO)",
 
     summary: `
@@ -568,7 +1579,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 11,
+    id: 31,
     title: "Mechanical Design Engineer – Enclosure Systems",
     location: "Bangalore, India",
     sitting: "office",
@@ -622,7 +1633,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 12,
+    id: 32,
     title: "PCB Design Engineer",
     location: "Bangalore, India",
     sitting: "office",
@@ -670,7 +1681,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 13,
+    id: 33,
     title: "Software Development Engineer: Automation & Tooling",
     location: "Bangalore, India ",
     sitting: "office",
@@ -708,7 +1719,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 14,
+    id: 34,
     title: "Sales Enablement Lead",
     location: "Bangalore, India ",
     sitting: "office",
@@ -764,7 +1775,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 15,
+    id: 35,
     title: "Solution Engineer – Pre-Sales (Server/Storage & AI Solutions)",
     location: "Bangalore, India ",
     sitting: "office",
@@ -811,7 +1822,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 16,
+    id: 36,
     title: "Tech Intern – Storage Development",
     location: "Bangalore, India ",
     sitting: "office",
@@ -854,7 +1865,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 17,
+    id: 37,
     title: "Sales Manager – Enterprise Sales",
     location: "Bangalore, India ",
     sitting: "office",
@@ -892,7 +1903,7 @@ We are seeking a detail-oriented and proactive <strong>Finance Executive</strong
     ],
   },
   {
-    id: 18,
+    id: 38,
     title: "Sales Manager – Government & Defence Sales",
     location: "Bangalore, India ",
     sitting: "office",

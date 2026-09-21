@@ -17,6 +17,8 @@
 /.next/
 /out/
 
+/New job descriptions
+
 
 # environment 
 .env
