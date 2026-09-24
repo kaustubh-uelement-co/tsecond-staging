@@ -453,7 +453,78 @@ const CareerDetails = () => {
                   </div>
                 </div>
               </div>
+
+              {/* Compensation */}
+              {jobData.compensation && (
+                <div className="flex items-start gap-2">
+                  <div className="w-5 h-5 flex items-center justify-center font-bold text-gray-700 dark:text-gray-200 text-sm">
+                    $
+                  </div>
+                  <div className="ml-2 w-full flex flex-col md:flex-row gap-1 md:gap-3 items-start md:items-center">
+                    <div className="flex gap-1 items-center md:w-auto">
+                      <span className="fl3-1 flex-shrink-0 md:min-w-[110px] min-w-[80px]">
+                        Compensation
+                      </span>
+                      <span className="mx-2 hidden md:inline">—</span>
+                    </div>
+                    <div className="md:w-auto break-words ml-0 fl3-1">
+                      {jobData.compensation}
+                    </div>
+                  </div>
+                </div>
+              )}
+
+              {/* Work Arrangement */}
+              {jobData.workArrangement && (
+                <div className="flex items-start gap-2">
+                  <div className="w-5 h-5 flex items-center justify-center font-bold text-gray-700 dark:text-gray-200 text-sm">
+                    •
+                  </div>
+                  <div className="ml-2 w-full flex flex-col md:flex-row gap-1 md:gap-3 items-start md:items-center">
+                    <div className="flex gap-1 items-center md:w-auto">
+                      <span className="fl3-1 flex-shrink-0 md:min-w-[110px] min-w-[80px]">
+                        Work Arrangement
+                      </span>
+                      <span className="mx-2 hidden md:inline">—</span>
+                    </div>
+                    <div className="md:w-auto break-words ml-0 fl3-1">
+                      {jobData.workArrangement}
+                    </div>
+                  </div>
+                </div>
+              )}
+
+              {/* Role Structure */}
+              {jobData.roleStructure && (
+                <div className="flex items-start gap-2">
+                  <div className="w-5 h-5 flex items-center justify-center font-bold text-gray-700 dark:text-gray-200 text-sm">
+                    •
+                  </div>
+                  <div className="ml-2 w-full flex flex-col md:flex-row gap-1 md:gap-3 items-start md:items-center">
+                    <div className="flex gap-1 items-center md:w-auto">
+                      <span className="fl3-1 flex-shrink-0 md:min-w-[110px] min-w-[80px]">
+                        Role Structure
+                      </span>
+                      <span className="mx-2 hidden md:inline">—</span>
+                    </div>
+                    <div className="md:w-auto break-words ml-0 fl3-1">
+                      {jobData.roleStructure}
+                    </div>
+                  </div>
+                </div>
+              )}
             </div>
+
+            {/* About Tsecond Section */}
+            {jobData?.about && (
+              <div className="mb-8">
+                <h2 className="fl1 mb-4">About Tsecond</h2>
+                <p
+                  className="fl4 leading-relaxed opacity-90"
+                  dangerouslySetInnerHTML={{ __html: jobData.about }}
+                />
+              </div>
+            )}
 
             <div className="mb-8">
               <h2 className="fl1 mb-4">Role Overview</h2>
@@ -526,7 +597,7 @@ const CareerDetails = () => {
               </div>
             )}
 
-            <div>
+            <div className="mb-8">
               <h2 className="fl1 mb-4">Why Join Tsecond?</h2>
               <ul className="space-y-3">
                 {jobData.whyJoin.map((item, index) => (
@@ -542,6 +613,37 @@ const CareerDetails = () => {
                 ))}
               </ul>
             </div>
+
+            {/* How to Apply via Email */}
+            {jobData?.howToApply && (
+              <div className="mb-8 p-5 rounded-lg bg-gray-100 dark:bg-[#444] border border-gray-200 dark:border-gray-600">
+                <h3 className="fl2-1 mb-2 font-semibold text-[var(--foreground)]">
+                  How to Apply via Email
+                </h3>
+                <p className="fl4 leading-relaxed opacity-90">
+                  {jobData.howToApply}
+                </p>
+              </div>
+            )}
+
+            {/* Equal Opportunity & Compliance Section */}
+            {jobData?.compliance && jobData.compliance.length > 0 && (
+              <div className="mt-8 pt-6 border-t border-gray-200 dark:border-gray-600">
+                <h3 className="text-xs uppercase tracking-wider font-semibold text-gray-500 dark:text-gray-400 mb-3">
+                  Equal Opportunity & Compliance
+                </h3>
+                <div className="space-y-3">
+                  {jobData.compliance.map((paragraph, idx) => (
+                    <p
+                      key={idx}
+                      className="text-xs leading-relaxed text-gray-500 dark:text-gray-400"
+                    >
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Right Section - Application Form */}

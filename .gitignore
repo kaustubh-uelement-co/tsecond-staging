@@ -17,8 +17,6 @@
 /.next/
 /out/
 
-/New job descriptions
-
 
 # environment 
 .env
@@ -46,3 +44,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local documents
+/new jd/
