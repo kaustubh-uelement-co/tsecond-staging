@@ -2,7 +2,7 @@ export const jobsData = [
   {
     id: 0,
     title: "Production Engineer",
-    location: "Bangalore, India",
+    location: "Bangalore, India ",
     sitting: "office",
     country: "India",
     experience: "2+ Years",
