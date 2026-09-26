@@ -6,7 +6,14 @@ import Select from "react-select";
 import { toast } from "react-hot-toast";
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import "react-phone-input-2/lib/style.css";
-import { FaLocationDot, FaUser, FaBriefcase } from "react-icons/fa6";
+import {
+  FaLocationDot,
+  FaUser,
+  FaBriefcase,
+  FaHouseLaptop,
+  FaDollarSign,
+  FaSitemap,
+} from "react-icons/fa6";
 import { jobsData } from "../../data/jobsData";
 import {
   buildApiUrl,
@@ -403,113 +410,95 @@ const CareerDetails = () => {
               {jobData.title}
             </h1>
 
-            <div className="flex flex-wrap md:flex-col gap-4 mb-8">
+            <div className="flex flex-col gap-4 mb-8">
               {/* Location */}
-              <div className="flex items-start gap-2">
-                <FaLocationDot className="w-5 h-5 text-gray-700 dark:text-gray-200" />
-                <div className="ml-2 w-full flex gap-3 items-center">
-                  <div className="flex gap-1 items-center w-1/3 md:w-fit">
-                    <span className="fl3-1 md:min-w-[110px] min-w-[80px]">
-                      Location
-                    </span>
-                    <span className="mx-2">—</span>
-                  </div>
-                  <div className="w-2/3 md:w-auto ml-6 md:ml-0 fl3-1">
+              <div className="flex items-start gap-3">
+                <FaLocationDot className="w-5 h-5 text-gray-700 dark:text-gray-200 flex-shrink-0 mt-0.5" />
+                <div className="w-full flex flex-wrap sm:flex-nowrap items-baseline gap-1 sm:gap-2">
+                  <span className="fl3-1 font-medium text-gray-500 dark:text-gray-300 min-w-[155px] flex-shrink-0">
+                    Location
+                  </span>
+                  <span className="text-gray-400 hidden sm:inline flex-shrink-0">—</span>
+                  <span className="fl3-1 flex-1 break-words">
                     {jobData.location}
-                  </div>
+                  </span>
                 </div>
               </div>
 
               {/* Reporting To */}
               {jobData.reporting && (
-                <div className="flex items-start gap-2">
-                  <FaUser className="w-5 h-5 text-gray-700 dark:text-gray-200" />
-                  <div className="ml-2 w-full flex gap-3 items-center">
-                    <div className="flex gap-1 items-center md:w-auto">
-                      <span className="flex-shrink-0 fl3-1 md:min-w-[110px] min-w-[80px]">
-                        Reporting to
-                      </span>
-                      <span className="mx-2">—</span>
-                    </div>
-                    <div className="md:w-auto break-words ml-2 md:ml-0 fl3-1">
+                <div className="flex items-start gap-3">
+                  <FaUser className="w-5 h-5 text-gray-700 dark:text-gray-200 flex-shrink-0 mt-0.5" />
+                  <div className="w-full flex flex-wrap sm:flex-nowrap items-baseline gap-1 sm:gap-2">
+                    <span className="fl3-1 font-medium text-gray-500 dark:text-gray-300 min-w-[155px] flex-shrink-0">
+                      Reporting to
+                    </span>
+                    <span className="text-gray-400 hidden sm:inline flex-shrink-0">—</span>
+                    <span className="fl3-1 flex-1 break-words">
                       {jobData.reporting}
-                    </div>
+                    </span>
                   </div>
                 </div>
               )}
 
               {/* Job Type */}
-              <div className="flex items-start gap-2">
-                <FaBriefcase className="w-5 h-5 text-gray-700 dark:text-gray-200" />
-                <div className="ml-2 w-full flex gap-3 items-center">
-                  <div className="flex gap-1 items-center md:w-auto">
-                    <span className="fl3-1 flex-shrink-0 md:min-w-[110px] min-w-[80px]">
-                      Job Type
-                    </span>
-                    <span className="mx-2">—</span>
-                  </div>
-                  <div className="md:w-auto break-words ml-2 md:ml-0 fl3-1">
+              <div className="flex items-start gap-3">
+                <FaBriefcase className="w-5 h-5 text-gray-700 dark:text-gray-200 flex-shrink-0 mt-0.5" />
+                <div className="w-full flex flex-wrap sm:flex-nowrap items-baseline gap-1 sm:gap-2">
+                  <span className="fl3-1 font-medium text-gray-500 dark:text-gray-300 min-w-[155px] flex-shrink-0">
+                    Job Type
+                  </span>
+                  <span className="text-gray-400 hidden sm:inline flex-shrink-0">—</span>
+                  <span className="fl3-1 flex-1 break-words">
                     {jobData.jobType}
-                  </div>
+                  </span>
                 </div>
               </div>
 
-              {/* Compensation */}
-              {jobData.compensation && (
-                <div className="flex items-start gap-2">
-                  <div className="w-5 h-5 flex items-center justify-center font-bold text-gray-700 dark:text-gray-200 text-sm">
-                    $
-                  </div>
-                  <div className="ml-2 w-full flex flex-col md:flex-row gap-1 md:gap-3 items-start md:items-center">
-                    <div className="flex gap-1 items-center md:w-auto">
-                      <span className="fl3-1 flex-shrink-0 md:min-w-[110px] min-w-[80px]">
-                        Compensation
-                      </span>
-                      <span className="mx-2 hidden md:inline">—</span>
-                    </div>
-                    <div className="md:w-auto break-words ml-0 fl3-1">
-                      {jobData.compensation}
-                    </div>
+              {/* Work Arrangement */}
+              {jobData.workArrangement && (
+                <div className="flex items-start gap-3">
+                  <FaHouseLaptop className="w-5 h-5 text-gray-700 dark:text-gray-200 flex-shrink-0 mt-0.5" />
+                  <div className="w-full flex flex-wrap sm:flex-nowrap items-baseline gap-1 sm:gap-2">
+                    <span className="fl3-1 font-medium text-gray-500 dark:text-gray-300 min-w-[155px] flex-shrink-0">
+                      Work Arrangement
+                    </span>
+                    <span className="text-gray-400 hidden sm:inline flex-shrink-0">—</span>
+                    <span className="fl3-1 flex-1 break-words">
+                      {jobData.workArrangement}
+                    </span>
                   </div>
                 </div>
               )}
 
-              {/* Work Arrangement */}
-              {jobData.workArrangement && (
-                <div className="flex items-start gap-2">
-                  <div className="w-5 h-5 flex items-center justify-center font-bold text-gray-700 dark:text-gray-200 text-sm">
-                    •
-                  </div>
-                  <div className="ml-2 w-full flex flex-col md:flex-row gap-1 md:gap-3 items-start md:items-center">
-                    <div className="flex gap-1 items-center md:w-auto">
-                      <span className="fl3-1 flex-shrink-0 md:min-w-[110px] min-w-[80px]">
-                        Work Arrangement
-                      </span>
-                      <span className="mx-2 hidden md:inline">—</span>
-                    </div>
-                    <div className="md:w-auto break-words ml-0 fl3-1">
-                      {jobData.workArrangement}
-                    </div>
+              {/* Compensation */}
+              {jobData.compensation && (
+                <div className="flex items-start gap-3">
+                  <FaDollarSign className="w-5 h-5 text-gray-700 dark:text-gray-200 flex-shrink-0 mt-0.5" />
+                  <div className="w-full flex flex-wrap sm:flex-nowrap items-baseline gap-1 sm:gap-2">
+                    <span className="fl3-1 font-medium text-gray-500 dark:text-gray-300 min-w-[155px] flex-shrink-0">
+                      Compensation
+                    </span>
+                    <span className="text-gray-400 hidden sm:inline flex-shrink-0">—</span>
+                    <span className="fl3-1 flex-1 break-words">
+                      {jobData.compensation}
+                    </span>
                   </div>
                 </div>
               )}
 
               {/* Role Structure */}
               {jobData.roleStructure && (
-                <div className="flex items-start gap-2">
-                  <div className="w-5 h-5 flex items-center justify-center font-bold text-gray-700 dark:text-gray-200 text-sm">
-                    •
-                  </div>
-                  <div className="ml-2 w-full flex flex-col md:flex-row gap-1 md:gap-3 items-start md:items-center">
-                    <div className="flex gap-1 items-center md:w-auto">
-                      <span className="fl3-1 flex-shrink-0 md:min-w-[110px] min-w-[80px]">
-                        Role Structure
-                      </span>
-                      <span className="mx-2 hidden md:inline">—</span>
-                    </div>
-                    <div className="md:w-auto break-words ml-0 fl3-1">
+                <div className="flex items-start gap-3">
+                  <FaSitemap className="w-5 h-5 text-gray-700 dark:text-gray-200 flex-shrink-0 mt-0.5" />
+                  <div className="w-full flex flex-wrap sm:flex-nowrap items-baseline gap-1 sm:gap-2">
+                    <span className="fl3-1 font-medium text-gray-500 dark:text-gray-300 min-w-[155px] flex-shrink-0">
+                      Role Structure
+                    </span>
+                    <span className="text-gray-400 hidden sm:inline flex-shrink-0">—</span>
+                    <span className="fl3-1 flex-1 break-words">
                       {jobData.roleStructure}
-                    </div>
+                    </span>
                   </div>
                 </div>
               )}
