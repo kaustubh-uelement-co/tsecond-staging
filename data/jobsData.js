@@ -562,7 +562,6 @@ export const jobsData = [
     Department: "Finance",
     reporting: "Chief Executive Officer",
     workArrangement: "Hybrid, San Jose, CA; periodic travel to India expected",
-    compensation: "The estimated salary range for this position is $288,690 -$558,310 with additional equity. The individual salary offered is based on additional factors, including job-related skills, experience, and relevant education or training.",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. From our headquarters in the United States, we partner with enterprise and government customers to bring these innovations to market.`,
     summary: `Lead Tsecond's global finance function, owning financial strategy, planning, reporting, and compliance across all regions. This is a senior executive role for a finance leader who can build financial discipline and infrastructure to support rapid growth, while partnering closely with the CEO and executive team on strategic and capital decisions.`,
     responsibilities: [
@@ -614,7 +613,6 @@ export const jobsData = [
     Department: "Operations",
     reporting: "Chief Executive Officer",
     workArrangement: "This role involves regular travel between India, the US, and other locations as business needs require.",
-    compensation: "The estimated salary range for this position is $288,690 - $558,310 with additional equity. The individual salary offered is based on additional factors, including job-related skills, experience, and relevant education or training.",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. From our headquarters in the United States, we partner with enterprise and government customers to bring these innovations to market.`,
     summary: `Your goal will be to architect and scale the operational backbone of the company, serving as both a strategic partner to the CEO and the driving force behind day-to-day execution. You will be the systems thinker and team builder who thrives in ambiguity, brings structure without bureaucracy, and knows how to move a scaling organization from founder-led operations to repeatable, measurable performance, globally.`,
     responsibilities: [
@@ -661,7 +659,6 @@ export const jobsData = [
     jobType: "Full Time",
     Department: "Sales",
     reporting: "President, US",
-    compensation: "The estimated salary range for this position is $153,410- $188,620. The individual salary offered is based on additional factors, including job-related skills, experience, and relevant education or training.",
     roleStructure: "Quota-carrying, individual-contributor sales role with an OTE/commission structure tied to new-business and account growth targets.",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. From our headquarters in the United States, we partner with enterprise and government customers to bring these innovations to market.`,
     summary: `Own new business and account growth across Tsecond's federal government customers, navigating complex procurement processes to close mission-critical deals. This is a hands-on, quota-carrying role for a seller experienced in federal sales cycles who can build trusted relationships across government agencies and prime contractors.`,
@@ -712,7 +709,6 @@ export const jobsData = [
     jobType: "Full Time",
     Department: "Marketing",
     reporting: "Chief Executive Officer",
-    compensation: "The estimated salary range for this position is $172,270 - $293,590. The individual salary offered is based on additional factors, including job-related skills, experience, and relevant education or training.",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. From our headquarters in the United States, we partner with enterprise and government customers to bring these innovations to market.`,
     summary: `As the product marketing leader, you will define the narrative for Tsecond’s product family and bring it to life. You will own how the Tsecond’s product family is positioned, perceived, and adopted across enterprise, defense, and government buyers, while tailoring it for target markets. This is a hands-on role for a strategic communicator who understands that the same core technology requires different positioning, narratives, and enablement depending on the buyer, the procurement environment, and the regulatory context. If you can craft stories for deeply technical products that resonate with the right verticals, enabling teams that carry them into the field, and building the go-to-market playbooks that turn positioning into pipeline, then come build the voice of a company the market hasn't fully heard yet.`,
     responsibilities: [
@@ -763,7 +759,6 @@ export const jobsData = [
     Department: "Sales",
     reporting: "Chief Business Officer",
     workArrangement: "Hybrid, San Jose, CA; periodic travel to India expected",
-    compensation: "The estimated salary range for this position is $201,780 - $345,980. The individual salary offered is based on additional factors, including job-related skills, experience, and relevant education or training.",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. From our headquarters in the United States, we partner with enterprise and government customers to bring these innovations to market.`,
     summary: `Data Dart is Tsecond's high-capacity, network-independent data transport service that enables fast, secure data migration between edge, cloud, and data center environments, integrating with existing storage infrastructure to move data seamlessly regardless of location or size. As Senior Director, you will own Data Dart's commercial trajectory end-to-end — from go-to-market strategy and revenue ownership to customer acquisition, hyperscaler partnerships, and field enablement. This is a senior leadership role for someone who can combine deep technical credibility with commercial ownership, driving adoption and revenue for one of Tsecond's core offerings across enterprise, public sector, and regulated verticals.`,
     responsibilities: [
@@ -819,7 +814,6 @@ export const jobsData = [
     Department: "Operations",
     reporting: "Chief Operating Officer",
     workArrangement: "Hybrid, San Jose, CA; periodic travel to India expected",
-    compensation: "The estimated salary range for this position is $177,400 - $295,000. The individual salary offered is based on additional factors, including job-related skills, experience, and relevant education or training.",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. From our headquarters in the United States, we partner with enterprise and government customers to bring these innovations to market.`,
     summary: `As Senior Manager, Supply Chain & Operations, you will own the end-to-end operational chain — from procurement and manufacturing coordination through warehousing, fulfillment, and field delivery — across Tsecond's US and India operations. This is a role for someone who can build logistics infrastructure where little exists today, manage the complexity of shipping ruggedized hardware across international boundaries, and bring operational discipline to a company that is scaling faster than its current systems can support.`,
     responsibilities: [
@@ -868,7 +862,6 @@ export const jobsData = [
     Department: "Sales",
     reporting: "Chief Executive Officer",
     workArrangement: "Hybrid, San Jose, CA; periodic travel to India expected",
-    compensation: "The estimated salary range for this position is $201,780–$345,980. The individual salary offered is based on additional factors, including job-related skills, experience, and relevant education or training.",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. From our headquarters in the United States, we partner with enterprise and government customers to bring these innovations to market.`,
     summary: `Own sales operations for Tsecond's US go-to-market organization, bringing structure and rigor to pipeline management, forecasting, and reporting as the team scales. This is a senior operational role for someone who can build scalable sales processes and systems while partnering closely with sales and executive leadership.`,
     responsibilities: [
@@ -1015,7 +1008,6 @@ export const jobsData = [
     jobType: "Full Time",
     Department: "Engineering",
     reporting: "Senior Manager, Solutions",
-    compensation: "The estimated salary range for this position is $153,410- $188,620. The individual salary offered is based on additional factors, including job-related skills, experience, and relevant education or training.",
     roleStructure: "Quota-carrying, individual-contributor sales role with an OTE/commission structure tied to new-business and account growth targets.",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
     summary: `We are seeking a technically strong and highly customer-oriented Field Support Engineer (FSE) to work directly with customers across the United States. The FSE will be responsible for taking Tsecond solutions from the lab to real-world customer environments installing, integrating, configuring, troubleshooting, demonstrating, and validating systems at customer sites. This is a hands-on role requiring strong technical capabilities combined with excellent customer-facing and communication skills. The ideal candidate should be comfortable working directly with customer engineering teams, understanding requirements, troubleshooting complex issues, and communicating technical solutions clearly to both technical and non-technical stakeholders.`,
@@ -1073,7 +1065,6 @@ export const jobsData = [
     jobType: "Full Time",
     Department: "Engineering",
     reporting: "Chief Technical Officer",
-    compensation: "The estimated salary range for this position is $153,410- $188,620. The individual salary offered is based on additional factors, including job-related skills, experience, and relevant education or training.",
     roleStructure: "Quota-carrying, individual-contributor sales role with an OTE/commission structure tied to new-business and account growth targets.",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. From our headquarters in the United States, we partner with enterprise and government customers to bring these innovations to market.`,
     summary: `We are seeking a technically strong and highly customer-oriented Field Support Engineer (FSE) to work directly with customers across the United States. The FSE will be responsible for taking Tsecond solutions from the lab to real-world customer environments—installing, integrating, configuring, troubleshooting, demonstrating, and validating systems at customer sites. This is a hands-on role requiring strong technical capabilities combined with excellent customer-facing and communication skills. The ideal candidate should be comfortable working directly with customer engineering teams, understanding requirements, troubleshooting complex issues, and communicating technical solutions clearly to both technical and non-technical stakeholders. US Citizenship is required.`,
