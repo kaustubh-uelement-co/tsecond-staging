@@ -82,11 +82,12 @@ export default function Careers() {
     { label: "Hybrid", value: "Hybrid" },
     // { label: "Remote", value: "Remote" },
   ];
-  const DepartmentOptions = [
-    { label: "Sales", value: "Sales" },
-    { label: "Marketing", value: "Marketing" },
-    { label: "Engineering", value: "Engineering" },
-  ];
+  const DepartmentOptions = useMemo(() => {
+    const depts = Array.from(
+      new Set(jobsData.map((job) => job.Department).filter(Boolean))
+    ).sort();
+    return depts.map((d) => ({ label: d, value: d }));
+  }, []);
 
   // useEffect(() => {
   //   setFilters((prev) => ({ ...prev, Department: null }));
@@ -378,7 +379,12 @@ export default function Careers() {
                     <div className="w-full flex md:justify-end justify-center">
                       <button
                         className="card-btn"
-                        onClick={() => router.push(product.link)}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          router.push(
+                            `/careers/details?id=${job.id}&page=${currentPage + 1}`
+                          );
+                        }}
                       >
                         Apply Now
                       </button>
