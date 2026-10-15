@@ -48,6 +48,7 @@ export default function LeadershipModal({ isOpen, onClose, teams, country }) {
   const handleLinkedInClick = (e, url) => {
     e.preventDefault();
     e.stopPropagation();
+    if (!url || url.trim() === "") return;
     window.open(url, "_blank", "noopener,noreferrer");
   };
 
@@ -170,15 +171,17 @@ export default function LeadershipModal({ isOpen, onClose, teams, country }) {
                         </p>
                       </div>
 
-                      <a
-                        href={member.linkedin}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={(e) => handleLinkedInClick(e, member.linkedin)}
-                        className="absolute bottom-3 right-3 md:bottom-4 md:right-4 w-8 h-8 bg-white rounded-full flex items-center justify-center hover:shadow-lg transition-all shrink-0 border border-gray-200 shadow-sm"
-                      >
-                        <FaLinkedin className="text-[#0A66C2] text-[18px]" />
-                      </a>
+                      {member.linkedin && member.linkedin.trim() !== "" && (
+                        <a
+                          href={member.linkedin}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => handleLinkedInClick(e, member.linkedin)}
+                          className="absolute bottom-3 right-3 md:bottom-4 md:right-4 w-8 h-8 bg-white rounded-full flex items-center justify-center hover:shadow-lg transition-all shrink-0 border border-gray-200 shadow-sm"
+                        >
+                          <FaLinkedin className="text-[#0A66C2] text-[18px]" />
+                        </a>
+                      )}
                     </div>
                   </div>
                 ))}

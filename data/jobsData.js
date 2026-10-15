@@ -1008,7 +1008,6 @@ export const jobsData = [
     jobType: "Full Time",
     Department: "Engineering",
     reporting: "Senior Manager, Solutions",
-    roleStructure: "Quota-carrying, individual-contributor sales role with an OTE/commission structure tied to new-business and account growth targets.",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
     summary: `We are seeking a technically strong and highly customer-oriented Field Support Engineer (FSE) to work directly with customers across the United States. The FSE will be responsible for taking Tsecond solutions from the lab to real-world customer environments installing, integrating, configuring, troubleshooting, demonstrating, and validating systems at customer sites. This is a hands-on role requiring strong technical capabilities combined with excellent customer-facing and communication skills. The ideal candidate should be comfortable working directly with customer engineering teams, understanding requirements, troubleshooting complex issues, and communicating technical solutions clearly to both technical and non-technical stakeholders.`,
     responsibilities: [
@@ -1065,7 +1064,6 @@ export const jobsData = [
     jobType: "Full Time",
     Department: "Engineering",
     reporting: "Chief Technical Officer",
-    roleStructure: "Quota-carrying, individual-contributor sales role with an OTE/commission structure tied to new-business and account growth targets.",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. From our headquarters in the United States, we partner with enterprise and government customers to bring these innovations to market.`,
     summary: `We are seeking a technically strong and highly customer-oriented Field Support Engineer (FSE) to work directly with customers across the United States. The FSE will be responsible for taking Tsecond solutions from the lab to real-world customer environments—installing, integrating, configuring, troubleshooting, demonstrating, and validating systems at customer sites. This is a hands-on role requiring strong technical capabilities combined with excellent customer-facing and communication skills. The ideal candidate should be comfortable working directly with customer engineering teams, understanding requirements, troubleshooting complex issues, and communicating technical solutions clearly to both technical and non-technical stakeholders. US Citizenship is required.`,
     responsibilities: [
