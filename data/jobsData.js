@@ -1120,5 +1120,1151 @@ export const jobsData = [
       "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic.",
       "This role may require access to information subject to U.S. export control regulations (ITAR/EAR). Candidates must be a U.S. person (U.S. citizen, U.S. national, lawful permanent resident, or protected individual as defined by 8 U.S.C. 1324b(a)(3)) or otherwise eligible to access export-controlled technical data."
     ]
+  },
+  {
+    id: 23,
+    title: "AI/ML Software Engineer",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "3-5+ Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Solutions Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are seeking a skilled and motivated AI/ML Software Engineer with 3 \u2013 5+ years of experience to join our dynamic team in Bangalore . This role requires strong expertise in computer vision (CV) , natural language processing (NLP), optical character recognition (OCR) , large language models (LLMs) , and system-level programming across both hardware and software platforms . You will be working hands-on with real - world data, deploying AI models to edge environments, and integrating software with high-performance systems (storage, servers, and embedded platforms).",
+    responsibilities: [
+      "Design, build, and deploy pipelines for CV, OCR, NLP, and LLM - based applications",
+      "Optimize AI models for deployment on resource-constrained hardware and edge devices",
+      "Develop and integrate system-level software using Python or C++",
+      "Collaborate with system architects to optimize performance across OS, drivers, and storage platforms",
+      "Interface with hardware, storage, and server infrastructure to build tightly coupled AI systems",
+      "Conduct performance benchmarking and real-time optimization for AI - based workflows",
+      "Contribute to software architecture, unit testing, and code reviews in an agile environment",
+      "Collaborate with cross-functional teams across India and US - based leadership"
+    ],
+    requiredSkills: [
+      "3 - 5+ years of hands-on experience in AI/ML engineering",
+      "Proficiency in Python, C++, and ML libraries such as TensorFlow, PyTorch, and OpenCV",
+      "Strong background in computer vision, image processing, OCR, and NLP/LLM/SLM systems",
+      "Familiarity with edge inference, model compression, and hardware - aware optimization",
+      "Experience with model lifecycle management - calibration, fine - tuning, serving",
+      "Understanding of OS - level programming (Linux) and low - level system components",
+      "Ability to work in a fast-paced, product-driven R&D environment",
+      "Bachelor's degree in Computer Science, Electrical Engineering, or a related field, or equivalent experience"
+    ],
+    preferredSkills: [
+      "Exposure to GPU/TPU optimization, CUDA, or parallel computing",
+      "Experience working with custom hardware, storage platforms, or embedded systems",
+      "Familiarity with data acquisition and transfer protocols for high - throughput systems",
+      "Master's degree or higher is a plus"
+    ],
+    whyJoin: [
+      "Be part of a fast - growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission - critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global)."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 AI/ML Software Engineer \u2013 Bangalore \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 24,
+    title: "Development Engineer, DataDart",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "3+ Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "Join the team building DataDart, Tsecond's high-capacity, network-independent data transport service that enables fast, secure data migration between edge, cloud, and data center environments. This is a hands-on backend engineering role covering new features and flows for the DataDart platform, the tools that make data transfer easy, and the cloud infrastructure the platform runs on, from design and implementation through testing and deployment.",
+    responsibilities: [
+      "Design, implement, and test backend features and flows for the DataDart platform",
+      "Build and maintain the tools and utilities needed to make data transfer easy for users",
+      "Architect and manage deployment of DataDart on cloud infrastructure",
+      "Participate in all phases of the product development cycle, from definition and design through implementation, debugging, testing, and early customer support",
+      "Work as part of the engineering team on new features, sustenance work, and engineering escalations",
+      "Collaborate with QA, Systemic Test Engineering, and other dependent engineering teams to deliver solutions and understand customer use cases",
+      "Contribute to multiple projects simultaneously, developing milestones and deadlines aligned with broader company goals",
+      "Work independently with minimal supervision, and lead technical efforts alongside other engineers"
+    ],
+    requiredSkills: [
+      "Experience with high-level programming languages such as Python or C++",
+      "Experience deploying and managing software on cloud infrastructure (AWS), including availability and performance",
+      "Basic administration of web services on Linux",
+      "Strong technical and problem-solving skills",
+      "Experience with algorithms, data structures, and file structures",
+      "Basic knowledge of database normalization",
+      "Hands-on experience with multi-threading, synchronization, and operating system sub-systems",
+      "Excellent communication skills (verbal and written) to articulate and influence solutions and design",
+      "Experience with Agile software development and Atlassian tools (JIRA, Confluence, etc.)",
+      "Knowledge of REST APIs and cloud environments",
+      "Bachelor's degree in Computer Science, Electronics, or Electrical Engineering, or equivalent experience"
+    ],
+    preferredSkills: [
+      "3-5 years of scripting experience with Python or C++",
+      "Understanding of object-oriented programming concepts",
+      "Experience with Docker/Kubernetes",
+      "Knowledge of Linux administration for web services",
+      "Knowledge of cloud management",
+      "Knowledge of virtualization environments"
+    ],
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global)."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Development Engineer, DataDart \u2013 Bangalore \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 25,
+    title: "Junior Python Engineer \u2013 Cloud Integration & Orchestration",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "1-3 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are looking for a driven Junior Python Engineer to join our Cloud Integration & Orchestration team. In this role, you will build Python backend microservices and automated workflows that connect our BRYCK edge storage platform to major public clouds (AWS, Azure, GCP). You will work with REST APIs, cloud object stores, containerized services, and automated data pipelines under the mentorship of senior engineers.",
+    responsibilities: [
+      "Backend & API Development: Write clean, modular Python services (FastAPI/Flask) for storage management, job scheduling, and cloud upload workflows.",
+      "Public Cloud Integration: Implement upload/download connectors to public cloud object stores",
+      "(AWS S3, Azure Blob, Google Cloud Storage) using official SDKs.",
+      "Data & State Management: Create database queries and schemas using PostgreSQL and Redis to track file transfer states and metadata.",
+      "Testing & Automation: Build automated unit and integration tests (pytest, tox) and configure Docker containers for deployment.",
+      "Monitoring & Bug Fixing: Assist in monitoring data pipeline performance, logging, and resolving cloud connectivity issues."
+    ],
+    requiredSkills: [
+      "Education: Bachelor\u2019s degree in Computer Science, Software Engineering, or related technical field.",
+      "Python Foundations: 1\u20133 years of hands-on experience developing backend applications in Python",
+      "3.8+.",
+      "Web Frameworks & APIs: Familiarity with building and consuming RESTful APIs using FastAPI, Flask, or",
+      "Django.",
+      "Cloud Fundamentals: Understanding of cloud storage concepts and basic hands-on experience with at least one public cloud SDK (AWS boto3, Azure Blob SDK, or GCP Storage).",
+      "Databases & Containers: Basic knowledge of SQL (PostgreSQL), Redis caching, and Docker fundamentals."
+    ],
+    preferredSkills: [
+      "Storage Protocol Exposure: Basic awareness of file/storage protocols such as NFS, SMB, or S3- compatible APIs.",
+      "Async Programming: Familiarity with Python asyncio and asynchronous HTTP clients (httpx, aiohttp).",
+      "Task Queues: Exposure to Celery, Redis Queue, or message brokers (RabbitMQ/Kafka)."
+    ],
+    whyJoin: [
+      "Impact at the Edge: Work on mission-critical edge AI hardware and software handling petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across high-performance C++ storage engines, NVMe data paths, and multi-cloud Python orchestration.",
+      "High Autonomy & Growth: Fast-paced, collaborative engineering culture where your architectural contributions directly shape the product.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive healthcare.",
+      "Continuous Learning: Access to cutting-edge edge AI accelerators, high-speed storage hardware, and mentorship from industry pioneers."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Junior Python Engineer \u2013 Cloud Integration & Orchestration \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 26,
+    title: "Junior Python Software Engineer \u2013 Systems, Cloud & Tooling",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "1-3 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are seeking an energetic Junior Python Engineer passionate about systems software, containers, and cloud engineering. You will help build Python-based system services, internal CLI tools, and automated connectors for our BRYCK edge appliance. Working closely with senior engineers, you will gain hands-on experience with Linux systems, Docker containerization, Kubernetes basics, and interacting with ZFS/Ceph storage.",
+    responsibilities: [
+      "Python Tool & CLI Development: Develop and maintain Python-based CLI utilities, system management scripts, and developer tools for the BRYCK appliance.",
+      "Linux System Services: Implement Python daemons and background tasks that monitor device health, drive status, temperature, and system metrics.",
+      "Containerization: Create and optimize Dockerfiles, manage multi-container application stacks, and configure container health checks.",
+      "Cloud Connector Support: Assist in writing and testing Python integration scripts for AWS S3, Azure",
+      "Blob, and Google Cloud Storage.",
+      "Storage Tooling: Build scripts that interact with local storage subsystems, monitoring ZFS pools and",
+      "Ceph cluster health.",
+      "Unit Testing & CI: Write automated unit tests using pytest and participate in CI/CD pipeline improvements."
+    ],
+    requiredSkills: [
+      "Education: Bachelor\u2019s degree in Computer Science, Information Technology, or related engineering discipline.",
+      "Python Foundations: 1\u20133 years of experience writing clean, maintainable Python code (Python 3.8+).",
+      "Linux & Systems Basics: Familiarity with Linux OS concepts, Bash scripting, systemd services, and file",
+      "I/O operations.",
+      "Containers & Docker: Hands-on experience creating Docker images, writing Docker Compose files, and debugging containers.",
+      "Tooling & Version Control: Proficient with Git, GitHub, REST APIs, and virtual environments (venv/ poetry)."
+    ],
+    preferredSkills: [
+      "Storage Exposure: Basic awareness of file systems (ZFS, ext4) or distributed storage (Ceph).",
+      "Kubernetes Basics: Exposure to Kubernetes pods, services, and kubectl.",
+      "Edge Devices: Familiarity with edge appliances or data migration hardware (e.g., AWS Snowball,",
+      "Azure Data Box)."
+    ],
+    whyJoin: [
+      "Real-World Edge & AI Impact: Work on mission-critical edge AI and ruggedized storage appliances moving petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across ZFS, Ceph, NVMe, GPU Direct Storage (GDS), Docker,",
+      "Kubernetes, and multi-cloud.",
+      "High Autonomy & Growth: Fast-paced engineering environment where your architectural decisions directly impact product delivery.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive health benefits.",
+      "Hardware & Cloud Access: Access to state-of-the-art storage hardware, NVIDIA GPU acceleration platforms, and multi-cloud testbeds."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Junior Python Software Engineer \u2013 Systems, Cloud & Tooling \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 27,
+    title: "Junior QA Automation Engineer \u2013 Storage & Edge Systems",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "1-3 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are seeking an enthusiastic Junior QA Automation Engineer (SDET) to join our Systemic Test Engineering team. In this role, you will help ensure the rock-solid reliability of the BRYCK edge storage platform. You will write automated test scripts in Python, execute functional, stress, and performance tests on ZFS and Ceph storage stacks, and validate cloud upload connectors into AWS, Azure, and Google Cloud.",
+    responsibilities: [
+      "Automated Test Development: Develop automated test scripts using Python and pytest covering storage APIs, CLI commands, and cloud migration workflows.",
+      "Storage & Functional Testing: Execute manual and automated test cases on physical BRYCK hardware, validating ZFS pool behavior, Ceph operations, and drive hot-plugging.",
+      "Benchmarking Execution: Run standard storage benchmarking tools (fio, iperf, vdbench) to measure",
+      "I/O throughput, IOPS, and latency.",
+      "Defect Reporting & Tracking: Identify, log, and track software bugs in JIRA, capturing detailed Linux system logs, dmesg outputs, and core dumps.",
+      "CI/CD Test Execution: Run automated regression test suites inside CI/CD pipelines (Jenkins/GitHub",
+      "Actions) and maintain test lab hardware."
+    ],
+    requiredSkills: [
+      "Education: Bachelor\u2019s degree in Computer Science, Electrical Engineering, or related technical field.",
+      "Python Scripting: 1\u20133 years of experience writing test automation scripts in Python (pytest, unittest).",
+      "Linux Fundamentals: Comfortable with Linux command-line, shell scripting, process inspection, and file system navigation.",
+      "QA Fundamentals: Good understanding of software testing methodologies, regression testing, bug lifecycles, and test case documentation.",
+      "Tooling: Experience with Git, GitHub/GitLab, and defect management tools (JIRA)."
+    ],
+    preferredSkills: [
+      "Storage Basics: Basic knowledge of RAID, ZFS, Ceph, NVMe, or network storage (NFS/SMB).",
+      "Cloud Basics: Exposure to AWS S3, Azure Blob, or Google Cloud Storage testing.",
+      "Hardware Lab: Comfortable working in a hardware lab environment with physical servers and edge appliances."
+    ],
+    whyJoin: [
+      "Real-World Edge & AI Impact: Work on mission-critical edge AI and ruggedized storage appliances moving petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across ZFS, Ceph, NVMe, GPU Direct Storage (GDS), Docker,",
+      "Kubernetes, and multi-cloud.",
+      "High Autonomy & Growth: Fast-paced engineering environment where your architectural decisions directly impact product delivery.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive health benefits.",
+      "Hardware & Cloud Access: Access to state-of-the-art storage hardware, NVIDIA GPU acceleration platforms, and multi-cloud testbeds."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Junior QA Automation Engineer \u2013 Storage & Edge Systems \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 28,
+    title: "Junior Software Engineer \u2013 Core Storage Systems (C/C++)",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "1-3 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are seeking an enthusiastic Junior Software Engineer with solid foundations in C/C++ and operating systems to join our Core Storage Engineering team. In this role, you will work on the core software stack powering BRYCK, our high-density edge storage device. Under the guidance of senior engineers, you will contribute to data path features, file system components, diagnostic utilities, and automated performance test suites for edge storage.",
+    responsibilities: [
+      "Feature Development: Develop and maintain C/C++ modules for storage data paths, local caching, and block/file utilities on Linux.",
+      "Testing & Verification: Build automated unit, integration, and stress tests to validate file system reliability and data integrity.",
+      "Debugging & Diagnostics: Triage and debug system-level defects, memory leaks, concurrency race conditions, and I/O bottlenecks.",
+      "Performance Benchmarking: Run storage benchmarking tools (fio, iostat, blktrace) and document throughput and latency profiles.",
+      "Collaboration: Work closely with QA, firmware, and cloud teams to ensure seamless hardware- software integration on BRYCK devices."
+    ],
+    requiredSkills: [
+      "Education: Bachelor\u2019s degree in Computer Science, Electrical Engineering, or related discipline.",
+      "Programming: 1\u20133 years of professional or strong academic experience in C and modern C++ (C+",
+      "+14/17).",
+      "OS & Linux Internals: Strong grasp of Linux OS concepts: multi-threading (pthreads/std::thread), synchronization primitives (mutexes, semaphores), file I/O, and virtual memory.",
+      "Data Structures & Algorithms: Solid understanding of core computer science fundamentals, data structures, and algorithmic complexity.",
+      "Tooling: Proficiency with Git, GDB, Valgrind/ASan, CMake, and Linux command-line development environments."
+    ],
+    preferredSkills: [
+      "Storage Exposure: Basic understanding of POSIX file systems (ext4, XFS), NVMe/PCIe storage, or block devices.",
+      "Scripting: Familiarity with Python or Bash for test automation and rapid prototyping.",
+      "Edge/Hardware Curiosity: Interest in hardware-software co-design, edge devices, or embedded",
+      "Linux environments."
+    ],
+    whyJoin: [
+      "Impact at the Edge: Work on mission-critical edge AI hardware and software handling petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across high-performance C++ storage engines, NVMe data paths, and multi-cloud Python orchestration.",
+      "High Autonomy & Growth: Fast-paced, collaborative engineering culture where your architectural contributions directly shape the product.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive healthcare.",
+      "Continuous Learning: Access to cutting-edge edge AI accelerators, high-speed storage hardware, and mentorship from industry pioneers."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Junior Software Engineer \u2013 Core Storage Systems (C/C++) \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 29,
+    title: "Junior Software Engineer \u2013 Storage & Cloud Systems (C++ & Python)",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "1-3 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are seeking an adaptable Junior Software Engineer with dual interest in low-level systems (C/C++) and cloud backend software (Python). In this hybrid role, you will contribute across the stack on BRYCK: working with C/C++ to read and write high-speed NVMe storage data, and utilizing Python to coordinate data uploads into public cloud object stores. You will gain comprehensive exposure to edge computing, file systems, and cloud architecture.",
+    responsibilities: [
+      "Cross-Stack Development: Write C/C++ code for local storage utilities and Python scripts/ microservices for data synchronization and cloud uploading.",
+      "C++/Python Interoperability: Support bindings and interfaces (C-types, pybind11, or CLI wrappers) between the low-level storage engine and Python orchestrator.",
+      "Cloud Connector Support: Assist in building and testing cloud connectors to AWS S3, Azure Blob, and",
+      "Google Cloud Storage.",
+      "Integration Testing: Develop end-to-end test cases that verify data flow from physical NVMe drives on BRYCK to destination cloud buckets.",
+      "System Diagnostics: Troubleshoot file system errors, connection timeouts, and memory/resource consumption on Linux edge devices."
+    ],
+    requiredSkills: [
+      "Education: Bachelor\u2019s degree in Computer Science, Computer Engineering, or Electrical Engineering.",
+      "Dual Language Skills: 1\u20133 years combined experience writing C/C++ and Python code on Linux systems.",
+      "Systems Fundamentals: Good understanding of Linux operating systems, multi-threading, file descriptors, and basic networking (TCP/IP).",
+      "Cloud Basics: Familiarity with cloud object storage concepts and basic experience with AWS, Azure, or GCP APIs.",
+      "Development Tooling: Familiarity with Git, Linux CLI, Bash scripting, CMake, and Docker."
+    ],
+    preferredSkills: [
+      "Storage Concepts: Basic familiarity with block storage, NVMe, or file systems (ext4, XFS).",
+      "FastAPI / REST: Experience building simple REST APIs using FastAPI or Flask.",
+      "Hardware Interest: Enthusiasm for physical devices, edge computing, and high-performance hardware."
+    ],
+    whyJoin: [
+      "Impact at the Edge: Work on mission-critical edge AI hardware and software handling petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across high-performance C++ storage engines, NVMe data paths, and multi-cloud Python orchestration.",
+      "High Autonomy & Growth: Fast-paced, collaborative engineering culture where your architectural contributions directly shape the product.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive healthcare.",
+      "Continuous Learning: Access to cutting-edge edge AI accelerators, high-speed storage hardware, and mentorship from industry pioneers."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Junior Software Engineer \u2013 Storage & Cloud Systems (C++ & Python) \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 30,
+    title: "Lead Design Engineer Electronics / Hardware",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "8-10 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Hardware Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "Responsible for developing end to end electronics for new-age products pertaining Edge AI, Edge NVMe Storage, from specification, prototyping to testing and assisting in scaling up to commercialization, as a part of the product development team involved in conceptualization to manufacturing. Complete PDLC / HDLC Experience profile",
+    responsibilities: [
+      "Work With multifunction teams consisting of electrical/electronic- ECAD, Mechanical \u2013 MCAD,",
+      "Software/Firmware. Sales/BD.",
+      "Support manufacturing team as needed towards Pilot \u2013 Proto build, Volume Runs and Field recall debug support.",
+      "Design Document, Placement Guideline documentation for ECAD.",
+      "PCB layout Review",
+      "Manufacturing instruction documentation.",
+      "Board bring up.",
+      "Design Verification Testing \u2013 Reports drafting.",
+      "Placement Guideline Documents.",
+      "Qualification Test procedures and Reporting.",
+      "Conduct / perform tests pertaining at external Labs for qualification Testing to standards such as",
+      "MIL STD: 461, 1275, DO-160 and so forth."
+    ],
+    requiredSkills: [
+      "BE in Electronics and Communication or Electronics \u2013 Communication / Electronics and",
+      "Telecommunication, Engineering",
+      "Must possess at 8\u201310 years of experience in electronic product development team in electronics industry.",
+      "Background in any of domains such IT \u2013 Equipment Design, Consumer electronics, Aerospace/",
+      "Avionics Domains",
+      "Hands on experience in Mixed electronics, consisting of digital / highspeed digital, Power, Sensor",
+      "Analog signal conditioning",
+      "Hands on experience in designing Processor based designs(ARM/X86), Memory interfaces (NAND,",
+      "NOR DDR-x), Digital interfaces (PCIE Gen 3.0/4.0/5.0, SPI, I2C, USB3.0/2.0), Communication Networking",
+      "Interfaces Like \u2013 (1G/10Gbe), Microcontroller Like 16/32 bit",
+      "Good familiarity on power supply designs, DC-DC convertors, PoL Regulators etc.",
+      "Should have knowledge of component placement and routing criteria\u2019s. Guidance to ECAD/PCB engineer.",
+      "Working knowledge of EMI/Design / Testing.",
+      "Familiarity with EMI/EMC and environmental standards like MIL/DO-160, FCC, CISPR.",
+      "High Speed Simulation \u2013 Signal Integrity. Power Integrity.",
+      "Basic to intermediate EMI/EMC analysis.",
+      "Intermediate skills in Analogue / Power circuit simulation",
+      "Electromechanical packaging design / analysis.",
+      "Should be a good team player with positive attitude.",
+      "Ability to work on projects with tighter deadlines. Should have good communication and documentation skills"
+    ],
+    preferredSkills: [
+      "Schematic Capture: Cadence, Siemens or equivalent tools",
+      "ECAD/PCB: Review and Guide \u2013 PCB / ECAD Engineer using PCB viewer tools, Gerber viewer tools.",
+      "Simulation: Intermediate knowledge of Allegro or Similar tools for SI/PI Analysis.",
+      "Circuit simulation: LTSpice, Pspice."
+    ],
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global)."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Lead Design Engineer Electronics / Hardware \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 31,
+    title: "Principal / Staff Engineer \u2013 Edge Systems, Cloud & Kubernetes Architecture",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "8+ Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "As a Principal / Staff Engineer for Edge Systems, Cloud & Kubernetes Architecture, you will serve as the chief architect for Tsecond\u2019s software management and cloud data mobility layers. You will drive the product roadmap that establishes BRYCK as the premier edge AI and data migration appliance in the world, outperforming traditional appliances like AWS Snowball and Azure Data Box. You will oversee the unification of ZFS/Ceph storage engines, Kubernetes cloud-native storage interfaces, high-bandwidth cloud ingestion, and NVIDIA GPU Direct Storage (GDS) architectures.",
+    responsibilities: [
+      "Strategic Platform Architecture: Define the software roadmap for BRYCK's system control plane,",
+      "Kubernetes storage orchestrators, and multi-cloud data transport engines.",
+      "Next-Gen Edge Appliance Design: Architect ruggedized, tamper-resistant data logistics software capable of air-gapped capture and wire-speed ingestion into AWS, Azure, GCP, and OCI.",
+      "Enterprise Storage Ecosystem: Direct the integration of ZFS and Ceph storage stacks with high- performance NVMe fabrics, intelligent caching, and multi-tenancy.",
+      "AI & GDS Storage Convergence: Pioneer enterprise storage architectures supporting GPU Direct",
+      "Storage (GDS), enabling petabyte-scale Edge AI training directly from BRYCK.",
+      "Cloud Partner & Hyperscaler Strategy: Lead technical co-engineering and validation initiatives with",
+      "AWS, Microsoft, Google, Oracle, and NVIDIA.",
+      "Organizational Leadership: Guide architectural governance across all engineering squads, recruit elite technical talent, and author foundational technical patents."
+    ],
+    requiredSkills: [
+      "Experience: 8+ years (or 10+ years preferred) of architectural and hands-on leadership in systems software, Kubernetes storage, and multi-cloud platforms.",
+      "Systems & Python Authority: Mastery of Python at scale for systems orchestration, coupled with deep low-level knowledge of Linux kernel I/O, networking, and memory architectures.",
+      "Storage Domain Leadership: Recognized expertise in enterprise storage architectures: ZFS, Ceph,",
+      "NVMe-oF, object storage, and POSIX file systems.",
+      "Cloud-Native Mastery: Deep expertise in Kubernetes internals, CSI architecture, Operator pattern, and container runtime specifications.",
+      "High-Impact Communication: Proven history of presenting architecture to enterprise CTOs, cloud hyperscaler engineering teams, and key industry conferences."
+    ],
+    preferredSkills: [
+      "NVIDIA GDS & AI Infrastructures: Architectural experience with NVIDIA Magnum IO, GPUDirect Storage, and high-performance AI cluster storage (DGX/SuperPOD).",
+      "Patents & Standards: Granted patents or significant contributions to CNCF, Ceph, OpenZFS, or SNIA working groups."
+    ],
+    whyJoin: [
+      "Real-World Edge & AI Impact: Work on mission-critical edge AI and ruggedized storage appliances moving petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across ZFS, Ceph, NVMe, GPU Direct Storage (GDS), Docker,",
+      "Kubernetes, and multi-cloud.",
+      "High Autonomy & Growth: Fast-paced engineering environment where your architectural decisions directly impact product delivery.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive health benefits.",
+      "Hardware & Cloud Access: Access to state-of-the-art storage hardware, NVIDIA GPU acceleration platforms, and multi-cloud testbeds."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Principal / Staff Engineer \u2013 Edge Systems, Cloud & Kubernetes Architecture \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 32,
+    title: "Principal / Staff Quality & Test Automation Architect \u2013 Storage & AI Systems",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "8+ Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "As the Principal / Staff Quality & Test Automation Architect at Tsecond, you will own the overall product quality, reliability, and validation strategy for the BRYCK edge platform. You will establish the engineering standards that guarantee zero data loss, rock-solid stability, and peak performance for petabyte-scale storage, ZFS/Ceph engines, GPU Direct Storage (GDS) acceleration, and edge-to-cloud migration appliances. You will shape the quality culture, drive continuous automation across hardware and software, and partner with executive leadership on customer readiness.",
+    responsibilities: [
+      "Company-Wide Quality Vision: Define and champion the comprehensive quality, reliability, and test automation strategy for BRYCK hardware, firmware, and software.",
+      "Mission-Critical Reliability Standards: Architect automated end-to-end test systems that certify petabyte-scale data integrity under catastrophic edge failures and network partitions.",
+      "Next-Gen Storage & AI Certification: Establish testing and benchmarking standards for cutting-edge technologies including ZFS, Ceph, NVMe-oF, and NVIDIA GPU Direct Storage (GDS).",
+      "Hardware-in-the-Loop (HIL) Lab: Design and oversee automated hardware testbed labs capable of testing edge appliances at scale across diverse cloud environments.",
+      "Executive Influence & Release Governance: Serve as the ultimate authority on product quality and release gates, presenting readiness assessments to executive leadership and key enterprise clients.",
+      "Mentorship & Culture: Foster a culture of engineering rigor and quality-first mindset, mentoring lead",
+      "SDETs and system test engineers across global teams."
+    ],
+    requiredSkills: [
+      "Experience: 8+ years (or 10+ years preferred) of proven leadership in enterprise storage QA, systems test architecture, and automated test frameworks.",
+      "Storage & Systems Authority: Recognized domain mastery in storage validation (ZFS, Ceph, NVMe- oF, distributed file systems, and SAN/NAS protocols).",
+      "Framework Architecture: Proven track record of architecting large-scale, distributed Python automation frameworks driving continuous integration on complex hardware systems.",
+      "Performance & Chaos Expertise: Deep expertise in storage benchmarking, latency profiling, and chaos engineering at petabyte scale.",
+      "Strategic Leadership: Exceptional leadership and cross-functional communication skills, with experience aligning QA, hardware, firmware, core software, and cloud teams."
+    ],
+    preferredSkills: [
+      "Enterprise Edge Appliances: Direct experience defining test strategies for edge data appliances (e.g.,",
+      "AWS Snowball, Azure Data Box, Google Transfer Appliance).",
+      "AI/HPC Benchmarking: Hands-on experience certifying storage for AI clusters, MLPerf benchmarks, or",
+      "GPU Direct Storage (GDS) architectures.",
+      "Industry Certifications: Leadership in industry testing consortia or standards bodies (SNIA, UNH-IOL)."
+    ],
+    whyJoin: [
+      "Real-World Edge & AI Impact: Work on mission-critical edge AI and ruggedized storage appliances moving petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across ZFS, Ceph, NVMe, GPU Direct Storage (GDS), Docker,",
+      "Kubernetes, and multi-cloud.",
+      "High Autonomy & Growth: Fast-paced engineering environment where your architectural decisions directly impact product delivery.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive health benefits.",
+      "Hardware & Cloud Access: Access to state-of-the-art storage hardware, NVIDIA GPU acceleration platforms, and multi-cloud testbeds."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Principal / Staff Quality & Test Automation Architect \u2013 Storage & AI Systems \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 33,
+    title: "Principal / Staff Software Engineer \u2013 Cloud & Data Mobility Orchestration",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "8+ Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "As a Principal / Staff Cloud & Data Mobility Engineer at Tsecond, you will own the overarching architectural vision for how edge data captured on BRYCK moves, synchronizes, and integrates across global enterprise cloud ecosystems. You will design hyperscale multi-cloud ingestion frameworks, solve edge-to-cloud network partition challenges, lead cloud partner integrations with AWS, Microsoft, Google, Oracle, and IBM, and mentor engineering teams across the company.",
+    responsibilities: [
+      "Global Cloud Mobility Vision: Architect Tsecond\u2019s multi-cloud data transport and lifecycle engine, setting standards for multi-cloud edge-to-cloud ingestion.",
+      "Hyperscale Transfer Systems: Design resilient protocols for moving petabytes of unstructured edge data across unpredictable, bandwidth-constrained network topologies.",
+      "Enterprise Hybrid Cloud Fabric: Unify on-prem NAS/SAN/NVMe storage with public cloud data lakes",
+      "(AWS S3, Azure Data Lake Gen2, GCP BigQuery, OCI, Snowflake).",
+      "Strategic Partner Integrations: Collaborate with cloud hyperscalers (AWS, Azure, GCP, Oracle, IBM) on co-engineered solutions and marketplace offerings.",
+      "Engineering Governance: Establish architectural review boards, drive technical excellence, and build high-performing engineering teams."
+    ],
+    requiredSkills: [
+      "Experience: 8+ years (or 10+ years preferred) designing and operating enterprise cloud software, high-throughput distributed systems, and multi-cloud architectures.",
+      "Universal Cloud Knowledge: Exemplary architectural mastery across AWS, Microsoft Azure, Google",
+      "Cloud Platform, and Oracle Cloud Infrastructure.",
+      "Python & Systems Fluency: Deep mastery of Python software engineering at scale, coupled with strong understanding of low-level networking (TCP, HTTP/3, QUIC, WAN optimization).",
+      "Enterprise Compliance & Security: Experience designing systems compliant with SOC2, ISO 27001,",
+      "HIPAA, and military/defense grade encryption standards (FIPS 140-2/3).",
+      "Executive Influence: Proven history of presenting architecture to enterprise CTOs, cloud provider partner teams, and steering cross-functional initiatives."
+    ],
+    preferredSkills: [
+      "Cloud Certifications: Professional Cloud Architect certifications from AWS, Azure, or GCP.",
+      "Edge AI Ingestion: Direct experience building high-volume ingestion fabrics for autonomous vehicle fleets, smart cities, or defense telemetry."
+    ],
+    whyJoin: [
+      "Impact at the Edge: Work on mission-critical edge AI hardware and software handling petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across high-performance C++ storage engines, NVMe data paths, and multi-cloud Python orchestration.",
+      "High Autonomy & Growth: Fast-paced, collaborative engineering culture where your architectural contributions directly shape the product.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive healthcare.",
+      "Continuous Learning: Access to cutting-edge edge AI accelerators, high-speed storage hardware, and mentorship from industry pioneers."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Principal / Staff Software Engineer \u2013 Cloud & Data Mobility Orchestration \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 34,
+    title: "Principal / Staff Software Engineer \u2013 Core Storage Systems (C/C++)",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "8+ Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "As a Principal / Staff Storage Systems Engineer at Tsecond, you will serve as the chief technical authority for our core storage architecture. You will define the multi-year technology roadmap for the BRYCK storage engine, invent novel data structures for extreme-density edge storage, lead foundational IP/patents, and represent Tsecond\u2019s technical vision across enterprise clients, edge AI partners, and standard bodies.",
+    responsibilities: [
+      "Technical Vision & Architecture: Set the technical vision, architectural roadmap, and design principles for the BRYCK core storage engine and file system.",
+      "Next-Gen Storage Innovation: Pioneer proprietary algorithms for real-time deduplication, line-rate compression, zero-copy NVMe-oF, and GPU Direct Storage (GDS).",
+      "High-Availability & Enterprise Resilience: Ensure petabyte-scale data integrity, fault-tolerance, and disaster recovery under disconnected edge scenarios.",
+      "Cross-Organizational Leadership: Align hardware, software, AI, and cloud teams to deliver cohesive, world-class edge computing appliances.",
+      "Mentorship & Culture: Foster an elite systems engineering culture, recruit top-tier talent, and mentor technical leads across the organization."
+    ],
+    requiredSkills: [
+      "Experience: 8+ years (or 10+ years preferred) architecting and shipping mission-critical storage systems, distributed databases, or OS kernels in C/C++.",
+      "Deep Storage Domain Expertise: Recognized mastery of NVMe/NVMe-oF, SPDK, RDMA/RoCE, POSIX file systems, and enterprise block/object architectures.",
+      "High-Scale Architecture: Track record of architecting distributed systems that handle multi- petabyte datasets with multi-gigabyte/sec sustained throughput.",
+      "Leadership Impact: Demonstrated history of driving large-scale engineering initiatives from initial concept to high-volume commercial production.",
+      "Executive Communication: Exceptional communication and influence skills, capable of bridging deep technical details with executive and customer business value."
+    ],
+    preferredSkills: [
+      "Patents & Publications: Granted patents or published research in distributed storage, data compression, or file systems.",
+      "Edge AI Vision: Deep insight into AI training data ingestion, sensor capture pipelines (LiDAR, 4K camera streams), and edge computing constraints."
+    ],
+    whyJoin: [
+      "Impact at the Edge: Work on mission-critical edge AI hardware and software handling petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across high-performance C++ storage engines, NVMe data paths, and multi-cloud Python orchestration.",
+      "High Autonomy & Growth: Fast-paced, collaborative engineering culture where your architectural contributions directly shape the product.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive healthcare.",
+      "Continuous Learning: Access to cutting-edge edge AI accelerators, high-speed storage hardware, and mentorship from industry pioneers."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Principal / Staff Software Engineer \u2013 Core Storage Systems (C/C++) \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 35,
+    title: "Principal / Staff Software Engineer \u2013 Edge Storage & Multi-Cloud Architecture",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "8+ Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "As a Principal / Staff Engineer for Edge Storage & Multi-Cloud Architecture at Tsecond, you will own the technical vision and system architecture bridging our physical BRYCK edge storage appliances with global public cloud infrastructures. You will solve one of the most challenging problems in modern computing: moving petabytes of real-world edge AI and sensor data seamlessly into enterprise clouds at wire speed. You will guide both the low-level C++ storage engine roadmap and the high-level Python cloud control plane, setting industry benchmarks for data mobility.",
+    responsibilities: [
+      "Strategic Platform Architecture: Define the overarching software architecture unifying low-level C++",
+      "NVMe storage engines and Python-driven multi-cloud ingestion frameworks.",
+      "Edge-to-Cloud Data Mobility: Architect proprietary data streaming protocols that maximize bandwidth efficiency across constrained WANs, 5G, and satellite uplinks.",
+      "Edge AI Convergence: Design unified storage and memory architectures enabling real-time edge AI inference and automated selective cloud offload of high-value metadata.",
+      "Multi-Cloud Hyperscaler Strategy: Architect vendor-agnostic cloud synchronization layers integrating natively with AWS, Azure, GCP, Oracle Cloud, and IBM Cloud.",
+      "Technical Governance & IP: Drive patent generation, author foundational architectural specifications, and lead engineering culture across distributed teams."
+    ],
+    requiredSkills: [
+      "Experience: 8+ years (or 10+ years preferred) of architectural and hands-on leadership in storage systems, distributed cloud platforms, or edge computing.",
+      "Mastery Across the Stack: Proven authority in modern C++ systems programming (concurrency, zero-copy, kernel/user-space) AND Python cloud backend architecture.",
+      "Hyperscale Data Transport: Demonstrated history of designing production data pipelines transferring multi-petabyte datasets across hybrid edge-cloud topologies.",
+      "Enterprise Storage & Networking: Deep expertise in storage architectures (NVMe-oF, POSIX, object storage) and advanced networking (WAN optimization, TCP tuning, QUIC).",
+      "Strategic & Executive Leadership: Ability to align product vision with technical execution, influence senior leadership, and represent Tsecond to enterprise technology partners."
+    ],
+    preferredSkills: [
+      "Patents & Technical Publications: Patents or published technical contributions in distributed file systems, data compression, or edge cloud protocols.",
+      "Edge AI Ecosystems: Deep engagement with the NVIDIA Jetson/IGX ecosystem, GPU Direct Storage, or autonomous edge data logging architectures."
+    ],
+    whyJoin: [
+      "Impact at the Edge: Work on mission-critical edge AI hardware and software handling petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across high-performance C++ storage engines, NVMe data paths, and multi-cloud Python orchestration.",
+      "High Autonomy & Growth: Fast-paced, collaborative engineering culture where your architectural contributions directly shape the product.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive healthcare.",
+      "Continuous Learning: Access to cutting-edge edge AI accelerators, high-speed storage hardware, and mentorship from industry pioneers."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Principal / Staff Software Engineer \u2013 Edge Storage & Multi-Cloud Architecture \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 36,
+    title: "Python Engineer (Mid-Level) \u2013 Cloud Integration & Storage Orchestration",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "3-5 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are seeking an experienced Python Software Engineer to build scalable cloud orchestration software for Tsecond's BRYCK platform. You will be responsible for engineering robust data ingestion and migration pipelines that transfer tens of petabytes of unstructured edge data into all major public clouds (AWS, Azure, GCP, OCI, IBM Cloud). You will design the control plane APIs, data synchronization engines, and metadata catalogs bridging edge storage to cloud.",
+    responsibilities: [
+      "Multi-Cloud Connectors: Design and optimize high-throughput data migration engines interfacing with AWS S3, Azure Blob, Google Cloud Storage, OCI, and IBM Cloud.",
+      "Control Plane & Microservices: Develop scalable, asynchronous Python microservices (FastAPI/ asyncio) managing device configuration, user authentication, and transfer workflows.",
+      "High-Speed Ingestion Pipelines: Implement multi-part, parallel, and resumable data ingestion pipelines capable of maximizing network bandwidth without data corruption.",
+      "Metadata & State Catalogs: Architect robust metadata stores using PostgreSQL and Redis, ensuring consistency across distributed transfers.",
+      "Containerization & Orchestration: Package and deploy edge services using Docker and Kubernetes, ensuring automated health checks and auto-recovery."
+    ],
+    requiredSkills: [
+      "Experience: 3\u20135 years of professional backend software development experience in Python.",
+      "Multi-Cloud Expertise: Deep hands-on experience integrating with multi-cloud storage services",
+      "(AWS S3, Azure Blob, GCP Storage) and their authentication models (IAM, OAuth, Managed Identity).",
+      "Async & High-Concurrency: Proficiency in Python asyncio, multi-processing, and multi-threading for",
+      "I/O-bound data movement.",
+      "Data Integrity & Protocols: Strong understanding of data validation (hashing, checksums), SSL/TLS security, and HTTP/REST/gRPC protocols.",
+      "Database & Caching: Proficient in relational database design (PostgreSQL) and in-memory caches",
+      "(Redis)."
+    ],
+    preferredSkills: [
+      "Enterprise Storage Protocols: Experience with on-prem enterprise storage (NFS, SMB, iSCSI, NVMe-oF).",
+      "Workflow Orchestration: Experience with workflow engines such as Apache Airflow, Temporal, or",
+      "Celery.",
+      "Telemetry: Experience instrumenting services with Prometheus, OpenTelemetry, and Grafana."
+    ],
+    whyJoin: [
+      "Impact at the Edge: Work on mission-critical edge AI hardware and software handling petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across high-performance C++ storage engines, NVMe data paths, and multi-cloud Python orchestration.",
+      "High Autonomy & Growth: Fast-paced, collaborative engineering culture where your architectural contributions directly shape the product.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive healthcare.",
+      "Continuous Learning: Access to cutting-edge edge AI accelerators, high-speed storage hardware, and mentorship from industry pioneers."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Python Engineer (Mid-Level) \u2013 Cloud Integration & Storage Orchestration \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 37,
+    title: "Python Software Engineer (Mid-Level) \u2013 Systems, Containers, K8s & Cloud",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "3-5 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are looking for a versatile Python Software Engineer with strong experience in Linux systems programming, container orchestration, and cloud integrations. In this role, you will develop the system control plane for our BRYCK edge data migration appliance (delivering capabilities like AWS Snowball and Google Transfer Appliance). You will automate ZFS and Ceph storage workflows, develop containerized microservices, build Kubernetes operators/CSI plugins, and create robust CLI/GUI tools for edge deployment and cloud ingestion.",
+    responsibilities: [
+      "System Control Plane: Design and build system-level Python services (asyncio, multiprocessing) managing storage pools, network interfaces, and hardware diagnostics.",
+      "Storage Integration (ZFS & Ceph): Develop Python orchestrators and automated management interfaces for ZFS datasets, snapshots, and Ceph pools/monitors.",
+      "Kubernetes & Containers: Build and maintain Kubernetes Operators, Custom Resource Definitions",
+      "(CRDs), and Container Storage Interface (CSI) drivers for BRYCK.",
+      "Multi-Cloud Data Movement: Engineer high-throughput Python data connectors to AWS S3, Azure",
+      "Blob, and Google Cloud with multi-threading, chunking, and automated retries.",
+      "Developer & Operational Tooling: Author production CLI tools (Click/Typer) and REST/gRPC endpoints that enable customers and field teams to configure, ingest, and ship edge data.",
+      "Security & Hardening: Implement secure credential storage, TLS encryption, and device wipe/ sanitization protocols for physical appliance logistics."
+    ],
+    requiredSkills: [
+      "Experience: 3\u20135 years of professional Python development experience focusing on systems, infrastructure, or cloud engineering.",
+      "Linux Systems Programming: Strong proficiency in Linux internals: process management, signals, IPC, systemd, block devices, and networking configuration.",
+      "Containers & Kubernetes: Hands-on experience with Docker, container runtimes (containerd),",
+      "Kubernetes architectures, and deploying stateful applications.",
+      "Storage Technologies: Working experience with ZFS (zfs/zpool commands, libzfs) and/or Ceph (RBD,",
+      "RGW, CephFS).",
+      "Cloud Object Stores: Demonstrated experience using cloud SDKs (boto3, azure-storage-blob, google-cloud-storage) for high-volume data operations."
+    ],
+    preferredSkills: [
+      "Edge Appliance Experience: Familiarity with data transfer appliances (AWS Snowball, Azure Data Box,",
+      "Google Transfer Appliance).",
+      "AI/GPU Acceleration: Exposure to NVIDIA GPU drivers, containerized AI runtimes, or GPU Direct Storage",
+      "(GDS) concepts.",
+      "Go / C++ Exposure: Ability to read or interface with Go (for K8s controllers) or C/C++ storage libraries."
+    ],
+    whyJoin: [
+      "Real-World Edge & AI Impact: Work on mission-critical edge AI and ruggedized storage appliances moving petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across ZFS, Ceph, NVMe, GPU Direct Storage (GDS), Docker,",
+      "Kubernetes, and multi-cloud.",
+      "High Autonomy & Growth: Fast-paced engineering environment where your architectural decisions directly impact product delivery.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive health benefits.",
+      "Hardware & Cloud Access: Access to state-of-the-art storage hardware, NVIDIA GPU acceleration platforms, and multi-cloud testbeds."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Python Software Engineer (Mid-Level) \u2013 Systems, Containers, K8s & Cloud \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 38,
+    title: "QA Automation Engineer (Mid-Level) \u2013 Storage & Edge Systems (SDET)",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "3-5 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are looking for an experienced QA Automation Engineer (SDET) to lead test automation across our BRYCK edge storage appliance and multi-cloud data migration stack. You will design and implement robust Python test frameworks for validating ZFS and Ceph storage stacks, simulate harsh edge power-loss conditions, verify line-rate cloud ingestion into AWS, Azure, and GCP, and ensure zero data corruption during petabyte-scale transfers.",
+    responsibilities: [
+      "Test Framework Development: Design, build, and maintain scalable, modular test automation frameworks in Python (pytest, asyncio) for edge appliance testing.",
+      "Storage Validation (ZFS & Ceph): Create end-to-end automated tests validating ZFS integrity, scrubbing, snapshots, Ceph CRUSH maps, OSD failover, and self-healing.",
+      "Resiliency & Fault Injection: Implement chaos engineering and fault injection tests: sudden power cutoffs, network degradation, drive pulled during active I/O, and link flap.",
+      "Cloud Migration Testing: Validate multi-terabyte data migration pipelines into AWS S3, Azure Blob, and GCP, verifying bit-level data integrity (checksums/hashes).",
+      "Performance & Load Testing: Automate storage performance characterization using fio, mdtest, and custom scripts to profile IOPS, bandwidth, and tail latency.",
+      "CI/CD Pipeline Integration: Integrate test suites into Jenkins/GitHub Actions, automatically validating nightly builds against hardware testbeds."
+    ],
+    requiredSkills: [
+      "Experience: 3\u20135 years of dedicated software testing and automation experience (SDET) in storage, systems, or cloud infrastructure.",
+      "Python Automation Mastery: Proficient in developing Python test automation frameworks, fixtures, parameterized testing, and multi-threaded test runners.",
+      "Storage Domain Knowledge: Strong experience testing storage technologies: ZFS, Ceph, NVMe SSDs, block devices, and POSIX file systems.",
+      "Linux Systems & Debugging: Expertise in Linux system inspection, dmesg, kernel crash analysis, sysfs/ procfs, and networking commands (ip, tcpdump, ethtool).",
+      "Data Integrity & Tools: Solid understanding of data verification techniques (MD5, SHA-256, CRC32C) and storage benchmarking tools (fio, iozone, vdbench)."
+    ],
+    preferredSkills: [
+      "Edge Appliance Testing: Experience testing physical data transport appliances (e.g., AWS Snowball,",
+      "Azure Data Box, Google Transfer Appliance).",
+      "Kubernetes Testing: Experience testing containerized applications or Kubernetes CSI storage drivers.",
+      "AI/GPU Testing: Familiarity with benchmarking storage for AI workloads or NVIDIA GPU Direct Storage",
+      "(GDS)."
+    ],
+    whyJoin: [
+      "Real-World Edge & AI Impact: Work on mission-critical edge AI and ruggedized storage appliances moving petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across ZFS, Ceph, NVMe, GPU Direct Storage (GDS), Docker,",
+      "Kubernetes, and multi-cloud.",
+      "High Autonomy & Growth: Fast-paced engineering environment where your architectural decisions directly impact product delivery.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive health benefits.",
+      "Hardware & Cloud Access: Access to state-of-the-art storage hardware, NVIDIA GPU acceleration platforms, and multi-cloud testbeds."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 QA Automation Engineer (Mid-Level) \u2013 Storage & Edge Systems (SDET) \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 39,
+    title: "Senior Python Engineer \u2013 Cloud Integration & Storage Orchestration",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "5-8 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are seeking a Senior Python Engineer with specialized expertise in cloud storage integration, distributed orchestration, and enterprise storage backends. You will serve as the technical lead for BRYCK\u2019s cloud mobility layer, designing resilient, enterprise-grade data orchestration systems that seamlessly migrate petabytes of unstructured edge data into multi-cloud environments (AWS, Azure, GCP, Oracle Cloud, and IBM Cloud) while maintaining security, compliance, and extreme performance.",
+    responsibilities: [
+      "Multi-Cloud Architecture: Architect and lead the development of our universal cloud gateway supporting AWS S3, Azure Blob, GCP, OCI Object Storage, and IBM COS.",
+      "High-Throughput Orchestration: Engineer resilient, distributed transfer engines featuring chunking, de-duplication, encryption-in-flight/at-rest, and automatic failure recovery.",
+      "Enterprise Storage Integration: Bridge enterprise on-prem protocols (NAS/NFS/SMB, SAN/iSCSI) and",
+      "NVMe edge appliances with cloud object storage tiers.",
+      "Control Plane & Security: Design secure, multi-tenant control plane APIs (FastAPI/gRPC), incorporating enterprise SSO/RBAC (OAuth2, SAML) and audit logging.",
+      "System Scalability & Telemetry: Establish comprehensive end-to-end telemetry (Prometheus,",
+      "OpenTelemetry, Grafana) and guide architectural decisions across the platform."
+    ],
+    requiredSkills: [
+      "Experience: 5\u20138 years of professional software development experience in Python, with a strong focus on distributed backend systems and cloud platforms.",
+      "Comprehensive Multi-Cloud Mastery: Production expertise with AWS, Azure, and GCP storage APIs, lifecycle policies, IAM security, and rate-limiting behaviors.",
+      "Enterprise Storage Acumen: Strong understanding of enterprise storage architectures, file systems, tiered storage, and I/O performance tuning.",
+      "Microservices & Distributed State: Demonstrated experience designing fault-tolerant microservices, distributed locks, task schedulers, and relational/NoSQL data models.",
+      "DevOps & Orchestration: Expertise in Docker, Kubernetes, Helm, CI/CD pipelines, and Infrastructure- as-Code (Terraform)."
+    ],
+    preferredSkills: [
+      "Advanced Cloud Services: Experience with OCI Object Storage, IBM Cloud Object Storage, or MinIO/",
+      "Wasabi.",
+      "Edge AI Workflows: Experience staging edge data directly into AI training platforms (SageMaker,",
+      "Vertex AI, Databricks, Snowflake).",
+      "C/C++ Interfacing: Hands-on experience binding Python services to low-level C/C++ storage engines using pybind11 or CFFI."
+    ],
+    whyJoin: [
+      "Impact at the Edge: Work on mission-critical edge AI hardware and software handling petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across high-performance C++ storage engines, NVMe data paths, and multi-cloud Python orchestration.",
+      "High Autonomy & Growth: Fast-paced, collaborative engineering culture where your architectural contributions directly shape the product.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive healthcare.",
+      "Continuous Learning: Access to cutting-edge edge AI accelerators, high-speed storage hardware, and mentorship from industry pioneers."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Senior Python Engineer \u2013 Cloud Integration & Storage Orchestration \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 40,
+    title: "Senior Python Software Engineer \u2013 Systems, Cloud & Kubernetes Architecture",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "5-8 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are seeking a Senior Python Systems & Cloud Engineer to architect and build the software ecosystem powering Tsecond's BRYCK edge appliance. In this critical role, you will lead the development of our system-side daemon architecture, Kubernetes storage orchestration (CSI drivers/ operators), and high-speed multi-cloud ingestion pipelines. You will optimize data transfer for edge appliances competing directly with AWS Snowball and Google Transfer Appliance, while pioneering platform integrations with GPU Direct Storage (GDS) and Edge AI training/inference pipelines.",
+    responsibilities: [
+      "Platform & Daemon Architecture: Architect Python-based systems daemons, managing ZFS storage pools, Ceph clusters, NVMe fabrics, and system orchestration.",
+      "Kubernetes Storage Infrastructure: Design production-grade Kubernetes CSI drivers, custom controllers, and Helm charts for seamless deployment of edge AI workloads.",
+      "High-Speed Cloud Mobility: Build multi-threaded, parallelized cloud transfer engines that ingest petabytes of edge data into AWS, Azure, GCP, and OCI at multi-gigabit line rates.",
+      "Edge AI & GDS Integration: Collaborate with AI platform teams to integrate NVIDIA GPU Direct Storage",
+      "(GDS) with BRYCK's storage stack for zero-copy AI data feeder pipelines.",
+      "Appliance Tooling & Management: Lead the creation of enterprise-grade CLI, REST, and gRPC tooling for appliance provisioning, remote diagnostics, and air-gapped operations.",
+      "Mentorship & Code Excellence: Establish architectural standards, guide performance profiling",
+      "(cProfile, perf, BCC/eBPF), and mentor mid-level and junior engineers."
+    ],
+    requiredSkills: [
+      "Experience: 5\u20138 years of professional software engineering experience in Python with systems, cloud infrastructure, and distributed platforms.",
+      "Linux & Systems Mastery: Deep expertise in Linux storage subsystems, block I/O, device drivers, systemd, networking (e.g., VLANs, bonding, MTU optimization), and POSIX file semantics.",
+      "Advanced Storage Knowledge: Proven hands-on experience orchestrating ZFS (pool topologies, scrub, replication) and Ceph (CRUSH maps, OSDs, RGW, RBD).",
+      "Kubernetes Internals: Extensive experience designing Kubernetes operators, CSI plugins, or custom controllers in production environments.",
+      "Multi-Cloud Transport: Deep expertise with public cloud architectures (AWS, Azure, GCP), object storage optimization, and identity/encryption federation."
+    ],
+    preferredSkills: [
+      "GPU Direct Storage (GDS): Understanding of NVIDIA Magnum IO, GPU Direct Storage (GDS), or CUDA zero-copy memory transfers.",
+      "Data Migration Appliances: Direct experience building or operating edge appliances like AWS",
+      "Snowball, Azure Data Box, or Google Transfer Appliance.",
+      "Polyglot Skills: Proficiency in Go (for Kubernetes ecosystem tooling) or C/C++ bindings (pybind11/",
+      "CFFI)."
+    ],
+    whyJoin: [
+      "Real-World Edge & AI Impact: Work on mission-critical edge AI and ruggedized storage appliances moving petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across ZFS, Ceph, NVMe, GPU Direct Storage (GDS), Docker,",
+      "Kubernetes, and multi-cloud.",
+      "High Autonomy & Growth: Fast-paced engineering environment where your architectural decisions directly impact product delivery.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive health benefits.",
+      "Hardware & Cloud Access: Access to state-of-the-art storage hardware, NVIDIA GPU acceleration platforms, and multi-cloud testbeds."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Senior Python Software Engineer \u2013 Systems, Cloud & Kubernetes Architecture \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 41,
+    title: "Senior QA Automation Engineer \u2013 Storage Systems & AI Platform (SDET)",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "5-8 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are seeking a Senior QA Automation Engineer (SDET Lead) with deep expertise in enterprise storage validation, distributed systems testing, and AI infrastructure benchmarking. You will serve as the technical authority for system quality across the BRYCK edge appliance platform. You will architect enterprise-scale test automation frameworks, lead chaos and disaster recovery testing across ZFS and Ceph storage stacks, benchmark NVIDIA GPU Direct Storage (GDS) pipelines, and ensure 100% data fidelity across multi-petabyte edge-to-cloud migrations.",
+    responsibilities: [
+      "Enterprise Test Architecture: Architect and lead the development of our automated hardware-in- the-loop (HIL) and software test frameworks in Python.",
+      "ZFS & Ceph Hardening: Design comprehensive stress, endurance, and failover test matrices for ZFS pools and distributed Ceph clusters under extreme edge workloads.",
+      "AI Workload & GDS Benchmarking: Develop automated benchmark suites for NVIDIA GPU Direct",
+      "Storage (GDS), profiling storage bandwidth and latency when feeding GPU/NPU models.",
+      "Edge Appliance Validation: Define full-lifecycle validation methodologies for physical appliances: thermal stress, vibration/drop impact, cold boot, and air-gapped security.",
+      "Multi-Cloud Transport Validation: Create automated verification pipelines testing high-throughput migration into AWS S3, Azure Blob, GCP, and OCI under simulated WAN packet loss.",
+      "Technical Leadership: Mentor QA engineers, collaborate with system architects, drive zero-defect release criteria, and elevate automated testing coverage across the company."
+    ],
+    requiredSkills: [
+      "Experience: 5\u20138 years of experience as an SDET or System Test Engineer specializing in enterprise storage, distributed systems, or cloud infrastructure.",
+      "Python Framework Architecture: Expertise in designing custom, distributed Python test frameworks from scratch, integrating with REST APIs, CLI, and hardware test fixtures.",
+      "Deep Storage Stack Mastery: Expert knowledge of file systems (ZFS, Ceph, ext4, XFS), NVMe/NVMe-oF, block storage, and POSIX compliance testing.",
+      "Chaos & Resiliency Testing: Demonstrated success in building chaos testing suites (power-fail testing, split-brain simulation, network partition injection).",
+      "Performance & Profiling: Proficiency in analyzing performance bottlenecks using fio, blktrace, bpftrace, eBPF, and Linux kernel diagnostic tools."
+    ],
+    preferredSkills: [
+      "AI Storage Testing: Hands-on experience testing NVIDIA GPU Direct Storage (GDS) or high- performance AI data pipelines (PyTorch, TensorRT).",
+      "Security & Compliance Testing: Knowledge of FIPS 140-2/3 encryption validation, NIST 800-88 data sanitization, and enterprise compliance testing.",
+      "Kubernetes Testing: Experience testing Kubernetes CSI storage drivers and stateful workloads."
+    ],
+    whyJoin: [
+      "Real-World Edge & AI Impact: Work on mission-critical edge AI and ruggedized storage appliances moving petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across ZFS, Ceph, NVMe, GPU Direct Storage (GDS), Docker,",
+      "Kubernetes, and multi-cloud.",
+      "High Autonomy & Growth: Fast-paced engineering environment where your architectural decisions directly impact product delivery.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive health benefits.",
+      "Hardware & Cloud Access: Access to state-of-the-art storage hardware, NVIDIA GPU acceleration platforms, and multi-cloud testbeds."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Senior QA Automation Engineer \u2013 Storage Systems & AI Platform (SDET) \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 42,
+    title: "Senior Software Engineer \u2013 Core Storage Systems (C/C++)",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "5-8 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are seeking a Senior Software Engineer with deep expertise in C/C++, distributed file systems, and high-performance storage internals to lead the engineering of BRYCK\u2019s high-density data engine. You will architect and implement ultra-low latency data paths, distributed consensus mechanisms, and resilient edge storage protocols that operate reliably under harsh physical edge conditions while sustaining petabyte-scale throughput.",
+    responsibilities: [
+      "Architecture & Data Path Design: Architect and build end-to-end high-performance data paths in modern C++20 for high-density NVMe storage arrays.",
+      "Distributed Storage Features: Design distributed replication, erasure coding, consistency checks, failover, and self-healing algorithms across nodes.",
+      "Low-Latency Kernel & I/O Stack: Engineer zero-copy architectures utilizing modern Linux primitives",
+      "(io_uring, SPDK, RDMA, NVMe-oF).",
+      "Hardware-Software Synergy: Collaborate with hardware engineering teams to maximize thermal, bandwidth, and durability characteristics of BRYCK hardware.",
+      "Technical Leadership: Lead architectural reviews, set coding and reliability standards, and mentor junior and mid-level systems engineers."
+    ],
+    requiredSkills: [
+      "Experience: 5\u20138 years of professional experience building systems-level software, distributed storage systems, or file systems in C/C++.",
+      "Storage Mastery: Deep knowledge of the Linux storage stack (VFS, block layer, device mapper, page cache, NVMe/PCIe drivers).",
+      "Concurrency & Systems: Mastery of lockless programming, concurrent data structures, NUMA-aware architectures, and memory-mapped I/O.",
+      "Distributed Systems Principles: Solid understanding of distributed consensus (Raft/Paxos), metadata management, and CAP theorem trade-offs.",
+      "Debugging & Diagnostics: Proven capability in analyzing Linux kernel panics, core dumps, memory corruption, and subtle race conditions in production."
+    ],
+    preferredSkills: [
+      "Open-Source/Production Stacks: Prior production contributions or internal development with Ceph,",
+      "DAOS, Lustre, GlusterFS, or GPFS.",
+      "Edge AI Acceleration: Experience interfacing storage systems directly with AI frameworks (PyTorch,",
+      "TensorRT, Triton) and GPU direct storage (GDS).",
+      "Python Interoperability: Experience designing clean C++ SDKs and C-APIs consumed by Python- based control planes and cloud orchestrators."
+    ],
+    whyJoin: [
+      "Impact at the Edge: Work on mission-critical edge AI hardware and software handling petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across high-performance C++ storage engines, NVMe data paths, and multi-cloud Python orchestration.",
+      "High Autonomy & Growth: Fast-paced, collaborative engineering culture where your architectural contributions directly shape the product.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive healthcare.",
+      "Continuous Learning: Access to cutting-edge edge AI accelerators, high-speed storage hardware, and mentorship from industry pioneers."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Senior Software Engineer \u2013 Core Storage Systems (C/C++) \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 43,
+    title: "Senior Software Engineer \u2013 Storage & Multi-Cloud Systems (C++ & Python)",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "5-8 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are seeking a Senior Software Engineer with proven expertise across both low-level C++ storage data paths and Python-driven cloud orchestration systems. In this senior role, you will be the architectural linchpin connecting the BRYCK high-density hardware platform to all major public cloud ecosystems (AWS, Azure, GCP, OCI, IBM Cloud). You will lead the design of hybrid edge-to-cloud data mobility protocols, ensuring line-rate NVMe capture at the edge and automated, secure ingestion into cloud data warehouses and AI training clusters.",
+    responsibilities: [
+      "Full-Stack Architecture: Architect the end-to-end data pipeline linking low-level C++ storage drivers with Python cloud orchestration microservices.",
+      "High-Performance Data Path: Design zero-copy I/O streaming, parallel hashing, and on-the-fly deduplication/compression in C++ to saturate multi-100GbE network interfaces.",
+      "Universal Cloud Gateway: Build and optimize multi-cloud orchestration connectors in Python, managing intelligent data tiering, multipart uploads, and lifecycle policies.",
+      "Edge AI Acceleration: Co-design interfaces that allow local AI frameworks (PyTorch, TensorRT) to process petabytes of sensor data directly on BRYCK before cloud transmission.",
+      "Resilience & Disconnected Operation: Architect store-and-forward mechanisms that ensure zero data loss during intermittent or severed edge connectivity.",
+      "Mentorship & Technical Leadership: Mentor engineers across systems and cloud teams, conduct architectural reviews, and define platform standards."
+    ],
+    requiredSkills: [
+      "Experience: 5\u20138 years of professional software development experience in C++ and Python within storage, distributed systems, or cloud infrastructure.",
+      "Systems Mastery: Deep expertise in modern C++ (C++17/20), Linux kernel/user-space I/O (io_uring, epoll, POSIX), multi-threading, and memory optimization.",
+      "Multi-Cloud Fluency: Proven track record integrating enterprise workloads with AWS (S3, IAM), Azure",
+      "(Blob, ADLS), GCP, and Oracle Cloud.",
+      "Orchestration & IPC: Expertise designing high-performance IPC (gRPC, protocol buffers, shared memory, pybind11) and containerized workflows (Docker/K8s).",
+      "Data Integrity & Security: Deep understanding of end-to-end data verification (CRC32C, SHA256), cryptographic storage security, and TLS encryption."
+    ],
+    preferredSkills: [
+      "High-Performance Storage Stacks: Prior experience with SPDK, NVMe-oF, Ceph, Lustre, or MinIO.",
+      "Autonomous Vehicles / Edge AI: Experience with edge data capture from cameras, LiDAR, radar, or",
+      "IoT sensor suites.",
+      "Hybrid Cloud Storage: Knowledge of enterprise storage platforms (Pure Storage, NetApp, Dell EMC) and hybrid migration patterns."
+    ],
+    whyJoin: [
+      "Impact at the Edge: Work on mission-critical edge AI hardware and software handling petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across high-performance C++ storage engines, NVMe data paths, and multi-cloud Python orchestration.",
+      "High Autonomy & Growth: Fast-paced, collaborative engineering culture where your architectural contributions directly shape the product.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive healthcare.",
+      "Continuous Learning: Access to cutting-edge edge AI accelerators, high-speed storage hardware, and mentorship from industry pioneers."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Senior Software Engineer \u2013 Storage & Multi-Cloud Systems (C++ & Python) \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 44,
+    title: "Software Engineer (Mid-Level) \u2013 Core Storage Systems (C/C++)",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "3-5 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are looking for an experienced C/C++ Systems Software Engineer to develop core components of our BRYCK edge storage platform. You will take independent ownership of subsystems spanning POSIX file systems, NVMe driver integration, multi-threaded caching layers, and high-throughput data ingress paths. You will optimize software to achieve multi-gigabyte/sec line rates essential for Edge AI ingestion and edge data mobility.",
+    responsibilities: [
+      "Subsystem Ownership: Design, implement, and maintain high-performance C++ storage services, file system layers, and I/O handlers.",
+      "Performance Optimization: Optimize zero-copy data paths, DMA buffers, and caching algorithms to maximize NVMe bandwidth and minimize latency.",
+      "Reliability & Resiliency: Implement fault-handling, checksumming, journaling, crash recovery, and wear-leveling management logic.",
+      "Kernel & Hardware Interaction: Work across user-space and kernel interfaces (io_uring, SPDK, VFS, block layer) to interface with NVMe SSDs.",
+      "Code Quality & Review: Conduct thorough code reviews, enforce modern C++ safety patterns, and mentor junior engineers."
+    ],
+    requiredSkills: [
+      "Experience: 3\u20135 years of hands-on software development experience in modern C++ (C++17/20) and C on Linux systems.",
+      "Systems Programming: Deep expertise in Linux multi-threading, lock-free data structures, memory management, and asynchronous I/O.",
+      "Storage & File Systems: Demonstrated knowledge of file system architectures, POSIX compliance, block layer, and NVMe/PCIe interfaces.",
+      "Profiling & Performance: Hands-on proficiency with performance profiling tools (perf, eBPF, fio, flame graphs) to detect latency spikes and cache misses.",
+      "Collaboration & CI/CD: Proficient in Git workflows, CMake, automated CI pipelines, and unit/ integration testing frameworks (GTest)."
+    ],
+    preferredSkills: [
+      "Advanced Storage: Hands-on experience with SPDK, io_uring, Ceph, ZFS, or proprietary distributed storage engines.",
+      "Python Integration: Experience binding C/C++ libraries to Python via pybind11, Cython, or C-types for orchestration layers.",
+      "Edge AI Understanding: Familiarity with feeding high-throughput video/sensor datasets into GPU/",
+      "NPU edge inference engines."
+    ],
+    whyJoin: [
+      "Impact at the Edge: Work on mission-critical edge AI hardware and software handling petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across high-performance C++ storage engines, NVMe data paths, and multi-cloud Python orchestration.",
+      "High Autonomy & Growth: Fast-paced, collaborative engineering culture where your architectural contributions directly shape the product.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive healthcare.",
+      "Continuous Learning: Access to cutting-edge edge AI accelerators, high-speed storage hardware, and mentorship from industry pioneers."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Software Engineer (Mid-Level) \u2013 Core Storage Systems (C/C++) \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 45,
+    title: "Software Engineer (Mid-Level) \u2013 Storage & Cloud Systems (C++ & Python)",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "3-5 Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "VP, Software Engineering",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are looking for a versatile Software Engineer who bridges the worlds of high-performance C++ storage engineering and cloud-native Python backend development. In this role, you will take ownership of the critical bridge layer in BRYCK: streaming multi-terabyte datasets off high-speed NVMe storage arrays in C++ and orchestrating their transformation, compression, and ingestion into public clouds (AWS, Azure, GCP, OCI) using Python.",
+    responsibilities: [
+      "Bridge Layer Engineering: Develop high-throughput interfaces (pybind11, gRPC, shared memory) connecting the C++ core storage engine with Python orchestration services.",
+      "Data Path & File System Work: Implement C/C++ components for reading/writing NVMe storage, managing local file caches, and computing data hashes at line rate.",
+      "Cloud Synchronization Engine: Build Python multi-cloud connectors (AWS S3, Azure Blob, GCS, OCI) that ingest data with automatic chunking, retry mechanisms, and rate adaptation.",
+      "Edge AI Pipeline Enablement: Expose clean APIs that enable edge AI inference containers to read directly from BRYCK storage and push inference results to the cloud.",
+      "Test Automation & Quality: Create end-to-end integration and stress tests simulating real-world edge network disconnection and re-sync scenarios."
+    ],
+    requiredSkills: [
+      "Experience: 3\u20135 years of professional software engineering experience across both C/C++ and",
+      "Python.",
+      "C++ Proficiency: Strong hands-on experience in modern C++ (C++14/17), multi-threading, memory management, and Linux systems programming.",
+      "Python & Cloud Proficiency: Demonstrated experience developing Python backend services and integrating with public cloud storage (AWS S3, Azure Blob, GCP).",
+      "Inter-Process Communication: Proficiency in IPC mechanisms: shared memory, domain sockets, gRPC, or C-extensions in Python.",
+      "Linux & Storage Internals: Good understanding of file system semantics, I/O bottlenecks, caching, and Linux system debugging (gdb, strace, perf)."
+    ],
+    preferredSkills: [
+      "NVMe & Storage Protocols: Experience with NVMe, POSIX, NFS, SMB, or object storage APIs.",
+      "Containerization: Experience with Docker, Kubernetes, and deploying containerized services on Linux edge appliances.",
+      "Database Experience: Knowledge of PostgreSQL and Redis for metadata tracking."
+    ],
+    whyJoin: [
+      "Impact at the Edge: Work on mission-critical edge AI hardware and software handling petabytes of real-world data.",
+      "Modern Tech Stack: Hands-on ownership across high-performance C++ storage engines, NVMe data paths, and multi-cloud Python orchestration.",
+      "High Autonomy & Growth: Fast-paced, collaborative engineering culture where your architectural contributions directly shape the product.",
+      "Competitive Compensation: Competitive salary, equity package, and comprehensive healthcare.",
+      "Continuous Learning: Access to cutting-edge edge AI accelerators, high-speed storage hardware, and mentorship from industry pioneers."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Software Engineer (Mid-Level) \u2013 Storage & Cloud Systems (C++ & Python) \u2013 Bangalore, India \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
+    id: 46,
+    title: "Solution Engineer (Server/Storage & AI Solutions)",
+    location: "Bangalore, India",
+    sitting: "office",
+    country: "India",
+    experience: "10+ Years",
+    jobType: "Full Time",
+    Department: "Engineering",
+    reporting: "Senior Manager, Solutions",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
+    summary: "We are seeking a dynamic and technically strong Solution Engineer who can act as a bridge between our product, engineering, and customer teams. This role is critical to articulating the technical value of our solutions \u2014 including servers, storage platforms, operating systems, and AI/Big Data workflows \u2014 to prospective customers. This role involves extensive travel across India and occasionally international locations, supporting product demos, proof - of - concepts and solution architecture.",
+    responsibilities: [
+      "Collaborate with the sales team to understand client needs and craft tailored technical solutions",
+      "Deliver product presentations, whiteboarding sessions, and live demonstrations to enterprise and government clients",
+      "Conduct pre-sales architecture design for server/storage systems, AI/ML pipelines, and edge deployments",
+      "Lead proof - of - concept deployments and technical workshops at customer sites",
+      "Provide technical responses to RFPs, RFIs, and security/compliance documentation",
+      "Assist customers with integration planning, including OS, containerization, and workload compatibility",
+      "Maintain feedback loops with product and engineering teams for customer needs and solution improvements",
+      "Stay updated on industry trends, competitive landscape, and emerging technologies in Big Data and",
+      "AI infrastructure"
+    ],
+    requiredSkills: [
+      "10+ years of experience in pre-sales engineering, solution architecture, or technical consulting",
+      "Hands - on knowledge of Enterprise Storage technologies, NAS/SAN/Object Storage, Distributed storage.",
+      "Hands - on knowledge of Server, Storage, Networking technologies",
+      "Strong understanding of AI/ML pipelines, Big Data workflows, and GPU - based systems",
+      "Strong system integration knowledge with Storage and AI products with applications and infrastructure in terms of software as well as hardware.",
+      "Experience working with OS platforms: Linux, Ubuntu, CentOS, Windows Server, Mac",
+      "Familiarity with virtualization, containers (Docker, Kubernetes), and orchestration tools",
+      "Strong communication, client-facing, and presentation skills",
+      "Creating high - level architecture diagrams, sizing, and BoMs (Bill of Materials).",
+      "Cost - benefit analysis and TCO/ROI",
+      "Ability to simplify technical concepts for non - technical stakeholders.",
+      "Writing technical proposals and presales documentation.",
+      "Willingness and ability to travel extensively (up to 40 \u2013 50%)"
+    ],
+    preferredSkills: [
+      "Prior experience supporting GovTech, defense, or enterprise IT infrastructure clients",
+      "Knowledge of data compliance and security standards (e.g., NIST, ISO, FIPS)",
+      "Certifications in cloud platforms (AWS, Azure), Linux, or enterprise storage",
+      "Experience working in high - growth startups or cross-functional tech teams"
+    ],
+    whyJoin: [
+      "Be part of a fast - growing global organization at the forefront of storage and defence solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission - critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global)."
+    ],
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application \u2013 Solution Engineer (Server/Storage & AI Solutions) \u2013 Bangalore \u2013 [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
   }
 ];
