@@ -624,7 +624,7 @@ export default function OurLeaders() {
 
   return (
     <div className="w-full">
-      {/* Section Header */}
+      {/* Section Header  */}
       <div className="flex flex-col xl:flex-row w-full 3xl:items-center lg:items-stretch gap-6">
         <div className="flex flex-col justify-between xl:w-1/2 w-full">
           <div className="title-content-gap">
