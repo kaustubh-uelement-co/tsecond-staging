@@ -20,7 +20,8 @@ export const jobsData = [
       "Coordinate with the Production Manager on scheduling and priority issues",
       "Maintain and calibrate production equipment and tooling as needed",
       "Follow and help enforce safety and quality protocols on the production floor",
-      "Should have experience with ERP tools such as Zoho Books and Inventory"
+      "Should have experience with ERP tools such as Zoho Books and Inventory",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "2+ years in a production, manufacturing, or hardware engineering role",
@@ -67,7 +68,8 @@ export const jobsData = [
       "Partner with engineering on design-for-manufacturing feedback and process improvements",
       "Maintain equipment, tooling, and facility readiness for production needs",
       "Should have experience with ERP tools such as Zoho Books and Inventory",
-      "Report on production performance, issues, and improvement plans to leadership"
+      "Report on production performance, issues, and improvement plans to leadership",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "8+ years in production or manufacturing operations, with leadership experience",
@@ -250,7 +252,9 @@ export const jobsData = [
       "Manage brand consistency across visual and written content",
       "Coordinate social coverage for events, launches, and company milestones",
       "Track industry and competitor social activity to inform content decisions",
-      "Support internal communications and employer branding initiatives as needed"
+      "Support internal communications and employer branding initiatives as needed",
+      "Work with product marketing teams to develop product campaigns and marketing strategies.",
+      "Maintain KPIs for all social media channels."
     ],
     requiredSkills: [
       "3+ years managing social media for a company or brand, ideally in technology or B2B",
@@ -902,7 +906,7 @@ export const jobsData = [
   },
   {
     id: 19,
-    title: "Sr Manager, Finance & Legal",
+    title: "VP, Finance and Legal",
     location: "San Jose, CA",
     sitting: "Hybrid",
     country: "USA",
@@ -944,7 +948,7 @@ export const jobsData = [
       "Exposure to global clients and Government organizations.",
       "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global)."
     ],
-    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application – Sr Manager, Finance & Legal – San Jose – [Your Name]",
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application – VP, Finance and Legal – San Jose – [Your Name]",
     compliance: [
       "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
     ]
@@ -1020,7 +1024,8 @@ export const jobsData = [
       "Translate customer requirements into actionable input for internal engineering teams",
       "Support customer evaluations, technical workshops, roadshows, and RFP/RFI responses",
       "Represent Tsecond professionally on-site as a trusted technical point of contact",
-      "Travel extensively within the US based on customer and project requirements"
+      "Travel extensively within the US based on customer and project requirements",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "3+ years in field engineering, systems engineering, solutions engineering, or a related technical role",
@@ -1079,7 +1084,8 @@ export const jobsData = [
       "Translate customer requirements and feedback into actionable input for internal engineering teams.",
       "Represent Tsecond professionally at customer sites and become a trusted technical point of contact.",
       "Support RFP/RFI responses and technical solution development when required.",
-      "Travel extensively within the US based on customer and project requirements."
+      "Travel extensively within the US based on customer and project requirements.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "3+ years of experience in field engineering, systems engineering, solutions engineering, deployment engineering, infrastructure engineering, or a related technical role.",
@@ -1141,7 +1147,8 @@ export const jobsData = [
       "Interface with hardware, storage, and server infrastructure to build tightly coupled AI systems",
       "Conduct performance benchmarking and real-time optimization for AI - based workflows",
       "Contribute to software architecture, unit testing, and code reviews in an agile environment",
-      "Collaborate with cross-functional teams across India and US - based leadership"
+      "Collaborate with cross-functional teams across India and US - based leadership",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "3 - 5+ years of hands-on experience in AI/ML engineering",
@@ -1190,7 +1197,8 @@ export const jobsData = [
       "Work as part of the engineering team on new features, sustenance work, and engineering escalations",
       "Collaborate with QA, Systemic Test Engineering, and other dependent engineering teams to deliver solutions and understand customer use cases",
       "Contribute to multiple projects simultaneously, developing milestones and deadlines aligned with broader company goals",
-      "Work independently with minimal supervision, and lead technical efforts alongside other engineers"
+      "Work independently with minimal supervision, and lead technical efforts alongside other engineers",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience with high-level programming languages such as Python or C++",
@@ -1242,7 +1250,8 @@ export const jobsData = [
       "(AWS S3, Azure Blob, Google Cloud Storage) using official SDKs.",
       "Data & State Management: Create database queries and schemas using PostgreSQL and Redis to track file transfer states and metadata.",
       "Testing & Automation: Build automated unit and integration tests (pytest, tox) and configure Docker containers for deployment.",
-      "Monitoring & Bug Fixing: Assist in monitoring data pipeline performance, logging, and resolving cloud connectivity issues."
+      "Monitoring & Bug Fixing: Assist in monitoring data pipeline performance, logging, and resolving cloud connectivity issues.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Education: Bachelor\u2019s degree in Computer Science, Software Engineering, or related technical field.",
@@ -1290,7 +1299,8 @@ export const jobsData = [
       "Blob, and Google Cloud Storage.",
       "Storage Tooling: Build scripts that interact with local storage subsystems, monitoring ZFS pools and",
       "Ceph cluster health.",
-      "Unit Testing & CI: Write automated unit tests using pytest and participate in CI/CD pipeline improvements."
+      "Unit Testing & CI: Write automated unit tests using pytest and participate in CI/CD pipeline improvements.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Education: Bachelor\u2019s degree in Computer Science, Information Technology, or related engineering discipline.",
@@ -1338,7 +1348,8 @@ export const jobsData = [
       "I/O throughput, IOPS, and latency.",
       "Defect Reporting & Tracking: Identify, log, and track software bugs in JIRA, capturing detailed Linux system logs, dmesg outputs, and core dumps.",
       "CI/CD Test Execution: Run automated regression test suites inside CI/CD pipelines (Jenkins/GitHub",
-      "Actions) and maintain test lab hardware."
+      "Actions) and maintain test lab hardware.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Education: Bachelor\u2019s degree in Computer Science, Electrical Engineering, or related technical field.",
@@ -1382,7 +1393,8 @@ export const jobsData = [
       "Testing & Verification: Build automated unit, integration, and stress tests to validate file system reliability and data integrity.",
       "Debugging & Diagnostics: Triage and debug system-level defects, memory leaks, concurrency race conditions, and I/O bottlenecks.",
       "Performance Benchmarking: Run storage benchmarking tools (fio, iostat, blktrace) and document throughput and latency profiles.",
-      "Collaboration: Work closely with QA, firmware, and cloud teams to ensure seamless hardware- software integration on BRYCK devices."
+      "Collaboration: Work closely with QA, firmware, and cloud teams to ensure seamless hardware- software integration on BRYCK devices.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Education: Bachelor\u2019s degree in Computer Science, Electrical Engineering, or related discipline.",
@@ -1428,7 +1440,8 @@ export const jobsData = [
       "Cloud Connector Support: Assist in building and testing cloud connectors to AWS S3, Azure Blob, and",
       "Google Cloud Storage.",
       "Integration Testing: Develop end-to-end test cases that verify data flow from physical NVMe drives on BRYCK to destination cloud buckets.",
-      "System Diagnostics: Troubleshoot file system errors, connection timeouts, and memory/resource consumption on Linux edge devices."
+      "System Diagnostics: Troubleshoot file system errors, connection timeouts, and memory/resource consumption on Linux edge devices.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Education: Bachelor\u2019s degree in Computer Science, Computer Engineering, or Electrical Engineering.",
@@ -1478,7 +1491,8 @@ export const jobsData = [
       "Placement Guideline Documents.",
       "Qualification Test procedures and Reporting.",
       "Conduct / perform tests pertaining at external Labs for qualification Testing to standards such as",
-      "MIL STD: 461, 1275, DO-160 and so forth."
+      "MIL STD: 461, 1275, DO-160 and so forth.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "BE in Electronics and Communication or Electronics \u2013 Communication / Electronics and",
@@ -1540,7 +1554,8 @@ export const jobsData = [
       "Storage (GDS), enabling petabyte-scale Edge AI training directly from BRYCK.",
       "Cloud Partner & Hyperscaler Strategy: Lead technical co-engineering and validation initiatives with",
       "AWS, Microsoft, Google, Oracle, and NVIDIA.",
-      "Organizational Leadership: Guide architectural governance across all engineering squads, recruit elite technical talent, and author foundational technical patents."
+      "Organizational Leadership: Guide architectural governance across all engineering squads, recruit elite technical talent, and author foundational technical patents.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 8+ years (or 10+ years preferred) of architectural and hands-on leadership in systems software, Kubernetes storage, and multi-cloud platforms.",
@@ -1586,7 +1601,8 @@ export const jobsData = [
       "Hardware-in-the-Loop (HIL) Lab: Design and oversee automated hardware testbed labs capable of testing edge appliances at scale across diverse cloud environments.",
       "Executive Influence & Release Governance: Serve as the ultimate authority on product quality and release gates, presenting readiness assessments to executive leadership and key enterprise clients.",
       "Mentorship & Culture: Foster a culture of engineering rigor and quality-first mindset, mentoring lead",
-      "SDETs and system test engineers across global teams."
+      "SDETs and system test engineers across global teams.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 8+ years (or 10+ years preferred) of proven leadership in enterprise storage QA, systems test architecture, and automated test frameworks.",
@@ -1633,7 +1649,8 @@ export const jobsData = [
       "Enterprise Hybrid Cloud Fabric: Unify on-prem NAS/SAN/NVMe storage with public cloud data lakes",
       "(AWS S3, Azure Data Lake Gen2, GCP BigQuery, OCI, Snowflake).",
       "Strategic Partner Integrations: Collaborate with cloud hyperscalers (AWS, Azure, GCP, Oracle, IBM) on co-engineered solutions and marketplace offerings.",
-      "Engineering Governance: Establish architectural review boards, drive technical excellence, and build high-performing engineering teams."
+      "Engineering Governance: Establish architectural review boards, drive technical excellence, and build high-performing engineering teams.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 8+ years (or 10+ years preferred) designing and operating enterprise cloud software, high-throughput distributed systems, and multi-cloud architectures.",
@@ -1677,7 +1694,8 @@ export const jobsData = [
       "Next-Gen Storage Innovation: Pioneer proprietary algorithms for real-time deduplication, line-rate compression, zero-copy NVMe-oF, and GPU Direct Storage (GDS).",
       "High-Availability & Enterprise Resilience: Ensure petabyte-scale data integrity, fault-tolerance, and disaster recovery under disconnected edge scenarios.",
       "Cross-Organizational Leadership: Align hardware, software, AI, and cloud teams to deliver cohesive, world-class edge computing appliances.",
-      "Mentorship & Culture: Foster an elite systems engineering culture, recruit top-tier talent, and mentor technical leads across the organization."
+      "Mentorship & Culture: Foster an elite systems engineering culture, recruit top-tier talent, and mentor technical leads across the organization.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 8+ years (or 10+ years preferred) architecting and shipping mission-critical storage systems, distributed databases, or OS kernels in C/C++.",
@@ -1720,7 +1738,8 @@ export const jobsData = [
       "Edge-to-Cloud Data Mobility: Architect proprietary data streaming protocols that maximize bandwidth efficiency across constrained WANs, 5G, and satellite uplinks.",
       "Edge AI Convergence: Design unified storage and memory architectures enabling real-time edge AI inference and automated selective cloud offload of high-value metadata.",
       "Multi-Cloud Hyperscaler Strategy: Architect vendor-agnostic cloud synchronization layers integrating natively with AWS, Azure, GCP, Oracle Cloud, and IBM Cloud.",
-      "Technical Governance & IP: Drive patent generation, author foundational architectural specifications, and lead engineering culture across distributed teams."
+      "Technical Governance & IP: Drive patent generation, author foundational architectural specifications, and lead engineering culture across distributed teams.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 8+ years (or 10+ years preferred) of architectural and hands-on leadership in storage systems, distributed cloud platforms, or edge computing.",
@@ -1762,7 +1781,8 @@ export const jobsData = [
       "Control Plane & Microservices: Develop scalable, asynchronous Python microservices (FastAPI/ asyncio) managing device configuration, user authentication, and transfer workflows.",
       "High-Speed Ingestion Pipelines: Implement multi-part, parallel, and resumable data ingestion pipelines capable of maximizing network bandwidth without data corruption.",
       "Metadata & State Catalogs: Architect robust metadata stores using PostgreSQL and Redis, ensuring consistency across distributed transfers.",
-      "Containerization & Orchestration: Package and deploy edge services using Docker and Kubernetes, ensuring automated health checks and auto-recovery."
+      "Containerization & Orchestration: Package and deploy edge services using Docker and Kubernetes, ensuring automated health checks and auto-recovery.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 3\u20135 years of professional backend software development experience in Python.",
@@ -1812,7 +1832,8 @@ export const jobsData = [
       "Multi-Cloud Data Movement: Engineer high-throughput Python data connectors to AWS S3, Azure",
       "Blob, and Google Cloud with multi-threading, chunking, and automated retries.",
       "Developer & Operational Tooling: Author production CLI tools (Click/Typer) and REST/gRPC endpoints that enable customers and field teams to configure, ingest, and ship edge data.",
-      "Security & Hardening: Implement secure credential storage, TLS encryption, and device wipe/ sanitization protocols for physical appliance logistics."
+      "Security & Hardening: Implement secure credential storage, TLS encryption, and device wipe/ sanitization protocols for physical appliance logistics.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 3\u20135 years of professional Python development experience focusing on systems, infrastructure, or cloud engineering.",
@@ -1861,7 +1882,8 @@ export const jobsData = [
       "Resiliency & Fault Injection: Implement chaos engineering and fault injection tests: sudden power cutoffs, network degradation, drive pulled during active I/O, and link flap.",
       "Cloud Migration Testing: Validate multi-terabyte data migration pipelines into AWS S3, Azure Blob, and GCP, verifying bit-level data integrity (checksums/hashes).",
       "Performance & Load Testing: Automate storage performance characterization using fio, mdtest, and custom scripts to profile IOPS, bandwidth, and tail latency.",
-      "CI/CD Pipeline Integration: Integrate test suites into Jenkins/GitHub Actions, automatically validating nightly builds against hardware testbeds."
+      "CI/CD Pipeline Integration: Integrate test suites into Jenkins/GitHub Actions, automatically validating nightly builds against hardware testbeds.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 3\u20135 years of dedicated software testing and automation experience (SDET) in storage, systems, or cloud infrastructure.",
@@ -1909,7 +1931,8 @@ export const jobsData = [
       "NVMe edge appliances with cloud object storage tiers.",
       "Control Plane & Security: Design secure, multi-tenant control plane APIs (FastAPI/gRPC), incorporating enterprise SSO/RBAC (OAuth2, SAML) and audit logging.",
       "System Scalability & Telemetry: Establish comprehensive end-to-end telemetry (Prometheus,",
-      "OpenTelemetry, Grafana) and guide architectural decisions across the platform."
+      "OpenTelemetry, Grafana) and guide architectural decisions across the platform.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 5\u20138 years of professional software development experience in Python, with a strong focus on distributed backend systems and cloud platforms.",
@@ -1957,7 +1980,8 @@ export const jobsData = [
       "(GDS) with BRYCK's storage stack for zero-copy AI data feeder pipelines.",
       "Appliance Tooling & Management: Lead the creation of enterprise-grade CLI, REST, and gRPC tooling for appliance provisioning, remote diagnostics, and air-gapped operations.",
       "Mentorship & Code Excellence: Establish architectural standards, guide performance profiling",
-      "(cProfile, perf, BCC/eBPF), and mentor mid-level and junior engineers."
+      "(cProfile, perf, BCC/eBPF), and mentor mid-level and junior engineers.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 5\u20138 years of professional software engineering experience in Python with systems, cloud infrastructure, and distributed platforms.",
@@ -2005,7 +2029,8 @@ export const jobsData = [
       "Storage (GDS), profiling storage bandwidth and latency when feeding GPU/NPU models.",
       "Edge Appliance Validation: Define full-lifecycle validation methodologies for physical appliances: thermal stress, vibration/drop impact, cold boot, and air-gapped security.",
       "Multi-Cloud Transport Validation: Create automated verification pipelines testing high-throughput migration into AWS S3, Azure Blob, GCP, and OCI under simulated WAN packet loss.",
-      "Technical Leadership: Mentor QA engineers, collaborate with system architects, drive zero-defect release criteria, and elevate automated testing coverage across the company."
+      "Technical Leadership: Mentor QA engineers, collaborate with system architects, drive zero-defect release criteria, and elevate automated testing coverage across the company.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 5\u20138 years of experience as an SDET or System Test Engineer specializing in enterprise storage, distributed systems, or cloud infrastructure.",
@@ -2050,7 +2075,8 @@ export const jobsData = [
       "Low-Latency Kernel & I/O Stack: Engineer zero-copy architectures utilizing modern Linux primitives",
       "(io_uring, SPDK, RDMA, NVMe-oF).",
       "Hardware-Software Synergy: Collaborate with hardware engineering teams to maximize thermal, bandwidth, and durability characteristics of BRYCK hardware.",
-      "Technical Leadership: Lead architectural reviews, set coding and reliability standards, and mentor junior and mid-level systems engineers."
+      "Technical Leadership: Lead architectural reviews, set coding and reliability standards, and mentor junior and mid-level systems engineers.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 5\u20138 years of professional experience building systems-level software, distributed storage systems, or file systems in C/C++.",
@@ -2096,7 +2122,8 @@ export const jobsData = [
       "Universal Cloud Gateway: Build and optimize multi-cloud orchestration connectors in Python, managing intelligent data tiering, multipart uploads, and lifecycle policies.",
       "Edge AI Acceleration: Co-design interfaces that allow local AI frameworks (PyTorch, TensorRT) to process petabytes of sensor data directly on BRYCK before cloud transmission.",
       "Resilience & Disconnected Operation: Architect store-and-forward mechanisms that ensure zero data loss during intermittent or severed edge connectivity.",
-      "Mentorship & Technical Leadership: Mentor engineers across systems and cloud teams, conduct architectural reviews, and define platform standards."
+      "Mentorship & Technical Leadership: Mentor engineers across systems and cloud teams, conduct architectural reviews, and define platform standards.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 5\u20138 years of professional software development experience in C++ and Python within storage, distributed systems, or cloud infrastructure.",
@@ -2141,7 +2168,8 @@ export const jobsData = [
       "Performance Optimization: Optimize zero-copy data paths, DMA buffers, and caching algorithms to maximize NVMe bandwidth and minimize latency.",
       "Reliability & Resiliency: Implement fault-handling, checksumming, journaling, crash recovery, and wear-leveling management logic.",
       "Kernel & Hardware Interaction: Work across user-space and kernel interfaces (io_uring, SPDK, VFS, block layer) to interface with NVMe SSDs.",
-      "Code Quality & Review: Conduct thorough code reviews, enforce modern C++ safety patterns, and mentor junior engineers."
+      "Code Quality & Review: Conduct thorough code reviews, enforce modern C++ safety patterns, and mentor junior engineers.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 3\u20135 years of hands-on software development experience in modern C++ (C++17/20) and C on Linux systems.",
@@ -2185,7 +2213,8 @@ export const jobsData = [
       "Data Path & File System Work: Implement C/C++ components for reading/writing NVMe storage, managing local file caches, and computing data hashes at line rate.",
       "Cloud Synchronization Engine: Build Python multi-cloud connectors (AWS S3, Azure Blob, GCS, OCI) that ingest data with automatic chunking, retry mechanisms, and rate adaptation.",
       "Edge AI Pipeline Enablement: Expose clean APIs that enable edge AI inference containers to read directly from BRYCK storage and push inference results to the cloud.",
-      "Test Automation & Quality: Create end-to-end integration and stress tests simulating real-world edge network disconnection and re-sync scenarios."
+      "Test Automation & Quality: Create end-to-end integration and stress tests simulating real-world edge network disconnection and re-sync scenarios.",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "Experience: 3\u20135 years of professional software engineering experience across both C/C++ and",
@@ -2233,7 +2262,8 @@ export const jobsData = [
       "Assist customers with integration planning, including OS, containerization, and workload compatibility",
       "Maintain feedback loops with product and engineering teams for customer needs and solution improvements",
       "Stay updated on industry trends, competitive landscape, and emerging technologies in Big Data and",
-      "AI infrastructure"
+      "AI infrastructure",
+      "Willingness to work during hours that promote cross-border collaboration between USA and India."
     ],
     requiredSkills: [
       "10+ years of experience in pre-sales engineering, solution architecture, or technical consulting",
