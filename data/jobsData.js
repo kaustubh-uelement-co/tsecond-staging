@@ -915,7 +915,7 @@ export const jobsData = [
     Department: "Finance",
     reporting: "Chief Financial Officer",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. From our headquarters in the United States, we partner with enterprise and government customers to bring these innovations to market.`,
-    summary: `Own finance and legal operations for Tsecond's US business, ensuring accurate financial reporting, compliance, and contract management as the company scales. This is a senior hands-on role for a finance and legal generalist who can manage core financial processes while overseeing legal and compliance matters for the US entity.`,
+    summary: `Own finance and legal operations for Tsecond's business, ensuring accurate financial reporting, compliance, and contract management as the company scales. This is a senior hands-on role for a finance and legal generalist who can manage core financial processes while overseeing legal and compliance matters for the US entity.`,
     responsibilities: [
       "Own financial reporting, budgeting, and forecasting for the US entity",
       "Manage accounts payable, accounts receivable, and general ledger processes",
