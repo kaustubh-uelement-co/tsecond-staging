@@ -343,17 +343,21 @@ const ProductsEdgeAi = () => {
       image: "/productsOPT/BRYCK_Micro-R.webp",
       logoimage: "/productsNewOPT/BRYCK-Micro-R_logo.webp",
       isCube: false,
+      datasheets: {
+        IN: "/Tsecond_BRYCK Micro-R_Datasheet_in.pdf",
+        US: "/Tsecond_BRYCK Micro-R_Datasheet_us.pdf",
+      },
       datasheet: "/Tsecond_BRYCK Micro-R_Datasheet.pdf",
       description:
         "Mounted directly on the platform, BRYCK Micro-R turns raw vehicles and sensor data into actionable diagnostics in real time. It delivers embedded AI inferencing, predictive fault detection, and CAN bus-level visibility in a compact, MIL-STD-hardened node built for degraded and contested environments.",
       accordionData: [
         {
           title: "PROCESSOR",
-          content: "INTEL XEON, 4 CORES/ 8 THREADS",
+          content: "INTEL® CORE™ I7-1185GRE, 4 CORES/ 8 THREADS",
         },
         {
           title: "MEMORY",
-          content: "16GB",
+          content: "32GB",
         },
         {
           title: "NETWORK",
@@ -369,7 +373,7 @@ const ProductsEdgeAi = () => {
         },
         {
           title: "NON-VOLATILE FLASH",
-          content: "60GB",
+          content: "128GB",
         },
         {
           title: "CAN BUS",
@@ -385,7 +389,7 @@ const ProductsEdgeAi = () => {
         },
         {
           title: "POWER",
-          content: "12V",
+          content: "12V-28V",
         },
         {
           title: "DIMENSIONS",
