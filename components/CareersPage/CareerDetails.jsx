@@ -22,6 +22,7 @@ import {
 } from "utils/runtimeEnv";
 import useSafeGoogleReCaptcha from "utils/useSafeGoogleReCaptcha";
 import Breadcrumb from "@components/global/Breadcrumb";
+import { trackCareerApply } from "utils/campaignTracker";
 
 const CareerDetails = () => {
   const router = useRouter();
@@ -286,6 +287,8 @@ const CareerDetails = () => {
         id: loadingToast,
         duration: 4000,
       });
+
+      trackCareerApply(jobData?.title || formData.jobRole);
 
       setFormData({
         name: "",
