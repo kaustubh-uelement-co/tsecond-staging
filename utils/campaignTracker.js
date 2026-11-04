@@ -70,7 +70,31 @@ export function toCareerSlug(titleOrSlug) {
 }
 
 /**
- * Helper to record career application success.
+ * Helper to record a role page view (career_view).
+ */
+export function trackCareerView(titleOrSlug) {
+  const careerSlug = toCareerSlug(titleOrSlug);
+  if (!careerSlug) return;
+  track({
+    type: "career_view",
+    careerSlug,
+  });
+}
+
+/**
+ * Helper to record when visitor first interacts with the application form (application_started).
+ */
+export function trackApplicationStarted(titleOrSlug) {
+  const careerSlug = toCareerSlug(titleOrSlug);
+  if (!careerSlug) return;
+  track({
+    type: "application_started",
+    careerSlug,
+  });
+}
+
+/**
+ * Helper to record career application success (career_apply).
  */
 export function trackCareerApply(titleOrSlug) {
   const careerSlug = toCareerSlug(titleOrSlug);

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import PhoneInput from "react-phone-input-2";
 import Select from "react-select";
 import { toast } from "react-hot-toast";
@@ -22,7 +22,11 @@ import {
 } from "utils/runtimeEnv";
 import useSafeGoogleReCaptcha from "utils/useSafeGoogleReCaptcha";
 import Breadcrumb from "@components/global/Breadcrumb";
-import { trackCareerApply } from "utils/campaignTracker";
+import {
+  trackCareerView,
+  trackApplicationStarted,
+  trackCareerApply,
+} from "utils/campaignTracker";
 
 const CareerDetails = () => {
   const router = useRouter();
@@ -51,6 +55,9 @@ const CareerDetails = () => {
     cv: null,
   });
 
+  const careerViewSentRef = useRef(null);
+  const applicationStartedRef = useRef(false);
+
   useEffect(() => {
     const job = jobsData.find((j) => j.id === jobId);
     if (job) {
@@ -63,6 +70,19 @@ const CareerDetails = () => {
       router.push(`/careers?page=${fromPage + 1}`);
     }
   }, [jobId, fromPage, router]);
+
+  useEffect(() => {
+    if (jobData?.id !== undefined && careerViewSentRef.current !== jobData.id) {
+      careerViewSentRef.current = jobData.id;
+      trackCareerView(jobData.title);
+    }
+  }, [jobData?.id, jobData?.title]);
+
+  const handleApplicationStart = () => {
+    if (applicationStartedRef.current || !jobData?.title) return;
+    applicationStartedRef.current = true;
+    trackApplicationStarted(jobData.title);
+  };
 
   useEffect(() => {
     const updateTheme = () => {
@@ -316,6 +336,7 @@ const CareerDetails = () => {
   };
 
   const handleChange = (e) => {
+    handleApplicationStart();
     const { name, value } = e.target;
     if (
       name === "name" ||
@@ -335,6 +356,7 @@ const CareerDetails = () => {
   };
 
   const handleFileChange = (e) => {
+    handleApplicationStart();
     const file = e.target.files[0];
 
     // Immediately validate file size
@@ -643,7 +665,12 @@ const CareerDetails = () => {
             <div className="bg-white dark:bg-[#555] backdrop-blur-[6px] shadow-global rounded-[10px] p-8 lg:sticky lg:top-24">
               <h3 className="fl1 text-left mb-6">Apply for this Opportunity</h3>
 
-              <form onSubmit={handleSubmit} className="space-y-4">
+              <form
+                onSubmit={handleSubmit}
+                onInput={handleApplicationStart}
+                onChange={handleApplicationStart}
+                className="space-y-4"
+              >
                 {/* Name */}
                 <div className="grid grid-cols-1 sm:grid-cols-1 gap-4">
                   <div>
@@ -681,6 +708,7 @@ const CareerDetails = () => {
                         ).toLowerCase()}
                         value={formData.phone}
                         onChange={(phone) => {
+                          handleApplicationStart();
                           const formatted = phone.startsWith("+")
                             ? phone
                             : `+${phone}`;
@@ -892,12 +920,13 @@ const CareerDetails = () => {
                     value={heardAboutOptions.find(
                       (opt) => opt.value === formData.heardAbout
                     )}
-                    onChange={(option) =>
+                    onChange={(option) => {
+                      handleApplicationStart();
                       setFormData({
                         ...formData,
                         heardAbout: option ? option.value : "",
-                      })
-                    }
+                      });
+                    }}
                     isClearable
                     classNamePrefix="react-select"
                     placeholder="Select an option"
@@ -963,12 +992,13 @@ const CareerDetails = () => {
                     value={workPermitOptions.find(
                       (opt) => opt.value === formData.workPermit
                     )}
-                    onChange={(option) =>
+                    onChange={(option) => {
+                      handleApplicationStart();
                       setFormData({
                         ...formData,
                         workPermit: option ? option.value : "",
-                      })
-                    }
+                      });
+                    }}
                     isClearable
                     classNamePrefix="react-select"
                     placeholder="Select an option"
