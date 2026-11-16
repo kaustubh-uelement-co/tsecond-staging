@@ -86,7 +86,8 @@ const ProductsCategoryPageLayoutV4 = ({
 
               <section
                 className={`w-full text-center flex lg:flex-row  ${
-                  tabContent[activeTab.label]?.isCubeimage
+                  tabContent[activeTab.label]?.isCubeimage ||
+                  tabContent[activeTab.label]?.secondaryImage
                     ? "items-center"
                     : "items-start"
                 } container-padding flex-col gap-10 lg:gap-2 lg:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60 overflow-hidden`}
@@ -100,7 +101,7 @@ const ProductsCategoryPageLayoutV4 = ({
                 <div
                   className={`text-left ${
                     tabContent[activeTab?.label]?.secondaryImage
-                      ? "lg:w-[48%]"
+                      ? "lg:w-[46%]"
                       : "lg:w-[55%]"
                   } w-full`}
                 >
@@ -175,9 +176,9 @@ const ProductsCategoryPageLayoutV4 = ({
                   )}
                 </div>
                 <div
-                  className={`flex items-center py-3 relative w-full ${
+                  className={`flex items-center py-3 relative w-full self-center my-auto ${
                     tabContent[activeTab.label]?.secondaryImage
-                      ? "lg:w-[52%] justify-center gap-3 sm:gap-5"
+                      ? "lg:w-[54%] justify-center gap-4 sm:gap-6"
                       : "lg:w-[45%] justify-center"
                   }`}
                 >
@@ -189,7 +190,7 @@ const ProductsCategoryPageLayoutV4 = ({
     drop-shadow-md
     ${
       tabContent[activeTab.label]?.secondaryImage
-        ? "lg:max-h-[240px] 3xl:max-h-[270px] h-[120px] sm:h-[160px] max-w-[42%] w-auto object-contain shrink-0"
+        ? "lg:h-[280px] 3xl:h-[320px] h-[140px] sm:h-[190px] max-w-[42%] w-auto object-contain"
         : tabContent[activeTab.label]?.id === "t2fx"
           ? "lg:h-[200px] h-[100px] lg:w-[600px] w-[200px]"
           : tabContent[activeTab.label]?.id === "airack"
@@ -204,7 +205,7 @@ const ProductsCategoryPageLayoutV4 = ({
                       loading="lazy"
                       src={tabContent[activeTab.label]?.secondaryImage}
                       alt={`${activeTab.label} E`}
-                      className="drop-shadow-md lg:max-h-[210px] 3xl:max-h-[240px] h-[110px] sm:h-[150px] max-w-[55%] w-auto object-contain shrink-0"
+                      className="drop-shadow-md lg:h-[240px] 3xl:h-[270px] h-[120px] sm:h-[160px] max-w-[54%] w-auto object-contain"
                     />
                   )}
 
