@@ -174,9 +174,10 @@ const ProductsEdgeStorage = () => {
       deploymentReadyPlatforms: [],
     },
     "BRYCK Block": {
-      category: "Data Center",
-      to: "/products/data-center?tab=bryck-block",
+      category: "Edge Storage",
+      to: "/products/edge-storage?tab=bryck-block",
       image: "/publicOPT/block-image.webp",
+      secondaryImage: "/productsOPT/bryck-block-e.webp",
       logoimage: "/productsNewOPT/BRYCKBlock_Logo.webp",
       isCube: false,
       datasheet: "/Tsecond_BRYCK Block_Datasheet.pdf",
@@ -321,6 +322,71 @@ const ProductsEdgeStorage = () => {
       ],
 
       deploymentReadyPlatforms: [],
+      secondTable: {
+        title: "Technical Specifications",
+        logo: "/productsNewOPT/BRYCKBlock_E_Logo.webp",
+        datasheet: "/Tsecond_BRYCK_Block_E_Datasheet.pdf",
+        data: [
+          {
+            title: "CAPACITY",
+            content: "32TB, 16TB, 8TB",
+          },
+          {
+            title: "FLASH TYPE",
+            content: "3D TLC",
+          },
+          {
+            title: "FORM FACTOR",
+            content: "U.2",
+          },
+          {
+            title: "ENDURANCE",
+            content: "1.3 DWPD (@ 3 YEARS)",
+          },
+          {
+            title: "PERFORMANCE (SEQUENTIAL)",
+            content: "READ UPTO 14,000 MB/S\nWRITE UPTO 9,000 MB/S",
+          },
+          {
+            title: "PERFORMANCE (RANDOM 4K)",
+            content: "READ UPTO 3,000,000 IOPS\nWRITE UPTO 800,000 IOPS",
+          },
+          {
+            title: "COMPLIANCE",
+            content: "PCIe GEN 5x4 (HOT-PLUG CAPABLE)",
+          },
+          {
+            title: "DIMENSIONS",
+            content: "100.5mm x 69.85mm x 14.8mm",
+          },
+          {
+            title: "PHYSICAL INSERTION CYCLES",
+            content: "5000 CYCLES",
+          },
+          {
+            title: "SECURITY",
+            content:
+              "NVM Format\nSED (TCG Opal2.01/AES-256)\nIntegrated Power loss protection (PLP)",
+          },
+          {
+            title: "RELIABILITY",
+            content:
+              "ADVANCED LDPC ERROR CORRECTION\nGLOBAL STATIC AND DYNAMIC WEAR LEVELING\nMTBF 2.0 MILLION HOURS",
+          },
+          {
+            title: "POWER CONSUMPTION",
+            content: "Idle <5.2 W\nActive <22.7 W",
+          },
+          {
+            title: "POWER MANAGEMENT",
+            content: "AUTO IDLE\nTEMPERATURE MONITORING AND THROTTLING",
+          },
+          {
+            title: "WARRANTY",
+            content: "3 YEARS",
+          },
+        ],
+      },
     },
 
     // "BRYCK Mini": {

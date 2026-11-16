@@ -89,7 +89,7 @@ const ProductsCategoryPageLayoutV4 = ({
                   tabContent[activeTab.label]?.isCubeimage
                     ? "items-center"
                     : "items-start"
-                } container-padding flex-col gap-10 lg:gap-2 lg:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60`}
+                } container-padding flex-col gap-10 lg:gap-2 lg:p-10 p-4 rounded-[8px] border-[0.5px] border-white/60 overflow-hidden`}
                 style={{
                   background: "rgba(255, 255, 255, 0.15)",
                   backdropFilter: "blur(12px)",
@@ -97,7 +97,13 @@ const ProductsCategoryPageLayoutV4 = ({
                   boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
                 }}
               >
-                <div className="text-left lg:w-[55%] w-full">
+                <div
+                  className={`text-left ${
+                    tabContent[activeTab?.label]?.secondaryImage
+                      ? "lg:w-[48%]"
+                      : "lg:w-[55%]"
+                  } w-full`}
+                >
                   <div className="flex w-fit items-center justify-between mx-auto lg:mx-0 border border-[#ffffff80] dark:border-white title-content-gap rounded-[4px] p-1 pl-6 pr-3 min-h-[64px]">
                     <h1 className="fl3 !text-white whitespace-nowrap">
                       {tabContent[activeTab?.label]?.category}
@@ -168,7 +174,13 @@ const ProductsCategoryPageLayoutV4 = ({
                     />
                   )}
                 </div>
-                <div className="flex items-center justify-center py-3 lg:justify-center relative lg:w-[45%] w-full">
+                <div
+                  className={`flex items-center py-3 relative w-full ${
+                    tabContent[activeTab.label]?.secondaryImage
+                      ? "lg:w-[52%] justify-center gap-3 sm:gap-5"
+                      : "lg:w-[45%] justify-center"
+                  }`}
+                >
                   <img
                     loading="lazy"
                     src={tabContent[activeTab.label]?.image}
@@ -176,14 +188,25 @@ const ProductsCategoryPageLayoutV4 = ({
                     className={`
     drop-shadow-md
     ${
-      tabContent[activeTab.label]?.id === "t2fx"
-        ? "lg:h-[200px] h-[100px] lg:w-[600px] w-[200px]"
-        : tabContent[activeTab.label]?.id === "airack"
-          ? "lg:!h-[300px] 3xl:!h-[400px] !h-[250px]"
-          : "lg:h-[300px] 3xl:h-[350px] h-[150px] sm:h-[225px]"
+      tabContent[activeTab.label]?.secondaryImage
+        ? "lg:max-h-[240px] 3xl:max-h-[270px] h-[120px] sm:h-[160px] max-w-[42%] w-auto object-contain shrink-0"
+        : tabContent[activeTab.label]?.id === "t2fx"
+          ? "lg:h-[200px] h-[100px] lg:w-[600px] w-[200px]"
+          : tabContent[activeTab.label]?.id === "airack"
+            ? "lg:!h-[300px] 3xl:!h-[400px] !h-[250px]"
+            : "lg:h-[300px] 3xl:h-[350px] h-[150px] sm:h-[225px]"
     }
   `}
                   />
+
+                  {tabContent[activeTab.label]?.secondaryImage && (
+                    <img
+                      loading="lazy"
+                      src={tabContent[activeTab.label]?.secondaryImage}
+                      alt={`${activeTab.label} E`}
+                      className="drop-shadow-md lg:max-h-[210px] 3xl:max-h-[240px] h-[110px] sm:h-[150px] max-w-[55%] w-auto object-contain shrink-0"
+                    />
+                  )}
 
                   {tabContent[activeTab?.label]?.isAi && (
                     <div className="absolute -top-2 right-6 md:right-10 -translate-x-1/2">
@@ -314,16 +337,29 @@ const ProductsCategoryPageLayoutV4 = ({
 
             {tabContent[activeTab.label]?.accordionData && (
               <section
-                className={`w-full container-padding min-h-[450px] ${
+                className={`w-full container-padding ${
                   tabContent[activeTab.label]?.deploymentReadyPlatforms
                     ?.length > 0
                     ? "section-block-padding"
-                    : "pb-10 md:pb-16 3xl:pb-20"
+                    : tabContent[activeTab.label]?.secondTable
+                      ? "pb-6 md:pb-8"
+                      : "pb-10 md:pb-16 3xl:pb-20"
                 }`}
               >
-                <h4 className="fl1 mb-4 md:mb-6 3xl:mb-8">
-                  Technical Specifications
-                </h4>
+                <div className="flex items-center gap-3 sm:gap-4 mb-4 md:mb-6 3xl:mb-8 flex-wrap">
+                  <h4 className="fl1">
+                    Technical Specifications
+                  </h4>
+                  {tabContent[activeTab.label]?.secondTable && tabContent[activeTab.label]?.logoimage && (
+                    <div className="flex items-center">
+                      <img
+                        src={tabContent[activeTab.label]?.logoimage}
+                        alt={activeTab.label}
+                        className="h-7 md:h-9 w-auto object-contain"
+                      />
+                    </div>
+                  )}
+                </div>
 
                 <div className="mt-8 w-full">
                   {tabContent[activeTab.label]?.accordionData?.map(
@@ -354,7 +390,7 @@ const ProductsCategoryPageLayoutV4 = ({
               !text-gray-700 dark:!text-gray-300 
               fl4
               md:pl-20 pl-6
-              flex items-center font-poppins-light
+              flex items-center font-poppins-light whitespace-pre-line
             "
                         >
                           {item.content}
@@ -368,7 +404,7 @@ const ProductsCategoryPageLayoutV4 = ({
 
             {/* Datasheet download button */}
             {resolvedDatasheet && (
-              <div className="gradient-btn-wrapper min-w-[170px] mx-auto mb-12 md:min-w-0">
+              <div className={`gradient-btn-wrapper min-w-[170px] mx-auto md:min-w-0 ${tabContent[activeTab.label]?.secondTable ? "mb-16 md:mb-20" : "mb-12"}`}>
                 <a
                   className="gradient-btn flex items-center justify-center gap-2 w-fit min-w-[170px] md:min-w-0"
                   href={resolvedDatasheet}
@@ -378,6 +414,80 @@ const ProductsCategoryPageLayoutV4 = ({
                   Datasheet
                 </a>
               </div>
+            )}
+
+            {/* Second Table (e.g. BRYCK Block E) */}
+            {tabContent[activeTab.label]?.secondTable && (
+              <>
+                <section className="w-full container-padding pb-6 md:pb-8">
+                  <div className="flex items-center gap-3 sm:gap-4 mb-4 md:mb-6 3xl:mb-8 flex-wrap">
+                    <h4 className="fl1">
+                      {tabContent[activeTab.label]?.secondTable?.title || "Technical Specifications"}
+                    </h4>
+                    {tabContent[activeTab.label]?.secondTable?.logo && (
+                      <div className="flex items-center">
+                        <img
+                          src={tabContent[activeTab.label]?.secondTable?.logo}
+                          alt="BRYCK Block E"
+                          className="h-7 md:h-9 w-auto object-contain rounded"
+                        />
+                      </div>
+                    )}
+                  </div>
+
+                  <div className="mt-8 w-full">
+                    {tabContent[activeTab.label]?.secondTable?.data?.map(
+                      (item, index) => (
+                        <div
+                          key={index}
+                          className="
+              grid grid-cols-[45%_55%]
+              py-4
+              border-b dark:border-[#6b6b6b] border-[#00000030]
+            "
+                        >
+                          {/* TITLE */}
+                          <div
+                            className="
+                fl3
+                pr-4
+                border-r border-[#00000030] dark:border-[#6b6b6b]
+                flex items-center
+              "
+                          >
+                            {item.title}
+                          </div>
+
+                          {/* VALUE */}
+                          <div
+                            className="
+                !text-gray-700 dark:!text-gray-300 
+                fl4
+                md:pl-20 pl-6
+                flex items-center font-poppins-light whitespace-pre-line
+              "
+                          >
+                            {item.content}
+                          </div>
+                        </div>
+                      ),
+                    )}
+                  </div>
+                </section>
+
+                {tabContent[activeTab.label]?.secondTable?.datasheet && (
+                  <div className="gradient-btn-wrapper min-w-[170px] mx-auto mb-12 md:min-w-0">
+                    <a
+                      className="gradient-btn flex items-center justify-center gap-2 w-fit min-w-[170px] md:min-w-0"
+                      href={tabContent[activeTab.label]?.secondTable?.datasheet}
+                      download
+                    >
+                      <FiDownloadCloud />
+                      Datasheet
+                    </a>
+                  </div>
+                )}
+              </>
             )}
           </div>
         </div>
