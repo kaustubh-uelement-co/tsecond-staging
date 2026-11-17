@@ -1,5 +1,50 @@
 export const jobsData = [
   {
+    id: 47,
+    title: "Senior Contracts Manager",
+    location: "Washington, DC, San Jose, CA (San Francisco Area)",
+    sitting: "Hybrid",
+    country: "USA",
+    experience: "8+ Years",
+    jobType: "Full Time",
+    Department: "Legal",
+    reporting: "Chief Business Officer (CBO)",
+    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. From our headquarters in the United States, we partner with enterprise and government customers to bring these innovations to market.`,
+    summary: `Own Tsecond's contracting function end to end, from US Government prime contracts and subcontracts to commercial vendor and customer agreements and NDAs. You will ensure compliance with the FAR, DFARS and all applicable flow-downs, negotiate the key terms that protect the business, and manage contract deliverables through the full contract lifecycle, working closely with the CBO, CEO and senior leadership.`,
+    responsibilities: [
+      `<div><span class="font-semibold text-[var(--black-white)]">US Government Contracting & Compliance</span><ul class="mt-2 space-y-2 pl-4 list-disc"><li>Administer US Government prime contracts and subcontracts, as well as domestic and international commercial contracts, in accordance with the FAR, DFARS, agency supplements and company policy.</li><li>Define, interpret and flow down contractual requirements and mandatory clauses to subcontractors and suppliers, translating them into internal order releases and program obligations.</li><li>Review RFPs, RFQs and solicitations to identify requirements and compliance risks, and support proposal preparation with sales, engineering and finance.</li><li>Ensure compliance with Government pricing regulations, export controls (ITAR/EAR) and CUI requirements, and support customer and Government audits with audit-ready contract files.</li></ul></div>`,
+      `<div><span class="font-semibold text-[var(--black-white)]">Negotiation & Risk Management</span><ul class="mt-2 space-y-2 pl-4 list-disc"><li>Lead price and terms negotiations with Government customers, commercial customers, prime contractors, partners and suppliers, coordinating closely with leadership and program teams.</li><li>Review, draft and negotiate key terms, including payment, acceptance criteria, delivery, warranty, intellectual property and data rights, limitation of liability, indemnification and termination.</li><li>Identify contractual and program risks, recommend mitigation strategies, and summarize them clearly for executive decision-making.</li></ul></div>`,
+      `<div><span class="font-semibold text-[var(--black-white)]">Contract Administration & Deliverables</span><ul class="mt-2 space-y-2 pl-4 list-disc"><li>Act as the primary interface with customers and vendors on contractual matters, ensuring obligations are communicated to and understood by internal teams.</li><li>Ensure timely delivery of all contractual deliverables, including Contract and Subcontract Data Requirements Lists (CDRLs/SDRLs), milestones and reports, and timely submission of invoices.</li><li>Manage contract modifications, change orders and close-outs, and maintain contract records in the contract management and ERP systems.</li></ul></div>`,
+      `<div><span class="font-semibold text-[var(--black-white)]">Vendor, NDA & Commercial Agreements</span><ul class="mt-2 space-y-2 pl-4 list-disc"><li>Draft, review and negotiate NDAs, proprietary information and teaming agreements.</li><li>Own vendor, supplier, reseller and services agreements and LTAs, and maintain standard templates, clause libraries and a central contract repository.</li></ul></div>`
+    ],
+    requiredSkills: [
+      "8+ years of contracts experience, including hands-on work with federal Government prime contracts and subcontracts as well as commercial agreements",
+      "Strong working knowledge of the FAR, DFARS, Government cost principles and pricing regulations, including clause flow-downs",
+      "Proven ability to negotiate complex agreements, including standard Ts&Cs, FAR/DFARS and specialty clauses",
+      "Demonstrated contract drafting skills and the ability to clearly communicate obligations and risks to management",
+      "Experience managing contract deliverables (CDRLs/SDRLs), modifications and invoicing across the full contract lifecycle",
+      "Ability to handle CUI information and to obtain and maintain a US Government security clearance",
+      "Bachelor's degree in Business, Accounting, Law or a related field, or equivalent experience"
+    ],
+    preferredSkills: [
+      "Master's degree (MBA) or Juris Doctor (JD), or equivalent experience",
+      "Active Secret security clearance and NCMA certification (CFCM, CCCM or CPCM)",
+      "Experience with OTAs, SBIR/STTR, GSA Schedules or IDIQ vehicles, and with OCI, CUI, ITAR and firewall plans",
+      "Experience with contracts for R&D, hardware and technology products"
+    ],
+    whyJoin: [
+      "Be part of a fast-growing global organization at the forefront of storage and defense solutions.",
+      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
+      "Exposure to global clients and Government organizations.",
+      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global)."
+    ],
+    compensation: "$124,160 - $205,470 (The individual salary offered is based on additional factors, including job-related skills, experience, and relevant education or training.)",
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application – Senior Contracts Manager – Washington, DC/San Jose – [Your Name]",
+    compliance: [
+      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
+    ]
+  },
+  {
     id: 0,
     title: "Production Engineer",
     location: "Bangalore, India ",
@@ -1125,51 +1170,6 @@ export const jobsData = [
     compliance: [
       "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic.",
       "This role may require access to information subject to U.S. export control regulations (ITAR/EAR). Candidates must be a U.S. person (U.S. citizen, U.S. national, lawful permanent resident, or protected individual as defined by 8 U.S.C. 1324b(a)(3)) or otherwise eligible to access export-controlled technical data."
-    ]
-  },
-  {
-    id: 47,
-    title: "Senior Contracts Manager",
-    location: "Washington, DC, San Jose, CA (San Francisco Area)",
-    sitting: "Hybrid",
-    country: "USA",
-    experience: "8+ Years",
-    jobType: "Full Time",
-    Department: "Legal",
-    reporting: "Chief Business Officer (CBO)",
-    about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defense, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. From our headquarters in the United States, we partner with enterprise and government customers to bring these innovations to market.`,
-    summary: `Own Tsecond's contracting function end to end, from US Government prime contracts and subcontracts to commercial vendor and customer agreements and NDAs. You will ensure compliance with the FAR, DFARS and all applicable flow-downs, negotiate the key terms that protect the business, and manage contract deliverables through the full contract lifecycle, working closely with the CBO, CEO and senior leadership.`,
-    responsibilities: [
-      `<div><span class="font-semibold text-[var(--black-white)]">US Government Contracting & Compliance</span><ul class="mt-2 space-y-2 pl-4 list-disc"><li>Administer US Government prime contracts and subcontracts, as well as domestic and international commercial contracts, in accordance with the FAR, DFARS, agency supplements and company policy.</li><li>Define, interpret and flow down contractual requirements and mandatory clauses to subcontractors and suppliers, translating them into internal order releases and program obligations.</li><li>Review RFPs, RFQs and solicitations to identify requirements and compliance risks, and support proposal preparation with sales, engineering and finance.</li><li>Ensure compliance with Government pricing regulations, export controls (ITAR/EAR) and CUI requirements, and support customer and Government audits with audit-ready contract files.</li></ul></div>`,
-      `<div><span class="font-semibold text-[var(--black-white)]">Negotiation & Risk Management</span><ul class="mt-2 space-y-2 pl-4 list-disc"><li>Lead price and terms negotiations with Government customers, commercial customers, prime contractors, partners and suppliers, coordinating closely with leadership and program teams.</li><li>Review, draft and negotiate key terms, including payment, acceptance criteria, delivery, warranty, intellectual property and data rights, limitation of liability, indemnification and termination.</li><li>Identify contractual and program risks, recommend mitigation strategies, and summarize them clearly for executive decision-making.</li></ul></div>`,
-      `<div><span class="font-semibold text-[var(--black-white)]">Contract Administration & Deliverables</span><ul class="mt-2 space-y-2 pl-4 list-disc"><li>Act as the primary interface with customers and vendors on contractual matters, ensuring obligations are communicated to and understood by internal teams.</li><li>Ensure timely delivery of all contractual deliverables, including Contract and Subcontract Data Requirements Lists (CDRLs/SDRLs), milestones and reports, and timely submission of invoices.</li><li>Manage contract modifications, change orders and close-outs, and maintain contract records in the contract management and ERP systems.</li></ul></div>`,
-      `<div><span class="font-semibold text-[var(--black-white)]">Vendor, NDA & Commercial Agreements</span><ul class="mt-2 space-y-2 pl-4 list-disc"><li>Draft, review and negotiate NDAs, proprietary information and teaming agreements.</li><li>Own vendor, supplier, reseller and services agreements and LTAs, and maintain standard templates, clause libraries and a central contract repository.</li></ul></div>`
-    ],
-    requiredSkills: [
-      "8+ years of contracts experience, including hands-on work with federal Government prime contracts and subcontracts as well as commercial agreements",
-      "Strong working knowledge of the FAR, DFARS, Government cost principles and pricing regulations, including clause flow-downs",
-      "Proven ability to negotiate complex agreements, including standard Ts&Cs, FAR/DFARS and specialty clauses",
-      "Demonstrated contract drafting skills and the ability to clearly communicate obligations and risks to management",
-      "Experience managing contract deliverables (CDRLs/SDRLs), modifications and invoicing across the full contract lifecycle",
-      "Ability to handle CUI information and to obtain and maintain a US Government security clearance",
-      "Bachelor's degree in Business, Accounting, Law or a related field, or equivalent experience"
-    ],
-    preferredSkills: [
-      "Master's degree (MBA) or Juris Doctor (JD), or equivalent experience",
-      "Active Secret security clearance and NCMA certification (CFCM, CCCM or CPCM)",
-      "Experience with OTAs, SBIR/STTR, GSA Schedules or IDIQ vehicles, and with OCI, CUI, ITAR and firewall plans",
-      "Experience with contracts for R&D, hardware and technology products"
-    ],
-    whyJoin: [
-      "Be part of a fast-growing global organization at the forefront of storage and defense solutions.",
-      "Opportunity to work with cutting-edge technologies in AI, big data, and mission-critical infrastructure.",
-      "Exposure to global clients and Government organizations.",
-      "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global)."
-    ],
-    compensation: "$124,160 - $205,470 (The individual salary offered is based on additional factors, including job-related skills, experience, and relevant education or training.)",
-    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application – Senior Contracts Manager – Washington, DC/San Jose – [Your Name]",
-    compliance: [
-      "Tsecond is an Equal Opportunity Employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other legally protected characteristic."
     ]
   },
   {
