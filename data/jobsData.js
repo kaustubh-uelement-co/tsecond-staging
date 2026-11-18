@@ -234,7 +234,7 @@ export const jobsData = [
   {
     id: 4,
     title: "Manager, HR",
-    location: "Nagpur, India",
+    location: "Nagpur/ Bangalore",
     sitting: "office",
     country: "India",
     experience: "5+ Years",
@@ -242,9 +242,9 @@ export const jobsData = [
     Department: "Human Resources",
     reporting: "Chief Executive Officer",
     about: `Tsecond is a global deep-tech company headquartered in Silicon Valley, building next-generation data and edge AI infrastructure across enterprise, defence, and industrial sectors. Our platforms bridge the physical and digital worlds, enabling faster, smarter, and more secure decisions through powerful AI and data integration technologies. Tsecond India is the engineering powerhouse behind our innovations.`,
-    summary: `Own the HR function for Tsecond's Nagpur site, covering the full employee lifecycle from hiring through onboarding, engagement, and offboarding. This is a hands-on role for an HR generalist who can build people processes and policies from the ground up as the team scales, while ensuring a strong, consistent employee experience.`,
+    summary: `Own the HR function for Tsecond's India site, covering the full employee lifecycle from hiring through onboarding, engagement, and offboarding. This is a hands-on role for an HR generalist who can build people processes and policies from the ground up as the team scales, while ensuring a strong, consistent employee experience.`,
     responsibilities: [
-      "Own end-to-end recruitment coordination and onboarding for the Nagpur site",
+      "Own end-to-end recruitment coordination and onboarding for the Nagpur and Bangalore offices",
       "Develop and maintain HR policies, employee handbooks, and compliance documentation",
       "Manage employee relations, grievance handling, and performance management processes",
       "Own payroll coordination, benefits administration, and statutory compliance for the site",
@@ -252,7 +252,7 @@ export const jobsData = [
       "Maintain HR systems and records, ensuring data accuracy and confidentiality",
       "Partner with department managers on hiring plans, role definitions, and org structure",
       "Support learning and development initiatives for the growing team",
-      "Act as the primary HR point of contact for employees at the Nagpur site"
+      "Act as the primary HR point of contact for employees at the Nagpur and Bangalore offices"
     ],
     requiredSkills: [
       "5+ years in a generalist HR role, ideally in a fast-growing technology or engineering organisation",
@@ -275,7 +275,7 @@ export const jobsData = [
       "Exposure to global clients and Government organisations.",
       "Strong culture of innovation, collaboration, and growth across the Tsecond Group (India, US, and global)."
     ],
-    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application – Manager, HR – Nagpur – [Your Name]"
+    howToApply: "Email your resume and a brief cover letter to careers@tsecond.ai with the subject line: Application – Manager, HR – Nagpur /Bangalore– [Your Name]"
   },
   {
     id: 5,
@@ -515,7 +515,7 @@ export const jobsData = [
     location: "Nagpur, India",
     sitting: "office",
     country: "India",
-    experience: "3+ Years",
+    experience: "7+ Years",
     jobType: "Full Time",
     Department: "Finance",
     reporting: "Sr Manager, Finance & Legal",
@@ -533,7 +533,7 @@ export const jobsData = [
       "Support the Sr Manager, Finance & Legal on ad hoc financial analysis and reporting"
     ],
     requiredSkills: [
-      "3+ years in an accounting role, ideally in a technology or growing organisation",
+      "7+ years in an accounting role, ideally in a technology or growing organisation",
       "Strong knowledge of Indian accounting standards and statutory compliance requirements",
       "Hands-on experience with accounting software, ZOHO ERP systems",
       "Proficient experience of MS Excel, Word and Power Point",
@@ -561,7 +561,7 @@ export const jobsData = [
     location: "Nagpur, India",
     sitting: "office",
     country: "India",
-    experience: "3+ Years",
+    experience: "7+ Years",
     jobType: "Full Time",
     Department: "Finance",
     reporting: "Sr Manager, Finance & Legal",
@@ -579,7 +579,7 @@ export const jobsData = [
       "Support the Sr Manager, Finance & Legal on ad hoc financial analysis and reporting"
     ],
     requiredSkills: [
-      "3+ years in an accounting role, ideally in a technology or growing organisation",
+      "7+ years in an accounting role, ideally in a technology or growing organisation",
       "Strong knowledge of US GAAP and tax compliance requirements",
       "Hands-on experience with accounting software, ZOHO and ERP systems",
       "Strong attention to detail and accuracy in financial reporting",
