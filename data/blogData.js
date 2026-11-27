@@ -114,6 +114,67 @@ export const blogData = {
 
   articles: [
     {
+      id: 19,
+      BreadcrumbTitle: "Defense AI: Moving the Data",
+      issource: true,
+      title: "The Hidden Challenge of Defense and AI: Moving the Data",
+      slug: "the-hidden-challenge-of-defense-ai-moving-the-data",
+      description:
+        "Defense AI is only as fast as the data behind it. Discover why data movement, not algorithms, is the real bottleneck in contested, low-connectivity environments, and how edge computing closes the gap.",
+      keywords:
+        "defense AI infrastructure edge computing for defense data movement in defense operations AI in contested environments disconnected edge computing military data infrastructure edge processing for drones and satellites defense AI bottlenecks real-time data analysis defense hybrid edge cloud defense systems BRYCK edge computing AI decision making in the field",
+      image: "/blogOPT/the-hidden-challenge-of-defense-ai-moving-the-data.webp",
+      tags: [
+        "Defense AI",
+        "Edge Computing",
+        "Data Movement",
+        "Military Technology",
+        "BRYCK",
+        "Contested Environments",
+        "Mission-Critical Infrastructure",
+        "Defense Technology",
+      ],
+      readTime: "3 min",
+      date: "Nov 27, 2026",
+      author: {
+        name: "Tsecond",
+        avatar: "/blogOPT/tsecond_fav.webp",
+      },
+      content: {
+        introduction: [
+          "Artificial intelligence is transforming U.S. defense operations, from analyzing satellite imagery and drone footage to enhancing intelligence gathering and mission planning. But most conversations about defense AI focus on algorithms, GPUs and models. For the Department of War, there’s another challenge that determines whether any of it works in time; the data must get where it’s needed, when it’s needed.",
+        ],
+        keyAdvantages: {
+          title: "Key Operational Realities & Bottlenecks:",
+          points: [
+            {
+              title: "Terabytes on the Move",
+              description:
+                "A single mission can generate terabytes of data from satellite imagery, drone feeds, radar and other sensors. Before AI can detect a pattern or support a decision, that data must be collected and made available for analysis. If moving it takes hours or days, the insight may arrive too late to matter. In those cases, data movement is the bottleneck.",
+            },
+            {
+              title: "When Connectivity Can’t Be Guaranteed",
+              description:
+                "Cloud computing is a common choice for enterprise AI workloads, and it works well when connectivity is stable. U.S. forces often operate in remote or contested locations where connectivity can be denied, degraded, intermittent or limited (DDIL). Under those conditions, sending massive datasets to centralized cloud infrastructure can be impractical or even impossible. As U.S. defense programs make greater use of high-resolution imagery, autonomous systems, persistent surveillance and large-scale simulation, they have more data to manage over the same constrained links.",
+            },
+            {
+              title: "Bringing Processing to the Point of Capture",
+              description:
+                "Processing data closer to where it’s created reduces dependence on network connectivity and cuts the delay between capture and insight. For U.S. defense programs, that means designing infrastructure that can process data at the edge, move large datasets across edge, on-premises and cloud environments, and maintain data integrity throughout the transfer. Even a fast model can only deliver results once the data it needs is available.",
+            },
+            {
+              title: "Closing the Gap",
+              description:
+                'At Tsecond, we designed BRYCK to bring high-capacity storage and processing closer to where data originates. Teams can process data locally when connectivity is limited, retain large datasets at the edge, and move them when mission requirements and connectivity allow. <br/><a href="/products/edge-storage?tab=bryck" class="text-blue-500 hover:text-blue-600 underline font-semibold inline-block mt-2">Explore BRYCK &rarr;</a>',
+            },
+          ],
+        },
+        continuation: [
+          "The future of U.S. defense AI depends on getting the right data to the right place in time to act. That’s the problem BRYCK is designed to solve.",
+        ],
+      },
+    },
+    {
       id: 18,
       BreadcrumbTitle: "BRYCK BLOCK",
       issource: true,

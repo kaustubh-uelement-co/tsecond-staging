@@ -75,6 +75,7 @@ export async function generateMetadata({ params }) {
   return {
     title: `${post.title} | Tsecond`,
     description,
+    keywords: post.keywords || (post.tags ? post.tags.join(", ") : undefined),
     alternates: { canonical: url },
     openGraph: {
       title: `${post.title} | Tsecond`,

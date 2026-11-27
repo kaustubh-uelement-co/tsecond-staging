@@ -406,9 +406,11 @@ export default function BlogDetail() {
         </div>
         <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none">
           {blog.content?.introduction?.map((paragraph, index) => (
-            <p key={index} className="fl4 mb-4 sm:mb-6">
-              {paragraph}
-            </p>
+            <p
+              key={index}
+              className="fl4 mb-4 sm:mb-6"
+              dangerouslySetInnerHTML={{ __html: paragraph }}
+            />
           ))}
         </article>
       </div>
@@ -541,7 +543,10 @@ export default function BlogDetail() {
                     >
                       <div className="flex-shrink-0 pb-6">
                         <p className="fl3 mb-2 md:mb-4">{point.title}</p>
-                        <p className="fl5">{point.description}</p>
+                        <p
+                          className="fl5"
+                          dangerouslySetInnerHTML={{ __html: point.description }}
+                        />
                       </div>
                     </div>
                   </SwiperSlide>
@@ -579,9 +584,11 @@ export default function BlogDetail() {
         {(blog.content?.continuation || []).length > 0 && (
           <article className="prose prose-sm sm:prose-base lg:prose-lg max-w-none container-padding section-block-padding">
             {blog.content.continuation.map((paragraph, index) => (
-              <p key={index} className="fl4 md:text-left mb-4 sm:mb-6">
-                {paragraph}
-              </p>
+              <p
+                key={index}
+                className="fl4 md:text-left mb-4 sm:mb-6"
+                dangerouslySetInnerHTML={{ __html: paragraph }}
+              />
             ))}
           </article>
         )}
